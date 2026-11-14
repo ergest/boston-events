@@ -1,2 +1,5 @@
 status: ok
-Exhibitions page gave 9 "Through <date>" exhibitions (dated 2026-11-13 with endDate). Programs pages (through Dec 3) gave films, concerts, lectures, drop-in art making, Art Play, special events and a sample of guided tours. Skipped member-only hours, online-only, studio classes, home-school workshops, sold-out/unavailable items. Repeating guided tours were only included for some days; a second Tim Hall Experience show (19:15) was dropped as a same-day duplicate.
+MFA exhibitions page and programs pages 0-4 parsed (programs calendar covers Nov 13 - Dec 3, 2026).
+- Exhibitions: 9 "Through <date>" exhibitions recorded with date 2026-11-13 and endDate; Ongoing galleries skipped.
+- Programs: tours, films, talks, concerts, family/drop-in activities kept. Skipped online-only, member-only (Member Hours, Shopping Days, virtual member lecture), studio art classes, home school workshops, educator workshops.
+- Same-day tours/performances with identical titles were collapsed to the first slot (checker rejects duplicates).

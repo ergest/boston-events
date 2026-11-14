@@ -1,5 +1,5 @@
 window.EVENTS_DATA = {
-  "generatedAt": "2026-11-14T01:57:39.144Z",
+  "generatedAt": "2026-11-14T02:06:19.846Z",
   "window": {
     "start": "2026-11-13",
     "end": "2026-12-13",
@@ -615,6 +615,20 @@ window.EVENTS_DATA = {
       "sourceId": "mfa"
     },
     {
+      "id": "9828498392",
+      "title": "Boston Turkish Festival’s Documentary and Short Film Competition",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-13",
+      "endDate": "2026-11-15",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/series/boston-turkish-festivals-documentary-and-short-film-competition?event=89121",
+      "description": "Film series screening documentaries and short films, November 13–15, 2026.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
+    },
+    {
       "id": "292d93fde0",
       "title": "Massart Montserrat Collab CFA - Rebirth of Human connection.",
       "city": "Boston",
@@ -839,20 +853,6 @@ window.EVENTS_DATA = {
       "sourceId": "do617"
     },
     {
-      "id": "1e55156cfa",
-      "title": "Little Groove Family Concert",
-      "city": "Brookline",
-      "venue": "Public Library of Brookline, Coolidge Corner Meeting Room",
-      "date": "2026-11-13",
-      "startTime": "10:30",
-      "endTime": "11:15",
-      "category": "family",
-      "url": "https://brooklinelibrary.libcal.com/event/17335028",
-      "description": "An interactive 40-minute concert where children ages 0-5 and their caregivers sing, dance and move along with a musician from Little Groove.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
-    },
-    {
       "id": "f3dd6ee84d",
       "title": "Copley Square Farmers Market",
       "city": "Boston",
@@ -904,21 +904,6 @@ window.EVENTS_DATA = {
       "sourceId": "do617"
     },
     {
-      "id": "c09197bd61",
-      "title": "Boston Stories",
-      "city": "Boston",
-      "venue": "Museum of Fine Arts",
-      "address": "465 Huntington Ave",
-      "date": "2026-11-13",
-      "startTime": "11:00",
-      "endTime": "12:00",
-      "category": "arts & theater",
-      "url": "https://www.mfa.org/event/guided-tour/boston-stories?event=180456",
-      "description": "Guided tour of Boston-related art in the MFA collection.",
-      "source": "Museum of Fine Arts",
-      "sourceId": "mfa"
-    },
-    {
       "id": "0ee6ddc297",
       "title": "Boston Public Market Tour",
       "city": "Boston",
@@ -958,6 +943,21 @@ window.EVENTS_DATA = {
       "sourceId": "somerville-city"
     },
     {
+      "id": "c09197bd61",
+      "title": "Boston Stories",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-13",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/boston-stories?event=180456",
+      "description": "Guided tour of the MFA's Boston-themed art.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
+    },
+    {
       "id": "df4c304d6a",
       "title": "TD Garden Arena Tour",
       "city": "Boston",
@@ -982,21 +982,6 @@ window.EVENTS_DATA = {
       "sourceId": "boston-calendar"
     },
     {
-      "id": "6938f3926c",
-      "title": "Gallery Highlights",
-      "city": "Boston",
-      "venue": "Museum of Fine Arts",
-      "address": "465 Huntington Ave",
-      "date": "2026-11-13",
-      "startTime": "12:00",
-      "endTime": "13:00",
-      "category": "arts & theater",
-      "url": "https://www.mfa.org/event/guided-tour/gallery-highlights?event=179681",
-      "description": "Guided tour of highlights from the MFA galleries.",
-      "source": "Museum of Fine Arts",
-      "sourceId": "mfa"
-    },
-    {
       "id": "5f864c5387",
       "title": "Banu Cennetoğlu: right?",
       "city": "Boston",
@@ -1007,6 +992,21 @@ window.EVENTS_DATA = {
       "url": "https://do617.com/events/2026/11/13/banu-cennetoglu-right-tickets",
       "source": "Do617",
       "sourceId": "do617"
+    },
+    {
+      "id": "6938f3926c",
+      "title": "Gallery Highlights",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-13",
+      "startTime": "12:00",
+      "endTime": "13:00",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/gallery-highlights?event=179681",
+      "description": "Guided tour of highlights from the MFA collection.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
     },
     {
       "id": "20abc9bb5c",
@@ -1021,21 +1021,6 @@ window.EVENTS_DATA = {
       "sourceId": "boston-calendar"
     },
     {
-      "id": "547a144c37",
-      "title": "America at 250",
-      "city": "Boston",
-      "venue": "Museum of Fine Arts",
-      "address": "465 Huntington Ave",
-      "date": "2026-11-13",
-      "startTime": "13:00",
-      "endTime": "14:00",
-      "category": "arts & theater",
-      "url": "https://www.mfa.org/event/guided-tour/america-at-250?event=180836",
-      "description": "Guided tour exploring American art for the nation’s 250th anniversary.",
-      "source": "Museum of Fine Arts",
-      "sourceId": "mfa"
-    },
-    {
       "id": "d378f889bd",
       "title": "Clavinet Mini-Summit: Amy Bellamy and Dave Limina",
       "city": "Boston",
@@ -1046,6 +1031,21 @@ window.EVENTS_DATA = {
       "url": "https://do617.com/events/2026/11/13/clavinet-mini-summit-amy-bellamy-and-dave-limina-tickets",
       "source": "Do617",
       "sourceId": "do617"
+    },
+    {
+      "id": "547a144c37",
+      "title": "America at 250",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-13",
+      "startTime": "13:00",
+      "endTime": "14:00",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/america-at-250?event=180836",
+      "description": "Guided gallery tour.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
     },
     {
       "id": "6856aae54c",
@@ -1164,21 +1164,6 @@ window.EVENTS_DATA = {
       "description": "Runs Nov 12 to Nov 27.",
       "source": "Do617",
       "sourceId": "do617"
-    },
-    {
-      "id": "2a15604289",
-      "title": "New England for All",
-      "city": "Boston",
-      "venue": "Artist for Humanity",
-      "address": "100 W 2nd St, Boston, MA",
-      "date": "2026-11-13",
-      "startTime": "17:00",
-      "endTime": "20:30",
-      "category": "festivals & markets",
-      "url": "https://www.eventbrite.com/e/new-england-for-all-tickets-2000163211007",
-      "description": "New England for All brings entrepreneurs, businesses, and community leaders together to showcase and support local businesses in the ecosystem.",
-      "source": "Eventbrite Boston (days 11-end)",
-      "sourceId": "eventbrite-boston-5"
     },
     {
       "id": "80bf9aaff4",
@@ -1816,21 +1801,6 @@ window.EVENTS_DATA = {
       "sourceId": "eventbrite-boston-2"
     },
     {
-      "id": "3e413ba463",
-      "title": "Boston Healthcare, Pharma & Business Networking Event",
-      "city": "Boston",
-      "venue": "Bar Moxy",
-      "address": "240 Tremont Street, Boston, MA",
-      "date": "2026-11-13",
-      "startTime": "19:00",
-      "endTime": "21:00",
-      "category": "tech & talks",
-      "url": "https://www.eventbrite.com/e/boston-healthcare-pharma-business-networking-event-tickets-2003062399558",
-      "description": "SUM OF FIVE | Meet professionals in healthcare, pharma and business in your city.",
-      "source": "Eventbrite Boston (days 11-end)",
-      "sourceId": "eventbrite-boston-5"
-    },
-    {
       "id": "c431c8f9e0",
       "title": "Kicking Off the Holiday Season at La CASA with Victoria Sanabria",
       "city": "Boston",
@@ -2055,8 +2025,8 @@ window.EVENTS_DATA = {
       "endTime": "21:00",
       "category": "arts & theater",
       "url": "https://www.mfa.org/event/film/night-of-blindness-kor-gece?event=181696",
+      "description": "Film screening, part of the Boston Turkish Festival’s Documentary and Short Film Competition.",
       "registerUrl": "https://tnew.mfa.org/0/120934",
-      "description": "Film screening in the Boston Turkish Festival’s Documentary and Short Film Competition.",
       "source": "Museum of Fine Arts",
       "sourceId": "mfa"
     },
@@ -2777,20 +2747,6 @@ window.EVENTS_DATA = {
       "sourceId": "bostoncentral"
     },
     {
-      "id": "2625a3e0d9",
-      "title": "Boston Public Market",
-      "city": "Boston",
-      "venue": "Boston Public Market",
-      "date": "2026-11-14",
-      "category": "festivals & markets",
-      "price": "Free",
-      "url": "https://www.bostoncentral.com/events/boston-public-market/p43105.php",
-      "source": "Boston Central",
-      "sourceId": "bostoncentral",
-      "startTime": "08:00",
-      "endTime": "20:00"
-    },
-    {
       "id": "bf08990418",
       "title": "Haymarket",
       "city": "Boston",
@@ -3102,21 +3058,6 @@ window.EVENTS_DATA = {
       "sourceId": "fever-boston"
     },
     {
-      "id": "68c055c627",
-      "title": "Underground North End Pizza Tour",
-      "city": "Boston",
-      "venue": "Modern Pastry",
-      "date": "2026-11-14",
-      "endDate": "2027-01-10",
-      "category": "food & drink",
-      "price": "From $59.00",
-      "url": "https://feverup.com/m/106574",
-      "description": "Guided North End pizza tour, 14 Nov to 10 Jan.",
-      "source": "Fever Boston",
-      "sourceId": "fever-boston",
-      "startTime": "11:00"
-    },
-    {
       "id": "41b75a85b3",
       "title": "Boston Harbor: Sunset Cruise",
       "city": "Boston",
@@ -3396,22 +3337,6 @@ window.EVENTS_DATA = {
       "sourceId": "fever-boston"
     },
     {
-      "id": "d5e1c050e8",
-      "title": "Boston Public Market & North End Foodie Tour with Local Guide",
-      "city": "Boston",
-      "venue": "Boston Public Market",
-      "date": "2026-11-14",
-      "endDate": "2027-05-12",
-      "category": "food & drink",
-      "price": "From $124.95",
-      "url": "https://feverup.com/m/118753",
-      "description": "Guided foodie tour, 14 Nov to 12 May.",
-      "source": "Fever Boston",
-      "sourceId": "fever-boston",
-      "startTime": "12:00",
-      "address": "296 State St, Boston"
-    },
-    {
       "id": "ba422ea67e",
       "title": "Iconic Boston Food Tasting and History Tour On the Freedom Trail",
       "city": "Boston",
@@ -3424,6 +3349,20 @@ window.EVENTS_DATA = {
       "description": "Food tasting and history tour, 14 Nov to 12 May.",
       "source": "Fever Boston",
       "sourceId": "fever-boston"
+    },
+    {
+      "id": "2625a3e0d9",
+      "title": "Boston Public Market",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-11-14",
+      "category": "festivals & markets",
+      "price": "Free",
+      "url": "https://www.bostoncentral.com/events/boston-public-market/p43105.php",
+      "source": "Boston Central",
+      "sourceId": "bostoncentral",
+      "startTime": "08:00",
+      "endTime": "20:00"
     },
     {
       "id": "b1d65c490a",
@@ -3767,21 +3706,6 @@ window.EVENTS_DATA = {
       "sourceId": "cambridge-tourism"
     },
     {
-      "id": "f9ad0b0365",
-      "title": "Artisan Market",
-      "city": "Boston",
-      "venue": "Museum of Fine Arts",
-      "address": "465 Huntington Ave",
-      "date": "2026-11-14",
-      "startTime": "10:00",
-      "endTime": "17:00",
-      "category": "festivals & markets",
-      "url": "https://www.mfa.org/event/special-event/artisan-market?event=154301",
-      "description": "Special event artisan market at the MFA.",
-      "source": "Museum of Fine Arts",
-      "sourceId": "mfa"
-    },
-    {
       "id": "2816c2f5a3",
       "title": "Drop-In Art Making",
       "city": "Boston",
@@ -3793,21 +3717,6 @@ window.EVENTS_DATA = {
       "url": "https://do617.com/events/2026/11/14/drop-in-art-making-tickets",
       "source": "Do617",
       "sourceId": "do617"
-    },
-    {
-      "id": "26199e9463",
-      "title": "In-Person Museum Moments: Tour for Visitors with Memory Loss and Their Care Partners",
-      "city": "Boston",
-      "venue": "Museum of Fine Arts",
-      "address": "465 Huntington Ave",
-      "date": "2026-11-14",
-      "startTime": "10:00",
-      "endTime": "11:15",
-      "category": "arts & theater",
-      "url": "https://www.mfa.org/event/gallery-activities-and-tours/in-person-museum-moments-tour-for-visitors-with-memory-loss-and?event=142051",
-      "description": "Gallery tour for visitors with memory loss and their care partners.",
-      "source": "Museum of Fine Arts",
-      "sourceId": "mfa"
     },
     {
       "id": "32c7ec5e26",
@@ -3895,21 +3804,6 @@ window.EVENTS_DATA = {
       "sourceId": "harvard"
     },
     {
-      "id": "0880feb17a",
-      "title": "Drop-In Art Making: Expressive Block Printing",
-      "city": "Boston",
-      "venue": "Museum of Fine Arts",
-      "address": "465 Huntington Ave",
-      "date": "2026-11-14",
-      "startTime": "10:00",
-      "endTime": "16:00",
-      "category": "family",
-      "url": "https://www.mfa.org/event/gallery-activities-and-tours/drop-in-art-making?event=179231",
-      "description": "Drop-in activity inspired by Naoko Matsubara’s Woodblock Worlds, using wood and foam stamps to create a layered block print.",
-      "source": "Museum of Fine Arts",
-      "sourceId": "mfa"
-    },
-    {
       "id": "aeb2665af6",
       "title": "Native American Heritage Month Celebration 2026",
       "city": "Boston",
@@ -3938,18 +3832,49 @@ window.EVENTS_DATA = {
       "sourceId": "patch-malden"
     },
     {
-      "id": "47f990de3b",
-      "title": "Discovering Mandarin Choral Music: A Community Music Appreciation Event",
-      "city": "Brookline",
-      "venue": "Hunneman Hall, Brookline Village",
+      "id": "b232632e8c",
+      "title": "Community Skating Lessons (12 and under)",
+      "city": "Boston",
+      "venue": "Chez-Vous Rollerskating Rink",
+      "address": "11 Rhoades Street, Dorchester, MA",
       "date": "2026-11-14",
-      "startTime": "10:15",
-      "endTime": "11:45",
-      "category": "music",
-      "url": "https://brooklinelibrary.libcal.com/event/17944311",
-      "description": "A community event exploring Mandarin songs, basic choral singing techniques and the cultural background of selected musical works.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "category": "sports & outdoors",
+      "url": "https://www.eventbrite.com/e/community-skating-lessons-12-and-under-tickets-2004486458958",
+      "description": "Join us for fun, friendly community skating lessons and glide into a great time on skates!",
+      "source": "Eventbrite Boston (days 11-end)",
+      "sourceId": "eventbrite-boston-5"
+    },
+    {
+      "id": "f9ad0b0365",
+      "title": "Artisan Market",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-14",
+      "startTime": "10:00",
+      "endTime": "17:00",
+      "category": "festivals & markets",
+      "url": "https://www.mfa.org/event/special-event/artisan-market?event=154301",
+      "description": "Artisan market at the MFA.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
+    },
+    {
+      "id": "26199e9463",
+      "title": "In-Person Museum Moments: Tour for Visitors with Memory Loss and Their Care Partners",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-14",
+      "startTime": "10:00",
+      "endTime": "11:15",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/gallery-activities-and-tours/in-person-museum-moments-tour-for-visitors-with-memory-loss-and?event=142051",
+      "description": "Gallery tour for visitors with memory loss and their care partners.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
     },
     {
       "id": "5d25ed94cc",
@@ -3989,6 +3914,21 @@ window.EVENTS_DATA = {
       "description": "Get ready to find unique holiday gifts and enjoy some festive vibes with great craft ales, delicious food and cool makers!",
       "source": "Eventbrite Boston",
       "sourceId": "eventbrite-boston"
+    },
+    {
+      "id": "68c055c627",
+      "title": "Underground North End Pizza Tour",
+      "city": "Boston",
+      "venue": "Modern Pastry",
+      "date": "2026-11-14",
+      "endDate": "2027-01-10",
+      "category": "food & drink",
+      "price": "From $59.00",
+      "url": "https://feverup.com/m/106574",
+      "description": "Guided North End pizza tour, 14 Nov to 10 Jan.",
+      "source": "Fever Boston",
+      "sourceId": "fever-boston",
+      "startTime": "11:00"
     },
     {
       "id": "53dbd656e8",
@@ -4135,6 +4075,36 @@ window.EVENTS_DATA = {
       "sourceId": "harvard"
     },
     {
+      "id": "2e5bdf3e34",
+      "title": "Boston Stories",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-14",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/boston-stories?event=180461",
+      "description": "Guided tour of the MFA's Boston-themed art.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
+    },
+    {
+      "id": "a9443d6d12",
+      "title": "Discovery Cart",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-14",
+      "startTime": "11:00",
+      "endTime": "16:00",
+      "category": "family",
+      "url": "https://www.mfa.org/event/gallery-activities-and-tours/discovery-cart?event=141156",
+      "description": "Gallery cart with hands-on art materials. Theme: Stained Glass.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
+    },
+    {
       "id": "5c1d8fea4b",
       "title": "Digital Embroidery (Main)",
       "city": "Cambridge",
@@ -4148,6 +4118,22 @@ window.EVENTS_DATA = {
       "description": "A workshop using a digital embroidery machine to stitch personalized text designs, with a take-home project.",
       "source": "City of Cambridge calendar",
       "sourceId": "cambridge-city"
+    },
+    {
+      "id": "d5e1c050e8",
+      "title": "Boston Public Market & North End Foodie Tour with Local Guide",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-11-14",
+      "endDate": "2027-05-12",
+      "category": "food & drink",
+      "price": "From $124.95",
+      "url": "https://feverup.com/m/118753",
+      "description": "Guided foodie tour, 14 Nov to 12 May.",
+      "source": "Fever Boston",
+      "sourceId": "fever-boston",
+      "startTime": "12:00",
+      "address": "296 State St, Boston"
     },
     {
       "id": "2671cf0529",
@@ -4322,37 +4308,6 @@ window.EVENTS_DATA = {
       "sourceId": "eventbrite-boston-3"
     },
     {
-      "id": "32699d505b",
-      "title": "✨Make Your Own Advent Calendar at La Maison du Chocolat Boston✨",
-      "city": "Boston",
-      "venue": "La Maison du Chocolat Boston",
-      "address": "776c Boylston Street, Boston, MA",
-      "date": "2026-11-14",
-      "startTime": "12:00",
-      "endTime": "13:00",
-      "category": "food & drink",
-      "url": "https://www.eventbrite.com/e/make-your-own-advent-calendar-at-la-maison-du-chocolat-boston-tickets-2003781727086",
-      "description": "Curate 26 of your favorite chocolates in an Advent calendar and indulge in the holiday spirit.",
-      "source": "Eventbrite Boston (days 11-end)",
-      "sourceId": "eventbrite-boston-5"
-    },
-    {
-      "id": "6f4a022115",
-      "title": "Community Give Back Day-Boston,MA",
-      "city": "Boston",
-      "venue": "The Bruce Bolling Municipal Building",
-      "address": "2300 Washington Street, Boston, MA",
-      "date": "2026-11-14",
-      "startTime": "12:00",
-      "endTime": "16:00",
-      "price": "Free",
-      "category": "festivals & markets",
-      "url": "https://www.eventbrite.com/e/community-give-back-day-bostonma-tickets-2003423534723",
-      "description": "A free community event with exhibitors, resources, giveaways, and gift bags.",
-      "source": "Eventbrite Boston (days 11-end)",
-      "sourceId": "eventbrite-boston-5"
-    },
-    {
       "id": "3f6aab9b59",
       "title": "CiderFeast™ Boston 2026",
       "city": "Boston",
@@ -4398,18 +4353,34 @@ window.EVENTS_DATA = {
       "sourceId": "luma-boston"
     },
     {
-      "id": "3a701d6b86",
-      "title": "Flute Studio Recital",
-      "city": "Brookline",
-      "venue": "Hunneman Hall, Brookline Village",
+      "id": "32699d505b",
+      "title": "✨Make Your Own Advent Calendar at La Maison du Chocolat Boston✨",
+      "city": "Boston",
+      "venue": "La Maison du Chocolat Boston",
+      "address": "776c Boylston Street, Boston, MA",
       "date": "2026-11-14",
-      "startTime": "12:15",
-      "endTime": "12:45",
-      "category": "music",
-      "url": "https://brooklinelibrary.libcal.com/event/17785144",
-      "description": "A recital performance by students of Kristyn Morey.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
+      "startTime": "12:00",
+      "endTime": "13:00",
+      "category": "food & drink",
+      "url": "https://www.eventbrite.com/e/make-your-own-advent-calendar-at-la-maison-du-chocolat-boston-tickets-2003781727086",
+      "description": "Curate 26 of your favorite chocolates in our Advent Calendar and indulge in the holiday spirit",
+      "source": "Eventbrite Boston (days 11-end)",
+      "sourceId": "eventbrite-boston-5"
+    },
+    {
+      "id": "6f4a022115",
+      "title": "Community Give Back Day-Boston,MA",
+      "city": "Boston",
+      "venue": "The Bruce Bolling Municipal Building",
+      "address": "2300 Washington Street, Boston, MA",
+      "date": "2026-11-14",
+      "startTime": "12:00",
+      "endTime": "16:00",
+      "category": "festivals & markets",
+      "url": "https://www.eventbrite.com/e/community-give-back-day-bostonma-tickets-2003423534723",
+      "description": "A FREE fun event with exhibitors, resources, giveaways, and gift bags!",
+      "source": "Eventbrite Boston (days 11-end)",
+      "sourceId": "eventbrite-boston-5"
     },
     {
       "id": "c33d872d6d",
@@ -4422,7 +4393,7 @@ window.EVENTS_DATA = {
       "endTime": "13:00",
       "category": "arts & theater",
       "url": "https://www.eventbrite.com/e/history-of-boston-through-paintings-art-tour-tickets-1975224287014",
-      "description": "A tour of the history of Boston through oil paintings.",
+      "description": "History of Boston through Oil Paintings",
       "source": "Eventbrite Boston (days 11-end)",
       "sourceId": "eventbrite-boston-5"
     },
@@ -4682,22 +4653,6 @@ window.EVENTS_DATA = {
       "sourceId": "cambridge-city"
     },
     {
-      "id": "84f59ed881",
-      "title": "On the Dry Rock (Kuru Taşın Başı)",
-      "city": "Boston",
-      "venue": "Museum of Fine Arts",
-      "address": "465 Huntington Ave",
-      "date": "2026-11-14",
-      "startTime": "14:00",
-      "endTime": "16:00",
-      "category": "arts & theater",
-      "url": "https://www.mfa.org/event/film/on-the-dry-rock-kuru-tasin-basi?event=181706",
-      "registerUrl": "https://tnew.mfa.org/0/120935",
-      "description": "Film screening in the Boston Turkish Festival’s Documentary and Short Film Competition.",
-      "source": "Museum of Fine Arts",
-      "sourceId": "mfa"
-    },
-    {
       "id": "886c366288",
       "title": "Truancy, Some Assembly Required",
       "city": "Somerville",
@@ -4826,6 +4781,22 @@ window.EVENTS_DATA = {
       "sourceId": "northeastern"
     },
     {
+      "id": "84f59ed881",
+      "title": "On the Dry Rock (Kuru Taşın Başı)",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-14",
+      "startTime": "14:00",
+      "endTime": "16:00",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/film/on-the-dry-rock-kuru-tasin-basi?event=181706",
+      "description": "Film screening, part of the Boston Turkish Festival’s Documentary and Short Film Competition.",
+      "registerUrl": "https://tnew.mfa.org/0/120935",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
+    },
+    {
       "id": "39d803d60f",
       "title": "Free Inclusive Dance Class with Kaylee Bayes",
       "city": "Somerville",
@@ -4894,20 +4865,6 @@ window.EVENTS_DATA = {
       "description": "A free-to-join community tennis session at the J.B. Carr Tennis Bubble at MIT, presented by Mejuri, Racquet and USTA New England.",
       "source": "Luma Boston",
       "sourceId": "luma-boston"
-    },
-    {
-      "id": "0a58924ffa",
-      "title": "Page Music Lessons: Student Showcase",
-      "city": "Brookline",
-      "venue": "Hunneman Hall, Brookline Village",
-      "date": "2026-11-14",
-      "startTime": "15:30",
-      "endTime": "16:30",
-      "category": "music",
-      "url": "https://brooklinelibrary.libcal.com/event/17748036",
-      "description": "A showcase for Page Music Lessons students of all ages and ability levels. Friends and family are welcome.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
     },
     {
       "id": "9e3e30f180",
@@ -5347,21 +5304,6 @@ window.EVENTS_DATA = {
       "sourceId": "eventbrite-boston-2"
     },
     {
-      "id": "18f61b77e4",
-      "title": "Foodies + New Friends: Cambridge Entrepreneurs | 2026 Dinner Club",
-      "city": "Cambridge",
-      "venue": "Restaurant of the Week",
-      "address": "Massachusetts Avenue, Cambridge, MA",
-      "date": "2026-11-14",
-      "startTime": "19:00",
-      "endTime": "22:00",
-      "category": "food & drink",
-      "url": "https://www.eventbrite.com/e/foodies-new-friends-cambridge-entrepreneurs-2026-dinner-club-tickets-1979934361975",
-      "description": "A dinner club for entrepreneurs to meet over a fun dinner. Each week is somewhere different, supporting local businesses.",
-      "source": "Eventbrite Boston (days 11-end)",
-      "sourceId": "eventbrite-boston-5"
-    },
-    {
       "id": "93a7451983",
       "title": "Hell is a City",
       "city": "Cambridge",
@@ -5389,6 +5331,21 @@ window.EVENTS_DATA = {
       "description": "Talk by data journalist Mona Chalabi on what numbers reveal and conceal about people.",
       "source": "MIT Events",
       "sourceId": "mit"
+    },
+    {
+      "id": "18f61b77e4",
+      "title": "Foodies + New Friends: Cambridge Entrepreneurs | 2026 Dinner Club",
+      "city": "Cambridge",
+      "venue": "Restaurant of the Week",
+      "address": "Massachusetts Avenue, Cambridge, MA",
+      "date": "2026-11-14",
+      "startTime": "19:00",
+      "endTime": "22:00",
+      "category": "food & drink",
+      "url": "https://www.eventbrite.com/e/foodies-new-friends-cambridge-entrepreneurs-2026-dinner-club-tickets-1979934361975",
+      "description": "A weekly dinner club for Cambridge entrepreneurs, held at a different local restaurant each week.",
+      "source": "Eventbrite Boston (days 11-end)",
+      "sourceId": "eventbrite-boston-5"
     },
     {
       "id": "db620b5c2f",
@@ -5724,22 +5681,6 @@ window.EVENTS_DATA = {
       "sourceId": "eventbrite-boston-3"
     },
     {
-      "id": "cef9f331a4",
-      "title": "TheIsland Saturday Vibes in Malden",
-      "city": "Malden",
-      "venue": "TheIsland",
-      "address": "118 Ferry Street, Malden, MA",
-      "date": "2026-11-14",
-      "startTime": "21:00",
-      "endTime": "22:00",
-      "price": "$10",
-      "category": "music",
-      "url": "https://www.eventbrite.com/e/theisland-saturday-vibes-in-malden-tickets-1991791902197",
-      "description": "Every Saturday from 9PM to 1AM, a live DJ plays afrobeat, zouk, and kompa. Dress to impress.",
-      "source": "Eventbrite Boston (days 11-end)",
-      "sourceId": "eventbrite-boston-5"
-    },
-    {
       "id": "6a85466bb3",
       "title": "Never Let Go",
       "city": "Cambridge",
@@ -5753,6 +5694,22 @@ window.EVENTS_DATA = {
       "url": "https://harvardfilmarchive.org/calendar/never-let-go-2026-11",
       "source": "Harvard Gazette events",
       "sourceId": "harvard"
+    },
+    {
+      "id": "cef9f331a4",
+      "title": "TheIsland Saturday Vibes in Malden",
+      "city": "Malden",
+      "venue": "TheIsland",
+      "address": "118 Ferry Street, Malden, MA",
+      "date": "2026-11-14",
+      "startTime": "21:00",
+      "endTime": "22:00",
+      "category": "music",
+      "price": "$10 at the door",
+      "url": "https://www.eventbrite.com/e/theisland-saturday-vibes-in-malden-tickets-1991791902197",
+      "description": "Live DJ every Saturday from 9PM to 1AM playing Afrobeat, Zouk and Kompa.",
+      "source": "Eventbrite Boston (days 11-end)",
+      "sourceId": "eventbrite-boston-5"
     },
     {
       "id": "5c33e4c7b9",
@@ -5875,21 +5832,6 @@ window.EVENTS_DATA = {
       "description": "Bradeazy performs at The Grand on Saturdays, with premium sound and VIP tables.",
       "source": "Eventbrite Boston (days 9-10)",
       "sourceId": "eventbrite-boston-4"
-    },
-    {
-      "id": "ad9db01f45",
-      "title": "VENU SATURDAYS @ VENU NIGHTCLUB",
-      "city": "Boston",
-      "venue": "Venu Nightclub",
-      "address": "100 Warrenton Street, Boston, MA",
-      "date": "2026-11-14",
-      "endDate": "2026-11-15",
-      "startTime": "22:00",
-      "category": "music",
-      "url": "https://www.eventbrite.com/e/venu-saturdays-venu-nightclub-tickets-2003900240563",
-      "description": "Two rooms of music every Saturday night: hip hop, Latin, and Afrobeats.",
-      "source": "Eventbrite Boston (days 11-end)",
-      "sourceId": "eventbrite-boston-5"
     },
     {
       "id": "8ec0366d04",
@@ -6188,21 +6130,6 @@ window.EVENTS_DATA = {
       "sourceId": "eventbrite-boston"
     },
     {
-      "id": "b34ae114e8",
-      "title": "Drop-In Art Making: Sculpted Pendants",
-      "city": "Boston",
-      "venue": "Museum of Fine Arts",
-      "address": "465 Huntington Ave",
-      "date": "2026-11-15",
-      "startTime": "10:00",
-      "endTime": "16:00",
-      "category": "family",
-      "url": "https://www.mfa.org/event/gallery-activities-and-tours/drop-in-art-making?event=178741",
-      "description": "Drop-in activity inspired by Maverick Kings, sculpting oven-bake clay pendants.",
-      "source": "Museum of Fine Arts",
-      "sourceId": "mfa"
-    },
-    {
       "id": "403bb27545",
       "title": "Arboretum Highlights Tour",
       "city": "Boston",
@@ -6351,22 +6278,6 @@ window.EVENTS_DATA = {
       "sourceId": "eventbrite-boston-2"
     },
     {
-      "id": "b807a2528e",
-      "title": "Alewife Brook Reservation Trash Cleanup",
-      "city": "Cambridge",
-      "venue": "Alewife Brook Reservation",
-      "address": "2 Acorn Park Drive, Cambridge, MA",
-      "date": "2026-11-15",
-      "startTime": "11:00",
-      "endTime": "13:00",
-      "category": "sports & outdoors",
-      "url": "https://www.eventbrite.com/e/alewife-brook-reservation-trash-cleanup-tickets-2003971638115",
-      "registerUrl": "https://wkf.ms/3KyCyKo",
-      "description": "A volunteer trash cleanup at Alewife Brook Reservation. Sign-up is required.",
-      "source": "Eventbrite Boston (days 11-end)",
-      "sourceId": "eventbrite-boston-5"
-    },
-    {
       "id": "44f75a3086",
       "title": "BOINGA Game Festival at Harpoon Brewing in Boston!",
       "city": "Boston",
@@ -6426,6 +6337,21 @@ window.EVENTS_DATA = {
       "url": "https://harvardartmuseums.org/event/4262?utm_source=gazette&utm_medium=listing&utm_campaign=Spotlight_Nov15_AM&utm_id=Spotlight+Tour%3A+Coloring+the+Past%2C+with+Jide+Anekwe+%E2%80%9928",
       "source": "Harvard Gazette events",
       "sourceId": "harvard"
+    },
+    {
+      "id": "b807a2528e",
+      "title": "Alewife Brook Reservation Trash Cleanup",
+      "city": "Cambridge",
+      "venue": "2 Acorn Park Drive",
+      "address": "2 Acorn Park Drive, Cambridge, MA",
+      "date": "2026-11-15",
+      "startTime": "11:00",
+      "endTime": "13:00",
+      "category": "sports & outdoors",
+      "url": "https://www.eventbrite.com/e/alewife-brook-reservation-trash-cleanup-tickets-2003971638115",
+      "description": "A volunteer trash cleanup at Alewife Brook Reservation. Sign-up link is in the listing.",
+      "source": "Eventbrite Boston (days 11-end)",
+      "sourceId": "eventbrite-boston-5"
     },
     {
       "id": "bccd8f1d28",
@@ -6550,6 +6476,21 @@ window.EVENTS_DATA = {
       "sourceId": "somerville-city"
     },
     {
+      "id": "ebeaaa13b8",
+      "title": "America at 250",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-15",
+      "startTime": "13:00",
+      "endTime": "14:00",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/america-at-250?event=180846",
+      "description": "Guided gallery tour.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
+    },
+    {
       "id": "4a755ffd5b",
       "title": "Isabella Stewart Gardner Museum: Lysander Piano Trio",
       "city": "Boston",
@@ -6575,19 +6516,6 @@ window.EVENTS_DATA = {
       "description": "The Harvard Albanian Students Association, in collaboration with vivFilms, presents the Harvard University premiere of the documentary by Valmir Tertini.",
       "source": "Eventbrite Boston",
       "sourceId": "eventbrite-boston"
-    },
-    {
-      "id": "6fe286ce1b",
-      "title": "Brookline Poetry Series",
-      "city": "Brookline",
-      "venue": "Hunneman Hall, Brookline Village",
-      "date": "2026-11-15",
-      "startTime": "14:00",
-      "endTime": "16:00",
-      "category": "arts & theater",
-      "url": "https://brooklinelibrary.libcal.com/event/16795713",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
     },
     {
       "id": "8f54e62c44",
@@ -6655,21 +6583,6 @@ window.EVENTS_DATA = {
       "sourceId": "do617-2"
     },
     {
-      "id": "92482ad411",
-      "title": "Curated Boston: Signature Street Art & Global Murals",
-      "city": "Boston",
-      "venue": "Walking tour meeting point at Huntington Avenue and Gainsborough Street",
-      "address": "290 Huntington Ave, Boston, MA",
-      "date": "2026-11-15",
-      "startTime": "14:00",
-      "endTime": "15:30",
-      "category": "arts & theater",
-      "url": "https://www.eventbrite.com/e/curated-boston-signature-street-art-global-murals-tickets-2003617265176",
-      "description": "A walking tour of signature street art and global murals in Boston.",
-      "source": "Eventbrite Boston (days 11-end)",
-      "sourceId": "eventbrite-boston-5"
-    },
-    {
       "id": "f6dad69018",
       "title": "Spotlight Tour: Child’s Play, with Ricardo Fernandes Garcia ’27",
       "city": "Cambridge",
@@ -6685,22 +6598,6 @@ window.EVENTS_DATA = {
       "sourceId": "harvard"
     },
     {
-      "id": "fc4cc12724",
-      "title": "Yellow Letters (Gelbe Briefe)",
-      "city": "Boston",
-      "venue": "Museum of Fine Arts",
-      "address": "465 Huntington Ave",
-      "date": "2026-11-15",
-      "startTime": "14:00",
-      "endTime": "16:45",
-      "category": "arts & theater",
-      "url": "https://www.mfa.org/event/film/yellow-letters-gelbe-briefe?event=181716",
-      "registerUrl": "https://tnew.mfa.org/0/120936",
-      "description": "Film screening in the Boston Turkish Festival’s Documentary and Short Film Competition.",
-      "source": "Museum of Fine Arts",
-      "sourceId": "mfa"
-    },
-    {
       "id": "04de1e8e20",
       "title": "Volleyball vs. William & Mary",
       "city": "Boston",
@@ -6713,6 +6610,22 @@ window.EVENTS_DATA = {
       "description": "Come cheer on the Northeastern volleyball team at the Cabot Center.",
       "source": "Northeastern University Calendar",
       "sourceId": "northeastern"
+    },
+    {
+      "id": "fc4cc12724",
+      "title": "Yellow Letters (Gelbe Briefe)",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-15",
+      "startTime": "14:00",
+      "endTime": "16:45",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/film/yellow-letters-gelbe-briefe?event=181716",
+      "description": "Film screening, part of the Boston Turkish Festival’s Documentary and Short Film Competition.",
+      "registerUrl": "https://tnew.mfa.org/0/120936",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
     },
     {
       "id": "7d18145f42",
@@ -7515,6 +7428,21 @@ window.EVENTS_DATA = {
       "sourceId": "do617-2"
     },
     {
+      "id": "59c8769c5d",
+      "title": "Discovery Cart",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-16",
+      "startTime": "11:00",
+      "endTime": "16:00",
+      "category": "family",
+      "url": "https://www.mfa.org/event/gallery-activities-and-tours/discovery-cart?event=141161",
+      "description": "Gallery cart with hands-on art materials. Theme: Stained Glass.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
+    },
+    {
       "id": "3fc378afc5",
       "title": "Gallery Highlights",
       "city": "Boston",
@@ -8266,20 +8194,6 @@ window.EVENTS_DATA = {
       "sourceId": "do617-3"
     },
     {
-      "id": "faa6b123e6",
-      "title": "Matt Heaton Family Singalong",
-      "city": "Brookline",
-      "venue": "Public Library of Brookline, Putterham Meeting Room",
-      "date": "2026-11-17",
-      "startTime": "10:30",
-      "endTime": "11:00",
-      "category": "family",
-      "url": "https://brooklinelibrary.libcal.com/event/16999966",
-      "description": "An interactive thirty-minute singalong concert with performer Matt Heaton for families and kids of all ages, especially ages 0-5.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
-    },
-    {
       "id": "b7667c6582",
       "title": "Social Media Algorithms (Main)",
       "city": "Cambridge",
@@ -8421,20 +8335,6 @@ window.EVENTS_DATA = {
       "description": "A local artist guides participants step by step through making an acrylic painting, with tea and light refreshments provided.",
       "source": "City of Cambridge calendar",
       "sourceId": "cambridge-city"
-    },
-    {
-      "id": "46a2bc08ef",
-      "title": "Button Making: Calvin and Hobbes",
-      "city": "Brookline",
-      "venue": "Public Library of Brookline, Putterham Meeting Room",
-      "date": "2026-11-17",
-      "startTime": "14:30",
-      "endTime": "16:30",
-      "category": "arts & theater",
-      "url": "https://brooklinelibrary.libcal.com/event/17760104",
-      "description": "A drop-in session to make Calvin and Hobbes-themed buttons with the library's button maker.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
     },
     {
       "id": "a9c0780903",
@@ -8735,20 +8635,6 @@ window.EVENTS_DATA = {
       "url": "https://www.ticketmaster.com/sir-woman-playtime-tour-18-boston-massachusetts-11-17-2026/event/01006515C60417B6",
       "source": "Brighton Music Hall",
       "sourceId": "brighton-music-hall"
-    },
-    {
-      "id": "24480c45b9",
-      "title": "Avatar Aang: The Last Airbender novelization",
-      "city": "Brookline",
-      "venue": "Hunneman Hall, Brookline Village",
-      "date": "2026-11-17",
-      "startTime": "19:00",
-      "endTime": "20:30",
-      "category": "tech & talks",
-      "url": "https://brooklinelibrary.libcal.com/event/17475153",
-      "description": "A celebration of the release of the official Avatar Aang: The Last Airbender novelization with author Allison King, hosted by Brookline Booksmith and the Public Library of Brookline.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
     },
     {
       "id": "17b373dd78",
@@ -9201,7 +9087,7 @@ window.EVENTS_DATA = {
       "category": "family",
       "url": "https://www.mfa.org/event/gallery-activities-and-tours/art-play?event=182346",
       "registerUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=-8WYx1anm0KzcfMM4EYIFedQcbivgi5MqneDDe3VLFlURVIyU0xOQU1TRjhCODdQNzhOV05PNjdCQi4u",
-      "description": "Family gallery and art-making activity for young children and adults. Registration is required; space is limited.",
+      "description": "Gallery art-making activity for young children and adults. Theme: Family. Registration required; space is limited.",
       "source": "Museum of Fine Arts",
       "sourceId": "mfa"
     },
@@ -9218,20 +9104,6 @@ window.EVENTS_DATA = {
       "url": "https://chinaproject.harvard.edu/event/sumeet-singh",
       "source": "Harvard Gazette events",
       "sourceId": "harvard"
-    },
-    {
-      "id": "18b5e62327",
-      "title": "Visible Mending Workshop with Mariko Sugimori",
-      "city": "Brookline",
-      "venue": "Public Library of Brookline, Putterham Meeting Room",
-      "date": "2026-11-18",
-      "startTime": "11:00",
-      "endTime": "13:00",
-      "category": "arts & theater",
-      "url": "https://brooklinelibrary.libcal.com/event/17682505",
-      "description": "An introduction to basic visible mending with Mariko Sugimori of Zoe & Mona Mending.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
     },
     {
       "id": "875d627d4b",
@@ -9260,21 +9132,6 @@ window.EVENTS_DATA = {
       "description": "Weekly.",
       "source": "Do617 (days 4-5)",
       "sourceId": "do617-3"
-    },
-    {
-      "id": "d2ef0dcbd7",
-      "title": "Gallery Highlights",
-      "city": "Boston",
-      "venue": "Museum of Fine Arts",
-      "address": "465 Huntington Ave",
-      "date": "2026-11-18",
-      "startTime": "12:00",
-      "endTime": "13:00",
-      "category": "arts & theater",
-      "url": "https://www.mfa.org/event/guided-tour/gallery-highlights?event=179701",
-      "description": "Guided tour of highlights from the MFA galleries.",
-      "source": "Museum of Fine Arts",
-      "sourceId": "mfa"
     },
     {
       "id": "a900458ce6",
@@ -9320,17 +9177,17 @@ window.EVENTS_DATA = {
       "sourceId": "northeastern"
     },
     {
-      "id": "047e9196b4",
-      "title": "The United States and Haiti: When History (and Revolutions) Binds Us",
+      "id": "d2ef0dcbd7",
+      "title": "Gallery Highlights",
       "city": "Boston",
       "venue": "Museum of Fine Arts",
       "address": "465 Huntington Ave",
       "date": "2026-11-18",
-      "startTime": "13:00",
-      "endTime": "14:30",
-      "category": "tech & talks",
-      "url": "https://www.mfa.org/event/lecture/the-united-states-and-haiti-when-history-and-revolutions-binds-us?event=178421",
-      "description": "Lecture in the series America at 250: Expanding the American Story Through Art. In person and online.",
+      "startTime": "12:00",
+      "endTime": "13:00",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/gallery-highlights?event=179701",
+      "description": "Guided tour of highlights from the MFA collection.",
       "source": "Museum of Fine Arts",
       "sourceId": "mfa"
     },
@@ -9391,6 +9248,21 @@ window.EVENTS_DATA = {
       "sourceId": "northeastern"
     },
     {
+      "id": "047e9196b4",
+      "title": "The United States and Haiti: When History (and Revolutions) Binds Us",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-18",
+      "startTime": "13:00",
+      "endTime": "14:30",
+      "category": "tech & talks",
+      "url": "https://www.mfa.org/event/lecture/the-united-states-and-haiti-when-history-and-revolutions-binds-us?event=178421",
+      "description": "Lecture in the series America at 250: Expanding the American Story Through Art. In person and online.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
+    },
+    {
       "id": "a83d2abfbd",
       "title": "Midday Munchies",
       "city": "Boston",
@@ -9431,20 +9303,6 @@ window.EVENTS_DATA = {
       "description": "An urban listening program with sound walks and a panel discussion with Stadtmusik (Sam Auinger and Dietmar Offenhuber).",
       "source": "Eventbrite Boston (days 6-8)",
       "sourceId": "eventbrite-boston-3"
-    },
-    {
-      "id": "cd6dc5e8e6",
-      "title": "Indigenous Beading for Kids",
-      "city": "Brookline",
-      "venue": "Hunneman Hall, Brookline Village",
-      "date": "2026-11-18",
-      "startTime": "14:00",
-      "endTime": "15:00",
-      "category": "family",
-      "url": "https://brooklinelibrary.libcal.com/calendar/events/NAICOB-beading",
-      "description": "An afternoon of Indigenous beading and learning with Janelle Pocowatchit from the North American Indian Center of Boston (NAICOB).",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
     },
     {
       "id": "f4721f4d5b",
@@ -9755,20 +9613,6 @@ window.EVENTS_DATA = {
       "url": "https://bostonpublicmarket.org/bpm-events/pitch-a-friend-4/",
       "source": "Boston Public Market",
       "sourceId": "boston-public-market"
-    },
-    {
-      "id": "63a8ddf25b",
-      "title": "Pups @ Putterham: Read to a Dog!",
-      "city": "Brookline",
-      "venue": "Public Library of Brookline, Putterham Meeting Room",
-      "date": "2026-11-18",
-      "startTime": "18:00",
-      "endTime": "19:00",
-      "category": "family",
-      "url": "https://brooklinelibrary.libcal.com/event/17842873",
-      "description": "Read aloud to specially trained therapy dogs and their handlers. Bring a favorite book.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
     },
     {
       "id": "936e347cf6",
@@ -10117,22 +9961,6 @@ window.EVENTS_DATA = {
       "sourceId": "eventbrite-boston-2"
     },
     {
-      "id": "e292815ec2",
-      "title": "*Free* Fiber Arts Shop Night",
-      "city": "Boston",
-      "venue": "Artisan's Asylum",
-      "address": "96 Holton Street, Boston, MA",
-      "date": "2026-11-18",
-      "startTime": "19:00",
-      "endTime": "21:00",
-      "price": "Free",
-      "category": "arts & theater",
-      "url": "https://www.eventbrite.com/e/free-fiber-arts-shop-night-tickets-2000482859083",
-      "description": "A monthly open-to-the-public evening of creativity and connection at the Fiber Arts Shop.",
-      "source": "Eventbrite Boston (days 11-end)",
-      "sourceId": "eventbrite-boston-5"
-    },
-    {
       "id": "683521b058",
       "title": "Tango Night @ Lou's in Harvard Square",
       "city": "Cambridge",
@@ -10161,6 +9989,22 @@ window.EVENTS_DATA = {
       "description": "An evening of readings and a silent auction in support of the Writers Helping Writers scholarship fund.",
       "source": "Eventbrite Boston",
       "sourceId": "eventbrite-boston"
+    },
+    {
+      "id": "e292815ec2",
+      "title": "*Free* Fiber Arts Shop Night",
+      "city": "Boston",
+      "venue": "Artisan's Asylum",
+      "address": "96 Holton Street, Boston, MA",
+      "date": "2026-11-18",
+      "startTime": "19:00",
+      "endTime": "21:00",
+      "category": "arts & theater",
+      "price": "Free",
+      "url": "https://www.eventbrite.com/e/free-fiber-arts-shop-night-tickets-2000482859083",
+      "description": "A monthly open-to-the-public Fiber Arts Shop Night.",
+      "source": "Eventbrite Boston (days 11-end)",
+      "sourceId": "eventbrite-boston-5"
     },
     {
       "id": "abec46b540",
@@ -10520,20 +10364,6 @@ window.EVENTS_DATA = {
       "url": "https://do617.com/events/2026/11/19/electro-motives-tickets",
       "source": "Do617 (days 6-7)",
       "sourceId": "do617-4"
-    },
-    {
-      "id": "e3d1d04a36",
-      "title": "Let's Talk Transportation with the Council on Aging",
-      "city": "Brookline",
-      "venue": "Public Library of Brookline, Putterham Meeting Room",
-      "date": "2026-11-19",
-      "startTime": "11:30",
-      "endTime": "13:00",
-      "category": "tech & talks",
-      "url": "https://brooklinelibrary.libcal.com/event/17535329",
-      "description": "A talk on local transportation options with Sebastian Ware of the Brookline Senior Center's Transportation Program.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
     },
     {
       "id": "6a6b06c4ce",
@@ -10927,21 +10757,6 @@ window.EVENTS_DATA = {
       "sourceId": "do617-4"
     },
     {
-      "id": "7e901a5cf7",
-      "title": "HERitage emBODYment: ‘Mavericks’ Performance and Talk",
-      "city": "Boston",
-      "venue": "Museum of Fine Arts",
-      "address": "465 Huntington Ave",
-      "date": "2026-11-19",
-      "startTime": "17:00",
-      "endTime": "20:30",
-      "category": "arts & theater",
-      "url": "https://www.mfa.org/event/special-event/heritage-embodyment-mavericks-performance-and-talk?event=182311",
-      "description": "Performance and talk in the ancient Egyptian galleries.",
-      "source": "Museum of Fine Arts",
-      "sourceId": "mfa"
-    },
-    {
       "id": "b566f412e8",
       "title": "Drop-In Art Making",
       "city": "Boston",
@@ -10953,22 +10768,6 @@ window.EVENTS_DATA = {
       "url": "https://do617.com/events/2026/11/19/drop-in-art-making-tickets",
       "source": "Do617 (days 6-7)",
       "sourceId": "do617-4"
-    },
-    {
-      "id": "091e74775d",
-      "title": "$5 Third Thursday",
-      "city": "Boston",
-      "venue": "Museum of Fine Arts",
-      "address": "465 Huntington Ave",
-      "date": "2026-11-19",
-      "startTime": "17:00",
-      "endTime": "22:00",
-      "category": "arts & theater",
-      "price": "$5",
-      "url": "https://www.mfa.org/event/special-event/5-third-thursday-november-2026?event=182336",
-      "description": "Evening of $5 minimum, pay-what-you-wish general admission.",
-      "source": "Museum of Fine Arts",
-      "sourceId": "mfa"
     },
     {
       "id": "39447ac80f",
@@ -11000,21 +10799,6 @@ window.EVENTS_DATA = {
       "sourceId": "harvard"
     },
     {
-      "id": "0d8ed631f9",
-      "title": "Drop-In Art Making: Sculpted Pendants",
-      "city": "Boston",
-      "venue": "Museum of Fine Arts",
-      "address": "465 Huntington Ave",
-      "date": "2026-11-19",
-      "startTime": "17:00",
-      "endTime": "21:00",
-      "category": "family",
-      "url": "https://www.mfa.org/event/gallery-activities-and-tours/drop-in-art-making?event=178746",
-      "description": "Drop-in activity inspired by Maverick Kings, sculpting oven-bake clay pendants.",
-      "source": "Museum of Fine Arts",
-      "sourceId": "mfa"
-    },
-    {
       "id": "896e27fa94",
       "title": "Discussion Night: AI Issues, Policy, & Potential Pause",
       "city": "Cambridge",
@@ -11043,18 +10827,35 @@ window.EVENTS_DATA = {
       "sourceId": "mit"
     },
     {
-      "id": "98bce2b1ef",
-      "title": "Canines at Coolidge Corner",
-      "city": "Brookline",
-      "venue": "Public Library of Brookline, Coolidge Corner Meeting Room",
+      "id": "091e74775d",
+      "title": "$5 Third Thursday",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
       "date": "2026-11-19",
-      "startTime": "17:30",
-      "endTime": "18:30",
-      "category": "family",
-      "url": "https://brooklinelibrary.libcal.com/event/17154777",
-      "description": "Read aloud to specially trained therapy dogs and their handlers. Bring a favorite book.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
+      "startTime": "17:00",
+      "endTime": "22:00",
+      "category": "arts & theater",
+      "price": "$5",
+      "url": "https://www.mfa.org/event/special-event/5-third-thursday-november-2026?event=182336",
+      "description": "$5 minimum, pay-what-you-wish general admission evening.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
+    },
+    {
+      "id": "7e901a5cf7",
+      "title": "HERitage emBODYment: ‘Mavericks’ Performance and Talk",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-19",
+      "startTime": "17:00",
+      "endTime": "20:30",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/special-event/heritage-embodyment-mavericks-performance-and-talk?event=182311",
+      "description": "Performance and talk in the ancient Egyptian galleries.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
     },
     {
       "id": "7700ae18c8",
@@ -11070,21 +10871,6 @@ window.EVENTS_DATA = {
       "description": "Weekly live music from Bill McGoldrick's Acoustic Duo, with drinks and bites at The Row Hotel.",
       "source": "Assembly Row",
       "sourceId": "assembly-row"
-    },
-    {
-      "id": "881e4bd588",
-      "title": "Tim Hall Experience",
-      "city": "Boston",
-      "venue": "Museum of Fine Arts",
-      "address": "465 Huntington Ave",
-      "date": "2026-11-19",
-      "startTime": "18:00",
-      "endTime": "18:45",
-      "category": "music",
-      "url": "https://www.mfa.org/event/sound-bites-nancy-lee-clark-concert-series/tim-hall-experience?event=181351",
-      "description": "Concert in the Sound Bites: Nancy Lee Clark Concert Series.",
-      "source": "Museum of Fine Arts",
-      "sourceId": "mfa"
     },
     {
       "id": "c984ee7ce4",
@@ -11184,21 +10970,6 @@ window.EVENTS_DATA = {
       "sourceId": "eventbrite-boston-3"
     },
     {
-      "id": "3a4e8cc708",
-      "title": "Best in Grass Massachusetts Awards Show 2026",
-      "city": "Boston",
-      "venue": "Royale",
-      "address": "279 Tremont Street, Boston, MA",
-      "date": "2026-11-19",
-      "startTime": "18:00",
-      "endTime": "22:00",
-      "category": "arts & theater",
-      "url": "https://www.eventbrite.com/e/best-in-grass-massachusetts-awards-show-2026-tickets-1999387993310",
-      "description": "An awards show celebrating the winners of the Best in Grass Massachusetts 2026 competition. Cocktail attire or black tie.",
-      "source": "Eventbrite Boston (days 11-end)",
-      "sourceId": "eventbrite-boston-5"
-    },
-    {
       "id": "b1e1df896a",
       "title": "Steffani Jemison: Cynosure Performance at ArtLab",
       "city": "Boston",
@@ -11255,6 +11026,21 @@ window.EVENTS_DATA = {
       "sourceId": "mit"
     },
     {
+      "id": "881e4bd588",
+      "title": "Tim Hall Experience",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-19",
+      "startTime": "18:00",
+      "endTime": "18:45",
+      "category": "music",
+      "url": "https://www.mfa.org/event/sound-bites-nancy-lee-clark-concert-series/tim-hall-experience?event=181351",
+      "description": "Sound Bites: Nancy Lee Clark Concert Series.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
+    },
+    {
       "id": "8812fc5622",
       "title": "Fighting for Freedom: Black Cambridge from the Revolution to the Early 1800s (Central Square)",
       "city": "Cambridge",
@@ -11268,21 +11054,6 @@ window.EVENTS_DATA = {
       "description": "An illustrated talk by the Cambridge Black History Project on Black Patriots and Black Cantabrigians in Cambridge after the Revolutionary War.",
       "source": "City of Cambridge calendar",
       "sourceId": "cambridge-city"
-    },
-    {
-      "id": "53d0311d32",
-      "title": "Lectures on Tap - \"Cryptography: The Math of Keeping Secrets\"",
-      "city": "Boston",
-      "venue": "Back Bay",
-      "address": "Back Bay, Boston, MA",
-      "date": "2026-11-19",
-      "startTime": "18:30",
-      "endTime": "20:30",
-      "category": "tech & talks",
-      "url": "https://www.eventbrite.com/e/lectures-on-tap-cryptography-the-math-of-keeping-secrets-tickets-2003427526663",
-      "description": "Experts and storytellers give thought-provoking lectures in Boston bars. This session covers cryptography.",
-      "source": "Eventbrite Boston (days 11-end)",
-      "sourceId": "eventbrite-boston-5"
     },
     {
       "id": "6de5e4e07b",
@@ -11758,21 +11529,6 @@ window.EVENTS_DATA = {
       "sourceId": "eventbrite-boston-3"
     },
     {
-      "id": "e1a7a2c746",
-      "title": "Saborcito @ El Barco - Salsa/Bachata Night",
-      "city": "Boston",
-      "venue": "El Barco | Tacos x Tequilas",
-      "address": "50 Dalton Street, Boston, MA",
-      "date": "2026-11-19",
-      "startTime": "20:00",
-      "endTime": "23:00",
-      "category": "music",
-      "url": "https://www.eventbrite.com/e/saborcito-el-barco-salsabachata-night-tickets-2003987041186",
-      "description": "A salsa and bachata social night with a beginner lesson included.",
-      "source": "Eventbrite Boston (days 11-end)",
-      "sourceId": "eventbrite-boston-5"
-    },
-    {
       "id": "749dc4edd3",
       "title": "FaMLE Fall Concert - East Coast Patch Out",
       "city": "Cambridge",
@@ -11785,6 +11541,21 @@ window.EVENTS_DATA = {
       "description": "Live concert of electronic music by FaMLE, the MIT Laptop Ensemble.",
       "source": "MIT Events",
       "sourceId": "mit"
+    },
+    {
+      "id": "e1a7a2c746",
+      "title": "Saborcito @ El Barco - Salsa/Bachata Night",
+      "city": "Boston",
+      "venue": "El Barco | Tacos x Tequilas",
+      "address": "50 Dalton Street, Boston, MA",
+      "date": "2026-11-19",
+      "startTime": "20:00",
+      "endTime": "23:00",
+      "category": "music",
+      "url": "https://www.eventbrite.com/e/saborcito-el-barco-salsabachata-night-tickets-2003987041186",
+      "description": "A salsa and bachata night with a beginner lesson and social dancing included.",
+      "source": "Eventbrite Boston (days 11-end)",
+      "sourceId": "eventbrite-boston-5"
     },
     {
       "id": "663868550c",
@@ -11902,7 +11673,7 @@ window.EVENTS_DATA = {
       "endDate": "2026-11-22",
       "category": "arts & theater",
       "url": "https://www.mfa.org/series/wicked-queer-fall-film-frolic?event=89131",
-      "description": "Partner film series running November 20–22, 2026.",
+      "description": "Partner film series, November 20–22, 2026.",
       "source": "Museum of Fine Arts",
       "sourceId": "mfa"
     },
@@ -12339,21 +12110,6 @@ window.EVENTS_DATA = {
       "sourceId": "do617-4"
     },
     {
-      "id": "74dbc6cb4c",
-      "title": "HERitage emBODYment Presents ‘Mavericks’",
-      "city": "Boston",
-      "venue": "Museum of Fine Arts",
-      "address": "465 Huntington Ave",
-      "date": "2026-11-20",
-      "startTime": "18:00",
-      "endTime": "19:00",
-      "category": "arts & theater",
-      "url": "https://www.mfa.org/event/special-event/heritage-embodyment-presents-mavericks?event=182326",
-      "description": "Performance in the ancient Egyptian galleries.",
-      "source": "Museum of Fine Arts",
-      "sourceId": "mfa"
-    },
-    {
       "id": "8c2b52ea16",
       "title": "Zi (Click for Showtimes)",
       "city": "Cambridge",
@@ -12414,6 +12170,21 @@ window.EVENTS_DATA = {
       "url": "https://rll.fas.harvard.edu/event/elvira-notari-beyond-silence",
       "source": "Harvard Gazette events",
       "sourceId": "harvard"
+    },
+    {
+      "id": "74dbc6cb4c",
+      "title": "HERitage emBODYment Presents ‘Mavericks’",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-20",
+      "startTime": "18:00",
+      "endTime": "19:00",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/special-event/heritage-embodyment-presents-mavericks?event=182326",
+      "description": "Performance in the ancient Egyptian galleries.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
     },
     {
       "id": "556c5ad522",
@@ -12487,22 +12258,6 @@ window.EVENTS_DATA = {
       "url": "https://do617.com/events/2026/11/20/minibeast-thalia-zedek-band-flying-vipers-tickets",
       "source": "Do617 (days 6-7)",
       "sourceId": "do617-4"
-    },
-    {
-      "id": "4a22c2f6da",
-      "title": "Castration Movie Chapter iii. Junior Ghosts—Premorphic Drift; a Fragmentary Passage",
-      "city": "Boston",
-      "venue": "Museum of Fine Arts",
-      "address": "465 Huntington Ave",
-      "date": "2026-11-20",
-      "startTime": "19:00",
-      "endTime": "21:15",
-      "category": "arts & theater",
-      "url": "https://www.mfa.org/event/film/castration-movie-chapter-iii-junior-ghosts-premorphic-drift-a-fragmentary-passage?event=181726",
-      "registerUrl": "https://tnew.mfa.org/0/120927",
-      "description": "Film screening in the Wicked Queer Fall Film Frolic.",
-      "source": "Museum of Fine Arts",
-      "sourceId": "mfa"
     },
     {
       "id": "8e65e99b1d",
@@ -12661,6 +12416,22 @@ window.EVENTS_DATA = {
       "sourceId": "tufts"
     },
     {
+      "id": "4a22c2f6da",
+      "title": "Castration Movie Chapter iii. Junior Ghosts—Premorphic Drift; a Fragmentary Passage",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-20",
+      "startTime": "19:00",
+      "endTime": "21:15",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/film/castration-movie-chapter-iii-junior-ghosts-premorphic-drift-a-fragmentary-passage?event=181726",
+      "description": "Film screening, part of Wicked Queer Fall Film Frolic.",
+      "registerUrl": "https://tnew.mfa.org/0/120927",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
+    },
+    {
       "id": "2dfcaad0cd",
       "title": "Hannibal Buress",
       "city": "Boston",
@@ -12811,6 +12582,21 @@ window.EVENTS_DATA = {
       "description": "A hockey game between Harvard Business School and Yale School of Management, kicking off the Harvard-Yale weekend.",
       "source": "Eventbrite Boston (days 3-5)",
       "sourceId": "eventbrite-boston-2"
+    },
+    {
+      "id": "d3f731b65f",
+      "title": "Boston's 27th Annual Transgender Day of Remembrance",
+      "city": "Boston",
+      "venue": "The Virginia Wimberly Theatre",
+      "address": "527 Tremont St., Boston, MA",
+      "date": "2026-11-20",
+      "startTime": "19:30",
+      "endTime": "23:00",
+      "category": "arts & theater",
+      "url": "https://www.eventbrite.com/e/bostons-27th-annual-transgender-day-of-remembrance-tickets-2003918910405",
+      "description": "A vigil and community dinner honoring transgender and gender-diverse people whose lives were taken by anti-trans violence.",
+      "source": "Eventbrite Boston (days 11-end)",
+      "sourceId": "eventbrite-boston-5"
     },
     {
       "id": "61fe3e9416",
@@ -13432,64 +13218,6 @@ window.EVENTS_DATA = {
       "sourceId": "do617-5"
     },
     {
-      "id": "1745ed3c49",
-      "title": "SoulWave: Sunrise Sip & Sweat Social Winter Edition ❄️",
-      "city": "Boston",
-      "venue": "Sorrel & Lime",
-      "address": "986 Blue Hill Avenue, Boston, MA",
-      "date": "2026-11-21",
-      "startTime": "10:00",
-      "endTime": "13:00",
-      "category": "sports & outdoors",
-      "url": "https://www.eventbrite.com/e/soulwave-sunrise-sip-sweat-social-winter-edition-tickets-2003439214622",
-      "description": "A morning social where music, movement, and community come together.",
-      "source": "Eventbrite Boston (days 11-end)",
-      "sourceId": "eventbrite-boston-5"
-    },
-    {
-      "id": "74963a54cb",
-      "title": "Drop-In Art Making: Expressive Block Printing",
-      "city": "Boston",
-      "venue": "Museum of Fine Arts",
-      "address": "465 Huntington Ave",
-      "date": "2026-11-21",
-      "startTime": "10:00",
-      "endTime": "16:00",
-      "category": "family",
-      "url": "https://www.mfa.org/event/gallery-activities-and-tours/drop-in-art-making?event=179236",
-      "description": "Drop-in activity inspired by Naoko Matsubara’s Woodblock Worlds, using wood and foam stamps to create a layered block print.",
-      "source": "Museum of Fine Arts",
-      "sourceId": "mfa"
-    },
-    {
-      "id": "3efaeaa395",
-      "title": "College Planning Starts Early: A Roadmap for Students & Parents (Grades 8–12)",
-      "city": "Brookline",
-      "venue": "Public Library of Brookline, Coolidge Corner Meeting Room",
-      "date": "2026-11-21",
-      "startTime": "10:15",
-      "endTime": "12:00",
-      "category": "tech & talks",
-      "url": "https://brooklinelibrary.libcal.com/event/17986644",
-      "price": "Free",
-      "description": "A free 90-minute college planning workshop for students in grades 8–12 and their parents, led by education advisor Helen Du of the Youth Lead for Good Foundation.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
-    },
-    {
-      "id": "b3d5d07ba5",
-      "title": "Pianoberries Autumn Recital",
-      "city": "Brookline",
-      "venue": "Hunneman Hall, Brookline Village",
-      "date": "2026-11-21",
-      "startTime": "10:15",
-      "endTime": "13:30",
-      "category": "music",
-      "url": "https://brooklinelibrary.libcal.com/event/17783727",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
-    },
-    {
       "id": "36c353c90b",
       "title": "Ruckus!",
       "city": "Boston",
@@ -13572,21 +13300,6 @@ window.EVENTS_DATA = {
       "sourceId": "do617-5"
     },
     {
-      "id": "df606b9881",
-      "title": "Boston Stories",
-      "city": "Boston",
-      "venue": "Museum of Fine Arts",
-      "address": "465 Huntington Ave",
-      "date": "2026-11-21",
-      "startTime": "11:00",
-      "endTime": "12:00",
-      "category": "arts & theater",
-      "url": "https://www.mfa.org/event/guided-tour/boston-stories?event=180491",
-      "description": "Guided tour of Boston-related art in the MFA collection.",
-      "source": "Museum of Fine Arts",
-      "sourceId": "mfa"
-    },
-    {
       "id": "2671a184d3",
       "title": "Fabulous Divas Drag Brunch!",
       "city": "Boston",
@@ -13627,6 +13340,36 @@ window.EVENTS_DATA = {
       "sourceId": "eventbrite-boston-3"
     },
     {
+      "id": "28353663ab",
+      "title": "Discovery Cart",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-21",
+      "startTime": "11:00",
+      "endTime": "16:00",
+      "category": "family",
+      "url": "https://www.mfa.org/event/gallery-activities-and-tours/discovery-cart?event=141166",
+      "description": "Gallery cart with hands-on art materials. Theme: Stained Glass.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
+    },
+    {
+      "id": "df606b9881",
+      "title": "Boston Stories",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-21",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/boston-stories?event=180491",
+      "description": "Guided tour of the MFA's Boston-themed art.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
+    },
+    {
       "id": "ec771906bb",
       "title": "Winter Oasis",
       "city": "Boston",
@@ -13652,21 +13395,6 @@ window.EVENTS_DATA = {
       "url": "https://do617.com/events/2026/11/21/music-bingo-1789389273",
       "source": "Do617 (days 8-10)",
       "sourceId": "do617-5"
-    },
-    {
-      "id": "4020379f86",
-      "title": "Gallery Highlights",
-      "city": "Boston",
-      "venue": "Museum of Fine Arts",
-      "address": "465 Huntington Ave",
-      "date": "2026-11-21",
-      "startTime": "12:00",
-      "endTime": "13:00",
-      "category": "arts & theater",
-      "url": "https://www.mfa.org/event/guided-tour/gallery-highlights?event=179716",
-      "description": "Guided tour of highlights from the MFA galleries.",
-      "source": "Museum of Fine Arts",
-      "sourceId": "mfa"
     },
     {
       "id": "0a7417add4",
@@ -13747,18 +13475,34 @@ window.EVENTS_DATA = {
       "sourceId": "patch-malden"
     },
     {
-      "id": "37004d7756",
-      "title": "Open Art Jam",
-      "city": "Brookline",
-      "venue": "Public Library of Brookline, Coolidge Corner Meeting Room",
+      "id": "4020379f86",
+      "title": "Gallery Highlights",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-21",
+      "startTime": "12:00",
+      "endTime": "13:00",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/gallery-highlights?event=179716",
+      "description": "Guided tour of highlights from the MFA collection.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
+    },
+    {
+      "id": "6a78fbc0cc",
+      "title": "Sea Wave Resin Serving Tray (Cambridge)",
+      "city": "Cambridge",
+      "venue": "Craft Loft (Cambridge Store)",
+      "address": "100 Cambridgeside Place, Cambridge, MA",
       "date": "2026-11-21",
       "startTime": "12:30",
-      "endTime": "16:30",
+      "endTime": "13:30",
       "category": "arts & theater",
-      "url": "https://brooklinelibrary.libcal.com/event/17874217",
-      "description": "An open make-and-meet session for all disciplines, skill levels and ages, where experimenting is encouraged.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
+      "url": "https://www.eventbrite.com/e/sea-wave-resin-serving-tray-cambridge-tickets-2003019121111",
+      "description": "A resin art session where you make your own sea wave serving tray.",
+      "source": "Eventbrite Boston (days 11-end)",
+      "sourceId": "eventbrite-boston-5"
     },
     {
       "id": "7168596a8b",
@@ -13771,20 +13515,6 @@ window.EVENTS_DATA = {
       "url": "https://do617.com/events/2026/11/21/boston-harbor-lighthouse-cruise-tickets",
       "source": "Do617 (days 8-10)",
       "sourceId": "do617-5"
-    },
-    {
-      "id": "d658b1254b",
-      "title": "The Lotus Project Friendsgiving",
-      "city": "Brookline",
-      "venue": "Public Library of Brookline, Brookline Village Conference Room",
-      "date": "2026-11-21",
-      "startTime": "13:00",
-      "endTime": "14:30",
-      "category": "family",
-      "url": "https://brooklinelibrary.libcal.com/event/17986782",
-      "description": "A Friendsgiving with fall-themed crafts and a conversation about the importance of gratitude.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
     },
     {
       "id": "c7b910bcb0",
@@ -13896,21 +13626,6 @@ window.EVENTS_DATA = {
       "sourceId": "luma-boston"
     },
     {
-      "id": "b14deb6b12",
-      "title": "America at 250",
-      "city": "Boston",
-      "venue": "Museum of Fine Arts",
-      "address": "465 Huntington Ave",
-      "date": "2026-11-21",
-      "startTime": "13:00",
-      "endTime": "14:00",
-      "category": "arts & theater",
-      "url": "https://www.mfa.org/event/guided-tour/america-at-250?event=180871",
-      "description": "Guided tour exploring American art for the nation’s 250th anniversary.",
-      "source": "Museum of Fine Arts",
-      "sourceId": "mfa"
-    },
-    {
       "id": "13ff4b7324",
       "title": "Beyond the Screen with NOVA: Evolution",
       "city": "Boston",
@@ -13938,6 +13653,21 @@ window.EVENTS_DATA = {
       "sourceId": "northeastern"
     },
     {
+      "id": "b14deb6b12",
+      "title": "America at 250",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-21",
+      "startTime": "13:00",
+      "endTime": "14:00",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/america-at-250?event=180871",
+      "description": "Guided gallery tour.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
+    },
+    {
       "id": "a0c3be9726",
       "title": "Modern and Contemporary Art",
       "city": "Boston",
@@ -13951,34 +13681,6 @@ window.EVENTS_DATA = {
       "description": "Guided tour of modern and contemporary art.",
       "source": "Museum of Fine Arts",
       "sourceId": "mfa"
-    },
-    {
-      "id": "412ff9f654",
-      "title": "Learn Origami with Jingting",
-      "city": "Brookline",
-      "venue": "Public Library of Brookline, Putterham Meeting Room",
-      "date": "2026-11-21",
-      "startTime": "14:00",
-      "endTime": "15:00",
-      "category": "arts & theater",
-      "url": "https://brooklinelibrary.libcal.com/event/17475403",
-      "description": "An introduction to paper folding with librarian and origami expert Jingting, for adults and children five and up.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
-    },
-    {
-      "id": "b3445a73cb",
-      "title": "Ali music studio recital",
-      "city": "Brookline",
-      "venue": "Hunneman Hall, Brookline Village",
-      "date": "2026-11-21",
-      "startTime": "14:00",
-      "endTime": "16:30",
-      "category": "music",
-      "url": "https://brooklinelibrary.libcal.com/event/17819677",
-      "description": "A studio recital featuring music by Ali and her students.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
     },
     {
       "id": "d124ef2d34",
@@ -14054,8 +13756,8 @@ window.EVENTS_DATA = {
       "endTime": "16:00",
       "category": "arts & theater",
       "url": "https://www.mfa.org/event/film/in-a-whisper-a-voix-basse?event=181736",
+      "description": "Film screening, part of Wicked Queer Fall Film Frolic.",
       "registerUrl": "https://tnew.mfa.org/0/120928",
-      "description": "Film screening in the Wicked Queer Fall Film Frolic.",
       "source": "Museum of Fine Arts",
       "sourceId": "mfa"
     },
@@ -14996,8 +14698,8 @@ window.EVENTS_DATA = {
       "sourceId": "do617-5"
     },
     {
-      "id": "5f6633efcc",
-      "title": "Drop-In Art Making: Sculpted Pendants",
+      "id": "b739b0a838",
+      "title": "Drop-In Art Making",
       "city": "Boston",
       "venue": "Museum of Fine Arts",
       "address": "465 Huntington Ave",
@@ -15006,7 +14708,7 @@ window.EVENTS_DATA = {
       "endTime": "16:00",
       "category": "family",
       "url": "https://www.mfa.org/event/gallery-activities-and-tours/drop-in-art-making?event=178751",
-      "description": "Drop-in activity inspired by Maverick Kings, sculpting oven-bake clay pendants.",
+      "description": "Sculpted Pendants: sculpt, carve and shape oven-bake clay, inspired by Maverick Kings.",
       "source": "Museum of Fine Arts",
       "sourceId": "mfa"
     },
@@ -15081,6 +14783,21 @@ window.EVENTS_DATA = {
       "sourceId": "eventbrite-boston-4"
     },
     {
+      "id": "6e240eb3f5",
+      "title": "Boston Stories",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-22",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/boston-stories?event=180496",
+      "description": "Guided tour of the MFA's Boston-themed art.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
+    },
+    {
       "id": "fc18a859b3",
       "title": "Drag Me To Brunch",
       "city": "Boston",
@@ -15133,6 +14850,21 @@ window.EVENTS_DATA = {
       "sourceId": "eventbrite-boston-3"
     },
     {
+      "id": "f17f4c3dfc",
+      "title": "Gallery Highlights",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-22",
+      "startTime": "12:00",
+      "endTime": "13:00",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/gallery-highlights?event=179721",
+      "description": "Guided tour of highlights from the MFA collection.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
+    },
+    {
       "id": "070154eaba",
       "title": "America at 250",
       "city": "Boston",
@@ -15144,22 +14876,6 @@ window.EVENTS_DATA = {
       "url": "https://do617.com/events/2026/11/22/america-at-250-tickets",
       "source": "Do617 (days 8-10)",
       "sourceId": "do617-5"
-    },
-    {
-      "id": "098cdff71c",
-      "title": "Mickey & Richard",
-      "city": "Boston",
-      "venue": "Museum of Fine Arts",
-      "address": "465 Huntington Ave",
-      "date": "2026-11-22",
-      "startTime": "13:00",
-      "endTime": "14:15",
-      "category": "arts & theater",
-      "url": "https://www.mfa.org/event/film/mickey-richard?event=181746",
-      "registerUrl": "https://tnew.mfa.org/0/120929",
-      "description": "Film screening in the Wicked Queer Fall Film Frolic.",
-      "source": "Museum of Fine Arts",
-      "sourceId": "mfa"
     },
     {
       "id": "b99102ea0b",
@@ -15174,6 +14890,22 @@ window.EVENTS_DATA = {
       "description": "Tour and workshop program introducing contemporary art.",
       "source": "Institute of Contemporary Art",
       "sourceId": "ica"
+    },
+    {
+      "id": "098cdff71c",
+      "title": "Mickey & Richard",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-22",
+      "startTime": "13:00",
+      "endTime": "14:15",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/film/mickey-richard?event=181746",
+      "description": "Film screening, part of Wicked Queer Fall Film Frolic.",
+      "registerUrl": "https://tnew.mfa.org/0/120929",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
     },
     {
       "id": "b629c15f48",
@@ -15214,20 +14946,6 @@ window.EVENTS_DATA = {
       "description": "Keeper of the Living Collections Michael Dosmann tells the story of the regal lily and the early 20th-century explorer who collected it.",
       "source": "Arnold Arboretum",
       "sourceId": "arnold-arboretum"
-    },
-    {
-      "id": "5ebfbab84b",
-      "title": "Brookline Music School Concert Series",
-      "city": "Brookline",
-      "venue": "Hunneman Hall, Brookline Village",
-      "date": "2026-11-22",
-      "startTime": "14:00",
-      "endTime": "16:00",
-      "category": "music",
-      "url": "https://brooklinelibrary.libcal.com/event/16726554",
-      "description": "A Brookline Music School concert at Hunneman Hall. Details are on the Brookline Music School website.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
     },
     {
       "id": "5e26a80617",
@@ -15291,8 +15009,8 @@ window.EVENTS_DATA = {
       "endTime": "15:30",
       "category": "music",
       "url": "https://www.mfa.org/event/music/the-art-of-the-greek-laouto?event=179121",
+      "description": "Musician Vasilis Kostas on the Greek laouto.",
       "registerUrl": "https://tnew.mfa.org/0/120921",
-      "description": "Concert featuring musician Vasilis Kostas on the Greek laouto.",
       "source": "Museum of Fine Arts",
       "sourceId": "mfa"
     },
@@ -15707,20 +15425,6 @@ window.EVENTS_DATA = {
       "sourceId": "do617-5"
     },
     {
-      "id": "3ac614046a",
-      "title": "Little Groove Family Concert",
-      "city": "Brookline",
-      "venue": "Hunneman Hall, Brookline Village",
-      "date": "2026-11-23",
-      "startTime": "10:30",
-      "endTime": "11:00",
-      "category": "family",
-      "url": "https://brooklinelibrary.libcal.com/calendar/events/littlegroove-nov-2026",
-      "description": "An interactive 30-minute concert where children and caregivers sing, dance and move along with a musician from Little Groove.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
-    },
-    {
       "id": "6e0cb3d2ea",
       "title": "iSpy: Explore Boston Harbor | Spectacle Island",
       "city": "Boston",
@@ -15733,18 +15437,64 @@ window.EVENTS_DATA = {
       "sourceId": "do617-5"
     },
     {
-      "id": "e4b8713166",
-      "title": "LEGO Lovers",
-      "city": "Brookline",
-      "venue": "Public Library of Brookline, Coolidge Corner Meeting Room",
+      "id": "38e12b4521",
+      "title": "Discovery Cart",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
       "date": "2026-11-23",
-      "startTime": "15:00",
+      "startTime": "11:00",
       "endTime": "16:00",
       "category": "family",
-      "url": "https://brooklinelibrary.libcal.com/event/17317846",
-      "description": "A drop-in session to free-build or complete building challenges with LEGO and DUPLO, for kids ages 5-9 with siblings and caregivers.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
+      "url": "https://www.mfa.org/event/gallery-activities-and-tours/discovery-cart?event=141171",
+      "description": "Gallery cart with hands-on art materials. Theme: Stained Glass.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
+    },
+    {
+      "id": "5d14cb54eb",
+      "title": "Boston Stories",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-23",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/boston-stories?event=180501",
+      "description": "Guided tour of the MFA's Boston-themed art.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
+    },
+    {
+      "id": "3a1b06c240",
+      "title": "Gallery Highlights",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-23",
+      "startTime": "12:00",
+      "endTime": "13:00",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/gallery-highlights?event=179726",
+      "description": "Guided tour of highlights from the MFA collection.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
+    },
+    {
+      "id": "8aa29df7bf",
+      "title": "America at 250",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-23",
+      "startTime": "13:00",
+      "endTime": "14:00",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/america-at-250?event=180881",
+      "description": "Guided gallery tour.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
     },
     {
       "id": "35a51317bd",
@@ -15864,21 +15614,6 @@ window.EVENTS_DATA = {
       "url": "https://do617.com/events/2026/11/23/terra-uncorked-x-barolo-tickets",
       "source": "Do617 (days 8-10)",
       "sourceId": "do617-5"
-    },
-    {
-      "id": "9ce0cb43c8",
-      "title": "Lectures on Tap - \"The Art of Disagreement: How to Argue Without Fighting\"",
-      "city": "Boston",
-      "venue": "Downtown Boston bar (venue listed as Downtown Boston)",
-      "address": "Downtown Boston, Boston, MA",
-      "date": "2026-11-23",
-      "startTime": "18:30",
-      "endTime": "20:30",
-      "category": "tech & talks",
-      "url": "https://www.eventbrite.com/e/lectures-on-tap-the-art-of-disagreement-how-to-argue-without-fighting-tickets-2003427847623",
-      "description": "Professors, experts, and storytellers give thought-provoking lectures in Boston bars. This session covers how to argue without fighting.",
-      "source": "Eventbrite Boston (days 11-end)",
-      "sourceId": "eventbrite-boston-5"
     },
     {
       "id": "c56c415070",
@@ -16213,21 +15948,6 @@ window.EVENTS_DATA = {
       "sourceId": "do617-6"
     },
     {
-      "id": "7be6d4bae2",
-      "title": "Chat with Kat: Ages & Stages Questionnaire Screening",
-      "city": "Brookline",
-      "venue": "Hunneman Hall, Brookline Village",
-      "date": "2026-11-24",
-      "startTime": "10:30",
-      "endTime": "11:30",
-      "category": "family",
-      "url": "https://brooklinelibrary.libcal.com/event/17911365",
-      "price": "Free",
-      "description": "A free Ages & Stages Questionnaire (ASQ) screening with early childhood development specialist Kat Jones, to learn about your child's milestones.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
-    },
-    {
       "id": "e27078ab93",
       "title": "Online Health Information (Main)",
       "city": "Cambridge",
@@ -16501,35 +16221,6 @@ window.EVENTS_DATA = {
       "sourceId": "do617-6"
     },
     {
-      "id": "5b28dae6a4",
-      "title": "GREEN WEDNESDAY x HERBWELL Thanksgiving Eve Holiday Kickoff!",
-      "city": "Cambridge",
-      "venue": "Herbwell Cannabis",
-      "address": "1686 Massachusetts Avenue, Cambridge, MA",
-      "date": "2026-11-25",
-      "startTime": "11:00",
-      "endTime": "23:00",
-      "category": "music",
-      "url": "https://www.eventbrite.com/e/green-wednesday-x-herbwell-thanksgiving-eve-holiday-kickoff-tickets-2004620045519",
-      "description": "A Thanksgiving Eve holiday kickoff party at Herbwell.",
-      "source": "Eventbrite Boston (days 11-end)",
-      "sourceId": "eventbrite-boston-5"
-    },
-    {
-      "id": "027f743eaf",
-      "title": "Music Recital",
-      "city": "Brookline",
-      "venue": "Hunneman Hall, Brookline Village",
-      "date": "2026-11-25",
-      "startTime": "11:30",
-      "endTime": "13:30",
-      "category": "music",
-      "url": "https://brooklinelibrary.libcal.com/event/17821449",
-      "description": "Thankful for the Music, a recital celebrating students' talent and the joy of making music together.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
-    },
-    {
       "id": "9eec151f73",
       "title": "Gallery Highlights",
       "city": "Boston",
@@ -16554,6 +16245,21 @@ window.EVENTS_DATA = {
       "url": "https://do617.com/events/2026/11/25/america-at-250-tickets",
       "source": "Do617 (days 11-16)",
       "sourceId": "do617-6"
+    },
+    {
+      "id": "3fb9917c20",
+      "title": "Modern and Contemporary Art",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-25",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/modern-and-contemporary-art?event=181151",
+      "description": "Guided tour of modern and contemporary art.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
     },
     {
       "id": "f34da37aa1",
@@ -16581,7 +16287,7 @@ window.EVENTS_DATA = {
       "endTime": "20:00",
       "category": "family",
       "url": "https://www.eventbrite.com/e/zumix-thanksgiving-2026-tickets-2004447565627",
-      "description": "A community Thanksgiving celebration with food and music. Guests are invited to bring a friend and a dish to share.",
+      "description": "A Thanksgiving celebration at ZUMIX with food, music and a shared potluck. Bring a friend and a dish to share.",
       "source": "Eventbrite Boston (days 11-end)",
       "sourceId": "eventbrite-boston-5"
     },
@@ -16848,7 +16554,7 @@ window.EVENTS_DATA = {
       "startTime": "22:00",
       "category": "music",
       "url": "https://www.eventbrite.com/e/black-out-2026-tickets-2003669383062",
-      "description": "The annual Scorpio and Sagittarius party.",
+      "description": "The annual Scorpio & Sagittarius affair.",
       "source": "Eventbrite Boston (days 11-end)",
       "sourceId": "eventbrite-boston-5"
     },
@@ -16863,7 +16569,7 @@ window.EVENTS_DATA = {
       "startTime": "22:00",
       "category": "music",
       "url": "https://www.eventbrite.com/e/the-holiday-linkup-bostons-thanksgiving-eve-party-tickets-2003513690381",
-      "description": "A homecoming Thanksgiving Eve party at HAVA Boston, presented by Riddim House and H.I.M Entertainment.",
+      "description": "Riddim House and H.I.M Entertainment join forces at HAVA Boston for a Thanksgiving Eve homecoming celebration on November 25th.",
       "source": "Eventbrite Boston (days 11-end)",
       "sourceId": "eventbrite-boston-5"
     },
@@ -16918,7 +16624,7 @@ window.EVENTS_DATA = {
       "endTime": "19:00",
       "category": "food & drink",
       "url": "https://www.eventbrite.com/e/thanksgiving-at-reunion-bbq-holiday-buffet-community-table-tickets-2003488561219",
-      "description": "A Thanksgiving holiday buffet with smoked BBQ favorites and traditional sides, served at a community table.",
+      "description": "A Thanksgiving holiday buffet with smoked BBQ favorites, traditional sides and a community table.",
       "source": "Eventbrite Boston (days 11-end)",
       "sourceId": "eventbrite-boston-5"
     },
@@ -17107,7 +16813,7 @@ window.EVENTS_DATA = {
       "endTime": "18:00",
       "category": "music",
       "url": "https://www.eventbrite.com/e/rsd-black-friday-good-taste-records-tickets-2004739142742",
-      "description": "Hundreds of new and used in-store exclusives for the annual Black Friday record store tradition.",
+      "description": "Annual Black Friday release day with hundreds of new and used exclusives, available only in-store.",
       "source": "Eventbrite Boston (days 11-end)",
       "sourceId": "eventbrite-boston-5"
     },
@@ -17181,6 +16887,36 @@ window.EVENTS_DATA = {
       "sourceId": "do617-6"
     },
     {
+      "id": "5b697dee0e",
+      "title": "Boston Stories",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-27",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/boston-stories?event=180511",
+      "description": "Guided tour of the MFA's Boston-themed art.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
+    },
+    {
+      "id": "a64774726f",
+      "title": "Gallery Highlights",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-27",
+      "startTime": "12:00",
+      "endTime": "13:00",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/gallery-highlights?event=179736",
+      "description": "Guided tour of highlights from the MFA collection.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
+    },
+    {
       "id": "bd35676d05",
       "title": "Boston Bruins vs. Toronto Maple Leafs",
       "city": "Boston",
@@ -17191,6 +16927,21 @@ window.EVENTS_DATA = {
       "url": "https://do617.com/events/2026/11/27/boston-bruins-vs-toronto-maple-leafs-tickets",
       "source": "Do617 (days 11-16)",
       "sourceId": "do617-6"
+    },
+    {
+      "id": "7f3cd440da",
+      "title": "America at 250",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-27",
+      "startTime": "13:00",
+      "endTime": "14:00",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/america-at-250?event=180891",
+      "description": "Guided gallery tour.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
     },
     {
       "id": "e94be6f2d2",
@@ -17356,7 +17107,7 @@ window.EVENTS_DATA = {
       "endTime": "23:30",
       "category": "music",
       "url": "https://www.eventbrite.com/e/herland-brothers-yacht-rock-the-return-debut-tickets-2002644010144",
-      "description": "A live yacht rock show from the Herland Brothers, with timeless songs and harmonies.",
+      "description": "Herland Brothers Yacht Rock performs live, playing the timeless songs and harmonies of the era.",
       "source": "Eventbrite Boston (days 11-end)",
       "sourceId": "eventbrite-boston-5"
     },
@@ -17371,7 +17122,7 @@ window.EVENTS_DATA = {
       "startTime": "20:00",
       "category": "music",
       "url": "https://www.eventbrite.com/e/all-black-affair-hosted-by-punga-tickets-2003741612101",
-      "description": "A Black Friday all-black party hosted by Punga. Guests are asked to wear their best all-black attire.",
+      "description": "An all-black Black Friday party hosted by Punga, with a birthday celebration for DJ Gilly.",
       "source": "Eventbrite Boston (days 11-end)",
       "sourceId": "eventbrite-boston-5"
     },
@@ -17416,7 +17167,7 @@ window.EVENTS_DATA = {
       "startTime": "21:30",
       "category": "music",
       "url": "https://www.eventbrite.com/e/black-friday-friends-giving-homecoming-affair-tickets-2003028723833",
-      "description": "The annual Friends Giving Homecoming Affair, a celebration of family with everyone back in town.",
+      "description": "The annual Friends Giving Homecoming Affair, with everyone back in town.",
       "source": "Eventbrite Boston (days 11-end)",
       "sourceId": "eventbrite-boston-5"
     },
@@ -17500,7 +17251,7 @@ window.EVENTS_DATA = {
       "endTime": "12:00",
       "category": "arts & theater",
       "url": "https://www.mfa.org/event/guided-tour/boston-stories?event=180516",
-      "description": "Guided tour of Boston-related art in the MFA collection.",
+      "description": "Guided tour of the MFA's Boston-themed art.",
       "source": "Museum of Fine Arts",
       "sourceId": "mfa"
     },
@@ -17542,7 +17293,7 @@ window.EVENTS_DATA = {
       "endTime": "13:00",
       "category": "arts & theater",
       "url": "https://www.mfa.org/event/guided-tour/gallery-highlights?event=179741",
-      "description": "Guided tour of highlights from the MFA galleries.",
+      "description": "Guided tour of highlights from the MFA collection.",
       "source": "Museum of Fine Arts",
       "sourceId": "mfa"
     },
@@ -17562,21 +17313,6 @@ window.EVENTS_DATA = {
       "sourceId": "eventbrite-boston-2"
     },
     {
-      "id": "05b1b8f39b",
-      "title": "America at 250",
-      "city": "Boston",
-      "venue": "Museum of Fine Arts",
-      "address": "465 Huntington Ave",
-      "date": "2026-11-28",
-      "startTime": "13:00",
-      "endTime": "14:00",
-      "category": "arts & theater",
-      "url": "https://www.mfa.org/event/guided-tour/america-at-250?event=180896",
-      "description": "Guided tour exploring American art for the nation’s 250th anniversary.",
-      "source": "Museum of Fine Arts",
-      "sourceId": "mfa"
-    },
-    {
       "id": "409d67bb4c",
       "title": "Women's Basketball vs. Merrimack",
       "city": "Boston",
@@ -17589,6 +17325,21 @@ window.EVENTS_DATA = {
       "description": "Come cheer on the Northeastern women's basketball team at the Cabot Center.",
       "source": "Northeastern University Calendar",
       "sourceId": "northeastern"
+    },
+    {
+      "id": "05b1b8f39b",
+      "title": "America at 250",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-28",
+      "startTime": "13:00",
+      "endTime": "14:00",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/america-at-250?event=180896",
+      "description": "Guided gallery tour.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
     },
     {
       "id": "07d2b20eac",
@@ -17857,28 +17608,43 @@ window.EVENTS_DATA = {
       "startTime": "21:00",
       "category": "music",
       "url": "https://www.eventbrite.com/e/nwa-nina-wangelena-giving-thanks-party-tickets-2004023381882",
-      "description": "A Thanksgiving weekend party with a performance by Angelena and The Unit and music by DJ Plush.",
+      "description": "A Thanksgiving weekend party with a performance by Angelena & The Unit and music by DJ Plush.",
       "source": "Eventbrite Boston (days 11-end)",
       "sourceId": "eventbrite-boston-5"
     },
     {
-      "id": "67fa1ff79f",
-      "title": "Club d'Elf feat Rob Compa, Vicente Lebron  Late Show",
+      "id": "c77c5dda69",
+      "title": "STRICTLY VYBZ",
       "city": "Cambridge",
-      "venue": "Lizard Lounge",
-      "address": "1667 Massachusetts Avenue, Cambridge, MA",
+      "venue": "Descent",
+      "address": "33 Dunster Street, Cambridge, MA",
       "date": "2026-11-28",
       "endDate": "2026-11-29",
       "startTime": "22:00",
       "category": "music",
-      "url": "https://www.eventbrite.com/e/club-delf-feat-rob-compa-vicente-lebron-late-show-tickets-2004262720751",
-      "description": "Club d'Elf returns to Lizard Lounge with special guests Rob Compa and Vicente Lebron on November 28.",
+      "url": "https://www.eventbrite.com/e/strictly-vybz-tickets-2004665131372",
+      "description": "Strictly Vybz takes over Descent with LA's BB BAD, playing nonstop dancehall, Afrobeats and soca.",
       "source": "Eventbrite Boston (days 11-end)",
       "sourceId": "eventbrite-boston-5"
     },
     {
-      "id": "5debf68b1f",
-      "title": "Drop-In Art Making: Sculpted Pendants",
+      "id": "7ccea943b9",
+      "title": "RIDDIM & RUM: VIBESGIVING EDITION",
+      "city": "Boston",
+      "venue": "Sorrel & Lime",
+      "address": "986 Blue Hill Avenue, Boston, MA",
+      "date": "2026-11-28",
+      "endDate": "2026-11-29",
+      "startTime": "22:00",
+      "category": "music",
+      "url": "https://www.eventbrite.com/e/riddim-rum-vibesgiving-edition-tickets-2004692437044",
+      "description": "A Thanksgiving weekend night of Caribbean music.",
+      "source": "Eventbrite Boston (days 11-end)",
+      "sourceId": "eventbrite-boston-5"
+    },
+    {
+      "id": "4f94b7d056",
+      "title": "Drop-In Art Making",
       "city": "Boston",
       "venue": "Museum of Fine Arts",
       "address": "465 Huntington Ave",
@@ -17887,7 +17653,7 @@ window.EVENTS_DATA = {
       "endTime": "16:00",
       "category": "family",
       "url": "https://www.mfa.org/event/gallery-activities-and-tours/drop-in-art-making?event=178756",
-      "description": "Drop-in activity inspired by Maverick Kings, sculpting oven-bake clay pendants.",
+      "description": "Sculpted Pendants: sculpt, carve and shape oven-bake clay, inspired by Maverick Kings.",
       "source": "Museum of Fine Arts",
       "sourceId": "mfa"
     },
@@ -17933,6 +17699,51 @@ window.EVENTS_DATA = {
       "description": "Film festival exploring the theme of space, from science fiction to reality, through film and discussion.",
       "source": "MIT Events",
       "sourceId": "mit"
+    },
+    {
+      "id": "3013bdb9c1",
+      "title": "Boston Stories",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-29",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/boston-stories?event=180521",
+      "description": "Guided tour of the MFA's Boston-themed art.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
+    },
+    {
+      "id": "1da213cc88",
+      "title": "Gallery Highlights",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-29",
+      "startTime": "12:00",
+      "endTime": "13:00",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/gallery-highlights?event=179746",
+      "description": "Guided tour of highlights from the MFA collection.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
+    },
+    {
+      "id": "5e06f1323e",
+      "title": "America at 250",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-11-29",
+      "startTime": "13:00",
+      "endTime": "14:00",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/america-at-250?event=180901",
+      "description": "Guided gallery tour.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
     },
     {
       "id": "18ae0db97a",
@@ -18896,18 +18707,32 @@ window.EVENTS_DATA = {
       "sourceId": "do617-7"
     },
     {
-      "id": "11adc4f77f",
-      "title": "Art Play!: Bright and Shiny",
+      "id": "3ccc1ed65b",
+      "title": "Boston Stories",
       "city": "Boston",
       "venue": "Museum of Fine Arts",
       "address": "465 Huntington Ave",
       "date": "2026-12-02",
-      "startTime": "10:15",
-      "endTime": "11:45",
-      "category": "family",
-      "url": "https://www.mfa.org/event/gallery-activities-and-tours/art-play?event=182351",
-      "registerUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=-8WYx1anm0KzcfMM4EYIFedQcbivgi5MqneDDe3VLFlUQ1NETFRFWEhaSEZaNUpOMVhYQllPRkQwSS4u",
-      "description": "Family gallery and art-making activity for young children and adults. Registration is required; space is limited.",
+      "startTime": "11:00",
+      "endTime": "12:00",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/boston-stories?event=180531",
+      "description": "Guided tour of the MFA's Boston-themed art.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
+    },
+    {
+      "id": "de5030165a",
+      "title": "Gallery Highlights",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-12-02",
+      "startTime": "12:00",
+      "endTime": "13:00",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/gallery-highlights?event=179756",
+      "description": "Guided tour of highlights from the MFA collection.",
       "source": "Museum of Fine Arts",
       "sourceId": "mfa"
     },
@@ -18955,6 +18780,21 @@ window.EVENTS_DATA = {
       "sourceId": "harvard"
     },
     {
+      "id": "557d4dc402",
+      "title": "Capoeira",
+      "city": "Boston",
+      "venue": "Sacred Space, Ell Hall 200, Northeastern University",
+      "date": "2026-12-02",
+      "startTime": "13:00",
+      "endTime": "14:00",
+      "category": "sports & outdoors",
+      "price": "Free",
+      "url": "https://calendar.northeastern.edu/event/capoeira",
+      "description": "A contemplative movement session combining capoeira acrobatics, music and mindfulness, led by a trained Mellow.",
+      "source": "Northeastern University Calendar",
+      "sourceId": "northeastern"
+    },
+    {
       "id": "1544c42b98",
       "title": "Presses, Plates, and Propaganda: 18th-Century Print Culture in the Americas",
       "city": "Boston",
@@ -18970,19 +18810,34 @@ window.EVENTS_DATA = {
       "sourceId": "mfa"
     },
     {
-      "id": "557d4dc402",
-      "title": "Capoeira",
+      "id": "b93fb3fab1",
+      "title": "America at 250",
       "city": "Boston",
-      "venue": "Sacred Space, Ell Hall 200, Northeastern University",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
       "date": "2026-12-02",
       "startTime": "13:00",
       "endTime": "14:00",
-      "category": "sports & outdoors",
-      "price": "Free",
-      "url": "https://calendar.northeastern.edu/event/capoeira",
-      "description": "A contemplative movement session combining capoeira acrobatics, music and mindfulness, led by a trained Mellow.",
-      "source": "Northeastern University Calendar",
-      "sourceId": "northeastern"
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/america-at-250?event=180911",
+      "description": "Guided gallery tour.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
+    },
+    {
+      "id": "abbfcddf62",
+      "title": "Modern and Contemporary Art",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-12-02",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/modern-and-contemporary-art?event=181161",
+      "description": "Guided tour of modern and contemporary art.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
     },
     {
       "id": "58ad65ceac",
@@ -19207,18 +19062,19 @@ window.EVENTS_DATA = {
       "sourceId": "eventbrite-boston-4"
     },
     {
-      "id": "5b68cc8f13",
-      "title": "Community Catch-up",
-      "city": "Brookline",
-      "venue": "Public Library of Brookline, Putterham Meeting Room",
+      "id": "7c0a3ad7ed",
+      "title": "Boston Stories",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
       "date": "2026-12-03",
       "startTime": "11:00",
       "endTime": "12:00",
-      "category": "tech & talks",
-      "url": "https://brooklinelibrary.libcal.com/event/17713280",
-      "description": "A quarterly social hour with coffee and pastries and a local guest speaker discussing their role in the community.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/boston-stories?event=180536",
+      "description": "Guided tour of the MFA's Boston-themed art.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
     },
     {
       "id": "9896194f62",
@@ -19248,18 +19104,49 @@ window.EVENTS_DATA = {
       "sourceId": "tufts"
     },
     {
-      "id": "b98c1174e2",
-      "title": "Chopped! Kids: Taco Battle with Food Explorers",
-      "city": "Brookline",
-      "venue": "Public Library of Brookline, Coolidge Corner Meeting Room",
+      "id": "0818483b71",
+      "title": "Gallery Highlights",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-12-03",
+      "startTime": "12:00",
+      "endTime": "13:00",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/gallery-highlights?event=179761",
+      "description": "Guided tour of highlights from the MFA collection.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
+    },
+    {
+      "id": "9660b23cb4",
+      "title": "America at 250",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
       "date": "2026-12-03",
       "startTime": "13:00",
       "endTime": "14:00",
-      "category": "food & drink",
-      "url": "https://brooklinelibrary.libcal.com/event/17348616",
-      "description": "A team cooking challenge in which kids build a dish from an assortment of ingredients brought by the Food Explorers, then taste their creation.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/america-at-250?event=180916",
+      "description": "Guided gallery tour.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
+    },
+    {
+      "id": "dd6489ce7a",
+      "title": "Modern and Contemporary Art",
+      "city": "Boston",
+      "venue": "Museum of Fine Arts",
+      "address": "465 Huntington Ave",
+      "date": "2026-12-03",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "category": "arts & theater",
+      "url": "https://www.mfa.org/event/guided-tour/modern-and-contemporary-art?event=181166",
+      "description": "Guided tour of modern and contemporary art.",
+      "source": "Museum of Fine Arts",
+      "sourceId": "mfa"
     },
     {
       "id": "66ea5e4b3e",
@@ -19275,20 +19162,6 @@ window.EVENTS_DATA = {
       "description": "A drop-in afternoon to make buttons with the branch's button makers, using your own drawing or a printed image.",
       "source": "City of Cambridge calendar",
       "sourceId": "cambridge-city"
-    },
-    {
-      "id": "5efb5b82f0",
-      "title": "Chopped! Taco Battle for Tweens & Teens",
-      "city": "Brookline",
-      "venue": "Hunneman Hall, Brookline Village",
-      "date": "2026-12-03",
-      "startTime": "15:30",
-      "endTime": "16:30",
-      "category": "food & drink",
-      "url": "https://brooklinelibrary.libcal.com/event/17361779",
-      "description": "A team challenge in the style of the TV show Chopped, where tweens and teens design their own tacos from a limited pantry with Food Explorers.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
     },
     {
       "id": "d2ea8b8895",
@@ -19445,20 +19318,6 @@ window.EVENTS_DATA = {
       "sourceId": "tufts"
     },
     {
-      "id": "3cb17ca8cd",
-      "title": "Color and Unwind: Construction Paper Magnet Workshop",
-      "city": "Brookline",
-      "venue": "Hunneman Hall, Brookline Village",
-      "date": "2026-12-03",
-      "startTime": "18:30",
-      "endTime": "20:00",
-      "category": "arts & theater",
-      "url": "https://brooklinelibrary.libcal.com/event/17731956",
-      "description": "A relaxing evening of making colorful Mediterranean-inspired construction paper magnets featuring tomatoes, olives and lemons.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
-    },
-    {
       "id": "6477dea7da",
       "title": "Blinn & The Breakdown, Soupe",
       "city": "Cambridge",
@@ -19545,7 +19404,7 @@ window.EVENTS_DATA = {
       "endTime": "20:00",
       "category": "tech & talks",
       "url": "https://www.mfa.org/event/the-ruth-and-carl-j-shapiro-celebrity-lectures/mo-roccas-variety-pack-approach-to-living?event=178931",
-      "description": "The Ruth and Carl J. Shapiro Celebrity Lectures talk by Mo Rocca. In person and online.",
+      "description": "The Ruth and Carl J. Shapiro Celebrity Lectures. In person and online.",
       "source": "Museum of Fine Arts",
       "sourceId": "mfa"
     },
@@ -19770,49 +19629,6 @@ window.EVENTS_DATA = {
       "sourceId": "eventbrite-boston-2"
     },
     {
-      "id": "6eb79291b3",
-      "title": "Dolce & Gabbana Holiday Gift Gala",
-      "city": "Boston",
-      "venue": "Macy's",
-      "address": "450 Washington Street, Boston, MA",
-      "date": "2026-12-04",
-      "startTime": "12:00",
-      "endTime": "19:00",
-      "category": "festivals & markets",
-      "url": "https://www.eventbrite.com/e/dolce-gabbana-holiday-gift-gala-tickets-2004678971769",
-      "description": "A holiday gift gala at Macy's with Dolce & Gabbana.",
-      "source": "Eventbrite Boston (days 11-end)",
-      "sourceId": "eventbrite-boston-5"
-    },
-    {
-      "id": "4932620522",
-      "title": "Craft Swap, Part 1",
-      "city": "Brookline",
-      "venue": "Hunneman Hall, Brookline Village",
-      "date": "2026-12-04",
-      "startTime": "13:00",
-      "endTime": "16:00",
-      "category": "arts & theater",
-      "url": "https://brooklinelibrary.libcal.com/event/17683576",
-      "description": "Bring new or gently used arts and crafts materials to swap for new-to-you supplies. Donations are not required to take part.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
-    },
-    {
-      "id": "a71996035c",
-      "title": "Paint with a Dog",
-      "city": "Brookline",
-      "venue": "Public Library of Brookline, Putterham Meeting Room",
-      "date": "2026-12-04",
-      "startTime": "14:30",
-      "endTime": "15:30",
-      "category": "family",
-      "url": "https://brooklinelibrary.libcal.com/event/17641863",
-      "description": "Kids paint alongside Goose, one of the library's therapy dogs, at the Putterham Library.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
-    },
-    {
       "id": "439cd62195",
       "title": "Boston Frozen Fire Festival 2026",
       "city": "Boston",
@@ -19940,21 +19756,6 @@ window.EVENTS_DATA = {
       "url": "https://do617.com/events/2026/12/4/caspian-pile-the-infinity-ring-tickets",
       "source": "Do617 (days 17-22)",
       "sourceId": "do617-7"
-    },
-    {
-      "id": "cad1045b5e",
-      "title": "The WunderHaus Chocolate Dinner at Troquet on South",
-      "city": "Boston",
-      "venue": "Troquet on South",
-      "address": "107 South Street, Boston, MA",
-      "date": "2026-12-04",
-      "startTime": "18:30",
-      "endTime": "21:30",
-      "category": "food & drink",
-      "url": "https://www.eventbrite.com/e/the-wunderhaus-chocolate-dinner-at-troquet-on-south-tickets-2003677239561",
-      "description": "An exclusive three-course dinner with wine pairings, featuring WunderHaus chocolate.",
-      "source": "Eventbrite Boston (days 11-end)",
-      "sourceId": "eventbrite-boston-5"
     },
     {
       "id": "b6ecc9f1d2",
@@ -20280,20 +20081,6 @@ window.EVENTS_DATA = {
       "sourceId": "arnold-arboretum"
     },
     {
-      "id": "ff6b98db69",
-      "title": "Craft Swap, Part 2",
-      "city": "Brookline",
-      "venue": "Public Library of Brookline, Brookline Village",
-      "date": "2026-12-05",
-      "startTime": "10:00",
-      "endTime": "12:00",
-      "category": "arts & theater",
-      "url": "https://brooklinelibrary.libcal.com/event/17683581",
-      "description": "Bring new or gently used arts and crafts materials to swap for new-to-you supplies. Donations are not required to take part.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
-    },
-    {
       "id": "21059d1c92",
       "title": "Bank of America Museums on Us",
       "city": "Boston",
@@ -20378,35 +20165,6 @@ window.EVENTS_DATA = {
       "sourceId": "arnold-arboretum"
     },
     {
-      "id": "c339cf237f",
-      "title": "Ririka's Student recital",
-      "city": "Brookline",
-      "venue": "Public Library of Brookline, Coolidge Corner Meeting Room",
-      "date": "2026-12-05",
-      "startTime": "12:00",
-      "endTime": "15:00",
-      "category": "music",
-      "url": "https://brooklinelibrary.libcal.com/event/17873959",
-      "description": "A recital by adult music students.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
-    },
-    {
-      "id": "505c68cbff",
-      "title": "Born Global Gallery Walk (December 5th)",
-      "city": "Boston",
-      "venue": "Raffles Residences",
-      "address": "430 Stuart Street, Boston, MA",
-      "date": "2026-12-05",
-      "startTime": "12:00",
-      "endTime": "17:00",
-      "category": "arts & theater",
-      "url": "https://www.eventbrite.com/e/born-global-gallery-walk-december-5th-tickets-2003215432283",
-      "description": "Born Global students and community members showcase nature-inspired solutions to real-world challenges.",
-      "source": "Eventbrite Boston (days 11-end)",
-      "sourceId": "eventbrite-boston-5"
-    },
-    {
       "id": "28a2e6249a",
       "title": "Chairlift Charcuterie Championship",
       "city": "Somerville",
@@ -20479,34 +20237,6 @@ window.EVENTS_DATA = {
       "sourceId": "cambridge-city"
     },
     {
-      "id": "04b9cccf9c",
-      "title": "Piano Solo Recital, Saturday Matinee Concert",
-      "city": "Brookline",
-      "venue": "Public Library of Brookline, Coolidge Corner Meeting Room",
-      "date": "2026-12-05",
-      "startTime": "15:15",
-      "endTime": "16:30",
-      "category": "music",
-      "url": "https://brooklinelibrary.libcal.com/event/17893474",
-      "description": "A Saturday afternoon solo piano recital by pianist Youngjin Kim.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
-    },
-    {
-      "id": "3df4a6b711",
-      "title": "Holiday Piano Recital",
-      "city": "Brookline",
-      "venue": "Hunneman Hall, Brookline Village",
-      "date": "2026-12-05",
-      "startTime": "15:30",
-      "endTime": "16:30",
-      "category": "music",
-      "url": "https://brooklinelibrary.libcal.com/event/17862698",
-      "description": "Students perform at the annual holiday piano recital.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
-    },
-    {
       "id": "4f847ffd7c",
       "title": "The Baroque Big Band",
       "city": "Brookline",
@@ -20530,7 +20260,7 @@ window.EVENTS_DATA = {
       "endTime": "18:00",
       "category": "arts & theater",
       "url": "https://www.eventbrite.com/e/solstice-2026-tickets-1998373387597",
-      "description": "Reflections on winter light at Mount Auburn Cemetery, with large-scale light and sound art.",
+      "description": "SOLSTICE: Reflections on Winter Light at Mount Auburn Cemetery, with large-scale light and sound art.",
       "source": "Eventbrite Boston (days 11-end)",
       "sourceId": "eventbrite-boston-5"
     },
@@ -20735,21 +20465,6 @@ window.EVENTS_DATA = {
       "sourceId": "eventbrite-boston-2"
     },
     {
-      "id": "b90e277135",
-      "title": "CARDIVÁLLE Trading Card Expo at Dorchester Brewing Company",
-      "city": "Boston",
-      "venue": "Dorchester Brewing Company",
-      "address": "1250 Massachusetts Avenue, Boston, MA",
-      "date": "2026-12-06",
-      "startTime": "09:00",
-      "endTime": "14:30",
-      "category": "festivals & markets",
-      "url": "https://www.eventbrite.com/e/cardivalle-trading-card-expo-at-dorchester-brewing-company-tickets-1996816431700",
-      "description": "A trading card expo with hourly giveaways, pack battles, football on two projectors, and BBQ and taproom. Pokémon, One Piece, and sports cards.",
-      "source": "Eventbrite Boston (days 11-end)",
-      "sourceId": "eventbrite-boston-5"
-    },
-    {
       "id": "2d44f19bda",
       "title": "Winter Festival",
       "city": "Boston",
@@ -20933,21 +20648,6 @@ window.EVENTS_DATA = {
       "sourceId": "eventbrite-boston-3"
     },
     {
-      "id": "7d37cf984b",
-      "title": "Chanukah Kids Party at Shaloh House",
-      "city": "Boston",
-      "venue": "Shaloh House",
-      "address": "29 Chestnut Hill Ave, Brighton, MA",
-      "date": "2026-12-06",
-      "startTime": "13:00",
-      "endTime": "15:00",
-      "category": "family",
-      "url": "https://www.eventbrite.com/e/chanukah-kids-party-at-shaloh-house-tickets-2003522931020",
-      "description": "A Chanukah party for kids and families with latke making, donut decorating, LEGO menorahs, sand art, face painting, and a gelt drop finale.",
-      "source": "Eventbrite Boston (days 11-end)",
-      "sourceId": "eventbrite-boston-5"
-    },
-    {
       "id": "75ab25dbe8",
       "title": "Men's Basketball vs. Princeton",
       "city": "Boston",
@@ -20962,32 +20662,19 @@ window.EVENTS_DATA = {
       "sourceId": "northeastern"
     },
     {
-      "id": "cc4e2c4d19",
-      "title": "Piano Recital",
-      "city": "Brookline",
-      "venue": "Hunneman Hall, Brookline Village",
+      "id": "7d37cf984b",
+      "title": "Chanukah Kids Party at Shaloh House",
+      "city": "Boston",
+      "venue": "Shaloh House",
+      "address": "29 Chestnut Hill Ave, Brighton, MA",
       "date": "2026-12-06",
-      "startTime": "13:15",
-      "endTime": "16:30",
-      "category": "music",
-      "url": "https://brooklinelibrary.libcal.com/event/17877293",
-      "description": "A piano recital for students of Simon Xu's teaching studio.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
-    },
-    {
-      "id": "9fbc02fd65",
-      "title": "Brookline Historical Society - The William Murphy Photo Collection",
-      "city": "Brookline",
-      "venue": "Public Library of Brookline, Coolidge Corner Meeting Room",
-      "date": "2026-12-06",
-      "startTime": "13:30",
-      "endTime": "16:15",
-      "category": "tech & talks",
-      "url": "https://brooklinelibrary.libcal.com/event/17889532",
-      "description": "The Brookline Historical Society annual meeting and program: a slide show with commentary of recently acquired photos of Brookline from the first half of the 20th century.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
+      "startTime": "13:00",
+      "endTime": "15:00",
+      "category": "family",
+      "url": "https://www.eventbrite.com/e/chanukah-kids-party-at-shaloh-house-tickets-2003522931020",
+      "description": "Latke making, donut decorating, LEGO menorahs, sand art, face painting and a gelt drop finale for children and families.",
+      "source": "Eventbrite Boston (days 11-end)",
+      "sourceId": "eventbrite-boston-5"
     },
     {
       "id": "fab0f45347",
@@ -21187,20 +20874,6 @@ window.EVENTS_DATA = {
       "sourceId": "do617-8"
     },
     {
-      "id": "90bfe9ff9f",
-      "title": "LEGO Lovers",
-      "city": "Brookline",
-      "venue": "Public Library of Brookline, Coolidge Corner Meeting Room",
-      "date": "2026-12-07",
-      "startTime": "15:00",
-      "endTime": "16:00",
-      "category": "family",
-      "url": "https://brooklinelibrary.libcal.com/event/17317847",
-      "description": "A drop-in session to free-build or complete building challenges with LEGO and DUPLO, for kids ages 5-9 with siblings and caregivers.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
-    },
-    {
       "id": "77ce8a81e9",
       "title": "Soviet Cultural Diplomacy, Karelia, and Finno-Soviet Relations across the Cold War Divide",
       "city": "Cambridge",
@@ -21213,20 +20886,6 @@ window.EVENTS_DATA = {
       "url": "https://daviscenter.fas.harvard.edu/events/soviet-cultural-diplomacy-karelia-and-finno-soviet-relations-across-cold-war-divide",
       "source": "Harvard Gazette events",
       "sourceId": "harvard"
-    },
-    {
-      "id": "b0e7e55c1e",
-      "title": "Student Music Recital",
-      "city": "Brookline",
-      "venue": "Hunneman Hall, Brookline Village",
-      "date": "2026-12-07",
-      "startTime": "18:00",
-      "endTime": "20:30",
-      "category": "music",
-      "url": "https://brooklinelibrary.libcal.com/event/17889710",
-      "description": "A music recital featuring students of Eli Block.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
     },
     {
       "id": "2aa021866c",
@@ -21382,7 +21041,7 @@ window.EVENTS_DATA = {
       "endTime": "22:00",
       "category": "tech & talks",
       "url": "https://www.eventbrite.com/e/2009-product-prototype-launch-2026-tickets-2004520426556",
-      "description": "A showcase of the products built by the 2026 2.009 MIT student teams.",
+      "description": "Meet the \"Connect!\"-inspired products of the 2026 2.009 student teams.",
       "source": "Eventbrite Boston (days 11-end)",
       "sourceId": "eventbrite-boston-5"
     },
@@ -21531,20 +21190,6 @@ window.EVENTS_DATA = {
       "description": "A drop-in afternoon for all ages, with costumes from any past or future era, games, music and trivia.",
       "source": "City of Cambridge calendar",
       "sourceId": "cambridge-city"
-    },
-    {
-      "id": "43b4d965af",
-      "title": "Art for a Cause: Create Art for Children's Hospitals!",
-      "city": "Brookline",
-      "venue": "Public Library of Brookline, Brookline Village Tween Room",
-      "date": "2026-12-08",
-      "startTime": "18:00",
-      "endTime": "20:00",
-      "category": "arts & theater",
-      "url": "https://brooklinelibrary.libcal.com/event/17263705",
-      "description": "Local artists from Trinket Planet lead a session creating artwork that will be sent to the Art2Hearts Foundation to decorate children's hospitals around the world.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
     },
     {
       "id": "f59b395e4a",
@@ -21800,34 +21445,6 @@ window.EVENTS_DATA = {
       "sourceId": "patch-malden"
     },
     {
-      "id": "37e97f4a1f",
-      "title": "Student recital",
-      "city": "Brookline",
-      "venue": "Hunneman Hall, Brookline Village",
-      "date": "2026-12-09",
-      "startTime": "16:30",
-      "endTime": "20:00",
-      "category": "music",
-      "url": "https://brooklinelibrary.libcal.com/event/17890353",
-      "description": "A recital by students of Ririka's studio, playing flute, clarinet, saxophone and piano.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
-    },
-    {
-      "id": "d37e1760f8",
-      "title": "Pups @ Putterham: Read to a Dog!",
-      "city": "Brookline",
-      "venue": "Public Library of Brookline, Putterham Meeting Room",
-      "date": "2026-12-09",
-      "startTime": "18:00",
-      "endTime": "19:00",
-      "category": "family",
-      "url": "https://brooklinelibrary.libcal.com/event/17843213",
-      "description": "Read aloud to specially trained therapy dogs and their handlers. Bring a favorite book.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
-    },
-    {
       "id": "cb629ef973",
       "title": "In the Archives of Slavery: Sephardic Households in Early Modern Barbados",
       "city": "Boston",
@@ -22048,21 +21665,6 @@ window.EVENTS_DATA = {
       "sourceId": "do617-8"
     },
     {
-      "id": "a7a105049e",
-      "title": "Business Owner Roundtable",
-      "city": "Boston",
-      "venue": "The Substation",
-      "address": "4228 Washington Street, Boston, MA",
-      "date": "2026-12-10",
-      "startTime": "12:00",
-      "endTime": "14:00",
-      "category": "tech & talks",
-      "url": "https://www.eventbrite.com/e/business-owner-roundtable-tickets-2004713732740",
-      "description": "An in-person roundtable for business owners to network and share challenges, with a free lunch.",
-      "source": "Eventbrite Boston (days 11-end)",
-      "sourceId": "eventbrite-boston-5"
-    },
-    {
       "id": "df412bd006",
       "title": "[ENVS] Maine’s Kelp Forests: A Case Study in Global Change Biology",
       "city": "Medford",
@@ -22130,20 +21732,6 @@ window.EVENTS_DATA = {
       "description": "The second annual holiday ugly sweater crawl around The Row, with food, drinks and festive cheer.",
       "source": "Assembly Row",
       "sourceId": "assembly-row"
-    },
-    {
-      "id": "c55b0835ec",
-      "title": "Mystery Writers of America Monthly Meeting",
-      "city": "Brookline",
-      "venue": "Hunneman Hall, Brookline Village",
-      "date": "2026-12-10",
-      "startTime": "18:00",
-      "endTime": "20:15",
-      "category": "arts & theater",
-      "url": "https://brooklinelibrary.libcal.com/event/17970034",
-      "description": "An open mic night hosted by Mystery Writers of America, where you can read your own mystery story or listen to others.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
     },
     {
       "id": "ad88a049d2",
@@ -22486,35 +22074,6 @@ window.EVENTS_DATA = {
       "sourceId": "do617-8"
     },
     {
-      "id": "3eb875d50d",
-      "title": "HERBWELL HOLIDAZE CUSTOMER APPRECIATION EVENT",
-      "city": "Cambridge",
-      "venue": "Herbwell Cannabis",
-      "address": "1686 Massachusetts Avenue, Cambridge, MA",
-      "date": "2026-12-11",
-      "startTime": "11:00",
-      "endTime": "23:00",
-      "category": "festivals & markets",
-      "url": "https://www.eventbrite.com/e/herbwell-holidaze-customer-appreciation-event-tickets-2004622465758",
-      "description": "A holiday customer appreciation event at Herbwell.",
-      "source": "Eventbrite Boston (days 11-end)",
-      "sourceId": "eventbrite-boston-5"
-    },
-    {
-      "id": "e9a636c84c",
-      "title": "Ballet Storytime",
-      "city": "Brookline",
-      "venue": "Public Library of Brookline, Putterham Meeting Room",
-      "date": "2026-12-11",
-      "startTime": "14:30",
-      "endTime": "15:00",
-      "category": "family",
-      "url": "https://brooklinelibrary.libcal.com/event/17573876",
-      "description": "A dance-infused story with an instructor from a local Boston Ballet studio, with simple ballet movements and a look at ballet props and costumes.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
-    },
-    {
       "id": "ed1dd1c6d6",
       "title": "Young Architects (O'Connell)",
       "city": "Cambridge",
@@ -22700,21 +22259,6 @@ window.EVENTS_DATA = {
       "sourceId": "eventbrite-boston-2"
     },
     {
-      "id": "af270d3d38",
-      "title": "Holiday Gala featuring The Electric Soul Band",
-      "city": "Cambridge",
-      "venue": "Elks Lodge",
-      "address": "55 Bishop Allen Drive, Cambridge, MA",
-      "date": "2026-12-11",
-      "startTime": "19:00",
-      "endTime": "23:00",
-      "category": "music",
-      "url": "https://www.eventbrite.com/e/holiday-gala-featuring-the-electric-soul-band-tickets-2001420914833",
-      "description": "A holiday gala featuring The Electric Soul Band.",
-      "source": "Eventbrite Boston (days 11-end)",
-      "sourceId": "eventbrite-boston-5"
-    },
-    {
       "id": "1ef0aca902",
       "title": "Midwinter Revels 2026: American Crossroads - A Solstice Celebration",
       "city": "Cambridge",
@@ -22757,6 +22301,21 @@ window.EVENTS_DATA = {
       "description": "ICA Live program on Friday Dec 11, 7 to 11 PM.",
       "source": "Institute of Contemporary Art",
       "sourceId": "ica"
+    },
+    {
+      "id": "af270d3d38",
+      "title": "Holiday Gala featuring The Electric Soul Band",
+      "city": "Cambridge",
+      "venue": "Elks Lodge",
+      "address": "55 Bishop Allen Drive, Cambridge, MA",
+      "date": "2026-12-11",
+      "startTime": "19:00",
+      "endTime": "23:00",
+      "category": "music",
+      "url": "https://www.eventbrite.com/e/holiday-gala-featuring-the-electric-soul-band-tickets-2001420914833",
+      "description": "A holiday gala featuring The Electric Soul Band.",
+      "source": "Eventbrite Boston (days 11-end)",
+      "sourceId": "eventbrite-boston-5"
     },
     {
       "id": "08ddcced7d",
@@ -22873,34 +22432,6 @@ window.EVENTS_DATA = {
       "sourceId": "do617-8"
     },
     {
-      "id": "2aac1bcc7f",
-      "title": "Little Groove Family Concert",
-      "city": "Brookline",
-      "venue": "Hunneman Hall, Brookline Village",
-      "date": "2026-12-12",
-      "startTime": "11:00",
-      "endTime": "11:40",
-      "category": "family",
-      "url": "https://brooklinelibrary.libcal.com/calendar/events/little-groove-fall26",
-      "description": "An interactive 40-minute concert where children and caregivers sing, dance and move along with a musician from Little Groove.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
-    },
-    {
-      "id": "f179e60adf",
-      "title": "Turkish Coffee Tasting: Brew, Serve, Connect",
-      "city": "Brookline",
-      "venue": "Public Library of Brookline, Brookline Village Conference Room",
-      "date": "2026-12-12",
-      "startTime": "11:00",
-      "endTime": "12:30",
-      "category": "food & drink",
-      "url": "https://brooklinelibrary.libcal.com/event/17677694",
-      "description": "A 1.5-hour program with a brief presentation on the history of Turkish coffee, followed by a live brewing demonstration.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
-    },
-    {
       "id": "c81f3d695a",
       "title": "Winter Art Market Dec 12",
       "city": "Cambridge",
@@ -22942,35 +22473,6 @@ window.EVENTS_DATA = {
       "url": "https://do617.com/events/2026/12/12/puresoul-presents-d-angelo-vs-maxwell-tickets",
       "source": "Do617 (days 23-end)",
       "sourceId": "do617-8"
-    },
-    {
-      "id": "8e8991ce5c",
-      "title": "History within Photography with Bill Rosauer - Leica Store Boston",
-      "city": "Boston",
-      "venue": "Leica Store Boston",
-      "address": "74 Arlington Street, Boston, MA",
-      "date": "2026-12-12",
-      "startTime": "12:00",
-      "endTime": "16:00",
-      "category": "arts & theater",
-      "url": "https://www.eventbrite.com/e/history-within-photography-with-bill-rosauer-leica-store-boston-tickets-2001636804565",
-      "description": "A community meet and demo with photography historian Bill Rosauer at the Leica Store Boston.",
-      "source": "Eventbrite Boston (days 11-end)",
-      "sourceId": "eventbrite-boston-5"
-    },
-    {
-      "id": "2805a2afce",
-      "title": "Students' recital",
-      "city": "Brookline",
-      "venue": "Hunneman Hall, Brookline Village",
-      "date": "2026-12-12",
-      "startTime": "13:00",
-      "endTime": "14:15",
-      "category": "music",
-      "url": "https://brooklinelibrary.libcal.com/event/17909431",
-      "description": "A recital by students of Chaeyoung, Minkyung and Soyeon.",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
     },
     {
       "id": "2b7ea77fea",
@@ -23109,7 +22611,22 @@ window.EVENTS_DATA = {
       "endTime": "21:30",
       "category": "music",
       "url": "https://www.eventbrite.com/e/common-heights-tickets-2001031591356",
-      "description": "A social rooftop gathering with good vibes and epic views.",
+      "description": "A social night with good vibes, great people and epic views at Moxy Boston Downtown.",
+      "source": "Eventbrite Boston (days 11-end)",
+      "sourceId": "eventbrite-boston-5"
+    },
+    {
+      "id": "ca5e1a8b11",
+      "title": "Candlelight Carols Dec 12 4pm",
+      "city": "Boston",
+      "venue": "Trinity Church",
+      "address": "206 Clarendon Street, Boston, MA",
+      "date": "2026-12-12",
+      "startTime": "16:00",
+      "endTime": "17:30",
+      "category": "music",
+      "url": "https://www.eventbrite.com/e/candlelight-carols-dec-12-4pm-tickets-2002575702835",
+      "description": "Candlelight Carols, a Boston tradition since 1909, with Scripture readings, carols and anthems.",
       "source": "Eventbrite Boston (days 11-end)",
       "sourceId": "eventbrite-boston-5"
     },
@@ -23219,21 +22736,6 @@ window.EVENTS_DATA = {
       "sourceId": "eventbrite-boston-3"
     },
     {
-      "id": "a8fee3995f",
-      "title": "Dante Alighieri Christmas Party",
-      "city": "Cambridge",
-      "venue": "Dante Alighieri Society of Massachusetts",
-      "address": "41 Hampshire Street, Cambridge, MA",
-      "date": "2026-12-12",
-      "startTime": "19:00",
-      "endTime": "23:00",
-      "category": "festivals & markets",
-      "url": "https://www.eventbrite.com/e/dante-alighieri-christmas-party-tickets-2004439325982",
-      "description": "A festive holiday party with Italian traditions.",
-      "source": "Eventbrite Boston (days 11-end)",
-      "sourceId": "eventbrite-boston-5"
-    },
-    {
       "id": "d54e79b679",
       "title": "The Ashes",
       "city": "Cambridge",
@@ -23260,6 +22762,21 @@ window.EVENTS_DATA = {
       "url": "https://patch.com/massachusetts/malden/calendar/event/20261212/1d6376ab-2f3d-420f-bd04-4bea6cc3f1b7/blizzard-of-blues-iii",
       "source": "Patch Malden Calendar",
       "sourceId": "patch-malden"
+    },
+    {
+      "id": "4fd3721f90",
+      "title": "Candlelight Carols Dec 12 7pm",
+      "city": "Boston",
+      "venue": "Trinity Church",
+      "address": "206 Clarendon Street, Boston, MA",
+      "date": "2026-12-12",
+      "startTime": "19:00",
+      "endTime": "20:30",
+      "category": "music",
+      "url": "https://www.eventbrite.com/e/candlelight-carols-dec-12-7pm-tickets-2002576167224",
+      "description": "Candlelight Carols, a Boston tradition since 1909, with Scripture readings, carols and anthems.",
+      "source": "Eventbrite Boston (days 11-end)",
+      "sourceId": "eventbrite-boston-5"
     },
     {
       "id": "f8afafd0b5",
@@ -23302,6 +22819,21 @@ window.EVENTS_DATA = {
       "description": "Candlelight concert series running 13 to 20 Dec.",
       "source": "Fever Boston",
       "sourceId": "fever-boston"
+    },
+    {
+      "id": "df3a00f7fb",
+      "title": "Breakfast with Santa on the Charles",
+      "city": "Cambridge",
+      "venue": "575 Memorial Drive",
+      "address": "575 Memorial Drive, Cambridge, MA",
+      "date": "2026-12-13",
+      "startTime": "09:00",
+      "endTime": "13:00",
+      "category": "family",
+      "url": "https://www.eventbrite.com/e/breakfast-with-santa-on-the-charles-tickets-2004258723796",
+      "description": "A festive buffet with free Santa photos, a hot cocoa bar, a kids' holiday corner and complimentary validated parking.",
+      "source": "Eventbrite Boston (days 11-end)",
+      "sourceId": "eventbrite-boston-5"
     },
     {
       "id": "a5f2292246",
@@ -23400,19 +22932,6 @@ window.EVENTS_DATA = {
       "sourceId": "ica"
     },
     {
-      "id": "0f1737b8f1",
-      "title": "Students piano recital",
-      "city": "Brookline",
-      "venue": "Hunneman Hall, Brookline Village",
-      "date": "2026-12-13",
-      "startTime": "14:00",
-      "endTime": "15:30",
-      "category": "music",
-      "url": "https://brooklinelibrary.libcal.com/event/17944177",
-      "source": "Public Library of Brookline",
-      "sourceId": "brookline-library"
-    },
-    {
       "id": "39d82fdece",
       "title": "Boozy Bingo",
       "city": "Boston",
@@ -23427,21 +22946,6 @@ window.EVENTS_DATA = {
       "sourceId": "do617-8"
     },
     {
-      "id": "0e1161abf0",
-      "title": "Gingerbread House Building at Aeronaut",
-      "city": "Somerville",
-      "venue": "Aeronaut Brewing Company",
-      "address": "14 Tyler Street, Somerville, MA",
-      "date": "2026-12-13",
-      "startTime": "14:00",
-      "endTime": "20:00",
-      "category": "family",
-      "url": "https://www.eventbrite.com/e/gingerbread-house-building-at-aeronaut-tickets-2004322250807",
-      "description": "Build your own gingerbread house at Aeronaut Brewing Company.",
-      "source": "Eventbrite Boston (days 11-end)",
-      "sourceId": "eventbrite-boston-5"
-    },
-    {
       "id": "b553459ab8",
       "title": "Gallery Talk: Ruth Erickson on Leilah Babirye: Embaga ya Naki ne Naki (Wedding of Naki and Naki)",
       "city": "Boston",
@@ -23454,6 +22958,21 @@ window.EVENTS_DATA = {
       "description": "Gallery talk on the Leilah Babirye exhibition, Sunday Dec 13 at 2 PM.",
       "source": "Institute of Contemporary Art",
       "sourceId": "ica"
+    },
+    {
+      "id": "0e1161abf0",
+      "title": "Gingerbread House Building at Aeronaut",
+      "city": "Somerville",
+      "venue": "Aeronaut Brewing Company",
+      "address": "14 Tyler Street, Somerville, MA",
+      "date": "2026-12-13",
+      "startTime": "14:00",
+      "endTime": "20:00",
+      "category": "family",
+      "url": "https://www.eventbrite.com/e/gingerbread-house-building-at-aeronaut-tickets-2004322250807",
+      "description": "Build your own winter wonderland gingerbread house at Aeronaut.",
+      "source": "Eventbrite Boston (days 11-end)",
+      "sourceId": "eventbrite-boston-5"
     },
     {
       "id": "1f3c4bd6b5",
