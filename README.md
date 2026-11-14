@@ -87,7 +87,7 @@ CLAUDE_PATH_TO_CLAUDE_EXECUTABLE=$PWD/scripts/claude-sonnet55 HW_INTERNAL_CLAUDE
   -e ~/hank-runs/boston-events-$(date +%Y%m%d-%H%M) -o app/data --overwrite-output
 ```
 
-Use `--source-model sonnet --tail-model sonnet` to put everything on Sonnet 5.5 (about 30 minutes for 29 sources, against 1.5–2 hours locally). What each part does, as of Hankweave 0.12.0:
+Use `--source-model sonnet --tail-model sonnet` to put everything on Sonnet 5.5 (about 30 minutes for 29 sources, against 1.5–2 hours locally). `build-hank.mjs` expands `haiku` and `sonnet` to `anthropic/claude-haiku-4-5` and `anthropic/claude-sonnet-5` (Hankweave 0.13 removed the shortcuts); pass a full `<provider>/<model>` ID for anything else. What each part does, as of Hankweave 0.13.2:
 
 - `HW_INTERNAL_CLAUDE_LEGACY_AUTH=1` skips Hankweave's startup check for `ANTHROPIC_API_KEY` and lets the Claude Agent SDK use the local Claude Code login. It is undocumented and marked internal, so check that it still exists after upgrading (`grep -c HW_INTERNAL_CLAUDE_LEGACY_AUTH "$(npm root -g)/hankweave/dist/index.js"`). Leave `ANTHROPIC_API_KEY` unset, or it is used instead.
 - `CLAUDE_PATH_TO_CLAUDE_EXECUTABLE=scripts/claude-sonnet55`: Hankweave 0.12 has no Sonnet 5.5 in its model registry, so `sonnet` and even `claude-sonnet-5-5` run as `claude-sonnet-5`. The wrapper rewrites that model argument for the real `claude` CLI. Without it, Sonnet codons run on Sonnet 5. Once a Hankweave release resolves `sonnet` to 5.5, drop the wrapper. To check which model actually answered: `grep -rhoE '"model":"claude-[a-z0-9.-]+"' <execution dir>/.hankweave | sort | uniq -c`.

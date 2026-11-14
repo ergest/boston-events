@@ -34,8 +34,13 @@ const { values: args } = parseArgs({
     out: { type: 'string', default: 'hank.json' },
   },
 });
-const sourceModel = args['source-model'];
-const tailModel = args['tail-model'];
+// Hankweave 0.13 removed the 'haiku' and 'sonnet' shortcuts, so expand them to the models they meant
+// (Haiku 4.5, Sonnet 5). Any other value is passed through as a full '<provider>/<model>' ID.
+const MODEL_ALIASES = { haiku: 'anthropic/claude-haiku-4-5', sonnet: 'anthropic/claude-sonnet-5' };
+const fullModel = (m) => MODEL_ALIASES[m] ?? m;
+args['heavy-model'] &&= fullModel(args['heavy-model']);
+const sourceModel = fullModel(args['source-model']);
+const tailModel = fullModel(args['tail-model']);
 // Big page sources (marked "heavy" in the registry) can run on a stronger model: Haiku stops at
 // one 10-event part per chunk on them and misses events.
 const modelFor = (s) => (s.heavy && args['heavy-model']) || sourceModel;
