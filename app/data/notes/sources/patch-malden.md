@@ -1,5 +1,5 @@
 status: ok
-Fetched https://patch.com/massachusetts/malden/calendar as a markdown page with 8 in-window events in Malden (none in Medford).
-Kept: Busy Bookworms, Engineering & Tinkering Playgroup, LIMELight: Facing Grief, 12th Thanksgiving Ping Pong Tournament, Winter Wonderland Crafts Fair, Merry Makers Holiday Market, Movie Night at the Malden Public Library, Breakfast With Santa.
-Skipped: Melrose events (Heat Pump Pizza Party, Melrose Landlord workshop), Reading Society of Craftsmen (Reading), Commonwealth School virtual open house (online), Holiday Shopping Pop Up (Dec 9) and Blizzard of Blues III (Dec 12, Medford), both after the window end of 2026-12-07. Medford's Blizzard of Blues is out of window so no Medford records.
-Listing gave no end times or prices, so none were written. No detail pages were opened.
+Listing page returned one chunk with 10 usable Malden or Medford events inside the window.
+Skipped: Heat Pump Pizza Party and Thanksgiving Community Folkdance (Melrose), Commonwealth School Virtual Open House (virtual, school open house), 2026 Potluck Dinner (2 Elm St, likely a private residence, public status unclear).
+Judgment calls: LIMELight talk filed under "tech & talks"; English Country Dancing filed under "arts & theater"; Holiday Shopping Pop Up has no venue name, so the street address is used as the venue.
+No prices were shown on the listing, so none are recorded.

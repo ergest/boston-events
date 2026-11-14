@@ -1,138 +1,68 @@
 [
   {
-    "id": "5fe6c4694c",
-    "title": "Le Vent du Nord",
-    "date": "2026-11-07",
-    "city": "Somerville",
-    "url": "https://bostix.org/event/le-vent-du-nord-2/",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "4f853b013b",
-    "title": "Donal Fox: Bearing Witness to Humanity",
-    "date": "2026-11-07",
-    "city": "Cambridge",
-    "url": "https://bostix.org/event/donal-fox-bearing-witness-to-humanity/",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "979f468e3f",
-    "title": "A Far Cry presents: Mighty Fortress",
-    "date": "2026-11-07",
+    "id": "7f9e3d574b",
+    "title": "Nemanja Radulović & Double Sens",
+    "date": "2026-11-13",
     "city": "Boston",
-    "url": "https://bostix.org/event/a-far-cry-presents-mighty-fortress-at-old-south-church/",
+    "url": "https://www.vivoperformingarts.org/productions/nemanja-radulovic-and-double-sens?utm_source=artsboston&utm_medium=listing&utm_campaign=2027listing",
     "reasons": [
       "no start time"
     ]
   },
   {
-    "id": "d29e0f6e94",
-    "title": "The Anastasio Sisters - Mom's 90th Birthday Cabaret",
-    "date": "2026-11-07",
+    "id": "4cdddf354c",
+    "title": "Celebrating Morton Feldman at 100",
+    "date": "2026-11-13",
     "city": "Boston",
-    "url": "https://bostix.org/event/the-anastasio-sisters-moms-90th-birthday-cabaret-2/",
+    "url": "https://www.eventbrite.com/e/celebrating-morton-feldman-at-100-tickets-1997053351333?aff=oddtdtcreator",
     "reasons": [
       "no start time"
     ]
   },
   {
-    "id": "6029ab7af8",
-    "title": "Revolutionary Words Tour: A Literary Walk Through the Writings that Inspired Independence",
-    "date": "2026-11-07",
+    "id": "397de62914",
+    "title": "Sub Rosa: The Emperor's Feast",
+    "date": "2026-11-13",
     "city": "Boston",
-    "url": "https://bostix.org/event/revolutionary-words-tour-a-literary-walk-through-the-writings-that-inspired-independence-5/",
+    "url": "https://www.thebostoncalendar.com/events/sub-rosa-the-emperor-s-feast",
     "reasons": [
       "no start time"
     ]
   },
   {
-    "id": "b30c816b6d",
-    "title": "Art and Magic Show by Joe Ledoux",
-    "date": "2026-11-07",
+    "id": "0dd397865b",
+    "title": "HADESTOWN - The Tony-Winning Best Musical",
+    "date": "2026-11-13",
     "city": "Boston",
-    "url": "https://bostix.org/event/art-and-magic-show-by-joe-ledoux/",
+    "url": "https://www.thebostoncalendar.com/events/hadestown-the-tony-winning-best-musical",
     "reasons": [
       "no start time"
     ]
   },
   {
-    "id": "3fac11fc80",
-    "title": "Les Arts Florissants",
-    "date": "2026-11-07",
+    "id": "4c2ff3cc9f",
+    "title": "Broadway in Boston: Wicked",
+    "date": "2026-11-13",
     "city": "Boston",
-    "url": "https://bostix.org/event/les-arts-florissants-2/",
+    "url": "https://www.thebostoncalendar.com/events/broadway-in-boston-wicked--3",
     "reasons": [
       "no start time"
     ]
   },
   {
-    "id": "35f03655fb",
-    "title": "48th Boston International Antiquarian Book Fair",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://bostix.org/event/48th-boston-international-antiquarian-book-fair/",
+    "id": "2892126db1",
+    "title": "Puppet Showplace Theater Presents: Dig Down Deep: A Cave Adventure by CactusHead Puppets — World Premiere!",
+    "date": "2026-11-13",
+    "city": "Brookline",
+    "url": "https://www.thebostoncalendar.com/events/puppet-showplace-theater-presents-dig-down-deep-a-cave-adventure-by-cactushead-puppets-world-premiere",
     "reasons": [
       "no start time"
     ]
   },
   {
-    "id": "aa1274078f",
-    "title": "Boston Lights 2026: A Lantern Experience at Franklin Park Zoo",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/boston-lights-2026-a-lantern-experience-at-franklin-park-zoo",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "cff209aa14",
-    "title": "Harper Lee's To Kill a Mockingbird",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/harper-lee-s-to-kill-a-mockingbird",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "326eb64640",
-    "title": "Intro to Fiber Art: Art on Hoops",
-    "date": "2026-11-07",
-    "city": "Somerville",
-    "url": "https://www.thebostoncalendar.com/events/intro-to-fiber-art-art-on-hoops",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "b8a26e855d",
-    "title": "Fleurs de Villes - Wonder in Boston",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/fleurs-de-villes-wonder-in-boston",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "e8c645d0d1",
-    "title": "Broadway In Boston: Wicked",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/broadway-in-boston-wicked--2",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "765b20a814",
+    "id": "c43ea62e0f",
     "title": "Afternoon Tea returns to The Ritz-Carlton, Boston this Fall",
-    "date": "2026-11-07",
+    "date": "2026-11-13",
     "city": "Boston",
     "url": "https://www.thebostoncalendar.com/events/afternoon-tea-returns-to-the-ritz-carlton-boston-this-fall",
     "reasons": [
@@ -140,19 +70,39 @@
     ]
   },
   {
-    "id": "19da7e55a3",
-    "title": "Music in the Christian Science Tradition",
-    "date": "2026-11-07",
+    "id": "8629cb9688",
+    "title": "Learn to curl with the North End Curling Club!",
+    "date": "2026-11-13",
     "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/music-in-the-christian-science-tradition",
+    "url": "https://www.thebostoncalendar.com/events/learn-to-curl-with-the-north-end-curling-club--13",
     "reasons": [
       "no start time"
     ]
   },
   {
-    "id": "54ef623d06",
+    "id": "e030b1b363",
+    "title": "Repeat/Repeat",
+    "date": "2026-11-13",
+    "city": "Boston",
+    "url": "https://www.thebostoncalendar.com/events/repeat-repeat",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "3530a5034d",
+    "title": "Free Wine Tastings - VinoDiVino Brookline",
+    "date": "2026-11-13",
+    "city": "Brookline",
+    "url": "https://www.thebostoncalendar.com/events/free-wine-tastings-vinodivino-brookline--45",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "0945d9c5ca",
     "title": "'Til Death Do Us Part: Late Nite Catechism",
-    "date": "2026-11-07",
+    "date": "2026-11-13",
     "city": "Boston",
     "url": "https://www.thebostoncalendar.com/events/til-death-do-us-part-late-nite-catechism",
     "reasons": [
@@ -160,9 +110,9 @@
     ]
   },
   {
-    "id": "1fc6ea3a37",
+    "id": "0165ee5fa0",
     "title": "1972",
-    "date": "2026-11-07",
+    "date": "2026-11-13",
     "city": "Cambridge",
     "url": "https://americanrepertorytheater.org/shows-events/1972-a-rock-opera/",
     "reasons": [
@@ -170,19 +120,29 @@
     ]
   },
   {
-    "id": "ae3701c0dd",
-    "title": "Copley Square Farmers Market",
-    "date": "2026-11-07",
+    "id": "d385e683e3",
+    "title": "White Phoenix",
+    "date": "2026-11-13",
     "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/copley-square-farmers-market--57",
+    "url": "https://www.thebostoncalendar.com/events/white-phoenix",
     "reasons": [
       "no start time"
     ]
   },
   {
-    "id": "d6658de021",
+    "id": "770433e733",
+    "title": "Jessica of Venice",
+    "date": "2026-11-13",
+    "city": "Boston",
+    "url": "https://www.thebostoncalendar.com/events/jessica-of-venice",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "144c108399",
     "title": "\"Lighting the Landscape\" - Paintings by Harley Bartlett",
-    "date": "2026-11-07",
+    "date": "2026-11-13",
     "city": "Boston",
     "url": "https://www.thebostoncalendar.com/events/lighting-the-landscape-paintings-by-harley-bartlett",
     "reasons": [
@@ -190,9 +150,9 @@
     ]
   },
   {
-    "id": "e660733777",
+    "id": "c71a428aae",
     "title": "Declaring the Revolution: America's Printed Path to Independence",
-    "date": "2026-11-07",
+    "date": "2026-11-13",
     "city": "Boston",
     "url": "https://www.thebostoncalendar.com/events/declaring-the-revolution-america-s-printed-path-to-independence",
     "reasons": [
@@ -200,9 +160,9 @@
     ]
   },
   {
-    "id": "2bbaa242be",
+    "id": "e0ca55db23",
     "title": "SoWa Sundays",
-    "date": "2026-11-07",
+    "date": "2026-11-13",
     "city": "Boston",
     "url": "https://www.thebostoncalendar.com/events/sowa-sundays--103",
     "reasons": [
@@ -210,9 +170,19 @@
     ]
   },
   {
-    "id": "e3cf0899b7",
+    "id": "4b7adeb7aa",
+    "title": "RUNAMOK MAPLE SPARKLE SYRUP® TAKEOVER AT MUSEUM OF ICE CREAM BOSTON",
+    "date": "2026-11-13",
+    "city": "Boston",
+    "url": "https://www.thebostoncalendar.com/events/runamok-maple-sparkle-syrup-takeover-at-museum-of-ice-cream-boston",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "a1bd308e0a",
     "title": "Secret Rooftop Garden in Kendall Square (Including Free Pickleball & Equipment)",
-    "date": "2026-11-07",
+    "date": "2026-11-13",
     "city": "Cambridge",
     "url": "https://www.thebostoncalendar.com/events/secret-rooftop-garden-in-kendall-square",
     "reasons": [
@@ -220,289 +190,9 @@
     ]
   },
   {
-    "id": "c433f3c0c1",
-    "title": "Exhibition: Life, Liberty, and the Pursuit of Happiness",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://bpl.bibliocommons.com/v2/events/6a5a5de8cca66c2f00a41753",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "8599298ff6",
-    "title": "STEVE ROSENTHAL RETURNS TO PAUL DIETRICH GALLERY WITH NEW PHOTOGRAPHY EXHIBIT: A SYMPHONY IN BRICK",
-    "date": "2026-11-07",
-    "city": "Cambridge",
-    "url": "https://www.thebostoncalendar.com/events/steve-rosenthal-returns-to-paul-dietrich-gallery-with-new-photography-exhibit-a-symphony-in-brick",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "79c3956063",
-    "title": "THE WORLD SPINS TO BRING US CLOSER",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/the-world-spins-to-bring-us-closer",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "0c0288bb31",
-    "title": "​Roxbury Crossing Farmers Market",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/roxbury-crossing-farmers-market--2",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "fe8a5921d5",
-    "title": "1776: Declaring Independence",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/1776-declaring-independence",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "393aa76f17",
-    "title": "Blockbuster Sci-fi Films in the Mugar Omni Theater",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/blockbuster-films-in-the-mugar-omni-theater",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "92e0225721",
-    "title": "Candle Making Class: Fun Candle Making With Instructor Neemah",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/candle-making-class-fun-candle-making-with-instructor-neemah",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "cf2568ae7d",
-    "title": "Bachata & Salsa Lessons, Dancing & Parties 6 Nights a Week at Havana Club in Cambridge (Everything Under $15)",
-    "date": "2026-11-07",
-    "city": "Cambridge",
-    "url": "https://www.thebostoncalendar.com/events/bachata-salsa-lessons-dancing-parties-6-nights-a-week-at-havana-club-in-cambridge-everything-under-15",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "15071e9bad",
-    "title": "Cooking Class: Sushi Making 101",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/cooking-class-sushi-making-101--51",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "d169fd8fdb",
-    "title": "Snowport Holiday Market",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/holidaymarkets/p71150.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "0bed00555a",
-    "title": "Bow Market Renaissance Faire, The Second",
-    "date": "2026-11-07",
-    "city": "Somerville",
-    "url": "https://www.bostoncentral.com/events/fair/p85403.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "9dadefcbdd",
-    "title": "Thai Night Market!",
-    "date": "2026-11-07",
-    "city": "Cambridge",
-    "url": "https://www.bostoncentral.com/events/fair/p90038.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "dcc42e9352",
-    "title": "Boston Public Market",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/boston-public-market/p43105.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "c35c994d5e",
-    "title": "Haymarket",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/haymarket-boston/p1152.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "ae191a225a",
-    "title": "Somerville Winter Farmers Market",
-    "date": "2026-11-07",
-    "city": "Somerville",
-    "url": "https://www.bostoncentral.com/events/farmer/p81943.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "e65d68f1b4",
-    "title": "Boston By Little Feet",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/artsculture/p87384.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "3c400b7bf6",
-    "title": "Ruckus! at Old South Meeting House",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/exhibit/p89070.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "102c3c3f5c",
-    "title": "Patriots of Color Exhibition",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/exhibit/p87525.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "064cd379d0",
-    "title": "Street Stage at Moakley Park",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/music/p79076.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "33e74cd967",
-    "title": "Dumpling Making Party In Massachusetts",
-    "date": "2026-11-07",
-    "city": "Cambridge",
-    "url": "https://www.bostoncentral.com/events/learn/p90572.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "409d57abb4",
-    "title": "North End Pizza Tour",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/food/p63994.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "2602a67882",
-    "title": "6th Annual Pumpkin Smash",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/green/p90520.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "c8445d9f01",
-    "title": "The Boston Veterans Parade 2026",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/parade/p67766.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "cb6460b0b2",
-    "title": "A Streetcar Named Desire",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/performances/p88861.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "49097720dc",
-    "title": "Seaport Smalls",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/preschool/p84904.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "54b8e12299",
-    "title": "Thai Night Loy Kra Thong",
-    "date": "2026-11-07",
-    "city": "Cambridge",
-    "url": "https://www.bostoncentral.com/events/special/p90555.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "9cca1e0c53",
-    "title": "Arnold Arboretum Self-Guided Walking Tours",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/arnold-arboretum-tours-boston/p5413.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "e27b4dcdb8",
-    "title": "Historic Walking Tours of Jamaica Plain",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/tour/p66758.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "889dd94067",
+    "id": "1f27158f6a",
     "title": "Becoming Boston: Eight Moments in the Geography of a Changing City",
-    "date": "2026-11-07",
+    "date": "2026-11-13",
     "city": "Boston",
     "url": "https://bpl.bibliocommons.com/v2/events/67ed385ff97aac3d000b236d",
     "reasons": [
@@ -510,9 +200,9 @@
     ]
   },
   {
-    "id": "78b4635b94",
+    "id": "a9d81c5eec",
     "title": "Lexicon",
-    "date": "2026-11-07",
+    "date": "2026-11-13",
     "city": "Boston",
     "url": "https://bpl.bibliocommons.com/v2/events/6a5fa79acca66c2f00a4f766",
     "reasons": [
@@ -520,19 +210,19 @@
     ]
   },
   {
-    "id": "da37a25cd3",
-    "title": "Art Exhibition — Dan Wasserman: Face to Face",
-    "date": "2026-11-07",
+    "id": "c97b66b090",
+    "title": "Exhibition: Life, Liberty, and the Pursuit of Happiness",
+    "date": "2026-11-13",
     "city": "Boston",
-    "url": "https://bpl.bibliocommons.com/v2/events/6a8ef647be148200298a2902",
+    "url": "https://bpl.bibliocommons.com/v2/events/6a5a5de8cca66c2f00a41753",
     "reasons": [
       "no start time"
     ]
   },
   {
-    "id": "fcb8e39f1b",
+    "id": "35188531ea",
     "title": "Quabbin—Yesterday and Today",
-    "date": "2026-11-07",
+    "date": "2026-11-13",
     "city": "Boston",
     "url": "https://bpl.bibliocommons.com/v2/events/6ac52fbd96ec3a003ad8a73d",
     "reasons": [
@@ -540,904 +230,11 @@
     ]
   },
   {
-    "id": "8ae88f3d1c",
-    "title": "Candlelight: 90s Hip-Hop on Strings",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://feverup.com/m/472230",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "3beceb88f9",
-    "title": "Candlelight: Tribute to Bad Bunny",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://feverup.com/m/632761",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "3dc9923c19",
-    "title": "New England Aquarium: Entry Ticket",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://feverup.com/m/404961",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "39ff39edfc",
-    "title": "Boston Harbor: 1-Hour Historic Sightseeing Cruise",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://feverup.com/m/650114",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "3fedd03442",
-    "title": "Ghosts & Gravestones Boston",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://feverup.com/m/135660",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "36d8889777",
-    "title": "Boston Harbor: Sunset Cruise",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://feverup.com/m/650120",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "496b19daee",
-    "title": "Underground North End Pizza Tour",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://feverup.com/m/106574",
-    "reasons": [
-      "no start time",
-      "possible duplicate of 409d57abb4 \"North End Pizza Tour\""
-    ]
-  },
-  {
-    "id": "267b51c0b5",
-    "title": "Boston City View Bike Tour",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://feverup.com/m/135669",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "727282e478",
-    "title": "Boston Freedom Trail Self-Guided Walking Audio Tour",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://feverup.com/m/650123",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "e641640546",
-    "title": "Museum of Ice Cream Boston: Entry Ticket",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://feverup.com/m/587480",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "b04625d503",
-    "title": "Boston North End: Food Tour",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://feverup.com/m/135497",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "f51199662f",
-    "title": "View Boston Observation Deck Admission Tickets",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://feverup.com/m/164889",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "5054650860",
-    "title": "Boston Old Town Trolley",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://feverup.com/m/137806",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "362b13c43b",
-    "title": "Boston Premier Dinner Cruise",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://feverup.com/m/135529",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "8f0520956b",
-    "title": "Boston Small-Group Food & History North End Freedom Trail Walking Tour",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://feverup.com/m/118914",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "f7e256dded",
-    "title": "Boston Public Market & North End Foodie Tour with Local Guide",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://feverup.com/m/118753",
-    "reasons": [
-      "no start time",
-      "possible duplicate of dcc42e9352 \"Boston Public Market\""
-    ]
-  },
-  {
-    "id": "9b07d2c9d0",
-    "title": "Boston Exploration Game - Mystery Walk with Pub & Cafe Stops",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://feverup.com/m/172948",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "ff63a27a5b",
-    "title": "Boston: Mafia Mission Outdoor Exploration Game",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://feverup.com/m/570524",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "b71d1d94cf",
-    "title": "Alfonso Ossorio: Line and Lineage",
-    "date": "2026-11-07",
-    "city": "Cambridge",
-    "url": "https://harvardartmuseums.org/exhibitions/6696/alfonso-ossorio-line-and-lineage?utm_source=gazette&utm_medium=listing&utm_campaign=Ossorio&utm_id=Alfonso+Ossorio%3A+Line+and+Lineage",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "e846e94361",
-    "title": "Exhibition \"The Space of Appearance: A Shared Tongue\"",
-    "date": "2026-11-07",
-    "city": "Cambridge",
-    "url": "https://daviscenter.fas.harvard.edu/events/exhibition-space-appearance-shared-tongue",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "8547481929",
-    "title": "To My Best Friend",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.icaboston.org/exhibitions/to-my-best-friend/",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "49d9ed4d9b",
-    "title": "Cynthia Daignault: Valley",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.icaboston.org/exhibitions/cynthia-daignault/",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "55ad8c1380",
-    "title": "Leilah Babirye: Embaga ya Naki ne Naki (Wedding of Naki and Naki)",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.icaboston.org/exhibitions/leilah-babirye/",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "8b2b747449",
-    "title": "90 YEARS",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.icaboston.org/exhibitions/90-years/",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "12618d7edd",
-    "title": "My ICA Story",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.icaboston.org/exhibitions/my-ica-story/",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "6d8411cd0e",
-    "title": "90 YEARS — Beyond the Galleries",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.icaboston.org/exhibitions/90-years-beyond-the-galleries/",
-    "reasons": [
-      "no start time",
-      "possible duplicate of 8b2b747449 \"90 YEARS\""
-    ]
-  },
-  {
-    "id": "3d24923f38",
-    "title": "Caroline Monnet: Man-made Land",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.icaboston.org/exhibitions/caroline-monnet-man-made-land/",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "282116f3ba",
-    "title": "Maverick Kings: Three Visionary Pharaohs of Egypt’s Golden Age",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.mfa.org/exhibition/maverick-kings",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "ac335b3b1c",
-    "title": "Picasso, Miró, Dalí: Unbound",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.mfa.org/exhibition/picasso-miro-dali-unbound",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "dc547d9105",
-    "title": "Suzanne Jackson: What Is Love",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.mfa.org/exhibition/suzanne-jackson-what-is-love",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "0776056790",
-    "title": "Kawada Kikuji: Chizu (The Map)",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.mfa.org/exhibition/kawada-kikuji-chizu-the-map",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "65c2e303f9",
-    "title": "Naoko Matsubara’s Woodblock Worlds",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.mfa.org/exhibition/naoko-matsubaras-woodblock-worlds",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "b0854db33f",
-    "title": "Öyvind Fahlström: Are You Happy?",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.mfa.org/exhibition/oyvind-fahlstrom-are-you-happy",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "e1b4d6d400",
-    "title": "The Banner Project: Joiri Minaya",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.mfa.org/exhibition/the-banner-project-joiri-minaya",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "93cdde7dbc",
-    "title": "Donna Ferrato: ‘Living with the Enemy’ and the Power of Women",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.mfa.org/exhibition/donna-ferrato-living-with-the-enemy-and-the-power-of-women",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "d64519773a",
-    "title": "Reality and Imagination: Rembrandt and the Jews in the Dutch Republic",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.mfa.org/exhibition/reality-and-imagination-rembrandt-and-the-jews-in-the-dutch-republic",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "29b1be10cd",
-    "title": "Fixit Clinic",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://bpl.bibliocommons.com/v2/events/6ace68f196ec3a003ada491c",
-    "reasons": [
-      "possible duplicate of fb8667f6ba \"Fixit Clinic: Hyde Park\""
-    ]
-  },
-  {
-    "id": "371db7d84e",
-    "title": "Ruckus!",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/7/2/ruckus-general-museum-admission-to-the-old-south-meeting-house-old-state-house-tickets",
-    "reasons": [
-      "possible duplicate of 3c400b7bf6 \"Ruckus! at Old South Meeting House\""
-    ]
-  },
-  {
-    "id": "5e8ccbe986",
-    "title": "Pumpkin Smash",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.boston.gov/node/16634746",
-    "reasons": [
-      "possible duplicate of 2602a67882 \"6th Annual Pumpkin Smash\""
-    ]
-  },
-  {
-    "id": "dc65ed10a5",
-    "title": "Fleurs de Villes",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/11/4/fleurs-de-villes-tickets",
-    "reasons": [
-      "possible duplicate of b8a26e855d \"Fleurs de Villes - Wonder in Boston\""
-    ]
-  },
-  {
-    "id": "e5235a0c1e",
-    "title": "Snowport",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/11/6/snowport-1792609296",
-    "reasons": [
-      "possible duplicate of d169fd8fdb \"Snowport Holiday Market\""
-    ]
-  },
-  {
-    "id": "ca9e1f1892",
-    "title": "Boston Veterans Parade",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.boston.gov/node/15769941",
-    "reasons": [
-      "possible duplicate of c8445d9f01 \"The Boston Veterans Parade 2026\""
-    ]
-  },
-  {
-    "id": "3d7195230c",
-    "title": "Renaissance Faire",
-    "date": "2026-11-07",
-    "city": "Somerville",
-    "url": "https://do617.com/events/2026/11/7/renaissance-faire-1787089569",
-    "reasons": [
-      "possible duplicate of 0bed00555a \"Bow Market Renaissance Faire, The Second\""
-    ]
-  },
-  {
-    "id": "e83668fe7d",
-    "title": "90 YEARS Exhibition Tour",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.icaboston.org/events/90-years-exhibition-tour/",
-    "reasons": [
-      "possible duplicate of 8b2b747449 \"90 YEARS\""
-    ]
-  },
-  {
-    "id": "3c551a73c1",
-    "title": "Gallery Highlights (2:00 pm)",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.mfa.org/event/guided-tour/gallery-highlights?event=180041",
-    "reasons": [
-      "possible duplicate of 48a69e2d10 \"Gallery Highlights\""
-    ]
-  },
-  {
-    "id": "3acf89acd2",
-    "title": "Magic & Mischief: A Weekend of Wizardry at Broken Records",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://www.eventbrite.com/e/magic-mischief-a-weekend-of-wizardry-at-broken-records-tickets-2003610921201",
-    "reasons": [
-      "possible duplicate of d9bb8aced2 \"Magic & Mischief: A Weekend of Wizardry\""
-    ]
-  },
-  {
-    "id": "31fe6622a7",
-    "title": "Boston International Antiquarian Book Fair",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://allevents.in/boston/boston-international-antiquarian-book-fair/3700030941812220",
-    "reasons": [
-      "possible duplicate of 35f03655fb \"48th Boston International Antiquarian Book Fair\""
-    ]
-  },
-  {
-    "id": "1e8bbc04bc",
-    "title": "Porch Light",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/11/7/porch-light-tickets",
-    "reasons": [
-      "possible duplicate of 51f0cd1d31 \"Porch Light: Hush Tour\""
-    ]
-  },
-  {
-    "id": "41f2319f80",
-    "title": "Wicked",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/11/7/wicked-tickets",
-    "reasons": [
-      "possible duplicate of e8c645d0d1 \"Broadway In Boston: Wicked\""
-    ]
-  },
-  {
-    "id": "ec35230994",
-    "title": "Comics Come Home, Denis Leary, Lenny Clarke, Alex Edelman, Jimmy Fallon, John Mulaney, Sam Jay, Leslie Jones, Robert Kelly, Ray",
-    "date": "2026-11-07",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/11/7/comics-come-home-denis-leary-lenny-clarke-alex-edelman-jimmy-fallon-john-mulaney-sam-jay-leslie-jones-robert-kelly-ray-tickets",
-    "reasons": [
-      "possible duplicate of b05be7e74f \"Comics Come Home\""
-    ]
-  },
-  {
-    "id": "c363ac3b3d",
-    "title": "The TUNEabomber (LATE SHOW!)",
-    "date": "2026-11-07",
-    "city": "Somerville",
-    "url": "https://do617.com/events/2026/11/7/the-tuneabomber-late-show-tickets",
-    "reasons": [
-      "possible duplicate of 9058ff075c \"The TUNEabomber\""
-    ]
-  },
-  {
-    "id": "e84a3b5927",
-    "title": "Franklin Park Zoo: Entry Ticket",
-    "date": "2026-11-08",
-    "city": "Boston",
-    "url": "https://feverup.com/m/404964",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "129cb4313c",
-    "title": "Boston's Old State House & Old South Meeting House Museums",
-    "date": "2026-11-08",
-    "city": "Boston",
-    "url": "https://feverup.com/m/404963",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "bae3a88b3b",
-    "title": "North End Food and History Tour",
-    "date": "2026-11-08",
-    "city": "Boston",
-    "url": "https://feverup.com/m/167896",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "6687565992",
-    "title": "Food Tasting and History Tour of Boston's South End Neighborhood",
-    "date": "2026-11-08",
-    "city": "Boston",
-    "url": "https://feverup.com/m/168206",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "799a6f2e24",
-    "title": "Public North End Neighborhood Tour",
-    "date": "2026-11-08",
-    "city": "Boston",
-    "url": "https://feverup.com/m/172810",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "6116b36721",
-    "title": "Tour of Historic Fenway Park, America's Most Beloved Ballpark",
-    "date": "2026-11-08",
-    "city": "Boston",
-    "url": "https://feverup.com/m/167850",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "09991d50db",
-    "title": "Freedom Trail: Small Group Tour of Revolutionary Boston",
-    "date": "2026-11-08",
-    "city": "Boston",
-    "url": "https://feverup.com/m/169087",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "1b78234a56",
-    "title": "Boston Classic: Duck Boat Sightseeing Tour",
-    "date": "2026-11-08",
-    "city": "Boston",
-    "url": "https://feverup.com/m/91690",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "1350a09850",
-    "title": "Boston Harbor Whale Watch Cruise",
-    "date": "2026-11-08",
-    "city": "Boston",
-    "url": "https://feverup.com/m/135627",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "0a7d829d31",
-    "title": "Iconic Boston Food Tasting and History Tour On the Freedom Trail",
-    "date": "2026-11-08",
-    "city": "Boston",
-    "url": "https://feverup.com/m/168090",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "8aa7325f4d",
-    "title": "Trust in Science Community Day",
-    "date": "2026-11-08",
-    "city": "Boston",
-    "url": "https://www.mos.org/events/trust-science-community-day",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "6a2645edb5",
-    "title": "November 8th,  2026 - Drag Me To Bunch @ Carrie Nation",
-    "date": "2026-11-08",
-    "city": "Boston",
-    "url": "https://www.eventbrite.com/e/november-8th-2026-drag-me-to-bunch-carrie-nation-tickets-2003085000157",
-    "reasons": [
-      "possible duplicate of 8a56e5fc16 \"2026 - Drag Me To Bunch @ Carrie Nation\""
-    ]
-  },
-  {
-    "id": "0b4a097a39",
-    "title": "Story Hour (1:00 pm)",
-    "date": "2026-11-08",
-    "city": "Boston",
-    "url": "https://www.mfa.org/event/gallery-activities-and-tours/story-hour?event=150051",
-    "reasons": [
-      "possible duplicate of 5cee4aff5c \"Story Hour\""
-    ]
-  },
-  {
-    "id": "e27f04ab40",
-    "title": "Gallery Highlights (2:00 pm)",
-    "date": "2026-11-08",
-    "city": "Boston",
-    "url": "https://www.mfa.org/event/guided-tour/gallery-highlights?event=180046",
-    "reasons": [
-      "possible duplicate of 9bdc766c79 \"Gallery Highlights\""
-    ]
-  },
-  {
-    "id": "7ee26ba76a",
-    "title": "Red Leather",
-    "date": "2026-11-08",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/11/8/red-leather-tickets",
-    "reasons": [
-      "possible duplicate of ad674693e9 \"Red Leather: Tahoe Tour\""
-    ]
-  },
-  {
-    "id": "302a773de8",
-    "title": "DeRay Davis",
-    "date": "2026-11-08",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/11/8/deray-davis-tickets",
-    "reasons": [
-      "possible duplicate of 5754d682fe \"DeRay Davis at The Wilbur\""
-    ]
-  },
-  {
-    "id": "8536f640af",
-    "title": "The Boston Symphony Orchestra and ICA/Boston present Sudan Archives: Any Shape I Want",
-    "date": "2026-11-08",
-    "city": "Boston",
-    "url": "https://www.icaboston.org/events/boston-symphony-orchestra-ica-boston-sudan-archives-any-shape-i-want/",
-    "reasons": [
-      "possible duplicate of 12f20d199e \"Sudan Archives: Any Shape I Want\""
-    ]
-  },
-  {
-    "id": "db1262aa14",
-    "title": "Fenway Park: Guided Tour",
-    "date": "2026-11-09",
-    "city": "Boston",
-    "url": "https://feverup.com/m/135712",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "e4811d9eed",
-    "title": "Cambridge Bike Tour",
-    "date": "2026-11-09",
-    "city": "Cambridge",
-    "url": "https://feverup.com/m/135568",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "34e6e2f3f2",
-    "title": "Historic Boston: Taverns Tour",
-    "date": "2026-11-09",
-    "city": "Boston",
-    "url": "https://feverup.com/m/137824",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "94a73d9012",
-    "title": "Gallery Highlights (2:00 pm)",
-    "date": "2026-11-09",
-    "city": "Boston",
-    "url": "https://www.mfa.org/event/guided-tour/gallery-highlights?event=180051",
-    "reasons": [
-      "possible duplicate of f97ad338c1 \"Gallery Highlights\""
-    ]
-  },
-  {
-    "id": "1bdc3ae379",
-    "title": "Bottomless Dumplings x BSIDE Love is Blind Reunion Watch Party",
-    "date": "2026-11-09",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/11/9/bottomless-dumplings-x-bside-love-is-blind-reunion-watch-party-tickets",
-    "reasons": [
-      "possible duplicate of 655e4c5039 \"Bottomless Dumplings x Love is Blind Watch Party\""
-    ]
-  },
-  {
-    "id": "de0b808a58",
-    "title": "Tour of Shirley Place",
-    "date": "2026-11-10",
-    "city": "Boston",
-    "url": "https://feverup.com/m/137805",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "c38239c586",
-    "title": "Alice Hoffman",
-    "date": "2026-11-10",
-    "city": "Cambridge",
-    "url": "https://do617.com/events/2026/11/10/alice-hoffman-tickets",
-    "reasons": [
-      "possible duplicate of 0cc4a346ce \"Alice Hoffman presents: The Witches of Cambridge (Main)\""
-    ]
-  },
-  {
-    "id": "d206d706ec",
-    "title": "Alice Hoffman at the Cambridge Public Library",
-    "date": "2026-11-10",
-    "city": "Cambridge",
-    "url": "https://www.eventbrite.com/e/alice-hoffman-at-the-cambridge-public-library-tickets-1996520686117",
-    "reasons": [
-      "possible duplicate of c38239c586 \"Alice Hoffman\""
-    ]
-  },
-  {
-    "id": "24f0d764ba",
-    "title": "Michigander, Wildermiss",
-    "date": "2026-11-10",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/11/10/michigander-wildermiss-tickets",
-    "reasons": [
-      "possible duplicate of 464fbdc039 \"Michigander\""
-    ]
-  },
-  {
-    "id": "7bfe04e72e",
-    "title": "Journey",
-    "date": "2026-11-10",
-    "city": "Boston",
-    "url": "https://allevents.in/boston/journey/200030746124331",
-    "reasons": [
-      "possible duplicate of 3aa093cb73 \"Beyond the Telescope: Voyager 1's Journey to One Light Day\""
-    ]
-  },
-  {
-    "id": "13d98e1b9a",
-    "title": "Gallery Highlights (2:00 pm)",
-    "date": "2026-11-11",
-    "city": "Boston",
-    "url": "https://www.mfa.org/event/guided-tour/gallery-highlights?event=180056",
-    "reasons": [
-      "possible duplicate of 450fc5fcfc \"Gallery Highlights\""
-    ]
-  },
-  {
-    "id": "8392555e3a",
-    "title": "VISAP Exhibition Opening and Keynote",
-    "date": "2026-11-11",
-    "city": "Cambridge",
-    "url": "https://calendar.mit.edu/event/visap-exhibition-opening-and-keynote",
-    "reasons": [
-      "possible duplicate of 65a98596a3 \"VISAP Exhibition\""
-    ]
-  },
-  {
-    "id": "231fc5fac6",
-    "title": "Phillip Phillips, Briscoe",
-    "date": "2026-11-11",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/11/11/phillip-phillips-briscoe-tickets",
-    "reasons": [
-      "possible duplicate of db6e3dd40a \"Phillip Phillips, Briscoe in Boston\""
-    ]
-  },
-  {
-    "id": "0bbbc94694",
-    "title": "Beware, My Lovely",
-    "date": "2026-11-11",
-    "city": "Brookline",
-    "url": "https://do617.com/events/2026/11/11/beware-my-lovely-tickets",
-    "reasons": [
-      "possible duplicate of fa18001263 \"Discussion: Beware, My Lovely\""
-    ]
-  },
-  {
-    "id": "646f673970",
-    "title": "Boston Harbor Sightseeing Cruise",
-    "date": "2026-11-12",
-    "city": "Boston",
-    "url": "https://feverup.com/m/91701",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "bac3b44d4d",
-    "title": "Gallery Highlights (2:00 pm)",
-    "date": "2026-11-12",
-    "city": "Boston",
-    "url": "https://www.mfa.org/event/guided-tour/gallery-highlights?event=180061",
-    "reasons": [
-      "possible duplicate of 856ea691c5 \"Gallery Highlights\""
-    ]
-  },
-  {
-    "id": "fe44ec9b26",
-    "title": "History of Now Lectures Series - On Sultans, Prophets and the Early Modern Amalek: History of Jews in Arab Ottoman Provinces, 1517-1882",
-    "date": "2026-11-12",
-    "city": "Cambridge",
-    "url": "https://calendar.mit.edu/event/history-of-now-lectures-series-on-sultans-prophets-and-the-early-modern-amalek-history-of-jews-in-arab-ottoman-provinces-1517-1882",
-    "reasons": [
-      "possible duplicate of e3c2946bd4 \"History of Now Lectures Series - A Different Critique: MENA Jewish Approaches to Zionism and Imperialism, 1830-1948\""
-    ]
-  },
-  {
-    "id": "bd3fe6bc96",
-    "title": "Alyssa Grace",
-    "date": "2026-11-12",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/11/12/alyssa-grace-tickets",
-    "reasons": [
-      "possible duplicate of 7e83b051c0 \"An Evening With Alyssa Grace\""
-    ]
-  },
-  {
-    "id": "8f4736d74a",
-    "title": "Creation by Osvaldo Golijov & David Henry Hwang",
-    "date": "2026-11-12",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/11/12/creation-by-osvaldo-golijov-david-henry-hwang-tickets",
-    "reasons": [
-      "possible duplicate of 2741ca0840 \"Creation by Osvaldo Golijov\""
-    ]
-  },
-  {
-    "id": "20bcae2a9d",
-    "title": "Boston Comedy Festival Contest Preliminary Round 7",
-    "date": "2026-11-12",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/11/12/boston-comedy-festival-contest-preliminary-round-7-tickets",
-    "reasons": [
-      "possible duplicate of 73d3120e34 \"Boston Comedy Festival Comedy Contest Preliminary Round 5\""
-    ]
-  },
-  {
-    "id": "3c6d4d0cb9",
-    "title": "Lucy Darling: The More the Merrier",
+    "id": "d2e859a5bd",
+    "title": "Art Exhibition — Rachel King: At the Water's Edge",
     "date": "2026-11-13",
     "city": "Boston",
-    "url": "https://www.bochcenter.org/events/detail/lucydarling",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "4a064bdfbb",
-    "title": "Punch Brothers",
-    "date": "2026-11-13",
-    "city": "Boston",
-    "url": "https://www.bochcenter.org/events/detail/punchbrothers",
+    "url": "https://bpl.bibliocommons.com/v2/events/6ad26a13de300e00451ae0d1",
     "reasons": [
       "no start time"
     ]
@@ -1453,54 +250,294 @@
     ]
   },
   {
-    "id": "df8f829cdb",
-    "title": "Boston’s Theater of Magic",
+    "id": "fc324f9ef9",
+    "title": "Boston Freedom Trail Self-Guided Walking Audio Tour",
     "date": "2026-11-13",
     "city": "Boston",
-    "url": "https://feverup.com/m/429302",
+    "url": "https://feverup.com/m/650123",
     "reasons": [
       "no start time"
     ]
   },
   {
-    "id": "ed5c45bfcb",
-    "title": "Candlelight: Tribute to Michael Jackson",
+    "id": "53a8fc0a84",
+    "title": "Boston Exploration Game - Mystery Walk with Pub & Cafe Stops",
     "date": "2026-11-13",
     "city": "Boston",
-    "url": "https://feverup.com/m/674416",
-    "reasons": [
-      "no start time",
-      "possible duplicate of 1b2074086b \"Candlelight: Tribute to TOOL\""
-    ]
-  },
-  {
-    "id": "ff7b3b0b5f",
-    "title": "Boston's Revolutionary and Drunken Past with Ye Olde Tavern Tours",
-    "date": "2026-11-13",
-    "city": "Boston",
-    "url": "https://feverup.com/m/167950",
+    "url": "https://feverup.com/m/172948",
     "reasons": [
       "no start time"
     ]
   },
   {
-    "id": "660949aa00",
-    "title": "Gallery Highlights (2:00 pm)",
+    "id": "9f9ed8a6e0",
+    "title": "Boston: Mafia Mission Outdoor Exploration Game",
     "date": "2026-11-13",
     "city": "Boston",
-    "url": "https://www.mfa.org/event/guided-tour/gallery-highlights?event=180066",
+    "url": "https://feverup.com/m/570524",
     "reasons": [
-      "possible duplicate of 6938f3926c \"Gallery Highlights\""
+      "no start time"
     ]
   },
   {
-    "id": "905513c1e8",
-    "title": "Harvard Science Book Talks: Circuit Breakers",
+    "id": "877689454d",
+    "title": "Alfonso Ossorio: Line and Lineage",
     "date": "2026-11-13",
     "city": "Cambridge",
-    "url": "https://www.harvard.com/event/anna-chambers",
+    "url": "https://harvardartmuseums.org/exhibitions/6696/alfonso-ossorio-line-and-lineage?utm_source=gazette&utm_medium=listing&utm_campaign=Ossorio&utm_id=Alfonso+Ossorio%3A+Line+and+Lineage",
     "reasons": [
-      "url returned HTTP 403"
+      "no start time"
+    ]
+  },
+  {
+    "id": "01d9420027",
+    "title": "Exhibition \"The Space of Appearance: A Shared Tongue\"",
+    "date": "2026-11-13",
+    "city": "Cambridge",
+    "url": "https://daviscenter.fas.harvard.edu/events/exhibition-space-appearance-shared-tongue",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "30f825dd77",
+    "title": "To My Best Friend",
+    "date": "2026-11-13",
+    "city": "Boston",
+    "url": "https://www.icaboston.org/exhibitions/to-my-best-friend/",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "be3b35ed18",
+    "title": "Cynthia Daignault: Valley",
+    "date": "2026-11-13",
+    "city": "Boston",
+    "url": "https://www.icaboston.org/exhibitions/cynthia-daignault/",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "73b721df94",
+    "title": "Leilah Babirye: Embaga ya Naki ne Naki (Wedding of Naki and Naki)",
+    "date": "2026-11-13",
+    "city": "Boston",
+    "url": "https://www.icaboston.org/exhibitions/leilah-babirye/",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "4642d8e90f",
+    "title": "90 YEARS",
+    "date": "2026-11-13",
+    "city": "Boston",
+    "url": "https://www.icaboston.org/exhibitions/90-years/",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "0b48809d21",
+    "title": "My ICA Story",
+    "date": "2026-11-13",
+    "city": "Boston",
+    "url": "https://www.icaboston.org/exhibitions/my-ica-story/",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "5125c1b070",
+    "title": "90 YEARS — Beyond the Galleries",
+    "date": "2026-11-13",
+    "city": "Boston",
+    "url": "https://www.icaboston.org/exhibitions/90-years-beyond-the-galleries/",
+    "reasons": [
+      "no start time",
+      "possible duplicate of 4642d8e90f \"90 YEARS\""
+    ]
+  },
+  {
+    "id": "15de22b3ed",
+    "title": "Caroline Monnet: Man-made Land",
+    "date": "2026-11-13",
+    "city": "Boston",
+    "url": "https://www.icaboston.org/exhibitions/caroline-monnet-man-made-land/",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "aaec30595c",
+    "title": "Maverick Kings: Three Visionary Pharaohs of Egypt’s Golden Age",
+    "date": "2026-11-13",
+    "city": "Boston",
+    "url": "https://www.mfa.org/exhibition/maverick-kings",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "ea9a90a19e",
+    "title": "Picasso, Miró, Dalí: Unbound",
+    "date": "2026-11-13",
+    "city": "Boston",
+    "url": "https://www.mfa.org/exhibition/picasso-miro-dali-unbound",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "68452def5e",
+    "title": "Suzanne Jackson: What Is Love",
+    "date": "2026-11-13",
+    "city": "Boston",
+    "url": "https://www.mfa.org/exhibition/suzanne-jackson-what-is-love",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "6ca9ddd4f4",
+    "title": "Kawada Kikuji: Chizu (The Map)",
+    "date": "2026-11-13",
+    "city": "Boston",
+    "url": "https://www.mfa.org/exhibition/kawada-kikuji-chizu-the-map",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "82cf071d84",
+    "title": "Naoko Matsubara’s Woodblock Worlds",
+    "date": "2026-11-13",
+    "city": "Boston",
+    "url": "https://www.mfa.org/exhibition/naoko-matsubaras-woodblock-worlds",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "a6f8312d18",
+    "title": "Öyvind Fahlström: Are You Happy?",
+    "date": "2026-11-13",
+    "city": "Boston",
+    "url": "https://www.mfa.org/exhibition/oyvind-fahlstrom-are-you-happy",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "f6bc80ee8a",
+    "title": "The Banner Project: Joiri Minaya",
+    "date": "2026-11-13",
+    "city": "Boston",
+    "url": "https://www.mfa.org/exhibition/the-banner-project-joiri-minaya",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "23c0648916",
+    "title": "Donna Ferrato: ‘Living with the Enemy’ and the Power of Women",
+    "date": "2026-11-13",
+    "city": "Boston",
+    "url": "https://www.mfa.org/exhibition/donna-ferrato-living-with-the-enemy-and-the-power-of-women",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "350e74b068",
+    "title": "Reality and Imagination: Rembrandt and the Jews in the Dutch Republic",
+    "date": "2026-11-13",
+    "city": "Boston",
+    "url": "https://www.mfa.org/exhibition/reality-and-imagination-rembrandt-and-the-jews-in-the-dutch-republic",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "25e4e7d3dd",
+    "title": "Blue October",
+    "date": "2026-11-13",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/11/13/blue-october-tickets",
+    "reasons": [
+      "possible duplicate of 45065619ba \"Blue October - Foiled 20th Anniversary World Tour\""
+    ]
+  },
+  {
+    "id": "91ba724191",
+    "title": "JoJo",
+    "date": "2026-11-13",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/11/13/jojo-tickets",
+    "reasons": [
+      "possible duplicate of 576360b7c5 \"Joanna \"JoJo\" Levesque - Boston, MA - The High Road Tour: 20 Years Unplugged\""
+    ]
+  },
+  {
+    "id": "251ee443ee",
+    "title": "Foodies + New Friends: Boston Dinner Meetup | 2026",
+    "date": "2026-11-13",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/foodies-new-friends-boston-dinner-meetup-2026-tickets-1978522677589",
+    "reasons": [
+      "possible duplicate of 2687bf837e \"Foodies + New Friends: Boston | 30's Dinner Meet\""
+    ]
+  },
+  {
+    "id": "e327618b08",
+    "title": "Phoebe Robinson",
+    "date": "2026-11-13",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/11/13/phoebe-robinson-tickets",
+    "reasons": [
+      "possible duplicate of f7b8ad1b4b \"Phoebe Robinson - Feral & Fired Up! Tour\""
+    ]
+  },
+  {
+    "id": "8bbfd41bec",
+    "title": "Hadestown",
+    "date": "2026-11-13",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/11/13/hadestown-tickets",
+    "reasons": [
+      "possible duplicate of 0dd397865b \"HADESTOWN - The Tony-Winning Best Musical\""
+    ]
+  },
+  {
+    "id": "949cf9e890",
+    "title": "Vivo Performing Arts presents Nemanja Radulović & Double Sens",
+    "date": "2026-11-13",
+    "city": "Boston",
+    "url": "https://www.thebostoncalendar.com/events/vivo-performing-arts-presents-nemanja-radulovic-double-sens",
+    "reasons": [
+      "possible duplicate of 7f9e3d574b \"Nemanja Radulović & Double Sens\""
+    ]
+  },
+  {
+    "id": "a0b3b5eff2",
+    "title": "MIT Festival Jazz Ensemble Concert",
+    "date": "2026-11-13",
+    "city": "Cambridge",
+    "url": "https://cambridgeusa.org/event/mit-festival-jazz-ensemble-concert/",
+    "reasons": [
+      "possible duplicate of bf7e0beae7 \"MIT Festival Jazz Ensemble's 19th Annual Herb Pomeroy Memorial Concert—Giant Steps in Jazz\""
+    ]
+  },
+  {
+    "id": "6b8d3add66",
+    "title": "Wicked",
+    "date": "2026-11-13",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/11/13/wicked-tickets",
+    "reasons": [
+      "possible duplicate of 4c2ff3cc9f \"Broadway in Boston: Wicked\""
     ]
   },
   {
@@ -1524,21 +561,293 @@
     ]
   },
   {
-    "id": "1e6fc8775e",
-    "title": "Continuum",
+    "id": "b5d0c2d7cb",
+    "title": "benwal",
+    "date": "2026-11-13",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/11/13/benwal-tickets",
+    "reasons": [
+      "possible duplicate of e745dc860a \"Benwal - House music underground\""
+    ]
+  },
+  {
+    "id": "ff901a904b",
+    "title": "Benwal @ bsmnt - GET IN FREE",
+    "date": "2026-11-13",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/benwal-bsmnt-get-in-free-tickets-2004631225960",
+    "reasons": [
+      "possible duplicate of b5d0c2d7cb \"benwal\""
+    ]
+  },
+  {
+    "id": "59c5c0ef1f",
+    "title": "Friday Night LIME",
+    "date": "2026-11-13",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/friday-night-lime-tickets-1137365072549",
+    "reasons": [
+      "url returned HTTP 404"
+    ]
+  },
+  {
+    "id": "fbd745fcef",
+    "title": "Snowport: Boston Seaport's Winter Wonderland...",
     "date": "2026-11-14",
     "city": "Boston",
-    "url": "https://bostix.org/event/continuum",
+    "url": "https://www.bostoncentral.com/events/boston-seaport-ice-skating-rink/p62858.php",
     "reasons": [
       "no start time"
     ]
   },
   {
-    "id": "dd6b0aadea",
-    "title": "Candlelight: Coldplay & Imagine Dragons",
+    "id": "b3838383ec",
+    "title": "Comedy at Summer Shack ($15 + Free Parking!)...",
+    "date": "2026-11-14",
+    "city": "Cambridge",
+    "url": "https://www.bostoncentral.com/events/adult/p82882.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "13010184d7",
+    "title": "Craft Club at Boston Public Market",
     "date": "2026-11-14",
     "city": "Boston",
-    "url": "https://feverup.com/m/151635",
+    "url": "https://www.bostoncentral.com/events/art/p90730.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "2625a3e0d9",
+    "title": "Boston Public Market",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/boston-public-market/p43105.php",
+    "reasons": [
+      "no start time",
+      "possible duplicate of 13010184d7 \"Craft Club at Boston Public Market\""
+    ]
+  },
+  {
+    "id": "bf08990418",
+    "title": "Haymarket",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/haymarket-boston/p1152.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "1a88e704d9",
+    "title": "Somerville Winter Farmers Market",
+    "date": "2026-11-14",
+    "city": "Somerville",
+    "url": "https://www.bostoncentral.com/events/farmer/p81943.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "4c9b9dbc14",
+    "title": "Fantastic Mr. Fox at Coolidge Corner Theatre...",
+    "date": "2026-11-14",
+    "city": "Brookline",
+    "url": "https://www.bostoncentral.com/events/film/p89989.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "a35f59b1e9",
+    "title": "Coolidge Corner Kids Shows",
+    "date": "2026-11-14",
+    "city": "Brookline",
+    "url": "https://www.bostoncentral.com/events/performances/p1431.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "cd422bf4f1",
+    "title": "90 Years: ICA Boston's 90th Anniversary Exhibition...",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/exhibit/p90317.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "07c819a6d5",
+    "title": "Ruckus! at Old South Meeting House",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/exhibit/p89070.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "c539a0c140",
+    "title": "Snowport Holiday Market",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/holidaymarkets/p71150.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "776ed21bbf",
+    "title": "Street Stage at Moakley Park",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/music/p79076.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "5a3a5eb1fb",
+    "title": "North End Pizza Tour",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/food/p63994.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "f1596b196b",
+    "title": "Finding Nemo at Wheelock Family Theatre",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/performances/p89843.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "0f415834e7",
+    "title": "Hadestown",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/performances/p90244.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "403bbb84f6",
+    "title": "Puppet Showplace Theater Presents: Dig Down...",
+    "date": "2026-11-14",
+    "city": "Brookline",
+    "url": "https://www.bostoncentral.com/events/performances/p89977.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "d4b4dab833",
+    "title": "Puppet Showplace Theater Presents: Fall Puppet...",
+    "date": "2026-11-14",
+    "city": "Brookline",
+    "url": "https://www.bostoncentral.com/events/performances/p89978.php",
+    "reasons": [
+      "no start time",
+      "possible duplicate of 403bbb84f6 \"Puppet Showplace Theater Presents: Dig Down...\""
+    ]
+  },
+  {
+    "id": "f8c8b8f5d1",
+    "title": "Seaport Smalls",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/preschool/p84904.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "0b4fb91b5a",
+    "title": "ICA Free Thursday Nights",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/special/p77620.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "0667095224",
+    "title": "UMass Boston Men's Hockey Team Military Appreciation...",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/sports/p90635.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "894278778a",
+    "title": "Good Girl: Seductive. Brazen. Unrelenting....",
+    "date": "2026-11-14",
+    "city": "Somerville",
+    "url": "https://www.bostoncentral.com/events/theater/p90638.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "d112909331",
+    "title": "Peter Pan Goes Wrong at Lyric Stage Boston...",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/theater/p90564.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "35e66802f7",
+    "title": "'Til Death Do Us Part: Late Nite Catechism...",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/theater/p90145.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "cc1fc9fa8b",
+    "title": "Arnold Arboretum Self-Guided Walking Tours...",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/arnold-arboretum-tours-boston/p5413.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "9bab94201d",
+    "title": "Historic Walking Tours of Jamaica Plain",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/tour/p66758.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "dcdfa254f8",
+    "title": "Help Clean Up Jamaica Pond with Emerald Necklace...",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/volunteer/p90818.php",
     "reasons": [
       "no start time"
     ]
@@ -1554,6 +863,97 @@
     ]
   },
   {
+    "id": "dd6b0aadea",
+    "title": "Candlelight: Coldplay & Imagine Dragons",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://feverup.com/m/151635",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "871f891b1b",
+    "title": "Boston's Theater of Magic",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://feverup.com/m/429302",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "cd572b30ea",
+    "title": "New England Aquarium: Entry Ticket",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://feverup.com/m/404961",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "ada19cee63",
+    "title": "Boston Harbor: 1-Hour Historic Sightseeing Cruise",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://feverup.com/m/650114",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "68c055c627",
+    "title": "Underground North End Pizza Tour",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://feverup.com/m/106574",
+    "reasons": [
+      "no start time",
+      "possible duplicate of 5a3a5eb1fb \"North End Pizza Tour\""
+    ]
+  },
+  {
+    "id": "41b75a85b3",
+    "title": "Boston Harbor: Sunset Cruise",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://feverup.com/m/650120",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "da3cfeed54",
+    "title": "Ghosts & Gravestones Boston",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://feverup.com/m/135660",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "9785377219",
+    "title": "Fenway Park: Guided Tour",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://feverup.com/m/135712",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "95f2a2e770",
+    "title": "Franklin Park Zoo: Entry Ticket",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://feverup.com/m/404964",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
     "id": "53b7cf1ccf",
     "title": "Boston: Brunch Cruise Aboard Yacht 'Northern Lights'",
     "date": "2026-11-14",
@@ -1564,11 +964,121 @@
     ]
   },
   {
-    "id": "dbf251ebd7",
-    "title": "Handmade Pizza Party in Boston",
+    "id": "c305df39ca",
+    "title": "Museum of Ice Cream Boston: Entry Ticket",
     "date": "2026-11-14",
     "city": "Boston",
-    "url": "https://feverup.com/m/428939",
+    "url": "https://feverup.com/m/587480",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "421e97dcf9",
+    "title": "Boston's Old State House & Old South Meeting House Museums",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://feverup.com/m/404963",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "4be74a6e32",
+    "title": "Historic Boston: Taverns Tour",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://feverup.com/m/137824",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "c076741a6c",
+    "title": "Boston North End: Food Tour",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://feverup.com/m/135497",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "ca1738cdbe",
+    "title": "Public North End Neighborhood Tour",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://feverup.com/m/172810",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "f5c1510139",
+    "title": "North End Food and History Tour",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://feverup.com/m/167896",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "e595d34038",
+    "title": "Small-Group Food & History North End Freedom Trail Walking Tour",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://feverup.com/m/118914",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "3a91eb0ef0",
+    "title": "Boston's Revolutionary and Drunken Past with Ye Olde Tavern Tours",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://feverup.com/m/167950",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "47342d3f5f",
+    "title": "View Boston Observation Deck Admission Tickets",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://feverup.com/m/164889",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "89ea0c9497",
+    "title": "Tour of Historic Fenway Park, America's Most Beloved Ballpark",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://feverup.com/m/167850",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "44d491b853",
+    "title": "Hop-on Hop-off Boston Old Town Trolley",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://feverup.com/m/137806",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "d7d3f2590d",
+    "title": "The Revolutionary Story: Epic Small Group Walking Tour of Boston",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://feverup.com/m/169419",
     "reasons": [
       "no start time"
     ]
@@ -1584,6 +1094,87 @@
     ]
   },
   {
+    "id": "89d86b3d49",
+    "title": "Boston Classic: Duck Boat Sightseeing Tour",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://feverup.com/m/91690",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "1eb71710ba",
+    "title": "Food Tasting and History Tour of Boston's South End Neighborhood",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://feverup.com/m/168206",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "d5e1c050e8",
+    "title": "Boston Public Market & North End Foodie Tour with Local Guide",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://feverup.com/m/118753",
+    "reasons": [
+      "no start time",
+      "possible duplicate of 2625a3e0d9 \"Boston Public Market\""
+    ]
+  },
+  {
+    "id": "ba422ea67e",
+    "title": "Iconic Boston Food Tasting and History Tour On the Freedom Trail",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://feverup.com/m/168090",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "98fe50e509",
+    "title": "HBS Women's Health Summit",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/womens-health-summit-tickets-2000035260303?aff=oddtdtcreator",
+    "reasons": [
+      "possible duplicate of 69851b8069 \"Women's Health Summit\""
+    ]
+  },
+  {
+    "id": "0880feb17a",
+    "title": "Drop-In Art Making: Expressive Block Printing",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://www.mfa.org/event/gallery-activities-and-tours/drop-in-art-making?event=179231",
+    "reasons": [
+      "possible duplicate of 2816c2f5a3 \"Drop-In Art Making\""
+    ]
+  },
+  {
+    "id": "aeb2665af6",
+    "title": "Native American Heritage Month Celebration 2026",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://www.mos.org/events/native-american-heritage-month-celebration-2026",
+    "reasons": [
+      "possible duplicate of 8c608ab2e2 \"Native American Heritage Month Celebration\""
+    ]
+  },
+  {
+    "id": "025db48b5e",
+    "title": "Fantastic Mr. Fox",
+    "date": "2026-11-14",
+    "city": "Brookline",
+    "url": "https://do617.com/events/2026/11/14/fantastic-mr-fox-tickets",
+    "reasons": [
+      "possible duplicate of 4c9b9dbc14 \"Fantastic Mr. Fox at Coolidge Corner Theatre...\""
+    ]
+  },
+  {
     "id": "60e2db4163",
     "title": "Merry Makers at Idle Hands and Cafe Reynard — Holiday Market 2026",
     "date": "2026-11-14",
@@ -1594,23 +1185,13 @@
     ]
   },
   {
-    "id": "597ecc00e9",
-    "title": "CiderFeast Boston",
+    "id": "3f6aab9b59",
+    "title": "CiderFeast™ Boston 2026",
     "date": "2026-11-14",
     "city": "Boston",
-    "url": "https://do617.com/events/2026/11/14/ciderfeast-boston-1772746078",
+    "url": "https://www.eventbrite.com/e/ciderfeasttm-boston-2026-tickets-1986618691986",
     "reasons": [
-      "possible duplicate of 3f6aab9b59 \"CiderFeast™ Boston 2026\""
-    ]
-  },
-  {
-    "id": "254459853c",
-    "title": "Bottomless Dumplings!",
-    "date": "2026-11-14",
-    "city": "Boston",
-    "url": "https://www.eventbrite.com/e/bottomless-dumplings-tickets-1999930187026",
-    "reasons": [
-      "possible duplicate of a9e5720cee \"Bottomless Dumplings: Anniversary Edition\""
+      "possible duplicate of 597ecc00e9 \"CiderFeast Boston\""
     ]
   },
   {
@@ -1624,13 +1205,23 @@
     ]
   },
   {
-    "id": "4ba3550e97",
-    "title": "Gallery Highlights (2:00 pm)",
+    "id": "650da0f679",
+    "title": "Junk Journaling at the Cambridge KiOSK",
+    "date": "2026-11-14",
+    "city": "Cambridge",
+    "url": "https://cambridgeusa.org/event/junk-journaling-at-the-cambridge-kiosk-2/",
+    "reasons": [
+      "possible duplicate of a8995b6563 \"Junk Journaling\""
+    ]
+  },
+  {
+    "id": "4ded8e64bb",
+    "title": "National Pickle Day Party",
     "date": "2026-11-14",
     "city": "Boston",
-    "url": "https://www.mfa.org/event/guided-tour/gallery-highlights?event=180071",
+    "url": "https://do617.com/events/2026/11/14/national-pickle-day-party-at-lincoln-tickets",
     "reasons": [
-      "possible duplicate of 645ce41562 \"Gallery Highlights\""
+      "possible duplicate of 027ca2a31d \"Pickle Day Party\""
     ]
   },
   {
@@ -1644,13 +1235,54 @@
     ]
   },
   {
-    "id": "18b284b38a",
-    "title": "Brothers Osborne",
+    "id": "a1bf9297b5",
+    "title": "Puppet Showplace Theater Presents: Fall Puppet Slam",
+    "date": "2026-11-14",
+    "city": "Brookline",
+    "url": "https://www.puppetshowplace.org/calendar/2026/11/14/fall-puppet-slam",
+    "reasons": [
+      "possible duplicate of 403bbb84f6 \"Puppet Showplace Theater Presents: Dig Down...\"",
+      "possible duplicate of d4b4dab833 \"Puppet Showplace Theater Presents: Fall Puppet...\""
+    ]
+  },
+  {
+    "id": "0fffbdd4ed",
+    "title": "Creation by Osvaldo Golijov & David Henry Hwang",
     "date": "2026-11-14",
     "city": "Boston",
-    "url": "https://do617.com/events/2026/11/14/brothers-osborne-tickets",
+    "url": "https://do617.com/events/2026/11/14/creation-by-osvaldo-golijov-david-henry-hwang-tickets",
     "reasons": [
-      "possible duplicate of 830450ebf8 \"12th Annual CoreyFest featuring Brothers Osborne 21+\""
+      "possible duplicate of d536610ccc \"Creation by Osvaldo Golijov\""
+    ]
+  },
+  {
+    "id": "5eaa83017d",
+    "title": "BRADEAZY AT THE GRAND SATURDAYS",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/bradeazy-at-the-grand-saturdays-tickets-2004607629382",
+    "reasons": [
+      "possible duplicate of f00fd2f80c \"bradeazy\""
+    ]
+  },
+  {
+    "id": "797b953821",
+    "title": "Bradeazy @ The Grand - GET IN FREE",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/bradeazy-the-grand-get-in-free-tickets-2004631664271",
+    "reasons": [
+      "possible duplicate of f00fd2f80c \"bradeazy\""
+    ]
+  },
+  {
+    "id": "c1d6b22402",
+    "title": "Cole Knight b2b Dreya V @ bsmnt - GET IN FREE",
+    "date": "2026-11-14",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/cole-knight-b2b-dreya-v-bsmnt-get-in-free-tickets-2004631243011",
+    "reasons": [
+      "possible duplicate of 72d7ec0f64 \"cole knight b2b dreya v\""
     ]
   },
   {
@@ -1674,33 +1306,33 @@
     ]
   },
   {
-    "id": "441bb2ea0b",
-    "title": "Handmade Ricotta Gnocchi in Boston",
+    "id": "05fa9227c5",
+    "title": "2026 Investment Conference @HBS",
     "date": "2026-11-15",
     "city": "Boston",
-    "url": "https://feverup.com/m/534493",
+    "url": "https://www.eventbrite.com/e/2026-investment-conference-hbs-tickets-2002158360553",
     "reasons": [
-      "no start time"
+      "possible duplicate of d835e5a371 \"2026 Investment Conference at HBS\""
     ]
   },
   {
-    "id": "a384c8ae76",
-    "title": "A Taste of Italy: Handcrafted Pappardelle in Marinara Sauce - Boston",
+    "id": "b34ae114e8",
+    "title": "Drop-In Art Making: Sculpted Pendants",
     "date": "2026-11-15",
     "city": "Boston",
-    "url": "https://feverup.com/m/502793",
+    "url": "https://www.mfa.org/event/gallery-activities-and-tours/drop-in-art-making?event=178741",
     "reasons": [
-      "no start time"
+      "possible duplicate of aa625f5c8e \"Drop-In Art Making\""
     ]
   },
   {
-    "id": "7514cca726",
-    "title": "Gallery Highlights (2:00 pm)",
+    "id": "8476646d74",
+    "title": "Arboretum Highlights Tour (1:00 pm session)",
     "date": "2026-11-15",
     "city": "Boston",
-    "url": "https://www.mfa.org/event/guided-tour/gallery-highlights?event=180076",
+    "url": "https://arboretum.harvard.edu/event/arboretum-highlights-tour-323/",
     "reasons": [
-      "possible duplicate of db9cf588ac \"Gallery Highlights\""
+      "possible duplicate of 403bb27545 \"Arboretum Highlights Tour\""
     ]
   },
   {
@@ -1714,23 +1346,43 @@
     ]
   },
   {
-    "id": "077512d785",
-    "title": "Gallery Highlights (2:00 pm)",
+    "id": "9dca12e584",
+    "title": "Cambridge Bike Tour",
     "date": "2026-11-16",
-    "city": "Boston",
-    "url": "https://www.mfa.org/event/guided-tour/gallery-highlights?event=180081",
+    "city": "Cambridge",
+    "url": "https://feverup.com/m/135568",
     "reasons": [
-      "possible duplicate of 3fc378afc5 \"Gallery Highlights\""
+      "no start time"
     ]
   },
   {
-    "id": "3ba6cf96cb",
-    "title": "The Sound of Music",
+    "id": "8bf6e5946f",
+    "title": "Boston City View Bike Tour",
+    "date": "2026-11-16",
+    "city": "Boston",
+    "url": "https://feverup.com/m/135669",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "a4bdb12254",
+    "title": "Tour of Shirley Place",
     "date": "2026-11-17",
     "city": "Boston",
-    "url": "https://do617.com/events/2026/11/17/the-sound-of-music-tickets",
+    "url": "https://feverup.com/m/137805",
     "reasons": [
-      "possible duplicate of dfe11d5483 \"The Sound of Music at Wang Theatre\""
+      "no start time"
+    ]
+  },
+  {
+    "id": "76c610c329",
+    "title": "Change The Lens",
+    "date": "2026-11-17",
+    "city": "Cambridge",
+    "url": "https://calendar.mit.edu/event/change-the-lens",
+    "reasons": [
+      "no start time"
     ]
   },
   {
@@ -1744,6 +1396,16 @@
     ]
   },
   {
+    "id": "7c58f3f24a",
+    "title": "Allison King: Avatar Aang",
+    "date": "2026-11-17",
+    "city": "Brookline",
+    "url": "https://do617.com/events/2026/11/17/allison-king-avatar-aang-tickets-LWDBDV3",
+    "reasons": [
+      "url unreachable (TypeError)"
+    ]
+  },
+  {
     "id": "7a8c71a7f2",
     "title": "Bubble Planet: An Immersive Experience in Boston",
     "date": "2026-11-18",
@@ -1754,13 +1416,53 @@
     ]
   },
   {
-    "id": "ed48564d1a",
-    "title": "Gallery Highlights (2:00 pm)",
+    "id": "509ea8dc56",
+    "title": "Lunch with Sandi Dubowsky (Filmmaker)",
+    "date": "2026-11-18",
+    "city": "Somerville",
+    "url": "https://humanities.tufts.edu/events/lunch-filmmaker-sandi-dubowski-1118",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "86780cf89a",
+    "title": "Bite-Sized Digital Humanities in the Classroom",
+    "date": "2026-11-18",
+    "city": "Medford",
+    "url": "https://tufts.libcal.com/event/17534391",
+    "reasons": [
+      "url returned HTTP 400"
+    ]
+  },
+  {
+    "id": "bce6f174ea",
+    "title": "Cookie O'Clock",
     "date": "2026-11-18",
     "city": "Boston",
-    "url": "https://www.mfa.org/event/guided-tour/gallery-highlights?event=180086",
+    "url": "https://www.bu.edu/spark/events/",
     "reasons": [
-      "possible duplicate of d2ef0dcbd7 \"Gallery Highlights\""
+      "url is a source listing page, not the event page"
+    ]
+  },
+  {
+    "id": "aef3bc9f9a",
+    "title": "Tech Innovation Hours",
+    "date": "2026-11-18",
+    "city": "Boston",
+    "url": "https://www.bu.edu/spark/events/",
+    "reasons": [
+      "url is a source listing page, not the event page"
+    ]
+  },
+  {
+    "id": "936e347cf6",
+    "title": "Tech Talk",
+    "date": "2026-11-18",
+    "city": "Boston",
+    "url": "https://www.bu.edu/spark/events/",
+    "reasons": [
+      "url is a source listing page, not the event page"
     ]
   },
   {
@@ -1774,6 +1476,36 @@
     ]
   },
   {
+    "id": "0d6155ef45",
+    "title": "Tango Night @ Lou's",
+    "date": "2026-11-18",
+    "city": "Cambridge",
+    "url": "https://calendar.mit.edu/event/tango-night-lous-nov-2026",
+    "reasons": [
+      "possible duplicate of 683521b058 \"Tango Night @ Lou's in Harvard Square\""
+    ]
+  },
+  {
+    "id": "645024c4ff",
+    "title": "The Art of Banksy",
+    "date": "2026-11-19",
+    "city": "Boston",
+    "url": "https://feverup.com/m/833937",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "abfc0bc04a",
+    "title": "Boston Harbor Sightseeing Cruise",
+    "date": "2026-11-19",
+    "city": "Boston",
+    "url": "https://feverup.com/m/91701",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
     "id": "c9a8b2dae8",
     "title": "Current Developments in Mathematics 2026",
     "date": "2026-11-19",
@@ -1784,33 +1516,53 @@
     ]
   },
   {
-    "id": "eb341a0f1e",
-    "title": "Gallery Highlights (2:00 pm)",
+    "id": "8f1c3b7c12",
+    "title": "AI & Political Freedom",
     "date": "2026-11-19",
-    "city": "Boston",
-    "url": "https://www.mfa.org/event/guided-tour/gallery-highlights?event=180091",
+    "city": "Cambridge",
+    "url": "https://harvard.zoom.us/webinar/register/WN_8XqhX-pETdyJITq_Rdthmg,",
     "reasons": [
-      "possible duplicate of 4060b3ec21 \"Gallery Highlights\""
+      "url returned HTTP 404"
     ]
   },
   {
-    "id": "baccc1127a",
-    "title": "Tim Hall Experience (7:15 pm)",
+    "id": "0d8ed631f9",
+    "title": "Drop-In Art Making: Sculpted Pendants",
     "date": "2026-11-19",
     "city": "Boston",
-    "url": "https://www.mfa.org/event/sound-bites-nancy-lee-clark-concert-series/tim-hall-experience?event=181356",
+    "url": "https://www.mfa.org/event/gallery-activities-and-tours/drop-in-art-making?event=178746",
     "reasons": [
-      "possible duplicate of 881e4bd588 \"Tim Hall Experience\""
+      "possible duplicate of b566f412e8 \"Drop-In Art Making\""
     ]
   },
   {
-    "id": "d2b945b01b",
-    "title": "Afterlife Afterparty:  Frost Children (Dj Set)",
+    "id": "083526b7c4",
+    "title": "Jazz Night @ Long Live Roxbury",
     "date": "2026-11-19",
     "city": "Boston",
-    "url": "https://do617.com/events/2026/11/19/afterlife-afterparty-frost-children-dj-set-tickets",
+    "url": "https://www.eventbrite.com/e/jazz-night-long-live-roxbury-tickets-1975993613089",
     "reasons": [
-      "possible duplicate of c76028fe94 \"Frost Children\""
+      "possible duplicate of c984ee7ce4 \"Jazz Night\""
+    ]
+  },
+  {
+    "id": "5d69c38615",
+    "title": "Samy Rachid conducts Weber, Mendelssohn, & Schumann",
+    "date": "2026-11-19",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/11/19/samy-rachid-conducts-weber-mendelssohn-schumann-tickets",
+    "reasons": [
+      "possible duplicate of 950c958bfe \"Open Rehearsal: Samy Rachid conducts Weber, Mendelssohn, & Schumann\""
+    ]
+  },
+  {
+    "id": "a88cd67187",
+    "title": "Fashionably Late: Boston Fashion Nights",
+    "date": "2026-11-19",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/fashionably-late-boston-fashion-nights-tickets-1999285910979",
+    "reasons": [
+      "possible duplicate of 663868550c \"Fashionably Late\""
     ]
   },
   {
@@ -1821,6 +1573,36 @@
     "url": "https://feverup.com/m/701020",
     "reasons": [
       "no start time"
+    ]
+  },
+  {
+    "id": "ea9da4a362",
+    "title": "Wicked Queer Fall Film Frolic",
+    "date": "2026-11-20",
+    "city": "Boston",
+    "url": "https://www.mfa.org/series/wicked-queer-fall-film-frolic?event=89131",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "6d11c3e02d",
+    "title": "BIDMC Cancer Center Symposium",
+    "date": "2026-11-20",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/bidmc-cancer-center-annual-symposium-tickets-1991976709962?aff=oddtdtcreator",
+    "reasons": [
+      "possible duplicate of 4d8c3b7bf5 \"BIDMC Cancer Center Annual Symposium\""
+    ]
+  },
+  {
+    "id": "838c1436bb",
+    "title": "Boston Thanksgiving Market & Harbor Festival",
+    "date": "2026-11-20",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/boston-thanksgiving-market-harbor-festival-tickets-2003091229790",
+    "reasons": [
+      "possible duplicate of b60ec00f18 \"Thanksgiving Market & Harbor Festival\""
     ]
   },
   {
@@ -1854,13 +1636,33 @@
     ]
   },
   {
-    "id": "9f6f4f8805",
-    "title": "Gallery Highlights (2:00 pm)",
+    "id": "a33e995206",
+    "title": "Boston Harbor Whale Watch Cruise",
     "date": "2026-11-21",
     "city": "Boston",
-    "url": "https://www.mfa.org/event/guided-tour/gallery-highlights?event=180101",
+    "url": "https://feverup.com/m/135627",
     "reasons": [
-      "possible duplicate of 4020379f86 \"Gallery Highlights\""
+      "no start time"
+    ]
+  },
+  {
+    "id": "74963a54cb",
+    "title": "Drop-In Art Making: Expressive Block Printing",
+    "date": "2026-11-21",
+    "city": "Boston",
+    "url": "https://www.mfa.org/event/gallery-activities-and-tours/drop-in-art-making?event=179236",
+    "reasons": [
+      "possible duplicate of f8d85def71 \"Drop-In Art Making\""
+    ]
+  },
+  {
+    "id": "049b2f8c2b",
+    "title": "Snowport",
+    "date": "2026-11-21",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/11/6/snowport-1792609296",
+    "reasons": [
+      "possible duplicate of efade20093 \"Snowport Tree Market\""
     ]
   },
   {
@@ -1874,6 +1676,26 @@
     ]
   },
   {
+    "id": "7978a06cfa",
+    "title": "Other Lives",
+    "date": "2026-11-22",
+    "city": "Somerville",
+    "url": "https://do617.com/events/2026/11/22/other-lives-tickets",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "14e910cac0",
+    "title": "Handmade Pizza Party in Boston",
+    "date": "2026-11-22",
+    "city": "Boston",
+    "url": "https://feverup.com/m/428939",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
     "id": "bd5afbf56d",
     "title": "Science of Wellness with Cody Rigsby",
     "date": "2026-11-22",
@@ -1884,83 +1706,83 @@
     ]
   },
   {
-    "id": "2402162e33",
-    "title": "Snowport",
+    "id": "85cf8d648a",
+    "title": "Medford Farmers Market Holiday Harvest Market",
     "date": "2026-11-22",
+    "city": "Medford",
+    "url": "https://www.medfordma.org/about/events-calendar/event-details/~occur-id/28090",
+    "reasons": [
+      "possible duplicate of 88c8f670ad \"Medford Farmers Market Holiday Harvest 2026!\""
+    ]
+  },
+  {
+    "id": "22f7bc8163",
+    "title": "Coro Allegro presents Andrew Yee's Trans Requiem",
+    "date": "2026-11-22",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/coro-allegro-presents-andrew-yees-trans-requiem-tickets-2003770511540",
+    "reasons": [
+      "possible duplicate of c4316ad50f \"Trans Requiem\""
+    ]
+  },
+  {
+    "id": "ff2ef4851c",
+    "title": "Jessie Reyez: A Little Vengeance Tour",
+    "date": "2026-11-22",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/11/22/jessie-reyez-a-little-vengeance-tour-tickets",
+    "reasons": [
+      "possible duplicate of 9c0c03d8be \"Jessie Reyez\""
+    ]
+  },
+  {
+    "id": "2ba7d791bf",
+    "title": "Snowport",
+    "date": "2026-11-24",
     "city": "Boston",
     "url": "https://do617.com/events/2026/11/6/snowport-1792609296",
     "reasons": [
-      "possible duplicate of 2b0d77eaf7 \"Snowport Tree Market\""
+      "possible duplicate of a7e29cbee3 \"Snowport Tree Market\""
     ]
   },
   {
-    "id": "3e5de30c7f",
-    "title": "Gallery Highlights (2:00 pm)",
-    "date": "2026-11-22",
-    "city": "Boston",
-    "url": "https://www.mfa.org/event/guided-tour/gallery-highlights?event=180106",
+    "id": "9b12847313",
+    "title": "ALL BLACK AFFAIR - HOSTED BY PUNGA",
+    "date": "2026-11-27",
+    "city": "Cambridge",
+    "url": "https://www.eventbrite.com/e/all-black-affair-hosted-by-punga-tickets-2003741612101",
     "reasons": [
-      "possible duplicate of f17f4c3dfc \"Gallery Highlights\""
+      "possible duplicate of 9798e29d41 \"All Black Affair\""
     ]
   },
   {
-    "id": "1994c6e418",
-    "title": "Gallery Highlights (2:00 pm)",
-    "date": "2026-11-23",
-    "city": "Boston",
-    "url": "https://www.mfa.org/event/guided-tour/gallery-highlights?event=180111",
-    "reasons": [
-      "possible duplicate of 3a1b06c240 \"Gallery Highlights\""
-    ]
-  },
-  {
-    "id": "73f9c0899f",
-    "title": "Gallery Highlights (2:00 pm)",
-    "date": "2026-11-25",
-    "city": "Boston",
-    "url": "https://www.mfa.org/event/guided-tour/gallery-highlights?event=180116",
-    "reasons": [
-      "possible duplicate of 9eec151f73 \"Gallery Highlights\""
-    ]
-  },
-  {
-    "id": "319b9908ef",
-    "title": "Peter Wolf and the Midnight Travelers",
+    "id": "1103165437",
+    "title": "A Taste of Italy: Handcrafted Pappardelle in Marinara Sauce - Boston",
     "date": "2026-11-28",
     "city": "Boston",
-    "url": "https://www.bochcenter.org/events/detail/peterwolf",
+    "url": "https://feverup.com/m/502793",
     "reasons": [
       "no start time"
     ]
   },
   {
-    "id": "ff9a0fed30",
-    "title": "The Jinkx & DeLa Holiday Show",
-    "date": "2026-11-28",
-    "city": "Boston",
-    "url": "https://www.bochcenter.org/events/detail/jinkxanddela",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "8462059bfd",
+    "id": "67a6ed9c5c",
     "title": "Snowport",
-    "date": "2026-11-28",
+    "date": "2026-11-30",
     "city": "Boston",
     "url": "https://do617.com/events/2026/11/6/snowport-1792609296",
     "reasons": [
-      "possible duplicate of 817d3081f7 \"Snowport Tree Market\""
+      "possible duplicate of 1c1623d851 \"Snowport Tree Market\""
     ]
   },
   {
-    "id": "fe0dc5b904",
-    "title": "Family Storytime at Putterham",
-    "date": "2026-12-01",
-    "city": "Brookline",
-    "url": "https://brooklinelibrary.libcal.com/event/17260819",
+    "id": "11adc4f77f",
+    "title": "Art Play!: Bright and Shiny",
+    "date": "2026-12-02",
+    "city": "Boston",
+    "url": "https://www.mfa.org/event/gallery-activities-and-tours/art-play?event=182351",
     "reasons": [
-      "possible duplicate of c5ff4636a3 \"Family Storytime at Coolidge Corner\""
+      "possible duplicate of e35cd2a475 \"Art Play!\""
     ]
   },
   {
@@ -1975,12 +1797,42 @@
   },
   {
     "id": "bcbe5bf665",
-    "title": "An Idiot’s Guide to Wine: Comedy over Wine",
+    "title": "An Idiot's Guide to Wine: Comedy over Wine",
     "date": "2026-12-03",
     "city": "Boston",
     "url": "https://feverup.com/m/774947",
     "reasons": [
       "no start time"
+    ]
+  },
+  {
+    "id": "c9cfb04d8a",
+    "title": "Jingle Bar - Boston",
+    "date": "2026-12-03",
+    "city": "Boston",
+    "url": "https://feverup.com/m/819301",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "6392d3ccf6",
+    "title": "Rethinking the International Economic Order with Jamieson Greer, U.S. Trade Representative",
+    "date": "2026-12-03",
+    "city": "Cambridge",
+    "url": "https://iop.harvard.edu/events/rethinking-international-economic-order-jami",
+    "reasons": [
+      "url returned HTTP 404"
+    ]
+  },
+  {
+    "id": "6c68ab4d59",
+    "title": "Nikki Glaser",
+    "date": "2026-12-03",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/12/3/nikki-glaser-1769462561",
+    "reasons": [
+      "possible duplicate of 9dc8167db6 \"Nikki Glaser: The Stunning Tour\""
     ]
   },
   {
@@ -2014,11 +1866,41 @@
     ]
   },
   {
+    "id": "dd86163e8a",
+    "title": "Boston Premier Dinner Cruise",
+    "date": "2026-12-04",
+    "city": "Boston",
+    "url": "https://feverup.com/m/135529",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
     "id": "a2429f263a",
     "title": "Mexodus",
     "date": "2026-12-04",
     "city": "Cambridge",
     "url": "https://americanrepertorytheater.org/shows-events/mexodus/",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "0592dcb0b5",
+    "title": "Candlelight: 90s Hip-Hop on Strings",
+    "date": "2026-12-05",
+    "city": "Boston",
+    "url": "https://feverup.com/m/472230",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "2e50ecf6a6",
+    "title": "Candlelight: Tribute to Michael Jackson",
+    "date": "2026-12-05",
+    "city": "Boston",
+    "url": "https://feverup.com/m/674416",
     "reasons": [
       "no start time"
     ]
@@ -2065,12 +1947,183 @@
   },
   {
     "id": "40e7ddaeaf",
-    "title": "Open Newbury Street: Holiday Stroll",
+    "title": "Open Newbury Street Holiday Stroll",
     "date": "2026-12-06",
     "city": "Boston",
     "url": "https://www.boston.gov/departments/transportation/open-newbury-street",
     "reasons": [
       "url is a source listing page, not the event page",
+      "no start time"
+    ]
+  },
+  {
+    "id": "96db73102a",
+    "title": "Holiday Stroll",
+    "date": "2026-12-06",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/12/6/holiday-stroll-tickets",
+    "reasons": [
+      "possible duplicate of 40e7ddaeaf \"Open Newbury Street Holiday Stroll\""
+    ]
+  },
+  {
+    "id": "2289091cd2",
+    "title": "Snowport",
+    "date": "2026-12-06",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/11/6/snowport-1792609296",
+    "reasons": [
+      "possible duplicate of ab98fe4063 \"Snowport Tree Market\""
+    ]
+  },
+  {
+    "id": "f268ea8e53",
+    "title": "Brett Goldstein",
+    "date": "2026-12-06",
+    "city": "Boston",
+    "url": "https://allevents.in/boston/brett-goldstein/2300030586178323",
+    "reasons": [
+      "possible duplicate of 6c7f468ef5 \"Brett Goldstein: Sex, Death & Small Talk\""
+    ]
+  },
+  {
+    "id": "93f06d0ac6",
+    "title": "McCabe & Mrs. Miller",
+    "date": "2026-12-07",
+    "city": "Brookline",
+    "url": "https://do617.com/events/2026/12/7/mccabe-mrs-miller-tickets",
+    "reasons": [
+      "possible duplicate of 0ff05e3bfe \"Seminar: McCabe & Mrs. Miller\""
+    ]
+  },
+  {
+    "id": "086917ac05",
+    "title": "Harvard Microbial Sciences Initiative presents the 23rd Annual Microbial Sciences Symposium",
+    "date": "2026-12-08",
+    "city": "Cambridge",
+    "url": "https://boxoffice.harvard.edu/Online/default.asp?BOparam::WScontent::loadArticle::permalink=msi,",
+    "reasons": [
+      "url unreachable (TimeoutError)"
+    ]
+  },
+  {
+    "id": "d6a68c2c2f",
+    "title": "Bit Brigade",
+    "date": "2026-12-08",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/12/8/bit-brigade-tickets",
+    "reasons": [
+      "possible duplicate of 67911e541f \"Bit Brigade Performs The Legend of Zelda + Castlevania + Tetris LIVE\""
+    ]
+  },
+  {
+    "id": "0467837790",
+    "title": "King Buffalo",
+    "date": "2026-12-10",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/12/10/king-buffalo-tickets",
+    "reasons": [
+      "possible duplicate of 1241ddc573 \"King Buffalo - As Part of the Fenway Recordings Sessions (18+)\""
+    ]
+  },
+  {
+    "id": "66a844e1a9",
+    "title": "Charles Dickens' \"A Christmas Carol\"",
+    "date": "2026-12-11",
+    "city": "Boston",
+    "url": "https://www.bochcenter.org/events/detail/charles-dickens-a-christmas-carol",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "928db8649a",
+    "title": "Nutcracker! Magical Christmas Ballet",
+    "date": "2026-12-11",
+    "city": "Boston",
+    "url": "https://www.bochcenter.org/events/detail/nutcracker",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "bd789c2d24",
+    "title": "Brookline Village Holiday Art Market",
+    "date": "2026-12-11",
+    "city": "Brookline",
+    "url": "https://artsbrookline.org/event/brookline-village-holiday-market-3/",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "10055c66f4",
+    "title": "Demo Day",
+    "date": "2026-12-11",
+    "city": "Boston",
+    "url": "https://www.bu.edu/spark/events/demo-day/",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "71ca3afbf2",
+    "title": "Candlelight: Tribute to Taylor Swift",
+    "date": "2026-12-11",
+    "city": "Boston",
+    "url": "https://feverup.com/m/175955",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "6adaf7ba49",
+    "title": "Candlelight: Tribute to Justin Bieber",
+    "date": "2026-12-11",
+    "city": "Boston",
+    "url": "https://feverup.com/m/467349",
+    "reasons": [
+      "no start time",
+      "possible duplicate of 71ca3afbf2 \"Candlelight: Tribute to Taylor Swift\""
+    ]
+  },
+  {
+    "id": "07b64583ed",
+    "title": "Candlelight: The Best of Hans Zimmer",
+    "date": "2026-12-11",
+    "city": "Boston",
+    "url": "https://feverup.com/m/682703",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "78cfe0c689",
+    "title": "Anthony Williams' Urban Nutcracker",
+    "date": "2026-12-12",
+    "city": "Boston",
+    "url": "https://www.bochcenter.org/events/detail/urbannutcracker",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "bb42a97eed",
+    "title": "NieR: Orchestra Concert 12026 [YoRHa]",
+    "date": "2026-12-12",
+    "city": "Boston",
+    "url": "https://www.bochcenter.org/events/detail/nier",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "462b8a0c17",
+    "title": "Candlelight: Christmas Classics",
+    "date": "2026-12-13",
+    "city": "Boston",
+    "url": "https://feverup.com/m/828227",
+    "reasons": [
       "no start time"
     ]
   }

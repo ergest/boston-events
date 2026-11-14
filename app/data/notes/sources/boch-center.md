@@ -1,6 +1,6 @@
 status: ok
-Listing page https://www.bochcenter.org/events fetched as markdown in 2 chunks; all venues (Wang Theatre, Shubert Theatre, Emerson Cutler Majestic Theatre) are in Boston.
-Kept 9 in-window public events (2026-11-13 to 2026-12-06); mapped comedy and holiday shows to "arts & theater", concerts to "music".
-Skipped Prateek Kuhad (Nov 14), marked CANCELLED. Skipped A Christmas Carol and Nutcracker (from Dec 11) and everything from Jan 2027 on, as outside the window.
-Lucy Darling appeared twice in the listing; kept one record. The Sound of Music, Cirque Dreams Holidaze and Brett Eldredge are multi-day runs, recorded once with endDate.
-No start times or prices are shown on the listing, so none were recorded. No event detail pages were fetched.
+Listing page https://www.bochcenter.org/events covers Wang and Shubert theatres and the Emerson Cutler Majestic (all Boston). 13 in-window events kept: 10 in part 1, 3 in part 2.
+Skipped: Prateek Kuhad (CANCELLED, Nov 14); everything from January 2027 on; November calendar entries before Nov 13 (Patrick Droney, Gregg Allman, Dante Gebel, BEAT).
+Multi-day runs written as one record with endDate: Sound of Music, Cirque Dreams, Brett Eldredge, Dickens' A Christmas Carol, Urban Nutcracker.
+Start times added from the November calendar only where a single performance time was shown (Lucy Darling, Punch Brothers, Peter Wolf, Jinkx & DeLa). Times left out where several showtimes were listed.
+Addresses and prices are not shown on the listing, so omitted. Registration links point to Ticketmaster or the Emerson box office as linked.

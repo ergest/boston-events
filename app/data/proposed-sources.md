@@ -1,56 +1,56 @@
-# Proposed source changes
+# Proposed registry changes
 
 ## Summary
-- Every city meets the 3-event minimum (Malden 25, Medford 31 are the lowest). Boston (1006) and Cambridge (373) dominate; food & drink, festivals & markets and sports & outdoors are thin outside Boston (Brookline has 0 festivals, Malden 0 tech & talks, Cambridge 6 sports).
-- Broken or thin: `luma-boston` (fetch timeout only; the feed is live), `bu-spark`, `somerville-arts-council` and `open-newbury` (0–1 in-window events). `eventbrite-boston-5` produced no file at all, which is worth checking.
-- Candidates: two have working ICS feeds I confirmed (CACHE in Medford, Downtown Boston BID). The two city calendars (Malden, Brookline) have no feed and are added as page sources. Meet Boston only offers RSS, which the registry can't fetch, so it is added as a page source.
-- Not verified: I did not investigate `eventbrite-boston-5` or test the page fetches for the three page-source additions.
+
+- Every city meets the minimum of 3. Boston (1083) and Cambridge (423) are strong. Medford (37) and Malden (21) are the weakest. Malden, Medford and Somerville are thin in several categories (family, tech & talks, sports & outdoors).
+- Two sources are `thin`: `somerville-arts-council` (0 events, its only listing falls after the window) and `open-newbury` (1 event). Both are seasonal and low value.
+- Best addition: the Cambridge Public Library LibCal feed. I confirmed it works, with 151 VEVENTs in the window (candidate notes said 2 days because the browser view was truncated). It is a free `ics` feed that adds family and talks events.
+- Four other candidates are page sources with few in-window days. Of these, only Boston Landing and the Brookline town calendar are worth adding.
 
 ## Add
 
-### 1. CACHE in Medford (Medford; fills a thin city)
-ICS confirmed (HTTP 200, VCALENDAR) via the list URL with `?ical=1`. The raw `?post_type=tribe_events&ical=1` form returns 403 to curl, so use the list URL.
+### 1. Cambridge Public Library Public Events
+Verified ICS feed, 151 events in the window, all free. It fills Cambridge family, tech & talks and arts. The existing `cambridge-city` feed covers only some library branches, so expect overlap that the merge step will dedupe.
+
 ```json
-{ "id": "cache-medford", "name": "CACHE in Medford", "type": "venue", "fetch": "ics", "urls": ["https://www.cacheinmedford.org/event-calendar/list/?ical=1"], "cities": ["Medford"], "defaultCategory": "tech & talks", "notes": "Medford community media and arts center (Events Calendar feed): talks, story times, makerspace sessions. Skip internal member-only sessions and classes." }
+{ "id": "cambridge-library", "name": "Cambridge Public Library Public Events", "type": "civic", "fetch": "ics", "urls": ["https://cambridgepl.libcal.com/ical_subscribe.php?src=p&cid=7052"], "cities": ["Cambridge"], "defaultCategory": "family", "notes": "LibCal feed. LOCATION is the branch name (Collins, Main, etc.); all branches are in Cambridge. Keep public programs; skip ongoing classes, ESOL, tech help appointments and anything marked cancelled or full. Pick category from CATEGORIES and the title (story times are family, author talks are tech & talks)." }
 ```
 
-### 2. City of Malden Calendar (Malden)
-Official calendar, 14 of 31 window days listed. No feed (the CivicPlus iCalendar URL returns HTML), so it is a page source. Mixes meetings with events.
+### 2. Boston Landing Events
+Brighton venue and district calendar with concerts, a tree lighting (2 Dec) and community events. It is a fixed `page` calendar with detail links, and it adds Boston music and sports & outdoors.
+
 ```json
-{ "id": "malden-city", "name": "City of Malden calendar", "type": "civic", "fetch": "page", "urls": ["https://www.cityofmalden.org/calendar.aspx"], "cities": ["Malden"], "notes": "Skip board/commission/council meetings, hearings and administrative notices; keep public events, workshops and community programs." }
+{ "id": "boston-landing", "name": "Boston Landing", "type": "venue", "fetch": "page", "urls": ["https://www.bostonlanding.co/calendar"], "cities": ["Boston"], "defaultCategory": "music", "notes": "List view shows date, time, title and a detail path (/calendar/<slug>); use the detail page as url. Tags: Entertainment = music, Community = family or festivals & markets. All venues are in Brighton, Boston. Events run from late October, so skip anything before the window." }
 ```
 
-### 3. Downtown Boston BID Events (Boston)
-ICS confirmed: 30 VEVENTs per fetch, dated from 2026-11-02 onward (many are recurring walks and tours).
+### 3. Town of Brookline Calendar (Non-Board Events)
+Town-run public events. It lists 5 days in the window and fills Brookline's weak sports & outdoors and festivals & markets categories. It is a CivicPlus calendar with no public feed.
+
 ```json
-{ "id": "downtown-boston", "name": "Downtown Boston Alliance events", "type": "civic", "fetch": "ics", "urls": ["https://www.downtownboston.org/?post_type=tribe_events&ical=1&eventDisplay=list"], "cities": ["Boston"], "defaultCategory": "festivals & markets", "notes": "Events Calendar feed; the fetch returns about 30 upcoming events. Record repeated daily or weekly items once, on their first in-window date. Skip online events." }
+{ "id": "brookline-town", "name": "Town of Brookline Calendar", "type": "civic", "fetch": "page", "urls": ["https://www.brooklinema.gov/calendar.aspx"], "cities": ["Brookline"], "notes": "Non-board events only. Skip meetings, hearings, closures, and recurring classes. Month-grid view: open the detail page for venue and time." }
 ```
 
-### 4. Brookline Town Calendar (Brookline; no festivals recorded yet)
-6 of 31 window days listed; no feed (the iCalendar URL returned 403). Page source.
+### 4. Meet Boston Festivals & Annual Events
+Official tourism listing of festivals and annual events (6 days in the window). It helps the Boston festivals & markets category, but items are often date ranges, so it is lower priority.
+
 ```json
-{ "id": "brookline-town", "name": "Town of Brookline calendar", "type": "civic", "fetch": "page", "urls": ["https://www.brooklinema.gov/calendar.aspx"], "cities": ["Brookline"], "notes": "Non-board public events only. Skip board/commission meetings and hearings. Library events are covered by brookline-library." }
+{ "id": "meetboston-festivals", "name": "Meet Boston Festivals & Annual Events", "type": "aggregator", "fetch": "page", "urls": ["https://www.meetboston.com/events/festivals-and-annual-events/"], "cities": ["Boston", "Cambridge"], "defaultCategory": "festivals & markets", "notes": "Tourism listing. Keep only in-person events dated in the window, one record on the first in-window date for multi-day runs. Skip generic attraction descriptions without dates." }
 ```
 
-### 5. Meet Boston Events (Boston; festivals & markets)
-5 of 31 window days on the first page. Only an RSS feed exists, so it is a page source and may need paging by week.
-```json
-{ "id": "meet-boston", "name": "Meet Boston Events", "type": "civic", "fetch": "page", "urls": ["https://www.meetboston.com/events/"], "cities": ["Boston", "Cambridge"], "defaultCategory": "festivals & markets", "notes": "Official tourism calendar: festivals, concerts, performing arts. Set city from the venue and skip entries outside the configured cities." }
-```
+### Not proposed
+- Cambridge Day, Brookline Rec, Malden library and Malden Bridge: 0 days in the window.
+- `cityofmalden.org/calendar.aspx` (12 days in the window): it is a CivicPlus calendar with no feed, and Malden is among the weakest cities, so worth a trial if you want more Malden events. Not included because the candidate step did not keep it and I could not confirm that its entries are events rather than meetings.
+- Go Terriers: only 1 day in the window.
 
 ## Fix
 
-### luma-boston
-The rig's fetch timed out (FETCH_ERROR). A retry returned HTTP 200 with 19 VEVENTs, so the feed is fine and the failure was transient. No URL change; I suggest re-running the fetch and, if it times out again, raising the timeout for this source. Entry unchanged:
-```json
-{ "id": "luma-boston", "name": "Luma Boston", "type": "aggregator", "fetch": "ics", "urls": ["https://api.lu.ma/ics/get?entity=discover&id=discplace-VWeZ1zUvnawYHMj"], "cities": "all", "defaultCategory": "tech & talks" }
-```
-(Keep the existing `notes` field as is.)
+### somerville-arts-council (thin)
+The page loads but lists one event (Lantern Parade, 2026-12-17) that falls after the window. The `?ical=1` feed (WP Events Manager) returns only old events (2010–2011), with none in 2026, so it is not a usable feed. The listing is probably seasonal and fills in later. I propose keeping it but noting this, and removing it if it stays empty next run.
 
-### somerville-arts-council
-Its events page held one event, the Lantern Parade on Dec 17, which is after the window. The site's `?ical=1` returns a calendar, but I found no events in the Nov–Dec 2026 window in it. Somerville has 117 events, so this isn't urgent: keep it for now and re-check next month, when December listings may appear.
+```json
+{ "id": "somerville-arts-council", "name": "Somerville Arts Council", "type": "civic", "fetch": "page", "urls": ["https://somervilleartscouncil.org/events/"], "cities": ["Somerville"], "defaultCategory": "arts & theater", "notes": "Thin: often lists only 1 upcoming event. The ?ical=1 feed only returns 2010-2011 events, so it is not usable. Use the category links (Music and so on) to pick the category. Skip grant announcements and calls for artists." }
+```
 
 ## Remove
 
-- `bu-spark`: 0 events. The page lists only past dates, an event after the window (Dec 11), and recurring Wednesday items with no concrete dates.
-- `open-newbury`: seasonal program. Only 1 in-window event (Holiday Stroll, Dec 6). That one event could be added by hand if it isn't already in another source.
+- `open-newbury`: seasonal program page; only one in-window item (Holiday Stroll, 2026-12-06), and it has no event page of its own. `boston-gov` and the aggregators already cover it.

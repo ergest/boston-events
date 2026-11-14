@@ -1,5 +1,7 @@
 status: ok
-Listing page https://www.mos.org/events rendered as markdown with 13 event entries; 12 fall inside the window 2026-11-07 to 2026-12-07 and are saved in events/mos.json.
-Skipped: Huang Yi & KUKA (Feb 25–27, 2027, outside the window).
-Judgment calls: "Masked Access Hours" (Nov 7) is included as a public event under the listing's Public Event filter; no price or membership restriction is shown. Event types are not shown on the listing, so no member-only filtering was possible. Category "tech & talks" was used for talks and symposia, "music" for SILK, "arts & theater" for the TJ Klune book talk, and "family" for the NOVA and Native American Heritage events and the access hours.
-Times left out where the listing shows none (Trust in Science Community Day is all-day; Science of Wellness lists two sessions, so no start time is given). No addresses or prices are shown, so none are recorded. No detail pages were fetched.
+Fetched https://www.mos.org/events as one page; it lists events with dates and times in server-rendered markdown.
+Kept 7 public Boston events inside the window (2026-11-13 to 2026-12-13).
+Skipped "All Aboard! Trains at Science Park Member Night" (members only) and "Huang Yi & KUKA" (Feb 2027, outside window).
+Category calls: family is the source default; talks and panels set to "tech & talks"; TJ Klune book talk set to "arts & theater"; SILK R&B party night set to "music".
+Science of Wellness has two sessions on Nov 22 (12:00 family Ask Cody, 7:30 pm fireside chat), so no startTime is set; the family session is noted in the description.
+No street address or price is shown on the listing, so those fields are omitted.

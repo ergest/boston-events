@@ -1,4 +1,3 @@
 status: ok
-Read the Luma Boston ICS feed in 3 chunks (25 entries, all inside the window). Kept 16 in-person public events in allowed cities (Boston, Cambridge, Somerville).
-Skipped 9: 5 with location hidden until registration (Infra Demo Night, Boston Influencers Mixer, LangChain Boston Meetup, MIT Energy & Climate Night, A Human Conversation about the Future of Work); Irish Stories (Chestnut Hill), With Dad (Lexington) and Reading Rhythms (Quincy) are outside the allowed cities; Autumn LGBTQ+ Job Fair is a career fair that fits none of the categories.
-Judgment calls: "College Night: Underscore VC x Rho" kept as public networking (not clearly student-only). Lovable and WHOOP startup tours kept as public. Venue names for Lovable ("Lovable HQ") and WHOOP ("WHOOP HQ") come from the event titles.
+Feed had 17 events across 2 chunks. Kept 11 in-person public events in the listed cities.
+Skipped: MIT Energy & Climate Night and CBAI Boston Biosecurity Hackathon (venue hidden until registration, city not clear from feed); Irish Stories, Global Stages (Chestnut Hill, outside listed cities); With Dad (Lexington); Reading Rhythms Boston (Quincy); College Night: Underscore VC x Rho (likely student-targeted, could not confirm it is open to the public without opening the event page).

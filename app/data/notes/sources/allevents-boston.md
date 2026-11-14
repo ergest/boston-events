@@ -1,2 +1,3 @@
 status: ok
-Allevents Boston city page; 42 events extracted (all Boston venues; other cities absent from the page). Mostly concerts, theater, comedy, sports. Skipped events outside listed cities (e.g. Easthampton, Nashua) and events with unknown venue/date. Times taken from listing; categories judged (comedy -> arts & theater).
+Listing page parsed in 2 chunks; 29 events kept (concerts, theatre, comedy, sports, one talk). All Boston venues; no other cities appeared.
+Skipped nightclub/bar-crawl parties, conferences (trade/industry), and the one-day-listed Thanksgiving parties. Prices only where shown; no addresses on the listing.

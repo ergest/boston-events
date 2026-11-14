@@ -1,7 +1,6 @@
-status: thin
-Fetched https://www.bu.edu/spark/events/ (one page chunk, no FETCH_ERROR). The page lists no usable events for 2026-11-07 to 2026-12-07 in Boston.
-- Code & Tell: October 7 (past, outside window).
-- STEM Splash: Sunday, September 13 (past, outside window).
-- Demo Day: Friday, December 11 (after the window ends 2026-12-07).
-- Wednesday recurring events (Cookie O'Clock, Tech Innovation Hours, Tech Talk) show only "Every Wednesday" with no concrete dates; not turned into dated records to avoid inventing dates. Spark! Space Hours are for Spark! students and staff only, so skipped.
-No detail pages were fetched. Result: events/bu-spark.json is an empty array.
+status: ok
+Listing page at https://www.bu.edu/spark/events/ fetched fine; events are in static markdown with no per-event dates for the weekly series.
+Weekly Wednesday sessions (Cookie O'Clock, Tech Innovation Hours, Tech Talk) are recorded once, dated 2026-11-18 (first Wednesday in the window), with the weekly schedule in the description. Not expanded into each Wednesday.
+Demo Day is Friday, December 11, 2026 (in window), from the listing and its detail page. The page gives no start time, so none is recorded.
+Code & Tell (October 7) and STEM Splash (September 13) fall outside the window and were skipped.
+Spark! Space Hours are not events, and the weekly series' Eventbrite/ticket links were not shown for them, so url points to the listing page.

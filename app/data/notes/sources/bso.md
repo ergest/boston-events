@@ -1,8 +1,7 @@
 status: ok
-Listing at https://www.bso.org/events (Date View) showed events for Nov 7–13, 2026 in one page chunk.
-Kept 8 in-person public Boston/Cambridge events: 7 Symphony Hall/Boston/Cambridge concerts and talks plus one community chamber concert in Roxbury (Shaw-Roxbury BPL).
-Skipped 2 Tanglewood (TLI) events in Lenox/Stockbridge, MA, per source notes.
-No prices shown on the listing, so none recorded. No street addresses shown for venues, so none recorded. No times given for end times, so none recorded.
-Blank location on the Cabot-Cahners Room talk: city set to Boston from the venue (BSO Symphony Hall); the listing does not show the city.
-Learn more links used as url; Buy Tickets / Reserve Tickets links used as registerUrl.
-Listing appears to cover only the first week of the window (Nov 7–13); later dates were not in the fetched page.
+Listing page (page-1.md, one chunk) showed events Nov 14–19, 2026; 8 usable events kept.
+Skipped the Tanglewood/TLI events (Lenox/Stockbridge, MA) per source notes, including "TLI Cinematics" and "TLI Presents: Imani Winds".
+West Roxbury German Centre concert mapped to city Boston (West Roxbury is a Boston neighborhood).
+Doris Kearns Goodwin Boston Speakers Series ran on two nights (Nov 17 and 18); written as two records, one per performance.
+"Creation by Osvaldo Golijov" is listed under a Nov 12–14 run, but only the Nov 14 performance appears in the listing, so the record uses Nov 14 with no endDate.
+Pre-concert talk "Awe and Understanding" categorized as tech & talks; no prices or street addresses shown in the listing, so none recorded.

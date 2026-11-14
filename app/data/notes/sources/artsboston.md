@@ -1,5 +1,6 @@
 status: ok
-Listing page (calendar.artsboston.org, BosTix) returned 15 upcoming events, all dated Nov 7 2026 on the page, plus 2 featured events (Continuum, book fair). 9 kept: in Boston, Cambridge or Somerville, public, and fitting a window category. Dropped 8 outside the allowed cities: The Fools (Plymouth), CSEM Trio Langostino (Weston), Yellow Brick Road (Norwood), Everybody Wants Some (Beverly), Reggie Harris (Lexington), Where Wonder Takes Us (Salem), Walter Parks (Norwood), Rivers Symphony (Needham).
-Multi-day runs: Continuum (Nov 14–15, Emerson Paramount) and the 48th Boston International Antiquarian Book Fair (Nov 6–8, Hynes; record starts Nov 7). Detail pages fetched for both to get dates, prices and venues.
-Skipped the Instagram feed links in chunk 2 (no events).
-Judgment calls: Donal Fox (Regattabar) kept as the source default "arts & theater" because the listing does not say the genre. Book fair categorized as "festivals & markets". Listing times omitted for all events because none were shown on the listing; Continuum's times differ by day, so none are recorded.
+Listing page had 5 in-window events in listed cities (Boston, Cambridge, Medford), all dated 2026-11-13 as shown.
+Skipped listings in Beverly, Foxboro, Norwood, Worcester, Rockport, Salem and Northampton, which are outside the cities.
+Skipped "The Soul, Enchanted" (Follen Church) because the listing shows no city.
+Skipped the featured "Continuum" (Lam Dance Works, Emerson Paramount Center, Nov 14-15) because the listing shows no city for it.
+Page 2 was only Instagram post teasers with no dates, venues or event pages, so it was marked empty.

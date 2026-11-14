@@ -1,11 +1,8 @@
 # Gate
 
-1679 merged events (previous run 1517); 43 of 45 sources ran.
+1765 merged events (previous run 1679); 45 of 45 sources ran.
 
 ## Warnings
 
-- 2 source(s) never ran: eventbrite-boston-3, eventbrite-boston-5
-- eventbrite-boston: 116 events last run, 52 now
-- bostoncentral: 55 events last run, 23 now
-- luma-boston: status broken (The rig's fetch of the Luma ICS feed (https://api.lu.ma/ics/get?entity=discover&id=discplace-VWeZ1zUvnawYHMj) timed out (raw/luma-boston/FETCH_ERROR.txt), so ch)
-- cambridge-city: 91 events last run, 37 now
+- brookline-library: 102 events last run, 47 now
+- mfa: 107 events last run, 46 now

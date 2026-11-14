@@ -1,7 +1,4 @@
 status: ok
-Parsed Eventbrite Boston feed, 8 chunks, 52 events kept from 74 seen.
-Skipped as private, members-only or student-only: Mario Umana reunion, Rev. Burns Stanfield retirement events, Operation Midnight Hammered (HBS veterans), Green Energy Consumers meeting, Smart Woman Securities, Harvard Undergraduate Women in Business BOLD, herNetwork (student-focused), MBTA Christmas party. Also skipped: Shaloh House open house and Newtowne School tours (school admissions events for prospective parents, not general-interest).
-Skipped as courses, promos or no fitting category: Back Sacadas and Learn Argentine Tango courses, Building Romance, UltraSculpt pop-up, CLINK take-and-bake, WISE gala, EdVestors ceremony, West End Honoree Night, ALPFA year-end gala, Boston's Transgender Day of Remembrance vigil.
-Multi-day runs use the first in-window day as `date` with `endDate`. The duplicate Medical Congress listing (two ticket URLs) is kept once, under the three-day run.
-Venues not given by name (e.g. "Downtown Cambridge", "111 Harbor Way") use the address as the venue.
-Brighton addresses are filed under Boston, since Brighton is a Boston neighborhood.
+Parsed 14 chunks of Eventbrite Boston search results; kept 91 public in-person events inside 2026-11-13 to 2026-12-13.
+Skipped: restaurant/shop promos (prix fixe, bottomless brunch, Macy's gala, meal kits, cannabis shop party), classes and courses (tango, Pilates, tax training, workshops with no fit), professional-only conferences, symposia, galas and member-only events (MBTA, ALPFA, GABC, IDSA, AREPA, Biointron), a protest, a vigil, a religious gathering, and events with no clear category (sound bath, book club, Catan tournament, Majesty Presents).
+Judgment calls: nightclub "GET IN FREE" guestlist listings were kept as music events with the guestlist note in price; student-run conferences at Harvard and MIT were kept as tech & talks; Skate It Forward was skipped because its description refers to May 1 rather than the listed date.

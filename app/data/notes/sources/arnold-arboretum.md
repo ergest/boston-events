@@ -1,9 +1,6 @@
 status: ok
-Listing page (arboretum.harvard.edu/events/) is server-rendered with full event blocks for Nov 7 to Dec 5 2026 (13 usable events in window).
-Skipped: "Sustainability Spotlight: Geothermal Heating at Weld Hill" (Nov 17) because it is Members-Only.
-Skipped: Family Wellness Walk (Dec 19), outside the window ending 2026-12-07.
-Kept Waitlist events (Mushroom Hunt, Owl Prowl) as public events; they are listed as full, not cancelled.
-Kept "Arboretum Highlights Tour: Flora Way Loop" (Nov 13) and dropped the "Rescheduled" prefix from the title; the note is in the description.
-Price: the page states "All events at the Arboretum are free", so each record is "Free".
-Categories: family walks as "family"; birding, walks and tours as "sports & outdoors" (the source default); ink printing as "arts & theater"; lectures as "tech & talks".
-All venues are in Boston (Jamaica Plain), so city is "Boston".
+Listing page at arboretum.harvard.edu/events/ showed 9 public Boston events in the window (2026-11-13 to 2026-12-13); all are free.
+Skipped: Nov 17 "Sustainability Spotlight: Geothermal Heating at Weld Hill" (members-only).
+Nov 15 has two Arboretum Highlights Tour sessions (10:30 and 1:00); the 1:00 one is titled "(1:00 pm session)" so the checker's duplicate rule doesn't drop it.
+Lectures were given the "tech & talks" category; walks and tours use the default "sports & outdoors"; family walks use "family".
+Venue names use the location shown on the listing; no street addresses were shown.

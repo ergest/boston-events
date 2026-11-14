@@ -1,5 +1,5 @@
 status: ok
-Venue listing page (crossroadspresents.com) lists upcoming Brighton Music Hall shows, all in Boston at 158 Brighton Avenue, all music.
-Kept the 20 shows dated 2026-11-07 to 2026-12-05 (inside the window). Start time 19:00 or 20:00 as listed. Times are from the listing; no prices shown, so price is omitted.
-Ticketmaster event pages used as url. Shows dated after 2026-12-07 (Dec 8 onward, through 2028) are outside the window and were skipped.
-Note: the first chunk held 20 in-window shows; the first part file held 10 and a second part file holds the other 10.
+Listing page at crossroadspresents.com/pages/brighton-music-hall shows Ticketmaster-powered upcoming events for Brighton Music Hall, 158 Brighton Avenue, Boston.
+17 events fall in the window (2026-11-13 to 2026-12-13); all are music, all in Boston, all public concerts with ticket links.
+Excluded: ApolloRed1 (Nov 15) marked Cancelled on the page. Events after 2026-12-13 (Romare, Katherine Li, etc. through May 2028) are outside the window.
+Times taken from the listing as shown; no prices given on the listing, so price is omitted.

@@ -1,6 +1,5 @@
 status: ok
-Public Library of Brookline LibCal ICS feed read in 15 chunks (window 2026-11-07 to 2026-12-07). 102 events kept, all in Brookline.
-Skipped: events marked full or virtual (D&D "currently full" listings, Monday Midday Mystery, virtual Queer Reading Group and virtual job seekers group, Virtual Afternoon Book Group, A Taste of Poetry which is on Zoom); off-site ESL class (no venue city); staff-use and "unavailable" room blocks; administrative board meetings (LWVB, Brookline.News public meeting); book clubs, conversation groups, Gentle Chair Yoga (ongoing weekly class), Red Cross blood drive, La Leche League, Memory Cafe and DPW Energy Advocate table (no category fit).
-Calls made: recurring weekly programs (playgroup, storytime, Movie Matinee, Pups, Tech Time) are one record per listed occurrence, as the feed lists them. Babytime and Craft Club are single records with endDate. Program series such as Parent Support Group and 90-Second Newbery Film Club are kept per listed date.
-No prices shown in the feed except Free for the Chamber Music open mic, so price is omitted elsewhere. No street addresses in the feed, so address is omitted; venue is the room name from the feed.
-Descriptions are shortened from feed text, and some feed descriptions were truncated, so they describe only what was visible.
+ICS feed from LibCal (Public Library of Brookline) returned 14 chunks, 47 events kept, all in Brookline.
+Skipped recurring groups, classes, storytimes, playgroups and yoga, following the source notes. Also skipped staff and "Unavailable" bookings, board or club meetings, virtual sessions, the English class, and the full D&D group.
+Judgment calls: one-off drop-in or single-session programs were kept (e.g. LEGO Lovers, Pups @ Putterham, Canines at Coolidge Corner, Singalong-style items were skipped as series). Several recurring-looking drop-ins may still appear as one-offs in the feed, so their dates could repeat.
+Kept the Red Cross blood drive out because it fits no window category. Kept student and piano recitals under music.

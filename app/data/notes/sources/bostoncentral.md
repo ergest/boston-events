@@ -1,2 +1,2 @@
 status: ok
-Single-day calendar for 2026-11-07 (heading date applied to all). 23 in-city events kept; no times shown. Skipped out-of-area, truncated titles, and non-public items.
+Single-day calendar page (Nov 14, 2026 only); extracted in-city events using that date. Many are ongoing exhibits/markets with no times or venues shown, so venue is approximate and times omitted.

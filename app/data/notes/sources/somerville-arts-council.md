@@ -1,3 +1,3 @@
 status: thin
-The events listing (somervilleartscouncil.org/events/) returned one event in list view: Somerville Lantern Parade, Dec 17, 2026, Community Path at Cedar St. That is after the window end (2026-12-07), so it is skipped.
-The calendar grid showed no other dated events in the window. Category filter links appear as names without URLs in the fetched markdown, so I could not visit them. Result: 0 usable events.
+The events page loaded and lists one upcoming event: Somerville Lantern Parade, 2026-12-17 at Community Path at Cedar St.
+That date falls after the window end (2026-12-13), so it was excluded. No other events were listed; the calendar's other entries are category filters only.

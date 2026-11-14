@@ -1,5 +1,5 @@
 status: ok
-Read the boston.gov/events listing (2 page chunks, window Nov 7 – Dec 7, 2026). Kept 8 in-person public events, all in Boston: Fixit Clinics (Hyde Park, Artisans Asylum), Pumpkin Smash, Boston Veterans Parade, NOW OR NEVER: POWERHOUSE, CPA Networking Night, Fall Foliage Walk (Franklin Park), Urban Wilds Strategic Plan Open House.
-Skipped: abutters/zoning meetings and neighborhood association meetings (administrative), virtual-only items (Business Certification office hours, credit workshop on Zoom), canceled Digital Literacy Workshop (Nov 9 and Nov 11), government service clinics that fit no category (Medicare Open Enrollment, MassHealth enrollment), Age Strong Memory Café (support group, no fitting category), and the in-person "Build Your Credit" workshop (Nov 12, 30 Dimock St) because its only link is the Zoom registration for a virtual occurrence.
-Judgment calls: CPA Networking Night filed as "tech & talks"; Urban Wilds open house filed as "sports & outdoors" and linked to its Eventbrite page; Fixit Clinics filed as "tech & talks".
-Only 8 usable events, all in Boston, so no events for the other allowed cities from this source.
+Listing at https://www.boston.gov/events has 2 chunks; 4 usable Boston in-person events kept.
+Kept: Caminantes / Wayfarers unveiling (Nov 14), two free BPL bike repair workshops (Nov 17 East Boston, Nov 18 Mattapan), and The Future of Construction Technology panel (Nov 18).
+Judgment calls: bike repair workshops filed under "sports & outdoors". Mattapan workshop lists end time 5:39pm, recorded as 17:39 as shown. Construction panel url is its forms.gle registration link, since the listing gives no other page.
+Skipped: abutters and zoning meetings, Mayor's Office of Housing community meetings (virtual), virtual clinics and workshops, phone-only consultations, canceled Digital Literacy Workshop, Medicare clinic and BPL career services (not in window categories), carbon monoxide alarm giveaway (no venue).
