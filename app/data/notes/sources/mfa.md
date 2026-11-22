@@ -1,5 +1,8 @@
 status: ok
-MFA exhibitions page and programs pages 0-4 parsed (programs calendar covers Nov 13 - Dec 3, 2026).
-- Exhibitions: 9 "Through <date>" exhibitions recorded with date 2026-11-13 and endDate; Ongoing galleries skipped.
-- Programs: tours, films, talks, concerts, family/drop-in activities kept. Skipped online-only, member-only (Member Hours, Shopping Days, virtual member lecture), studio art classes, home school workshops, educator workshops.
-- Same-day tours/performances with identical titles were collapsed to the first slot (checker rejects duplicates).
+Listing pages fetched fine: /exhibitions plus program calendar pages 0-4 (Nov 20 - Dec 13, 2026).
+- 10 exhibitions with "Through <date>" recorded once each (date = 2026-11-21, endDate = closing date); "Ongoing" galleries skipped.
+- Programs: public tours, drop-in art making, Discovery Cart, films, concerts, lectures, gallery talks, family programs. Each occurrence is its own record.
+- Skipped: member-only events (Member Hours, Member Shopping Days, Member Holiday Tea), online-only events, studio art classes/workshops, educator workshops, and the Beyond the Spectrum teen/kid sessions (specialized access programs).
+- Wicked Queer Fall Film Frolic: recorded the individual films on Nov 21-22 instead of the series entry that began Nov 20.
+- Prices not shown on the listing, so omitted. Sold-out Millennium Gospel Choir shows are included, with a note in the description.
+- The calendar pages only reach Dec 13, so the rest of the window has only exhibitions.

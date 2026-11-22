@@ -1,7 +1,6 @@
 status: ok
-ICS feed https://cambridgeusa.org/events/?ical=1 returned 15 in-window events across two chunks; 11 kept.
-Skipped: U.S. Citizenship Course (Harvard Art Museums, recurring class, fits no category).
-Also skipped the 2026-11-15 duplicate of the MIT Museum exhibition and the MIT Museum runs repeated per day (see below).
-MIT Museum exhibitions (Remembering the Future, AI: Mind the Gap) appear once per day in the feed; recorded once on 2026-11-14 without endDate because the feed gives no run end date. The 2026-11-15 duplicates were not added.
-Duplicates with the harvard and mit feeds were not checked, since other sources' files are out of scope for this run.
-Addresses taken from the feed locations; the Cambridge KiOSK entry has only "Harvard Square" because the feed address "0 Harvard Square" is not a valid street number.
+The ICS feed (cambridgeusa.org/events/?ical=1) returned 2 chunks covering 2026-11-21 to 2026-11-25 only, so events after 11-25 were not visible to me; 7 records came out.
+Kept 7: BalletX, Pipo Romero, Boulez at 100 (Cambridge music/arts), Central Square Farmers Market (only the 11-23 Monday is in the feed), the Central Square Food and Mural Arts Tour (14:00-16:00 per its event page, not the generic "Tuesday 7 p.m." line in its text), and two MIT Museum exhibitions.
+The MIT Museum exhibitions ("Remembering the Future", "AI: Mind the Gap") appear once per day in the feed. I wrote one record each, dated 2026-11-22, without endDate because neither event page gives the run's end date; the feed's daily entries past 11-22 were treated as repeats.
+Duplicates against the harvard and mit feeds were not checked, since the rule against reading other sources' files prevents it; the merge step should catch overlap with the MIT Museum exhibitions.
+Skipped repeat days of the exhibitions and no other events; no fetch errors.

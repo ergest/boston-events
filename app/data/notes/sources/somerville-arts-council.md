@@ -1,3 +1,4 @@
-status: thin
-The events page loaded and lists one upcoming event: Somerville Lantern Parade, 2026-12-17 at Community Path at Cedar St.
-That date falls after the window end (2026-12-13), so it was excluded. No other events were listed; the calendar's other entries are category filters only.
+status: ok
+Listing page (events calendar, list view) showed 3 upcoming events, all in Somerville and inside the window: Arts Community Gathering (Dec 8, Warehouse XI, free), Somerville Lantern Parade (Dec 17, Community Path at Cedar St), Illuminations Bike Tour (Dec 19, Prospect Hill Park, sports & outdoors).
+Warehouse XI is assumed to be in Somerville; the source notes default to Somerville. No address shown, so none recorded.
+Lantern Parade has no price shown, so none recorded. Booking links on the gathering point to an anchor on its own page, so no registerUrl was set.

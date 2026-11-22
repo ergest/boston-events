@@ -1,6 +1,5 @@
 status: ok
-Listing page at arboretum.harvard.edu/events/ showed 9 public Boston events in the window (2026-11-13 to 2026-12-13); all are free.
-Skipped: Nov 17 "Sustainability Spotlight: Geothermal Heating at Weld Hill" (members-only).
-Nov 15 has two Arboretum Highlights Tour sessions (10:30 and 1:00); the 1:00 one is titled "(1:00 pm session)" so the checker's duplicate rule doesn't drop it.
-Lectures were given the "tech & talks" category; walks and tours use the default "sports & outdoors"; family walks use "family".
-Venue names use the location shown on the listing; no street addresses were shown.
+Listing at https://arboretum.harvard.edu/events/ is server-rendered markdown with full event details (dates, times, locations, event URLs, ticket links). 35 events total, spanning Nov 2026 to Mar 2027.
+Kept 11 public events inside the window (2026-11-21 to 2026-12-21), all in Boston, all free.
+Skipped 2 members-only events in the window (Growing Plants from Hardwood Cuttings and Owl Prowl on Dec 13) and events after 2026-12-21 (Jan–Mar 2027).
+Categories: lectures and tours as tech & talks or sports & outdoors, family programs as family. Addresses are not shown on the listing, so none recorded.

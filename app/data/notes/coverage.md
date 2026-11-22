@@ -1,60 +1,60 @@
 # Coverage
 
-Window 2026-11-13 → 2026-12-13. Target: at least 3 events per city.
+Window 2026-11-21 → 2026-12-21. Target: at least 3 events per city.
 
 | City | Total | music | arts & theater | food & drink | festivals & markets | family | tech & talks | sports & outdoors |
 |---|---|---|---|---|---|---|---|---|
-| Boston | 1069 | 371 | 291 | 129 | 60 | 63 | 65 | 90 |
-| Cambridge | 419 | 159 | 119 | 21 | 9 | 24 | 78 | 9 |
-| Somerville | 120 | 67 | 30 | 5 | 7 | 5 | 3 | 3 |
-| Brookline | 102 | 22 | 37 | 6 | 2 | 29 | 5 | 1 |
-| Medford | 35 | 6 | 5 | 6 | 2 | 0 | 8 | 8 |
-| Malden | 20 | 5 | 4 | 2 | 4 | 2 | 1 | 2 |
+| Boston | 1012 | 334 | 273 | 143 | 75 | 78 | 40 | 69 |
+| Cambridge | 346 | 149 | 105 | 24 | 9 | 20 | 35 | 4 |
+| Somerville | 121 | 59 | 25 | 12 | 12 | 4 | 2 | 7 |
+| Brookline | 130 | 28 | 41 | 5 | 2 | 46 | 8 | 0 |
+| Medford | 27 | 5 | 4 | 2 | 3 | 0 | 6 | 7 |
+| Malden | 16 | 4 | 4 | 3 | 2 | 2 | 1 | 0 |
 
 ## Events per source (before merge)
 
-- do617: 174
-- do617-2: 93
-- do617-3: 85
-- do617-4: 142
-- do617-5: 147
-- do617-6: 79
-- do617-7: 94
-- do617-8: 113
-- boston-calendar: 57
-- allevents-boston: 29
-- eventbrite-boston: 91
-- eventbrite-boston-2: 89
-- eventbrite-boston-3: 113
-- eventbrite-boston-4: 68
-- eventbrite-boston-5: 96
-- bostoncentral: 26
-- luma-boston: 11
-- artsboston: 5
-- malden-events: 5
-- fever-boston: 56
-- boston-gov: 4
+- do617: 127
+- do617-2: 55
+- do617-3: 74
+- do617-4: 114
+- do617-5: 114
+- do617-6: 92
+- do617-7: 93
+- do617-8: 112
+- boston-calendar: 79
+- allevents-boston: 44
+- eventbrite-boston: 92
+- eventbrite-boston-2: 81
+- eventbrite-boston-3: 70
+- eventbrite-boston-4: 92
+- eventbrite-boston-5: 70
+- bostoncentral: 23
+- luma-boston: 5
+- artsboston: 6
+- malden-events: 7
+- fever-boston: 48
+- boston-gov: 6
 - open-newbury: 1
-- bpl: 13
-- cambridge-city: 38
-- somerville-city: 5
-- brookline-library: 47
-- medford-city: 3
-- mit: 46
-- northeastern: 32
-- harvard: 108
-- bu-spark: 4
-- tufts: 13
-- mfa: 46
-- ica: 22
-- mos: 7
-- arnold-arboretum: 9
-- bso: 8
-- boch-center: 13
-- brighton-music-hall: 17
-- assembly-row: 8
-- patch-malden: 10
-- brookline-news: 24
-- somerville-arts-council: 0
-- cambridge-tourism: 11
-- boston-public-market: 10
+- bpl: 16
+- cambridge-city: 32
+- somerville-city: 6
+- brookline-library: 87
+- medford-city: 4
+- mit: 29
+- northeastern: 21
+- harvard: 68
+- bu-spark: 13
+- tufts: 8
+- mfa: 102
+- ica: 32
+- mos: 4
+- arnold-arboretum: 11
+- bso: 9
+- boch-center: 12
+- brighton-music-hall: 12
+- assembly-row: 12
+- patch-malden: 6
+- brookline-news: 16
+- somerville-arts-council: 3
+- cambridge-tourism: 7
+- boston-public-market: 34

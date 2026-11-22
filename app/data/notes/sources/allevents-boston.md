@@ -1,3 +1,4 @@
 status: ok
-Listing page parsed in 2 chunks; 29 events kept (concerts, theatre, comedy, sports, one talk). All Boston venues; no other cities appeared.
-Skipped nightclub/bar-crawl parties, conferences (trade/industry), and the one-day-listed Thanksgiving parties. Prices only where shown; no addresses on the listing.
+Listing page of allevents.in/boston parsed in 3 chunks; 44 events kept, all in Boston (venues in Boston proper).
+Skipped: events with no venue/city shown (e.g. Thanksgiving Eve bar crawl, Dorchester reindeer show), nightclub parties, church services, other cities (Quincy, Easthampton), duplicate Dirty Dancing/Brett Goldstein listings.
+Comedy mapped to "arts & theater". Multi-show listings use the first shown date/time. Times only as shown on the listing.

@@ -1,8 +1,6 @@
 status: ok
-Read all 8 chunks of the Trumba ICS feed (events.tufts.edu), 2026-11-13 to 2026-12-13. Kept public, in-person events in Medford/Somerville/Boston that have their own page link.
-Many public events (concerts, recitals, student-run shows) had no URL in the feed, and url is required, so they were dropped. I did not build links.
-Dropped 5 Blood Wedding performances: the only link is "www.tuftsTDPStickets.com" with no scheme, and the checker requires http(s).
-Skipped non-public, student/staff-only, online-only, holiday and cancelled entries.
-Fall Dance Concert (Nov 20 and 21) is listed at the Medford/Somerville campus with a Zoom link; venue is recorded as the campus and city as Medford, which is inferred.
-"Lunch with Sandi Dubowsky" is filed under Somerville, per the feed's City field, and has no start time.
-Fares Center conference was checked on its detail page: open to the public with a registration form, Medford.
+Read the Trumba ICS feed (6 chunks, 56 events) for 2026-11-21 to 2026-12-21. Kept 8 public, general-interest events in Medford.
+Dropped events with no URL in the feed (many public concerts, recitals, Opera Ensemble, Jumbo Knish Factory, Gumbo, Chamber Orchestra, Early Music, Terri Lyne Carrington colloquium, Katherine Bergeron colloquium, Family Wind Ensemble, Tufts Symphony, Tufts Youth Philharmonic, Community Music Showcase). A url is required, and the feed gives none for these.
+Dropped the Blood Wedding performances (Balch Arena Theater, Dec 3–6). The feed's only link is the bare domain www.tuftsTDPStickets.com, not an event page, and the checker needs a full http(s) URL.
+Dropped the Time Immemorial symposium (venue TBA) and admissions, staff, faculty, student-only and Open to Public: No events.
+Category defaulted to "tech & talks" for lectures; arts and performance events use "arts & theater".

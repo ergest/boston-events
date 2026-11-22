@@ -1,4 +1,6 @@
 status: ok
-Read the Assembly Row events iCal feed: 11 events in the window, all in Somerville. Kept 8.
-Skipped: Space Out Adult Night at LEGO (adults-only attraction night, fits no category), Le Vian trunk show at Kay Jewelers (retail sale), Giving Trees with the YMCA (donation program, not an event).
-Multi-week items (Live Music at The Row Hotel, Makers + Mocktails) are one record per date in the feed. Ugly Sweater Crawl and Santa's Shed are categorized as food & drink and family respectively.
+Assembly Row iCal feed returned 13 in-window events across 2 chunks; 12 kept, 1 skipped.
+Skipped: Le Vian Trunk Show @ Kay (retail jewelry trunk show, fits no category).
+Giving Trees with the YMCA runs through 2027-01-01 per its description; the feed has no end date, so it is recorded on 2026-11-27 with the run described in the text.
+Several events have no venue address in the feed; venue is "Assembly Row" in those cases.
+Makers + Mocktails series is categorized as arts & theater (hands-on craft workshops).

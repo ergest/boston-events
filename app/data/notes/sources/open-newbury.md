@@ -1,4 +1,5 @@
 status: thin
-The boston.gov Open Newbury Street page lists summer pedestrian Sundays (July-October 2026), all outside the 2026-11-13 to 2026-12-13 window.
-Only in-window item: Holiday Stroll on 2026-12-06, rain makeup 2026-12-13. Recorded as one event; its url is the listing page because the source has no separate event page.
-Holiday Stroll start/end times and price are not stated on the page, so they are omitted.
+Boston.gov Open Newbury Street page fetched fine, with one chunk of markdown.
+Only in-window dated item is the Holiday Stroll on Sunday, December 6, 2026; included as one record. Its makeup date, December 13, is conditional and noted in the description only.
+Summer Sundays (July to October) are outside the window and were skipped, as was the general program description.
+Holiday Stroll hours are not stated separately (10 a.m. to 6 p.m. is given for the summer program), so startTime and endTime are omitted.

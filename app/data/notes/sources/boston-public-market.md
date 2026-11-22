@@ -1,5 +1,5 @@
 status: ok
-The events page at bostonpublicmarket.org/events/ shows a November month grid plus a list section. The list section links event pages only for Nov 14-18, giving 10 usable events, all in Boston.
-The grid entries for Nov 1-30 (kids' hours, face painting, trivia, tours, Thanksgiving brunch, holiday pop-up markets, etc.) have no event links in the fetched markdown, so they were skipped rather than given the listing URL. Events dated after Nov 18 are only in the grid.
-Blood donor drive (Nov 13) was skipped as it has no link and no matching category.
-No prices or street addresses were shown in the listing, so those fields were omitted.
+The events page is a month-grid calendar with the November view, which runs through Dec 5. Only a handful of entries carry their own event link, so the rest use the listing URL https://bostonpublicmarket.org/events/ as their url.
+Dec 6-21 is not visible in the fetched page (the grid stops at Dec 5), so later December events are missing. The December printable calendar linked from the page was not opened.
+Holiday Pop-Up Market, Face Painting and similar repeats are one record per date shown, not one multi-day run, because the grid lists them as separate days.
+Categories: face painting, kids' hours and the magician are family; tastings, teas, trivia and classes are food & drink; craft clubs and meetups are arts & theater; sing-alongs and the Berklee live set are music.

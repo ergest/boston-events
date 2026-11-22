@@ -1,5 +1,6 @@
 status: ok
-The City of Somerville events page is a single listing page with about 20 items, all dated 13-16 Nov 2026; the listing ends there.
-Kept 5 events with detail-page venues: Latin Dance, Movie Day, FDIC: Money Smart (all Holland Street Center), Free Inclusive Dance Class (TAB Building), El Día de Canción Criolla (Upstairs at Bow).
-Skipped: school committee, appointment committee and neighborhood meeting (board/hearing/civic meetings); hazardous waste drop-off and vaccine clinic (no category fits); Paint Pickup Day (giveaway, no category fits); virtual Nutrition and General Exercise classes (online only).
-Skipped without a venue: recurring Council on Aging General Exercise, Coffee & Conversation, Nutrition at Ralph & Jenny, and Financial Literacy Workshop. Listing shows no venue address and I had no detail fetches left to check them.
+Fetched https://www.somervillema.gov/events. The listing showed only events on Nov 23-24, 2026 (one chunk, no further pages seen), so later dates in the window may be missing from this source.
+Kept 6 in-person public records (8 sessions, with the 11am General Exercise and 10am Yoga sessions folded into their 9am records because the checker treats same title/date/city as duplicates). Venue and address for Holland Street classes come from the event detail pages; Ralph & Jenny Center has no address on the listing, so none is given.
+Skipped: virtual classes (Virtual Nutrition, Virtual General Exercise, Virtual Nutrition Make-up), Veterans' Group (veterans only), Bingo at Ralph & Jenny (fits no category), Coffee & Conversation (fits no category), board/commission meetings and hearings (Retirement Board, Human Rights Commission subcommittee, Community Preservation Committee, Urban Design Commission (canceled), City Council, 84 Broadway neighborhood meeting).
+The Council on Aging classes are free and not shown as members-only, but several are aimed at older adults; the listing gives no age requirement.
+Detail pages used: 5 of 5.

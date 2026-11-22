@@ -1,6 +1,5 @@
 status: ok
-Listing page https://www.bochcenter.org/events covers Wang and Shubert theatres and the Emerson Cutler Majestic (all Boston). 13 in-window events kept: 10 in part 1, 3 in part 2.
-Skipped: Prateek Kuhad (CANCELLED, Nov 14); everything from January 2027 on; November calendar entries before Nov 13 (Patrick Droney, Gregg Allman, Dante Gebel, BEAT).
-Multi-day runs written as one record with endDate: Sound of Music, Cirque Dreams, Brett Eldredge, Dickens' A Christmas Carol, Urban Nutcracker.
-Start times added from the November calendar only where a single performance time was shown (Lucy Darling, Punch Brothers, Peter Wolf, Jinkx & DeLa). Times left out where several showtimes were listed.
-Addresses and prices are not shown on the listing, so omitted. Registration links point to Ticketmaster or the Emerson box office as linked.
+Listing page https://www.bochcenter.org/events served as markdown in two chunks; all 12 in-window shows were Wang/Shubert/Emerson Cutler Majestic theatre events in Boston.
+Skipped shows dated after 2026-12-21 (Shen Yun Dec 26-28 onward, PAW Patrol, Beetlejuice, and everything in 2027).
+Listing shows dates only, no start/end times, so times and addresses were omitted rather than fetched.
+Music category used for Peter Wolf, Brett Eldredge and NieR; comedy and theatre shows use the default arts & theater.

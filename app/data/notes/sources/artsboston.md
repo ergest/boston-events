@@ -1,6 +1,4 @@
 status: ok
-Listing page had 5 in-window events in listed cities (Boston, Cambridge, Medford), all dated 2026-11-13 as shown.
-Skipped listings in Beverly, Foxboro, Norwood, Worcester, Rockport, Salem and Northampton, which are outside the cities.
-Skipped "The Soul, Enchanted" (Follen Church) because the listing shows no city.
-Skipped the featured "Continuum" (Lam Dance Works, Emerson Paramount Center, Nov 14-15) because the listing shows no city for it.
-Page 2 was only Instagram post teasers with no dates, venues or event pages, so it was marked empty.
+The listing page (calendar.artsboston.org) showed 15 events, all dated 2026-11-21 under "UPCOMING EVENTS". 6 are in the listed cities (Boston, Roxbury as Boston, Cambridge); the other 9 are in Plymouth, Norwood, New Bedford, Rockport, Beverly, Newton, Brewster and Reading, so they were skipped.
+The listing has a "Load More" button, and the rest of the window (2026-11-22 to 2026-12-21) was not in the fetched page, so later events are not captured. Chunk 2 held only Instagram teasers with no event data.
+Organizer "OFFICIAL WEBSITE" links were used as `url` where present, and the BosTix event page where none was given. No prices or times were shown, so none were filled in.

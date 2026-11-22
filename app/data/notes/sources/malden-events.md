@@ -1,4 +1,6 @@
 status: ok
-Listing page (maldenevents.com) is server-rendered with events and VIEW links. Kept 5 events: ping pong tournament (Nov 14), potluck (Nov 21), three Murder Mystery Co. dinner shows (Nov 20, Dec 4 in window), and Bread of Life craft fair (Dec 6). Dec 18 show dropped as outside window.
-Skipped: recurring Tai Chi, Chinese Knots and Malden Community Gathering (classes/meetings); Boston-venue events (Aloft Seaport conference, Dorchester Brewing dinner show, Boch Wang Theatre Shen Yun, all outside Malden); Sip & Shop (Junior Aid Association, Malden not confirmed); Friendsgiving Dessert Party (Community City Church, city not confirmed).
-Assumed Malden for Exchange Street Bistro and Bread of Life from the Exchange Street region page and the CITYOFMALDEN tag; no addresses were shown.
+Listing page is server-rendered with all upcoming events; window covers Nov 21 to Dec 21, 2026 (Shen Yun on Dec 26 is outside).
+Kept 7 events: 2 on Nov 21, Bread of Life craft fair, From Strangers to Neighbors talk, Murder Mystery dinner shows on Dec 4 and Dec 18, Winter Musical Showcase at MAP.
+Skipped: recurring classes (Chinese Knots Workshop, Tai Chi), the weekly Malden Community Gathering (no category fit), Business Front Door Office Hours (business networking).
+Murder Mystery Co. appears twice on each of Dec 4 and Dec 18 under different URLs with identical details; kept the first URL for each date.
+Addresses and prices were not shown on the listing, so they are omitted except "Free" for the Potluck Night.

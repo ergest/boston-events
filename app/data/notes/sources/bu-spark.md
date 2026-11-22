@@ -1,6 +1,5 @@
 status: ok
-Listing page at https://www.bu.edu/spark/events/ fetched fine; events are in static markdown with no per-event dates for the weekly series.
-Weekly Wednesday sessions (Cookie O'Clock, Tech Innovation Hours, Tech Talk) are recorded once, dated 2026-11-18 (first Wednesday in the window), with the weekly schedule in the description. Not expanded into each Wednesday.
-Demo Day is Friday, December 11, 2026 (in window), from the listing and its detail page. The page gives no start time, so none is recorded.
-Code & Tell (October 7) and STEM Splash (September 13) fall outside the window and were skipped.
-Spark! Space Hours are not events, and the weekly series' Eventbrite/ticket links were not shown for them, so url points to the listing page.
+Listing page (page-1.md) shows a weekly Wednesday series (Tech Talk, Cookie O'Clock, Tech Innovation Hours) with times but no dates, plus Code & Tell (only Oct 7, outside window), STEM Splash (Sept 13, past) and Demo Day (Fri Dec 11, no time listed).
+Recorded each weekly event for the in-window Wednesdays (Nov 25, Dec 2, 9, 16) using the listing URL, since no per-event page exists. Dec 2 Tech Talk comes from the Eventbrite organizer page (linked from the listing), which confirms it at 6 PM, so it is recorded with its Eventbrite URL in place of the weekly entry.
+Caveats: Nov 25 falls the week of Thanksgiving and Dec 16 during finals, so those weekly dates may not run. Cookie O'Clock was filed under food & drink rather than the default category.
+Demo Day has no start time on its page, so startTime is omitted. No December Code & Tell appears on the listing or organizer page.

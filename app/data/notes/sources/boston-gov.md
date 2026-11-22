@@ -1,5 +1,4 @@
 status: ok
-Listing at https://www.boston.gov/events has 2 chunks; 4 usable Boston in-person events kept.
-Kept: Caminantes / Wayfarers unveiling (Nov 14), two free BPL bike repair workshops (Nov 17 East Boston, Nov 18 Mattapan), and The Future of Construction Technology panel (Nov 18).
-Judgment calls: bike repair workshops filed under "sports & outdoors". Mattapan workshop lists end time 5:39pm, recorded as 17:39 as shown. Construction panel url is its forms.gle registration link, since the listing gives no other page.
-Skipped: abutters and zoning meetings, Mayor's Office of Housing community meetings (virtual), virtual clinics and workshops, phone-only consultations, canceled Digital Literacy Workshop, Medicare clinic and BPL career services (not in window categories), carbon monoxide alarm giveaway (no venue).
+Listing at boston.gov/events is server-rendered and showed entries from Nov 23 to Dec 2, 2026 across two chunks; the rest of the window is not covered by this listing. Most entries are non-qualifying: virtual Zoom sessions, zoning abutter hearings, cancelled workshops, and recurring office hours.
+Kept 6 in-person public events in the window: four holiday tree and lighting events, World AIDS Day 2026 (arts & theater), and a resume workshop (tech & talks).
+Judgment calls: skipped Medicare Open Enrollment clinics, Age Strong Memory Cafe, and the dementia caregiver support group, since none fits a listed category. Resume workshop venue name is inferred from its "in partnership with Goodwill Career Center" line. Its url is the listing's "Event website" link, whose slug reads "writing-resumes-part-ii" while the title is "Refining Your Resume"; copied as shown.
