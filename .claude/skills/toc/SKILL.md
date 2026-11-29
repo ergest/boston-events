@@ -25,7 +25,7 @@ If unsure, recommend Path B when the goal itself is fuzzy or the UDEs feel subje
 
 Ask:
 
-1. What is the system we're analyzing? (a relationship, a career, a business, a decision)
+1. What is the system we're analyzing? (a relationship, a career, a business, a decision, a situation)
 2. What are the Undesirable Effects (UDEs) — the observable symptoms that tell you something is wrong? Aim for 3–7 concrete, present-tense UDE statements. Each must be a complete sentence describing something that exists in reality right now.
 3. For each UDE, test with CLR #2 (Entity Existence): Is this a real, observable condition — not an interpretation, not a cause, not a solution?
 
