@@ -44,6 +44,7 @@ export function fetchPage(url, { browser = 'auto', trimParagraphs = 0 } = {}) {
   // (still true with --no-first-run, --use-mock-keychain and --password-store=basic).
   const b = spawnSync(bin, ['--headless=new', '--disable-gpu', `--user-agent=${UA}`, '--virtual-time-budget=10000', '--dump-dom', url], { encoding: 'utf8', timeout: 90000, maxBuffer: 64 << 20 });
   if (b.error || b.signal || b.status !== 0) removeOrphanProfile(bin, b.pid);
+  removeOrphanCaches(bin);
   const html = b.stdout ?? '';
   const markdown = html ? htmlToMarkdown(html, url) : '';
   const rendered = { markdown, how: 'browser', error: b.error ? `browser: ${b.error.code}` : CHALLENGE.test(text(html).slice(0, 2000)) ? 'browser got a bot challenge page' : '' };
@@ -55,11 +56,17 @@ export function fetchPage(url, { browser = 'auto', trimParagraphs = 0 } = {}) {
 // it behind (~100 MB each, in e.g. ~/Library/Application Support/BraveSoftware/Brave-Browser-headless).
 // The profile's SingletonLock names the process that owns it ("<host>-<pid>"), so only this run's
 // profile is removed, never one belonging to a browser still running in parallel.
+function headlessDirs(bin) {
+  const mac = process.platform === 'darwin';
+  const vendor = /brave/i.test(bin) ? join('BraveSoftware', 'Brave-Browser') : /chromium/i.test(bin) ? 'Chromium' : mac ? join('Google', 'Chrome') : 'google-chrome';
+  const app = mac ? join(homedir(), 'Library', 'Application Support') : join(homedir(), '.config');
+  const cache = mac ? join(homedir(), 'Library', 'Caches') : join(homedir(), '.cache');
+  return { profiles: join(app, `${vendor}-headless`), caches: join(cache, `${vendor}-headless`) };
+}
+
 function removeOrphanProfile(bin, pid) {
   if (!pid) return;
-  const app = process.platform === 'darwin' ? join(homedir(), 'Library', 'Application Support') : join(homedir(), '.config');
-  const vendor = /brave/i.test(bin) ? join('BraveSoftware', 'Brave-Browser') : /chromium/i.test(bin) ? 'Chromium' : process.platform === 'darwin' ? join('Google', 'Chrome') : 'google-chrome';
-  const root = join(app, `${vendor}-headless`);
+  const root = headlessDirs(bin).profiles;
   let dirs = [];
   try { dirs = readdirSync(root).filter((d) => d.startsWith('scoped_dir')); } catch { return; }
   for (const d of dirs) {
@@ -74,6 +81,17 @@ function removeOrphanProfile(bin, pid) {
     } catch {}
     rmSync(dir, { recursive: true, force: true });
   }
+}
+
+// Each temporary profile also gets a disk cache of the same name (~/Library/Caches/...-headless/
+// scoped_dirXXXXXX), which the browser leaves behind even on a normal exit (420 had piled up, 1.7 GB).
+// A cache whose profile is gone belongs to a browser that has exited, so it is safe to remove; one
+// whose profile still exists may belong to a browser running in parallel and is kept.
+function removeOrphanCaches(bin) {
+  const { profiles, caches } = headlessDirs(bin);
+  let dirs = [];
+  try { dirs = readdirSync(caches).filter((d) => d.startsWith('scoped_dir')); } catch { return; }
+  for (const d of dirs) if (!existsSync(join(profiles, d))) rmSync(join(caches, d), { recursive: true, force: true });
 }
 
 // Caps the plain text that follows each heading or list item at n characters (0 = keep all), so a
