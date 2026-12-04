@@ -4,7 +4,9 @@
 //   import { fetchPage } ...   returns { markdown, how, error }
 // Links are kept as absolute [text](url), because check.mjs grounds event links in the page text.
 import { spawnSync } from 'node:child_process';
-import { existsSync } from 'node:fs';
+import { existsSync, readdirSync, readlinkSync, rmSync } from 'node:fs';
+import { homedir } from 'node:os';
+import { basename, dirname, join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { trimPage } from './pagetrim.mjs';
 
@@ -38,13 +40,40 @@ export function fetchPage(url, { browser = 'auto', trimParagraphs = 0 } = {}) {
   }
   const bin = BROWSERS.find((b) => existsSync(b));
   if (!bin) return finish({ ...best, error: best.error || 'page looks like a JavaScript shell and no local browser was found (set BROWSER)' });
-  // Headless mode uses its own temporary profile; a fresh --user-data-dir hangs Brave on first-run setup.
+  // Headless mode uses its own temporary profile; a fresh --user-data-dir hangs Brave on first-run setup
+  // (still true with --no-first-run, --use-mock-keychain and --password-store=basic).
   const b = spawnSync(bin, ['--headless=new', '--disable-gpu', `--user-agent=${UA}`, '--virtual-time-budget=10000', '--dump-dom', url], { encoding: 'utf8', timeout: 90000, maxBuffer: 64 << 20 });
+  if (b.error || b.signal || b.status !== 0) removeOrphanProfile(bin, b.pid);
   const html = b.stdout ?? '';
   const markdown = html ? htmlToMarkdown(html, url) : '';
   const rendered = { markdown, how: 'browser', error: b.error ? `browser: ${b.error.code}` : CHALLENGE.test(text(html).slice(0, 2000)) ? 'browser got a bot challenge page' : '' };
   const score = (m) => dateCount(m) * 1e6 + m.length;
   return finish(score(markdown) > score(best.markdown) ? rendered : best);
+}
+
+// A browser that exits normally deletes its temporary profile, but one killed by the timeout leaves
+// it behind (~100 MB each, in e.g. ~/Library/Application Support/BraveSoftware/Brave-Browser-headless).
+// The profile's SingletonLock names the process that owns it ("<host>-<pid>"), so only this run's
+// profile is removed, never one belonging to a browser still running in parallel.
+function removeOrphanProfile(bin, pid) {
+  if (!pid) return;
+  const app = process.platform === 'darwin' ? join(homedir(), 'Library', 'Application Support') : join(homedir(), '.config');
+  const vendor = /brave/i.test(bin) ? join('BraveSoftware', 'Brave-Browser') : /chromium/i.test(bin) ? 'Chromium' : process.platform === 'darwin' ? join('Google', 'Chrome') : 'google-chrome';
+  const root = join(app, `${vendor}-headless`);
+  let dirs = [];
+  try { dirs = readdirSync(root).filter((d) => d.startsWith('scoped_dir')); } catch { return; }
+  for (const d of dirs) {
+    const dir = join(root, d);
+    let owner = '';
+    try { owner = readlinkSync(join(dir, 'SingletonLock')); } catch { continue; }
+    if (!owner.endsWith(`-${pid}`)) continue;
+    try {
+      // The socket sits in its own temp folder, e.g. $TMPDIR/com.brave.Browser.nzvFiU
+      const sock = dirname(readlinkSync(join(dir, 'SingletonSocket')));
+      if (/^(com|org)\.[\w.]+\.\w{6}$/.test(basename(sock))) rmSync(sock, { recursive: true, force: true });
+    } catch {}
+    rmSync(dir, { recursive: true, force: true });
+  }
 }
 
 // Caps the plain text that follows each heading or list item at n characters (0 = keep all), so a
