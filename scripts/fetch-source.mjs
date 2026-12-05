@@ -307,6 +307,8 @@ function parseEventbrite(html) {
       location: [r.primary_venue?.name, a.address_1, a.city, a.region].filter(Boolean).join(', ') || undefined,
       url: r.url.replace(/^https?:\/\/(www\.)?eventbrite\.[a-z.]+/, 'https://www.eventbrite.com').split('?')[0],
       description: unescape(r.summary ?? '').slice(0, 400) || undefined,
+      // e.g. "Music / Jazz / Concert or Performance": Eventbrite's category, subcategory and format.
+      feedCategories: ['EventbriteCategory', 'EventbriteSubCategory', 'EventbriteFormat'].map((p) => (r.tags ?? []).find((t) => t.prefix === p)?.display_name).filter(Boolean).join(' / ') || undefined,
     };
     out.push(JSON.parse(JSON.stringify(rec)));
   }
