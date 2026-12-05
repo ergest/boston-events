@@ -1,10 +1,9 @@
-// Fetches one registry source for its codon's agent. Full copies go to ground/<id>/ (used by
-// check.mjs and fetch-detail.mjs for grounding); the agent gets small chunks from chunks/<id>/,
-// one at a time through chunk.mjs, so its context stays small on a local model:
+// Fetches one registry source (run by run.mjs prepare, from work/). Full copies go to ground/<id>/
+// (used by check.mjs for grounding); chunks/<id>/ holds small pieces for Claude to read one at a time:
 //   ics  → chunks/<id>/events-N.json (at most CHUNK_EVENTS parsed VEVENTs inside the window)
 //   page → chunks/<id>/page-N.md     (page markdown from page.mjs, split into ~CHUNK_CHARS pieces)
 // Also writes current-source.json. Never exits nonzero: a failed fetch is recorded in
-// raw/<id>/FETCH_ERROR.txt so the agent can report the source as broken.
+// raw/<id>/FETCH_ERROR.txt so the source is reported as broken.
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { expandUrl, fetchPage } from './page.mjs';
 

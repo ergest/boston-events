@@ -1,9 +1,9 @@
-// Merges events/*.json into events.json, then flags events for the spot-check agent.
+// Merges events/*.json into events.json, then flags suspicious events (run.mjs drops the dead links and
+// decides duplicate pairs from them).
 //   - drops malformed records and out-of-window dates (reported in notes/merge.md)
 //   - dedupes exact matches (same title, date, city), keeping the most complete record
 //   - checks every url, and flags dead links, listing-page urls, missing times and near-duplicates
 // Writes events.json, flagged.json, notes/merge.md and notes/coverage.md.
-import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { expandUrl } from './page.mjs';
 import { recordProblems } from './record.mjs';
@@ -12,22 +12,12 @@ import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 const window = JSON.parse(readFileSync('window.json', 'utf8'));
 const { sources } = JSON.parse(readFileSync('sources.json', 'utf8'));
 const listingUrls = new Set(sources.flatMap((s) => s.urls).map((u) => normUrl(expandUrl(u, window))));
-// Registry sites were already read through Firecrawl, so a bot-blocking status from them is not a dead link.
+// Registry sites were already fetched by fetch-source.mjs, so a bot-blocking status from them is not a dead link.
 const sourceHosts = new Set(sources.flatMap((s) => s.urls).map((u) => new URL(u).hostname));
 const BOT_BLOCK = /^returned HTTP (401|403|406|429)$/;
 // Ticketing sites that block every non-browser fetch; their links are the venue's own, so a block is expected.
 const TICKETING = /(^|\.)ticketmaster\.com$/;
 const log = [];
-
-// 0. Join any source whose agent saved part files but never ran join.mjs.
-if (existsSync('events/parts')) {
-  const withParts = new Set(readdirSync('events/parts').map((f) => f.match(/^([a-z0-9-]+)-\d+\.json$/)?.[1]).filter(Boolean));
-  for (const id of withParts) {
-    if (existsSync(`events/${id}.json`)) continue;
-    const r = spawnSync('node', ['join.mjs', id], { encoding: 'utf8' });
-    log.push(r.status === 0 ? `Joined unjoined parts: ${r.stdout.trim()}` : `Could not join ${id}'s parts: ${(r.stderr || '').trim().slice(0, 300)}`);
-  }
-}
 
 // 1. Load
 const all = [];
@@ -108,7 +98,7 @@ const cov = [
   ...sources.map((s) => `- ${s.id}: ${perSource[s.id] ?? 'no file'}`),
 ].join('\n');
 writeFileSync('notes/coverage.md', cov + '\n');
-console.log(`Merged ${events.length} events; ${flagged.length} flagged for spot-check.`);
+console.log(`Merged ${events.length} events; ${flagged.length} flagged.`);
 
 // --- helpers ------------------------------------------------------------------------
 

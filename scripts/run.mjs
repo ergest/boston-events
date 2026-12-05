@@ -1,4 +1,4 @@
-// Runs the events pipeline without Hankweave. Works the same on a Mac and in a Claude cloud session.
+// Runs the events pipeline. Works the same on a Mac and in a Claude cloud session.
 //   node scripts/run.mjs prepare            fetch every source; parse feeds and JSON-LD into events
 //                                            with no model; list the sources left for Claude in work/todo.md
 //   node scripts/run.mjs add <id> | status <id> … | triage <id> | venues   (Claude's steps; see the
@@ -745,7 +745,7 @@ function collapseClaudeRuns(sources) {
   }
 }
 
-// Stands in for the old spot-check agent: drops merged events whose link is gone (404, 410, or a
+// Drops merged events whose link is gone (404, 410, or a
 // host that doesn't resolve), and keeps the other flags in flagged.json for a person to look at.
 function pruneDeadLinks() {
   const DEAD = /^url (returned HTTP (404|410)|unreachable \((ENOTFOUND|ECONNREFUSED|EAI_AGAIN)\))$/;

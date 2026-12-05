@@ -135,7 +135,7 @@
   const data = window.EVENTS_DATA;
   const $ = (id) => document.getElementById(id);
   if (!data) {
-    $('list').innerHTML = '<p class="empty">No data yet. Run the hank to generate <code>app/data/events.js</code>. See README.md.</p>';
+    $('list').innerHTML = '<p class="empty">No data yet. Run the collect-events skill to generate <code>app/data/events.js</code>. See README.md.</p>';
     return;
   }
 

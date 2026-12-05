@@ -1,9 +1,3 @@
 node_modules/
 .firecrawl/
-bakeoff-*.json
-hank-full-local.json
-hank-55.json
-hank-finish.json
-hank-mimo-trial.json
-hank-split.json
 work/

@@ -33,8 +33,8 @@ events.forEach((e, i) => {
   seen.add(recordKey(e));
 });
 
-// Grounding: for a registry source's file, every value must come from what the rig fetched
-// (full copies in ground/<id>/, plus detail pages the agent saved into raw/<id>/). Catches
+// Grounding: for a registry source's file, every value must come from what fetch-source.mjs fetched
+// (full copies in ground/<id>/ and raw/<id>/). Catches
 // invented URLs, dates and times.
 const sourceId = file.match(/^events\/([a-z0-9-]+)\.json$/)?.[1];
 const rawDir = `raw/${sourceId}`;
@@ -67,7 +67,7 @@ if (sourceId && existsSync(groundDir)) {
   });
 }
 
-// A registry source's note must start with its status line; scout reads it.
+// A registry source's note must start with its status line; gate.mjs reads it.
 if (sourceId) {
   const note = `notes/sources/${sourceId}.md`;
   const first = existsSync(note) ? readFileSync(note, 'utf8').split('\n')[0].trim() : null;
@@ -80,5 +80,3 @@ if (problems.length) {
   process.exit(1);
 }
 console.log(`${file} OK: ${events.length} events.`);
-const part = file.match(/^events\/parts\/([a-z0-9-]+)-\d+\.json$/)?.[1];
-if (part) console.log(`That only checks one part's shape. The source is not done until node check.mjs events/${part}.json passes (after node join.mjs ${part}).`);

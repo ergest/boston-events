@@ -1,5 +1,5 @@
 // Computes the search window from config.json and writes window.json.
-// Runs once per run (rigs skip it when window.json exists) so every codon sees the same dates.
+// Runs once per run (run.mjs skips it when window.json exists) so every step sees the same dates.
 import { readFileSync, writeFileSync } from 'node:fs';
 
 const config = JSON.parse(readFileSync('config.json', 'utf8'));

@@ -1,6 +1,7 @@
 // Adds the events of a few sources, run on their own, to an existing app/data without redoing the
-// whole merge (so the earlier spot-check's fixes and removals stay):
-//   node scripts/add-sources.mjs <agentRoot of the small run> [app/data]
+// whole merge (so earlier dead-link and duplicate removals stay):
+//   node scripts/run.mjs prepare --only a,b --work /tmp/extra   (then extract those sources)
+//   node scripts/add-sources.mjs /tmp/extra [app/data]
 // Each source's events replace that source's old ones. Records are checked with the same rules as
 // check.mjs; invalid ones and duplicates of events already there are skipped and reported.
 import { createHash } from 'node:crypto';
@@ -9,7 +10,7 @@ import { recordKey, recordProblems } from './record.mjs';
 
 const [root, out = 'app/data'] = process.argv.slice(2);
 if (!root) {
-  console.error('usage: node scripts/add-sources.mjs <agentRoot> [app/data]');
+  console.error('usage: node scripts/add-sources.mjs <work dir> [app/data]');
   process.exit(1);
 }
 const window = JSON.parse(readFileSync(`${out}/window.json`, 'utf8'));

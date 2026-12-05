@@ -1,8 +1,9 @@
-// Last check before the run's data is copied to app/data. Run from the agentRoot after merge.mjs.
+// Last check before the run's data is copied to app/data. Run from work/ after merge.mjs
+// (run.mjs finish does this).
 //   node gate.mjs
 // Fails (exit 1, so the copy is skipped and app/data keeps the last good run) when
-//   - more than 10% of the registry's sources never ran (no notes/sources/<id>.md): a spent budget
-//     makes later codons finish in seconds at $0 with nothing extracted, and they look like successes;
+//   - more than 10% of the registry's sources never ran (no notes/sources/<id>.md), so a run that
+//     stopped partway can't replace a complete one;
 //   - the merged event count fell below 70% of the previous run's.
 // Warns (listed in notes/gate.md, which is copied with the data) when a source that had events last
 // time now has none or under half, so a blocked or restructured site is visible in the diff.
@@ -39,7 +40,7 @@ if (prevCoverage) {
 }
 const total = JSON.parse(readFileSync('events.json', 'utf8')).length;
 
-// merge.mjs wrote notes/coverage.md before spot-check removed and fixed events, so its city table
+// merge.mjs wrote notes/coverage.md before run.mjs dropped dead links and merged duplicates, so its city table
 // is stale by now. Rebuild the table from the final events; the per-source section stays as written.
 const finalEvents = JSON.parse(readFileSync('events.json', 'utf8'));
 const window = JSON.parse(readFileSync('window.json', 'utf8'));
@@ -92,6 +93,6 @@ const report = [
 writeFileSync('notes/gate.md', report);
 console.log(report);
 if (failures.length) {
-  console.error('Gate failed: the data was not published. Fix the sources above, or finish the run with --only <ids> --reuse <this agentRoot>.');
+  console.error('Gate failed: the data was not published. Fix the sources above, rerun them with node scripts/run.mjs prepare --only <ids>, then finish again.');
   process.exit(1);
 }

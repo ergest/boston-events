@@ -1,4 +1,4 @@
-// The rules one event record must meet, shared by check.mjs, merge.mjs and flag.mjs.
+// The rules one event record must meet, shared by check.mjs, merge.mjs and add-sources.mjs.
 // recordProblems(e, window) returns a list of problems (empty when the record is valid).
 export const REQUIRED = ['title', 'city', 'venue', 'date', 'category', 'url', 'source'];
 const OPTIONAL_STRINGS = ['id', 'endDate', 'address', 'startTime', 'endTime', 'price', 'registerUrl', 'description', 'sourceId'];
