@@ -1,5 +1,5 @@
 window.EVENTS_DATA = {
-  "generatedAt": "2026-12-05T14:37:28.552Z",
+  "generatedAt": "2026-12-05T15:00:26.065Z",
   "window": {
     "start": "2026-12-04",
     "end": "2027-01-03",
@@ -5350,15 +5350,15 @@ window.EVENTS_DATA = {
       "sourceId": "mfa"
     },
     {
-      "id": "fc26e26c5f",
-      "title": "Holiday Hot Cocoa Sampling",
+      "id": "5d8038be17",
+      "title": "Holiday Pop-Up Market",
       "city": "Boston",
       "venue": "Boston Public Market",
       "date": "2026-12-05",
       "startTime": "11:00",
-      "endTime": "13:00",
-      "category": "food & drink",
-      "url": "https://bostonpublicmarket.org/bpm-events/holiday-hot-cocoa-sampling/2026-12-05/",
+      "endTime": "18:00",
+      "category": "festivals & markets",
+      "url": "https://bostonpublicmarket.org/bpm-events/holiday-pop-up-market/2026-12-05/",
       "source": "Boston Public Market",
       "sourceId": "boston-public-market"
     },
@@ -5376,15 +5376,15 @@ window.EVENTS_DATA = {
       "sourceId": "boston-public-market"
     },
     {
-      "id": "5d8038be17",
-      "title": "Holiday Pop-Up Market",
+      "id": "fc26e26c5f",
+      "title": "Holiday Hot Cocoa Sampling",
       "city": "Boston",
       "venue": "Boston Public Market",
       "date": "2026-12-05",
       "startTime": "11:00",
-      "endTime": "18:00",
-      "category": "festivals & markets",
-      "url": "https://bostonpublicmarket.org/bpm-events/holiday-pop-up-market/2026-12-05/",
+      "endTime": "13:00",
+      "category": "food & drink",
+      "url": "https://bostonpublicmarket.org/bpm-events/holiday-hot-cocoa-sampling/2026-12-05/",
       "source": "Boston Public Market",
       "sourceId": "boston-public-market"
     },
@@ -6483,19 +6483,6 @@ window.EVENTS_DATA = {
       "sourceId": "northeastern"
     },
     {
-      "id": "6be11f3698",
-      "title": "Holiday Spice Blending Class with Curio Spice Co.",
-      "city": "Boston",
-      "venue": "Boston Public Market",
-      "date": "2026-12-05",
-      "startTime": "18:00",
-      "endTime": "19:15",
-      "category": "family",
-      "url": "https://bostonpublicmarket.org/bpm-events/holiday-spice-blending-class-with-curio-spice-co/",
-      "source": "Boston Public Market",
-      "sourceId": "boston-public-market"
-    },
-    {
       "id": "969c191bdc",
       "title": "Ward 7 Tree Lighting",
       "city": "Malden",
@@ -6506,6 +6493,19 @@ window.EVENTS_DATA = {
       "url": "https://www.cityofmalden.org/Calendar.aspx?EID=6485&month=12&year=2026&day=4&calType=0",
       "source": "Patch Malden Calendar",
       "sourceId": "patch-malden"
+    },
+    {
+      "id": "6be11f3698",
+      "title": "Holiday Spice Blending Class with Curio Spice Co.",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-05",
+      "startTime": "18:00",
+      "endTime": "19:15",
+      "category": "tech & talks",
+      "url": "https://bostonpublicmarket.org/bpm-events/holiday-spice-blending-class-with-curio-spice-co/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
     },
     {
       "id": "61dd475b13",
@@ -8300,6 +8300,45 @@ window.EVENTS_DATA = {
       "sourceId": "boston-public-market"
     },
     {
+      "id": "2b8f5885ee",
+      "title": "Tea Blending Experience",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-06",
+      "startTime": "11:00",
+      "endTime": "18:00",
+      "category": "food & drink",
+      "url": "https://bostonpublicmarket.org/bpm-events/tea-blending-experience-curio/2026-12-06/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
+      "id": "607db60f89",
+      "title": "Holiday Hot Cocoa Sampling",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-06",
+      "startTime": "11:00",
+      "endTime": "13:00",
+      "category": "food & drink",
+      "url": "https://bostonpublicmarket.org/bpm-events/holiday-hot-cocoa-sampling/2026-12-06/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
+      "id": "1aae225cac",
+      "title": "Live Music: Holiday Trio from New England Conservatory",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-06",
+      "startTime": "11:00",
+      "endTime": "13:00",
+      "category": "music",
+      "url": "https://bostonpublicmarket.org/bpm-events/live-music-holiday-trio-from-new-england-conservatory/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
       "id": "e8492a34dc",
       "title": "Holiday Resin Sea Glass Frame (Cambridge)",
       "city": "Cambridge",
@@ -8924,6 +8963,19 @@ window.EVENTS_DATA = {
       "sourceId": "mit"
     },
     {
+      "id": "4c98d38da4",
+      "title": "High Chai Experience with The Real Chai and Reis Bakery",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-06",
+      "startTime": "14:00",
+      "endTime": "16:00",
+      "category": "food & drink",
+      "url": "https://bostonpublicmarket.org/bpm-events/high-chai-experience-with-the-real-chai-and-reis-bakery/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
       "id": "02e1241a52",
       "title": "Holiday Pops 2026",
       "city": "Boston",
@@ -9059,6 +9111,19 @@ window.EVENTS_DATA = {
       "description": "Gazette Classification: Dance, Organization/Sponsor: Harvard Undergraduate Asian American Dance Troupe, Cost: General Admission: $15 Harvard Student: $12 VIP (GA): $20 VIP (Harvard Student): $15, Ticket Web Link: https://boxoffice.harvard.edu/Online/default.asp?BOparam::WScontent::loadArticle::permalink=asian-american-dance-troupe, Harvard Key Required: No, A celebration of Asian traditional and c",
       "source": "Harvard Gazette events",
       "sourceId": "harvard"
+    },
+    {
+      "id": "7480c8ab98",
+      "title": "Boston Sapphic Craft Meetup with Lez Craft Boston",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-06",
+      "startTime": "15:00",
+      "endTime": "17:00",
+      "category": "arts & theater",
+      "url": "https://bostonpublicmarket.org/bpm-events/boston-sapphic-craft-meetup-with-lez-craft-boston/2026-12-06/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
     },
     {
       "id": "b327a9726b",
@@ -13691,6 +13756,19 @@ window.EVENTS_DATA = {
       "sourceId": "malden-events"
     },
     {
+      "id": "2ee5e7ba99",
+      "title": "Craft Club",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-09",
+      "startTime": "18:00",
+      "endTime": "20:00",
+      "category": "arts & theater",
+      "url": "https://bostonpublicmarket.org/bpm-events/craft-club/2026-12-09/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
       "id": "1430167925",
       "title": "Books and Brews",
       "city": "Somerville",
@@ -16567,6 +16645,19 @@ window.EVENTS_DATA = {
       "sourceId": "patch-malden"
     },
     {
+      "id": "3bcda38941",
+      "title": "Tea Blending Experience",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-11",
+      "startTime": "11:00",
+      "endTime": "16:00",
+      "category": "food & drink",
+      "url": "https://bostonpublicmarket.org/bpm-events/tea-blending-experience/2026-12-11/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
       "id": "2dbe607f82",
       "title": "Christmas Tree Farm",
       "city": "Somerville",
@@ -17175,6 +17266,19 @@ window.EVENTS_DATA = {
       "sourceId": "eventbrite-boston-4"
     },
     {
+      "id": "15742fca7c",
+      "title": "Open Mic Night with NEMPAC",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-11",
+      "startTime": "18:00",
+      "endTime": "20:00",
+      "category": "music",
+      "url": "https://bostonpublicmarket.org/bpm-events/open-mic-night-with-nempac-10/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
       "id": "989a4c56f2",
       "title": "Learning Night - December 2026",
       "city": "Boston",
@@ -17296,6 +17400,19 @@ window.EVENTS_DATA = {
       "description": "Come see Freelance Players JP Troupe’s fall show! Performances on Friday, December 11th @ 6:30pm & Saturday, December 12th @ 2:30 and 6:30.",
       "source": "Eventbrite Boston (days 6-8)",
       "sourceId": "eventbrite-boston-3"
+    },
+    {
+      "id": "5c80ae6bf6",
+      "title": "Holiday Spice Blending Class with Curio Spice Co.",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-11",
+      "startTime": "18:30",
+      "endTime": "19:45",
+      "category": "tech & talks",
+      "url": "https://bostonpublicmarket.org/bpm-events/holiday-spice-blending-class-with-curio-spice-co-2/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
     },
     {
       "id": "790c27b069",
@@ -18541,6 +18658,19 @@ window.EVENTS_DATA = {
       "sourceId": "patch-malden"
     },
     {
+      "id": "9d70d3eaad",
+      "title": "Magician Peter O'Malley",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-12",
+      "startTime": "10:00",
+      "endTime": "10:30",
+      "category": "family",
+      "url": "https://bostonpublicmarket.org/bpm-events/magician-peter-omalley-3/2026-12-12/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
       "id": "f6eaaa3c9b",
       "title": "Ruckus!",
       "city": "Boston",
@@ -18581,6 +18711,19 @@ window.EVENTS_DATA = {
       "url": "https://do617.com/events/2026/12/12/the-airborne-comedians-tickets",
       "source": "Do617 (days 8-10)",
       "sourceId": "do617-5"
+    },
+    {
+      "id": "72d9197bef",
+      "title": "Face Painting by FaceArt",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-12",
+      "startTime": "10:30",
+      "endTime": "15:00",
+      "category": "family",
+      "url": "https://bostonpublicmarket.org/bpm-events/face-painting-by-faceart-3/2026-12-12/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
     },
     {
       "id": "cd1a1d61cd",
@@ -18913,6 +19056,32 @@ window.EVENTS_DATA = {
       "url": "https://www.icaboston.org/events/ica-x-curio-spice-co-spice-tea-blending-experience/",
       "source": "Institute of Contemporary Art",
       "sourceId": "ica"
+    },
+    {
+      "id": "c3134f0110",
+      "title": "Holiday Spiced Mocktail Tasting with Curio Spice Co.",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-12",
+      "startTime": "11:00",
+      "endTime": "13:00",
+      "category": "food & drink",
+      "url": "https://bostonpublicmarket.org/bpm-events/holiday-spiced-mocktail-tasting-with-curio-spice-co/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
+      "id": "332d247b02",
+      "title": "Tea Blending Experience",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-12",
+      "startTime": "11:00",
+      "endTime": "18:00",
+      "category": "food & drink",
+      "url": "https://bostonpublicmarket.org/bpm-events/tea-blending-experience-curio/2026-12-12/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
     },
     {
       "id": "65b13e9f69",
@@ -19788,6 +19957,19 @@ window.EVENTS_DATA = {
       "description": "Common Heights is a rooftop day party at Moxy Boston Downtown (240 Tremont St) on Saturday, December 12, from 4:00 PM to 9:30 PM",
       "source": "Eventbrite Boston (days 9-10)",
       "sourceId": "eventbrite-boston-4"
+    },
+    {
+      "id": "1f8e599e25",
+      "title": "Sip & Script: Modern Calligraphy and Ornament Lettering",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-12",
+      "startTime": "16:00",
+      "endTime": "17:30",
+      "category": "food & drink",
+      "url": "https://bostonpublicmarket.org/bpm-events/sip-script-modern-calligraphy-and-ornament-lettering/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
     },
     {
       "id": "340422b1d5",
@@ -20946,6 +21128,19 @@ window.EVENTS_DATA = {
       "sourceId": "eventbrite-boston-3"
     },
     {
+      "id": "b5813233a9",
+      "title": "Family Holiday Party",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-13",
+      "startTime": "10:00",
+      "endTime": "14:00",
+      "category": "family",
+      "url": "https://bostonpublicmarket.org/bpm-events/family-holiday-party-2/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
       "id": "26105ce4cd",
       "title": "Mark Greel Duo",
       "city": "Medford",
@@ -20969,6 +21164,19 @@ window.EVENTS_DATA = {
       "url": "https://patch.com/massachusetts/malden/calendar/event/20261213/5bc8b761-7944-4c13-9618-c0ea4006281b/hanukkah-celebration",
       "source": "Patch Malden Calendar",
       "sourceId": "patch-malden"
+    },
+    {
+      "id": "cff0d60cd0",
+      "title": "Face Painting by FaceArt",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-13",
+      "startTime": "10:30",
+      "endTime": "15:00",
+      "category": "family",
+      "url": "https://bostonpublicmarket.org/bpm-events/face-painting-by-faceart-3/2026-12-13/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
     },
     {
       "id": "30666b6dd6",
@@ -21132,6 +21340,45 @@ window.EVENTS_DATA = {
       "url": "https://www.mfa.org/event/guided-tour/boston-stories?event=180581",
       "source": "Museum of Fine Arts",
       "sourceId": "mfa"
+    },
+    {
+      "id": "f70c7fa01f",
+      "title": "Tea Blending Experience",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-13",
+      "startTime": "11:00",
+      "endTime": "18:00",
+      "category": "food & drink",
+      "url": "https://bostonpublicmarket.org/bpm-events/tea-blending-experience-curio/2026-12-13/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
+      "id": "01a7d2b036",
+      "title": "Holiday Hot Cocoa Sampling",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-13",
+      "startTime": "11:00",
+      "endTime": "13:00",
+      "category": "food & drink",
+      "url": "https://bostonpublicmarket.org/bpm-events/holiday-hot-cocoa-sampling/2026-12-13/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
+      "id": "b5aa47ebde",
+      "title": "Live Music: Holiday Brass Quintet from New England Conservatory",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-13",
+      "startTime": "11:00",
+      "endTime": "13:00",
+      "category": "music",
+      "url": "https://bostonpublicmarket.org/bpm-events/live-music-holiday-brass-quintet-from-new-england-conservatory/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
     },
     {
       "id": "2df88cb107",
@@ -21937,6 +22184,19 @@ window.EVENTS_DATA = {
       "sourceId": "do617-5"
     },
     {
+      "id": "d13910c9ad",
+      "title": "Make A Felt Cannoli Workshop with Heirloom Felt Designs",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-13",
+      "startTime": "16:00",
+      "endTime": "17:30",
+      "category": "tech & talks",
+      "url": "https://bostonpublicmarket.org/bpm-events/make-a-felt-cannoli-workshop-with-heirloom-felt-designs/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
       "id": "bc52503c27",
       "title": "Unlimited Steak Frites",
       "city": "Boston",
@@ -22192,6 +22452,19 @@ window.EVENTS_DATA = {
       "description": "Get up-to-date information at: https://luma.com/tmh2h1zt\n\nAddress:\nAmerican Flatbread Brighton\nBoston, MA\nUnited States\n\n🎳 Early bird tickets are $40 for the first 20 people, then $45. Either way, your ticket includes bowling, pizza, AND drinks. There's nothing else to pay on the night.\n⏳ Registration closes Saturday, December 12 at 11:59 PM.\nBowling, pizza, and new friends. Join us for a night o",
       "source": "Luma Boston",
       "sourceId": "luma-boston"
+    },
+    {
+      "id": "43d0cc7803",
+      "title": "Winemaker Supper Club No.2 featuring Eliot Martin",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-13",
+      "startTime": "18:30",
+      "endTime": "20:30",
+      "category": "food & drink",
+      "url": "https://bostonpublicmarket.org/bpm-events/winemaker-supper-club-no-2-featuring-eliot-martin/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
     },
     {
       "id": "9eb700c24d",
@@ -22537,6 +22810,19 @@ window.EVENTS_DATA = {
       "url": "https://www.mfa.org/event/guided-tour/boston-stories?event=180586",
       "source": "Museum of Fine Arts",
       "sourceId": "mfa"
+    },
+    {
+      "id": "05f2ad8794",
+      "title": "Holiday Pop-Up Market",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-14",
+      "startTime": "11:00",
+      "endTime": "18:00",
+      "category": "festivals & markets",
+      "url": "https://bostonpublicmarket.org/bpm-events/holiday-pop-up-market/2026-12-14/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
     },
     {
       "id": "4fd752ea94",
@@ -23321,6 +23607,19 @@ window.EVENTS_DATA = {
       "sourceId": "do617-6"
     },
     {
+      "id": "fc4dbada77",
+      "title": "Room for Milk? with George Howell Coffee",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-15",
+      "startTime": "12:00",
+      "endTime": "12:30",
+      "category": "food & drink",
+      "url": "https://bostonpublicmarket.org/bpm-events/room-for-milk/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
       "id": "1ba454b7ee",
       "title": "Paint Party at the Library (O'Connell)",
       "city": "Cambridge",
@@ -23884,6 +24183,19 @@ window.EVENTS_DATA = {
       "sourceId": "mfa"
     },
     {
+      "id": "c1e2abf186",
+      "title": "Midday Munchies",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-16",
+      "startTime": "13:30",
+      "endTime": "14:00",
+      "category": "food & drink",
+      "url": "https://bostonpublicmarket.org/bpm-events/midday-munchies-5/2026-12-16/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
       "id": "75d433a63f",
       "title": "Wednesdays of Wonder - W.O.W.! (O'Neill)",
       "city": "Cambridge",
@@ -24329,6 +24641,19 @@ window.EVENTS_DATA = {
       "description": "Through a selection of MIT student thesis drawings, Water Lines: Architecture at the Edge explores how aspiring architects have approached the unique challenges and opportunities of designing in waterfront zones, and how architectural design has responded to shifting social priorities and environmental challenges over 150 years.\n\n \n\nLearn more about this exciting exhibition, on view December 17, 2",
       "source": "MIT Events",
       "sourceId": "mit"
+    },
+    {
+      "id": "0dd0637d02",
+      "title": "Kids Activity Hour",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-17",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "category": "family",
+      "url": "https://bostonpublicmarket.org/bpm-events/kids-activity-hour-4/2026-12-17/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
     },
     {
       "id": "43a96dbd16",
@@ -25020,6 +25345,32 @@ window.EVENTS_DATA = {
       "sourceId": "mfa"
     },
     {
+      "id": "2e17ddc38d",
+      "title": "Boston Public Market Tour",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-18",
+      "startTime": "11:00",
+      "endTime": "11:30",
+      "category": "festivals & markets",
+      "url": "https://bostonpublicmarket.org/bpm-events/boston-public-market-tour/2026-12-18/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
+      "id": "46bd5a3b06",
+      "title": "Tea Blending Experience",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-18",
+      "startTime": "11:00",
+      "endTime": "16:00",
+      "category": "food & drink",
+      "url": "https://bostonpublicmarket.org/bpm-events/tea-blending-experience/2026-12-18/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
       "id": "8c02fea1c5",
       "title": "Gallery Highlights",
       "city": "Boston",
@@ -25130,6 +25481,19 @@ window.EVENTS_DATA = {
       "sourceId": "eventbrite-boston-5"
     },
     {
+      "id": "b2e5cb3449",
+      "title": "Berklee Music Live at BPM: Rue Vega",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-18",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "category": "music",
+      "url": "https://bostonpublicmarket.org/bpm-events/berklee-music-live-at-bpm-rue-vega/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
       "id": "02a1c28e4d",
       "title": "Opening Reception: Ectomies - Constructing the Body",
       "city": "Boston",
@@ -25158,6 +25522,19 @@ window.EVENTS_DATA = {
       "description": "Let's groove tonight",
       "source": "Eventbrite Boston (days 6-8)",
       "sourceId": "eventbrite-boston-3"
+    },
+    {
+      "id": "778097d6ba",
+      "title": "Sip, Swirl & Celebrate Holiday Mocktail & Cupcake Decorating Workshop",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-18",
+      "startTime": "18:00",
+      "endTime": "19:30",
+      "category": "tech & talks",
+      "url": "https://bostonpublicmarket.org/bpm-events/sip-swirl-celebrate-holiday-mocktail-cupcake-decorating-workshop/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
     },
     {
       "id": "4c891b55b2",
@@ -25508,6 +25885,19 @@ window.EVENTS_DATA = {
       "sourceId": "mfa"
     },
     {
+      "id": "92f42eb23f",
+      "title": "Magician Peter O'Malley",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-19",
+      "startTime": "10:00",
+      "endTime": "10:30",
+      "category": "family",
+      "url": "https://bostonpublicmarket.org/bpm-events/magician-peter-omalley-3/2026-12-19/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
       "id": "8a6a3d6268",
       "title": "Beyond the Spectrum Teens",
       "city": "Boston",
@@ -25519,6 +25909,19 @@ window.EVENTS_DATA = {
       "url": "https://www.mfa.org/event/beyond-the-spectrum/beyond-the-spectrum-teens-21?event=179006",
       "source": "Museum of Fine Arts",
       "sourceId": "mfa"
+    },
+    {
+      "id": "a419d83c71",
+      "title": "Face Painting by FaceArt",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-19",
+      "startTime": "10:30",
+      "endTime": "15:00",
+      "category": "family",
+      "url": "https://bostonpublicmarket.org/bpm-events/face-painting-by-faceart-3/2026-12-19/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
     },
     {
       "id": "781dfcd498",
@@ -25636,6 +26039,45 @@ window.EVENTS_DATA = {
       "url": "https://www.mfa.org/event/guided-tour/boston-stories?event=180606",
       "source": "Museum of Fine Arts",
       "sourceId": "mfa"
+    },
+    {
+      "id": "92d6346b00",
+      "title": "Tea Blending Experience",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-19",
+      "startTime": "11:00",
+      "endTime": "18:00",
+      "category": "food & drink",
+      "url": "https://bostonpublicmarket.org/bpm-events/tea-blending-experience-curio/2026-12-19/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
+      "id": "d595b8db15",
+      "title": "Holiday Spiced Mocktail Tasting & Last-Minute Gifts",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-19",
+      "startTime": "11:00",
+      "endTime": "13:00",
+      "category": "food & drink",
+      "url": "https://bostonpublicmarket.org/bpm-events/holiday-spiced-mocktail-tasting-last-minute-gifts/2026-12-19/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
+      "id": "2f8a6f2d6a",
+      "title": "Live Music: Holiday String Quartet from New England Conservatory",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-19",
+      "startTime": "11:00",
+      "endTime": "13:00",
+      "category": "music",
+      "url": "https://bostonpublicmarket.org/bpm-events/live-music-holiday-string-quartet-from-new-england-conservatory/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
     },
     {
       "id": "dc0642ad19",
@@ -26274,6 +26716,32 @@ window.EVENTS_DATA = {
       "sourceId": "mfa"
     },
     {
+      "id": "8a7ea088cd",
+      "title": "Jeff Jam Sing-along",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-20",
+      "startTime": "10:00",
+      "endTime": "10:30",
+      "category": "family",
+      "url": "https://bostonpublicmarket.org/bpm-events/jeff-jam-sing-along/2026-12-20/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
+      "id": "e33386b3b6",
+      "title": "Face Painting by FaceArt",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-20",
+      "startTime": "10:30",
+      "endTime": "15:00",
+      "category": "family",
+      "url": "https://bostonpublicmarket.org/bpm-events/face-painting-by-faceart-3/2026-12-20/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
       "id": "6ebb9d0e7e",
       "title": "Brighton Bazaar",
       "city": "Boston",
@@ -26382,6 +26850,32 @@ window.EVENTS_DATA = {
       "sourceId": "mfa"
     },
     {
+      "id": "55857fbe25",
+      "title": "Tea Blending Experience",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-20",
+      "startTime": "11:00",
+      "endTime": "18:00",
+      "category": "food & drink",
+      "url": "https://bostonpublicmarket.org/bpm-events/tea-blending-experience-curio/2026-12-20/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
+      "id": "38f0dab48d",
+      "title": "Holiday Spiced Mocktail Tasting & Last-Minute Gifts",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-20",
+      "startTime": "11:00",
+      "endTime": "13:00",
+      "category": "food & drink",
+      "url": "https://bostonpublicmarket.org/bpm-events/holiday-spiced-mocktail-tasting-last-minute-gifts/2026-12-20/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
       "id": "08df09bfad",
       "title": "Holiday Art Market in Brookline Village",
       "city": "Brookline",
@@ -26477,6 +26971,19 @@ window.EVENTS_DATA = {
       "sourceId": "do617-6"
     },
     {
+      "id": "8afba3f668",
+      "title": "Boston Sapphic Craft Meetup with Lez Craft Boston",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-20",
+      "startTime": "15:00",
+      "endTime": "17:00",
+      "category": "arts & theater",
+      "url": "https://bostonpublicmarket.org/bpm-events/boston-sapphic-craft-meetup-with-lez-craft-boston/2026-12-20/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
       "id": "5f4a394d2a",
       "title": "A Christmas Carol: The Movie",
       "city": "Cambridge",
@@ -26546,6 +27053,19 @@ window.EVENTS_DATA = {
       "description": "Meet 8–12 local singles in one fun night of speed dating in Boston",
       "source": "Eventbrite Boston (days 6-8)",
       "sourceId": "eventbrite-boston-3"
+    },
+    {
+      "id": "08f5209467",
+      "title": "Feast of Seven Fishes at Marzae Cellar + Provisions featuring Red's Best",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-20",
+      "startTime": "18:30",
+      "endTime": "20:30",
+      "category": "food & drink",
+      "url": "https://bostonpublicmarket.org/bpm-events/feast-of-seven-fishes-at-marzae-cellar-provisions-featuring-reds-best/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
     },
     {
       "id": "038952f2d0",
@@ -26978,6 +27498,19 @@ window.EVENTS_DATA = {
       "sourceId": "do617-7"
     },
     {
+      "id": "4240efaa87",
+      "title": "Winter Solstice Night at Marzae Cellar + Provisions",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-21",
+      "startTime": "17:00",
+      "endTime": "21:00",
+      "category": "food & drink",
+      "url": "https://bostonpublicmarket.org/bpm-events/winter-solstice-night-at-marzae-cellar-provisions/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
       "id": "128ad0b10c",
       "title": "Winter Solstice Service",
       "city": "Brookline",
@@ -27267,6 +27800,19 @@ window.EVENTS_DATA = {
       "sourceId": "northeastern"
     },
     {
+      "id": "0bcd4e63dd",
+      "title": "Holiday Cookie Pairings with George Howell Coffee",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-22",
+      "startTime": "12:00",
+      "endTime": "12:30",
+      "category": "food & drink",
+      "url": "https://bostonpublicmarket.org/bpm-events/holiday-cookie-pairings-with-george-howell-coffee/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
       "id": "1372ae0678",
       "title": "Machine Embroidery- Formerly known as Digital Embroidery (Main)",
       "city": "Cambridge",
@@ -27494,6 +28040,19 @@ window.EVENTS_DATA = {
       "sourceId": "do617-7"
     },
     {
+      "id": "e35d596fa7",
+      "title": "Midday Munchies",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-23",
+      "startTime": "13:30",
+      "endTime": "14:00",
+      "category": "food & drink",
+      "url": "https://bostonpublicmarket.org/bpm-events/midday-munchies-5/2026-12-23/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
       "id": "b7e4488764",
       "title": "Wednesdays of Wonder - W.O.W.! (O'Neill)",
       "city": "Cambridge",
@@ -27614,6 +28173,19 @@ window.EVENTS_DATA = {
       "url": "https://do617.com/events/2026/12/23/magic-the-gathering-game-night-tickets",
       "source": "Do617 (days 17-22)",
       "sourceId": "do617-7"
+    },
+    {
+      "id": "768586b96a",
+      "title": "Craft Club",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-23",
+      "startTime": "18:00",
+      "endTime": "20:00",
+      "category": "arts & theater",
+      "url": "https://bostonpublicmarket.org/bpm-events/craft-club/2026-12-23/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
     },
     {
       "id": "29d6bd2ede",
@@ -27766,6 +28338,19 @@ window.EVENTS_DATA = {
       "description": "Celebrate Christmas Eve at Reunion BBQ! Enjoy a festive holiday buffet with smoked BBQ favorites, traditional sides, and a welcoming",
       "source": "Eventbrite Boston (days 3-5)",
       "sourceId": "eventbrite-boston-2"
+    },
+    {
+      "id": "062eaebac2",
+      "title": "Holiday Pop-Up Market",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-24",
+      "startTime": "11:00",
+      "endTime": "18:00",
+      "category": "festivals & markets",
+      "url": "https://bostonpublicmarket.org/bpm-events/holiday-pop-up-market/2026-12-24/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
     },
     {
       "id": "fe00ebc637",
@@ -28314,6 +28899,19 @@ window.EVENTS_DATA = {
       "sourceId": "do617-7"
     },
     {
+      "id": "1f920c06b8",
+      "title": "Face Painting by FaceArt",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-26",
+      "startTime": "10:30",
+      "endTime": "15:00",
+      "category": "family",
+      "url": "https://bostonpublicmarket.org/bpm-events/face-painting-by-faceart-4/2026-12-26/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
       "id": "cf43f71b04",
       "title": "Avery Bar Chocolat",
       "city": "Boston",
@@ -28339,6 +28937,19 @@ window.EVENTS_DATA = {
       "description": "Weekly",
       "source": "Do617 (days 17-22)",
       "sourceId": "do617-7"
+    },
+    {
+      "id": "5e56f03fce",
+      "title": "Tea Blending Experience",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-26",
+      "startTime": "11:00",
+      "endTime": "18:00",
+      "category": "food & drink",
+      "url": "https://bostonpublicmarket.org/bpm-events/tea-blending-experience-curio/2026-12-26/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
     },
     {
       "id": "2e301ed3d9",
@@ -28668,6 +29279,19 @@ window.EVENTS_DATA = {
       "sourceId": "do617-8"
     },
     {
+      "id": "4f635d86ab",
+      "title": "Jeff Jam Sing-along",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-27",
+      "startTime": "10:00",
+      "endTime": "10:30",
+      "category": "family",
+      "url": "https://bostonpublicmarket.org/bpm-events/jeff-jam-sing-along/2026-12-27/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
       "id": "c3f6abdbdd",
       "title": "Ruckus!",
       "city": "Boston",
@@ -28693,6 +29317,19 @@ window.EVENTS_DATA = {
       "url": "https://www.puppetshowplace.org/calendar/2026/12/27/hansel-and-gretel-by-tanglewood-marionettes",
       "source": "Brookline.News Events",
       "sourceId": "brookline-news"
+    },
+    {
+      "id": "aa5ffbbbf0",
+      "title": "Face Painting by FaceArt",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-27",
+      "startTime": "10:30",
+      "endTime": "15:00",
+      "category": "family",
+      "url": "https://bostonpublicmarket.org/bpm-events/face-painting-by-faceart-4/2026-12-27/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
     },
     {
       "id": "a2776d26fe",
@@ -28768,6 +29405,19 @@ window.EVENTS_DATA = {
       "sourceId": "do617-8"
     },
     {
+      "id": "e8a19d6816",
+      "title": "Tea Blending Experience",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-27",
+      "startTime": "11:00",
+      "endTime": "18:00",
+      "category": "food & drink",
+      "url": "https://bostonpublicmarket.org/bpm-events/tea-blending-experience-curio/2026-12-27/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
       "id": "7afa13dfee",
       "title": "Winter Oasis",
       "city": "Boston",
@@ -28795,6 +29445,19 @@ window.EVENTS_DATA = {
       "description": "Weekly",
       "source": "Do617 (days 23-end)",
       "sourceId": "do617-8"
+    },
+    {
+      "id": "5403d8e62d",
+      "title": "Patriots Watch Party",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-27",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "category": "music",
+      "url": "https://bostonpublicmarket.org/bpm-events/patriots-watch-party-2/2026-12-27/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
     },
     {
       "id": "c1ba6d73ea",
@@ -29084,6 +29747,19 @@ window.EVENTS_DATA = {
       "url": "https://do617.com/events/2026/12/28/holiday-puppet-show-by-rosalita-s-puppets-tickets",
       "source": "Do617 (days 23-end)",
       "sourceId": "do617-8"
+    },
+    {
+      "id": "ca1ac1dadd",
+      "title": "Holiday Puppet Show by Rosalita's Puppets",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-28",
+      "startTime": "10:00",
+      "endTime": "10:30",
+      "category": "family",
+      "url": "https://bostonpublicmarket.org/bpm-events/holiday-puppet-show-by-rosalitas-puppets/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
     },
     {
       "id": "338b07104e",
@@ -29768,6 +30444,19 @@ window.EVENTS_DATA = {
       "sourceId": "do617-8"
     },
     {
+      "id": "aac373276d",
+      "title": "Animal Adventures",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-30",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "category": "family",
+      "url": "https://bostonpublicmarket.org/bpm-events/animal-adventures-5/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
       "id": "4690ec1c4a",
       "title": "Holiday Dim Sum",
       "city": "Boston",
@@ -29780,6 +30469,19 @@ window.EVENTS_DATA = {
       "description": "Weekly",
       "source": "Do617 (days 23-end)",
       "sourceId": "do617-8"
+    },
+    {
+      "id": "5fe3fa00c6",
+      "title": "Midday Munchies",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-30",
+      "startTime": "13:30",
+      "endTime": "14:00",
+      "category": "food & drink",
+      "url": "https://bostonpublicmarket.org/bpm-events/midday-munchies-5/2026-12-30/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
     },
     {
       "id": "327fb4047b",
@@ -29982,6 +30684,19 @@ window.EVENTS_DATA = {
       "url": "https://do617.com/events/2026/12/30/general-business-networking-elevating-your-potential-boston-tickets",
       "source": "Do617 (days 23-end)",
       "sourceId": "do617-8"
+    },
+    {
+      "id": "c44079add8",
+      "title": "Craft Club",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-30",
+      "startTime": "18:00",
+      "endTime": "20:00",
+      "category": "arts & theater",
+      "url": "https://bostonpublicmarket.org/bpm-events/craft-club/2026-12-30/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
     },
     {
       "id": "e2a6dbf82e",
@@ -30195,6 +30910,32 @@ window.EVENTS_DATA = {
       "sourceId": "do617-8"
     },
     {
+      "id": "c06065f8f9",
+      "title": "Jeff Jam Sing-along",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-31",
+      "startTime": "10:00",
+      "endTime": "10:30",
+      "category": "family",
+      "url": "https://bostonpublicmarket.org/bpm-events/jeff-jam-sing-along-7/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
+      "id": "a3f18b6773",
+      "title": "Face Painting by FaceArt",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-31",
+      "startTime": "10:30",
+      "endTime": "15:00",
+      "category": "family",
+      "url": "https://bostonpublicmarket.org/bpm-events/face-painting-by-faceart-4/2026-12-31/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
       "id": "29625ca2fe",
       "title": "Vacation Week: Noon Year's Eve Party (Collins)",
       "city": "Cambridge",
@@ -30328,6 +31069,19 @@ window.EVENTS_DATA = {
       "description": "Dress up, mask up, and dance into 2027 at La Fábrica’s Midnight Masquerade",
       "source": "Eventbrite Boston (days 11-end)",
       "sourceId": "eventbrite-boston-5"
+    },
+    {
+      "id": "d81e873e5d",
+      "title": "NYE Dinner & Dance Party at Marzae Cellar + Provisions",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-31",
+      "startTime": "17:00",
+      "endTime": "00:00",
+      "category": "food & drink",
+      "url": "https://bostonpublicmarket.org/bpm-events/nye-dinner-dance-party-at-marzae-cellar-provisions/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
     },
     {
       "id": "9a12c175dc",
@@ -31647,6 +32401,19 @@ window.EVENTS_DATA = {
       "url": "https://do617.com/events/2027/1/2/digital-cameras-1-tickets",
       "source": "Do617 (days 23-end)",
       "sourceId": "do617-8"
+    },
+    {
+      "id": "f5bb2ddf45",
+      "title": "Face Painting by FaceArt",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2027-01-02",
+      "startTime": "10:30",
+      "endTime": "15:00",
+      "category": "family",
+      "url": "https://bostonpublicmarket.org/bpm-events/face-painting-by-faceart-3/2027-01-02/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
     },
     {
       "id": "5c147d57ff",

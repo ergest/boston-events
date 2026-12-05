@@ -147,6 +147,13 @@ export function htmlToMarkdown(html, baseUrl) {
   h = h.replace(/<(nav|footer)[\s>][\s\S]*?<\/\1>/gi, ' ');
   // Widgets (e.g. Ticketmaster's) keep an element's link in data-url instead of an <a href>.
   h = h.replace(/<(\w+)\s[^>]*?data-(?:url|href|link)=["'](https?:[^"']+)["'][^>]*>([\s\S]*?)<\/\1>/gi, (_, tag, href, inner) => `<a href="${href}">${inner}</a>`);
+  // Sugar Calendar's month cells carry theirs in data-eventurl, but wrap nested divs, so the
+  // wrapping above would grab only the first inner element; put the URL on its own line instead,
+  // right before the cell's time and title.
+  h = h.replace(/<(\w+)\b[^>]*?\bdata-eventurl=["'](https?:[^"']+)["'][^>]*>/gi, '\n$2\n');
+  // <time datetime> tags become bare text, losing the date; keep the ISO datetime visible so
+  // listings whose cells show only a time (Sugar Calendar's month grid) still carry their date.
+  h = h.replace(/<time\b[^>]*\bdatetime="([^"]+)"[^>]*>([\s\S]*?)<\/time>/gi, '$1 $2');
   const abs = (href) => {
     try {
       return new URL(decode(href), baseUrl).href;
