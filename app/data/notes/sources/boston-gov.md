@@ -1,4 +1,2 @@
 status: ok
-Listing at boston.gov/events is server-rendered and showed entries from Nov 23 to Dec 2, 2026 across two chunks; the rest of the window is not covered by this listing. Most entries are non-qualifying: virtual Zoom sessions, zoning abutter hearings, cancelled workshops, and recurring office hours.
-Kept 6 in-person public events in the window: four holiday tree and lighting events, World AIDS Day 2026 (arts & theater), and a resume workshop (tech & talks).
-Judgment calls: skipped Medicare Open Enrollment clinics, Age Strong Memory Cafe, and the dementia caregiver support group, since none fits a listed category. Resume workshop venue name is inferred from its "in partnership with Goodwill Career Center" line. Its url is the listing's "Event website" link, whose slug reads "writing-resumes-part-ii" while the title is "Refining Your Resume"; copied as shown.
+Extracted by Claude: 9 events.

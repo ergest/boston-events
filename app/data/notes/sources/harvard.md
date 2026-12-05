@@ -1,5 +1,2 @@
 status: ok
-Read the Trumba ICS feed (gazette.ics) in 10 chunks, all inside the 2026-11-21 to 2026-12-21 window; kept the Cambridge and Boston events.
-Skipped: worship services (Sunday/Advent services, Memorial Church services); Zoom-only events and events outside the listed cities (Washington DC, Concord, Gallup); academic seminars the feed calls seminars (Japanese Dockworkers, The Struggle for Hegemony); the Language Exchange holiday meetup (eligibility not shown, may be Harvard-only); the CSWR public research talks (no event URL in the feed).
-Dropped the Van Lévé exhibition: its only URL in the feed is a bare host (www.lockegallery.fas.harvard.edu) with no scheme, which fails the url check.
-Runs: where the feed gives endDate, one record covers the run; where each date is listed separately without endDate, each date is its own record. Two same-day sessions of one event (Peabody student tours, Horizon 2026 on 2026-12-06) are one record, with the second session named in the description.
+Parsed by script (ics): 64 in window, 47 kept; dropped 4 without a url, 4 outside the cities; triage dropped 7.

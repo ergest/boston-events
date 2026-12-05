@@ -1,5 +1,2 @@
 status: ok
-Read all 12 pre-parsed Eventbrite chunks (118 listings). Kept 92 public, in-person events in the six cities and the window.
-Skipped: classes and courses (tango, PMI certification, beginner tango, Fit Fete), promos and product pickups (Costa guestlist, VERSUS student deal, Herbwell dispensary, CLINK take-and-bake, Georgia Peach Truck, Skin Pharm clinic opening), member or staff-only events (WCR installation, ALPFA gala, MPC meeting, GABC gala, Biointron party, IDSA-style community parties kept where open to the public, MBTA Christmas party, HBS Holidazzle), vague or unlocated listings (Playground XXL, Cuddle Party at a private home, Fashion Nights), a Harvard tour with no category fit, Come Holy Spirit (no category fit), SITC open house, Building Romance workshop, Makers Showcase at the Hynes (vendor sign-up page), and a skating series whose description gives a conflicting date.
-Judgment calls: nightclub and bar-crawl listings kept as music or food & drink. Mahjong at a brewery filed under food & drink. Battle of the Beards filed under festivals & markets.
-endDate only where the feed gave one. Multi-day runs stated only in description (Frozen Fire, Black Business Marketplace) keep the run dates in description.
+Parsed by script (eventbrite): 91 in window, 90 kept; dropped 1 with no matching category.

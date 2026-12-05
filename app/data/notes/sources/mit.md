@@ -1,6 +1,2 @@
 status: ok
-Read all 7 ICS chunks (about 66 feed items) from calendar.mit.edu/calendar.ics. Kept 29 public, general-interest events in Cambridge.
-Skipped: research seminars and colloquia (Conferences/Seminars/Lectures), Harvard- and Littauer-hosted talks, MIT student-only or internal events (pre-reg fair, MAD Tea Party, SuperUROP showcase, Security Studies seminar, Koch Institute open house, Edgerton "Make it" sessions, Spring Ahead with SHASS, CorpusGUIDE demo, Coffee Social), the Table worship-and-dinner series (no category fits), and the AI for Planning and Policy Lab program (aimed at lab participants).
-Judgement calls: LitTea and the Boulez at 100 Workshop skipped as not clearly public. Critical Minerals talk (Harvard Littauer) skipped as a specialist talk. The Howe, Manning & Almy exhibit uses the feed's endDate (2026-12-21, window-clipped); its description notes the run runs through May 27, 2027.
-Dropped: "New South—Meriem Chabani" as a duplicate of the Chabani lecture at the same time and room. MIT Vocal Jazz Herb Pomeroy concert skipped because its description gives a different date (Nov 13, 2027) from the feed's 2026-12-06. Gather & Celebrate at MIT Endicott House skipped as it is in Dedham, outside the listed cities.
-No detail pages fetched.
+Parsed by script (ics): 41 in window, 27 kept; triage dropped 12.

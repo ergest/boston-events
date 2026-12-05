@@ -1,6 +1,3 @@
 status: ok
-Parsed Eventbrite per-day pages: 70 events from 11 chunks, all in Boston/Cambridge/Somerville/Malden/Medford/Brookline, window Nov 21 to Dec 21.
-Skipped as not general-interest or public: online courses and webinars (restorative justice), classes and workshops (tango courses, Pilates, improv drop-in, family-patterns sessions, Building Romance), dating socials (speed dating x3, Single Mingle), members-only or internal events (AREPA, ALPFA gala, GABC gala, HBS Holidazzle), and trade-only events (medical congress, I2SL poster session, drug development forum, business owner roundtable).
-Skipped for no fitting category or too vague to classify: Battle of the Beards, Fashionably Late, Catan tournament, Common Heights, Silent Saturdays retreat, Come Holy Spirit, Congreso de Damas, Dolce & Gabbana gala, Playground XXL (venue reads "Dorchester, 1" and the description is adult-oriented).
-Skate It Forward dropped: listed for Dec 4 but its description says May 1.
-Judgment calls: the New England Makers Showcase and Boston Harbor Makers Festival listings read partly as vendor sign-ups, but they are public markets, so kept as festivals & markets. Lectures on Tap has only "Downtown Boston" as its location, so no address. Multi-day runs without a feed endDate (Boston Frozen Fire Festival, Black Business Holiday Marketplace) were kept as single records with the run dates in the description. Both Candlelight Carols showings (4pm and 7pm) are kept as separate records.
+Parsed by script (eventbrite): 156 in window, 151 kept; dropped 5 with no matching category.
+Fetch problems: https://www.eventbrite.com/d/ma--boston/events--2026-12-31/?page=1: HTTP 429

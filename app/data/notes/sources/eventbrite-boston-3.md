@@ -1,4 +1,3 @@
 status: ok
-Eventbrite per-day search pages for Boston, days 6-8; 10 chunks, 70 events kept, dates 2026-11-21 to 2026-12-13.
-Kept: 70 public, in-person events in the window. Skipped about 25: workshops/classes (tango courses, hands-on Building Romance session), cannabis and restaurant promos (Herbwell x2, CLINK take-and-bake, Georgia Peach Truck), organization-internal parties and galas (MBTA, IDSA, GABC, ALPFA, AREPA, WCR, MPC, Biointron, Holidazzle), a worship night, and community events with no matching category (book clubs, card-writing, clothing swap, fashion night, family-constellations session, HBS info session).
-Judgment calls: multi-day runs use the feed's endDate; festival runs whose endDate was only in the description (Boston Frozen Fire Festival, Black Business Holiday Marketplace) have no endDate, with the full run in the description. Descriptions were shortened and phone numbers dropped. Brookline has no events in this slice, and Medford and Malden each have 1, so those cities are below minEventsPerCity.
+Parsed by script (eventbrite): 112 in window, 110 kept; dropped 1 with no matching category.
+Fetch problems: https://www.eventbrite.com/d/ma--boston/events--2026-12-12/?page=4: HTTP 429

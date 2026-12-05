@@ -1,7 +1,11 @@
 # Gate
 
-1652 merged events (previous run 1679); 45 of 45 sources ran.
+2402 merged events (previous run 1652); 44 of 44 sources ran.
 
 ## Warnings
 
-- do617-2: 123 events last run, 55 now
+- artsboston: status broken (The page served a bot check instead of its listing.)
+- medford-city: status broken (The page served a bot check instead of its listing.)
+- mfa: 102 events last run, 25 now
+- arnold-arboretum: status broken (The page served a bot check instead of its listing.)
+- somerville-arts-council: status broken (The page served a bot check instead of its listing.)

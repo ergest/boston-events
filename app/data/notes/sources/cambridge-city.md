@@ -1,5 +1,2 @@
 status: ok
-ICS feed gave 9 chunks of events inside the window; 32 kept, all in Cambridge.
-Kept one-off public events: library drop-ins and craft sessions, family movie and game nights, nature walks, the Festive Fanfare concert, Cousins at the KiOSK, the Winter Art Market (Dec 12 and 13), a Dialogue Dinner.
-Skipped recurring series (W.O.W., Pokemon Club, Read to a Dog, Kids' Game Shows, After-School Crafts beyond the single items kept, book and conversation groups, Spanish conversation, Jessamy sewing classes, Digital and Machine Embroidery), classes and tech sessions, services (SNAP/MassHealth help, teen tutoring, Narcan distribution), a grief group, a senior fitness class, and a Central Square safety open house (civic).
-Judgment calls: the Dec 3 Family Game Night has three listed slots (16:30 to 18:00); only the first is a record, since the checker rejects duplicate title/date/city and requires feed times, and the description notes the later sessions. The Winter Art Market listing has no location, so venue is "Cambridge Arts" with no address. Lunch & Learn: Spinal Health is a talk run by a private chiropractic practice, kept under tech & talks.
+Parsed by script (ics): 77 in window, 63 kept; dropped 6 with no matching category; triage dropped 8.
