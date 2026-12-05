@@ -22,7 +22,7 @@ data/sources.json
   │                                      page chunks → run.mjs add (Haiku subagents; Sonnet for "heavy")
   ▼  node scripts/run.mjs gaps           chunks whose links were mostly unused → reread by a Sonnet subagent
   ▼  node scripts/run.mjs merge          check.mjs + merge.mjs; drops dead links; unclear duplicate pairs → Claude
-  ▼  node scripts/run.mjs finish --publish   gate.mjs + export.mjs → app/data/
+  ▼  node scripts/run.mjs finish --publish   gate.mjs + export.mjs → app/data/, then deletes work/
 ```
 
 Venue and triage answers are saved in `data/venues.json` and `data/triage.json`, so each venue or feed title is asked about only once. Each run replaces the previous data.
@@ -45,6 +45,8 @@ open app/index.html
 Requires Node and Brave, Chrome or Chromium (or `BROWSER=/path/to/binary`), for pages that need JavaScript: `scripts/page.mjs` fetches with `curl` first and renders the page headlessly only when `curl` is blocked or gets a JavaScript shell.
 
 `finish` runs `scripts/gate.mjs`, which refuses to publish if over 10% of the registry's sources never ran or the merged event count fell under 70% of the last published run, so `app/data` keeps the last good data. It also warns, in `app/data/notes/gate.md`, about any source that had 20+ events last run and now has under half (a blocked or restructured site). A `dostuff` or `eventbrite` day page whose listing data can't be parsed (the site changed its markup) is recorded in `work/raw/<id>/FETCH_ERROR.txt`, so the source shows up as broken instead of empty.
+
+After a publish that passed the gate, `finish` deletes `work/` (the fetched pages, chunks and logs): everything worth keeping is in `app/data/` and `data/` by then. `work/` stays when the gate failed (even with `--force`, so you can see why) or with `--keep`. `gaps` and `compare` need `work/`, so run them before publishing.
 
 To add new or fixed sources to the current data without a full run, prepare and extract just those in a separate work dir, then append their events (each replaces that source's old events; the rest stays as it is):
 
