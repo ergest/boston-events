@@ -12,18 +12,27 @@ The app is a single HTML file with no build step. Open `app/index.html` locally,
 
 ## How it works
 
+```mermaid
+flowchart LR
+  S[(sources.json)] --> P[prepare<br/>fetch + parse]
+  P --> C{{Claude<br/>venues · triage · extract pages}}
+  C --> G{{Claude<br/>reread gaps}}
+  G --> M[merge<br/>check · dedupe · dead links]
+  M --> D{{Claude<br/>unclear duplicates}}
+  D --> F[finish<br/>gate · export]
+  F --> A[(app/data)]
 ```
-data/sources.json
-  │
-  ▼  node scripts/run.mjs prepare        fetch every source into work/ (fetch-source.mjs, page.mjs);
-  │                                      feeds, Do617, Eventbrite and JSON-LD pages become events by script;
-  │                                      the rest is split into chunks and listed in work/todo.md
-  ▼  Claude                              venues → run.mjs venues, feed triage → run.mjs triage,
-  │                                      page chunks → run.mjs add (Haiku subagents; Sonnet for "heavy")
-  ▼  node scripts/run.mjs gaps           chunks whose links were mostly unused → reread by a Sonnet subagent
-  ▼  node scripts/run.mjs merge          check.mjs + merge.mjs; drops dead links; unclear duplicate pairs → Claude
-  ▼  node scripts/run.mjs finish --publish   gate.mjs + export.mjs → app/data/, then deletes work/
-```
+
+Square boxes are scripts (`node scripts/run.mjs <step>`); hexagons are Claude.
+
+| Step | Who | What it does |
+|---|---|---|
+| `prepare` | script | Fetches every source into `work/`. Feeds, Do617, Eventbrite and JSON-LD pages become events directly; the rest are split into chunks listed in `work/todo.md`. |
+| `venues`, `triage`, `add` | Claude | Places new venues, drops off-topic feed titles, and extracts events from page chunks (Haiku subagents; Sonnet for `heavy` sources). |
+| `gaps` | script, then Claude | Lists chunks whose event links were mostly unused; a Sonnet subagent rereads them for missed events. |
+| `merge` | script | Checks every record against the fetched page, merges, drops dead links, and lists unclear duplicate pairs. |
+| `dupes` | Claude | Decides which of those pairs are the same event. |
+| `finish --publish` | script | Runs the gate, exports to `app/data/`, then deletes `work/`. |
 
 Venue and triage answers are saved in `data/venues.json` and `data/triage.json`, so each venue or feed title is asked about only once. Each run replaces the previous data.
 
