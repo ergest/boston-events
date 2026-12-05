@@ -38,6 +38,7 @@ node scripts/run.mjs prepare --only mit,ica   # fetch and parse just these (keep
 node scripts/run.mjs prepare --reparse        # redo the parsing on what was already fetched
 node scripts/run.mjs compare                  # per-source counts against app/data
 node scripts/run.mjs finish                   # export to work/ without publishing
+node scripts/run.mjs finish --publish --keep  # publish, but keep work/ (removed by default on success)
 open app/index.html
 ```
 

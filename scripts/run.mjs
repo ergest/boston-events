@@ -3,8 +3,9 @@
 //                                            with no model; list the sources left for Claude in work/todo.md
 //   node scripts/run.mjs add <id> | status <id> … | triage <id> | venues   (Claude's steps; see the
 //                                            collect-events skill and the comments on each function)
-//   node scripts/run.mjs finish [--publish] [--force]
+//   node scripts/run.mjs finish [--publish] [--force] [--keep]
 //                                            check, merge, gate, export; --publish copies to app/data
+//                                            and then removes the work dir (unless --keep or the gate failed)
 //   node scripts/run.mjs prepare --reparse  redo the parsing on what was already fetched (no fetching)
 //   node scripts/run.mjs compare            per-source counts against app/data, on overlapping dates
 //   node scripts/run.mjs gaps               chunks whose event links were mostly unused → work/gaps.md
@@ -695,6 +696,12 @@ function finish() {
     for (const f of ['events.js', 'events.json', 'flagged.json', 'window.json']) cpSync(join(WORK, f), join(out, f));
     cpSync(join(WORK, 'notes'), join(out, 'notes'), { recursive: true });
     console.log(`Published to ${out}.`);
+    // Everything worth keeping is now in app/data/ and data/; the fetched pages, chunks and logs
+    // aren't. Keep them after a forced publish past a failed gate, or with --keep.
+    if (gate.status === 0 && !flag('keep') && WORK !== ROOT && !ROOT.startsWith(WORK + '/')) {
+      rmSync(WORK, { recursive: true, force: true });
+      console.log(`Removed ${WORK}.`);
+    }
   } else console.log(`Exported to ${WORK}/events.js (not published; pass --publish to copy to app/data).`);
 }
 
@@ -799,6 +806,6 @@ else if (cmd === 'dupes') dupes();
 else if (cmd === 'triage') await triage(args[1]);
 else if (cmd === 'status') setStatus(args[1], args[2], args.slice(3).join(' '));
 else {
-  console.error('usage: node scripts/run.mjs prepare|add|status|venues|triage|gaps|merge|dupes|finish|compare [--only ids] [--publish] [--force] [--work dir]');
+  console.error('usage: node scripts/run.mjs prepare|add|status|venues|triage|gaps|merge|dupes|finish|compare [--only ids] [--publish] [--force] [--keep] [--work dir]');
   process.exit(1);
 }

@@ -128,8 +128,8 @@ node scripts/run.mjs finish --publish
 ```
 
 It merges again, applies the duplicate decisions, runs the gate (which refuses to publish if many
-sources failed or the event count fell below 70% of the last run), and copies the result to
-`app/data/`. If the gate fails, don't pass `--force`: report `work/notes/gate.md` and stop.
+sources failed or the event count fell below 70% of the last run), copies the result to
+`app/data/`, and then deletes `work/`, so take any numbers for the report from its output first. If the gate fails, don't pass `--force`: report `work/notes/gate.md` and stop.
 
 ## 8. Commit
 
