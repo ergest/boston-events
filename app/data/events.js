@@ -1,5 +1,5 @@
 window.EVENTS_DATA = {
-  "generatedAt": "2026-12-05T14:22:33.430Z",
+  "generatedAt": "2026-12-05T14:37:28.552Z",
   "window": {
     "start": "2026-12-04",
     "end": "2027-01-03",
@@ -61,20 +61,6 @@ window.EVENTS_DATA = {
       "url": "https://allevents.in/boston/byob-holiday-lights-trolley-boston/200030464841656",
       "source": "Allevents Boston",
       "sourceId": "allevents-boston"
-    },
-    {
-      "id": "a6173841b2",
-      "title": "The Dresden Dolls at Emerson Colonial Theatre Boston",
-      "city": "Boston",
-      "venue": "Emerson Colonial Theatre Boston",
-      "address": "106 Boylston St., Boston, MA 02116, Boston, MA",
-      "date": "2026-12-04",
-      "endDate": "2026-12-05",
-      "category": "arts & theater",
-      "url": "https://allevents.in/boston/the-dresden-dolls-at-emerson-colonial-theatre-boston/2400030141888526",
-      "source": "Allevents Boston",
-      "sourceId": "allevents-boston",
-      "startTime": "20:00"
     },
     {
       "id": "925feb2598",
@@ -2560,6 +2546,20 @@ window.EVENTS_DATA = {
       "sourceId": "do617"
     },
     {
+      "id": "a6173841b2",
+      "title": "The Dresden Dolls at Emerson Colonial Theatre Boston",
+      "city": "Boston",
+      "venue": "Emerson Colonial Theatre Boston",
+      "address": "106 Boylston St., Boston, MA 02116, Boston, MA",
+      "date": "2026-12-04",
+      "endDate": "2026-12-05",
+      "category": "arts & theater",
+      "url": "https://allevents.in/boston/the-dresden-dolls-at-emerson-colonial-theatre-boston/2400030141888526",
+      "source": "Allevents Boston",
+      "sourceId": "allevents-boston",
+      "startTime": "20:00"
+    },
+    {
       "id": "066366ed67",
       "title": "Brett Eldredge: Glow 10 Year Anniversary Tour",
       "city": "Boston",
@@ -5016,18 +5016,6 @@ window.EVENTS_DATA = {
       "sourceId": "do617"
     },
     {
-      "id": "c083b7162c",
-      "title": "Face Painting by FaceArt",
-      "city": "Boston",
-      "venue": "Boston Public Market",
-      "date": "2026-12-05",
-      "startTime": "10:30",
-      "category": "family",
-      "url": "https://bostonpublicmarket.org/bpm-events/face-painting-by-faceart-3/2026-12-05/",
-      "source": "Boston Public Market",
-      "sourceId": "boston-public-market"
-    },
-    {
       "id": "15789149fa",
       "title": "Puppet Showplace Theater Presents: The Gingerbread Man by WonderSpark Puppets",
       "city": "Brookline",
@@ -5065,6 +5053,19 @@ window.EVENTS_DATA = {
       "sourceId": "do617"
     },
     {
+      "id": "c083b7162c",
+      "title": "Face Painting by FaceArt",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-05",
+      "startTime": "10:30",
+      "endTime": "15:00",
+      "category": "family",
+      "url": "https://bostonpublicmarket.org/bpm-events/face-painting-by-faceart-3/2026-12-05/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
       "id": "0d83a092a9",
       "title": "Annual Army-Navy Football Game",
       "city": "Boston",
@@ -5076,42 +5077,6 @@ window.EVENTS_DATA = {
       "price": "Free",
       "source": "City of Boston events",
       "sourceId": "boston-gov"
-    },
-    {
-      "id": "fc26e26c5f",
-      "title": "Holiday Hot Cocoa Sampling",
-      "city": "Boston",
-      "venue": "Boston Public Market",
-      "date": "2026-12-05",
-      "startTime": "11:00",
-      "category": "food & drink",
-      "url": "https://bostonpublicmarket.org/bpm-events/holiday-hot-cocoa-sampling/2026-12-05/",
-      "source": "Boston Public Market",
-      "sourceId": "boston-public-market"
-    },
-    {
-      "id": "fa4d298b2f",
-      "title": "Tea Blending Experience",
-      "city": "Boston",
-      "venue": "Boston Public Market",
-      "date": "2026-12-05",
-      "startTime": "11:00",
-      "category": "food & drink",
-      "url": "https://bostonpublicmarket.org/bpm-events/tea-blending-experience-curio/2026-12-05/",
-      "source": "Boston Public Market",
-      "sourceId": "boston-public-market"
-    },
-    {
-      "id": "5d8038be17",
-      "title": "Holiday Pop-Up Market",
-      "city": "Boston",
-      "venue": "Boston Public Market",
-      "date": "2026-12-05",
-      "startTime": "11:00",
-      "category": "festivals & markets",
-      "url": "https://bostonpublicmarket.org/bpm-events/holiday-pop-up-market/2026-12-05/",
-      "source": "Boston Public Market",
-      "sourceId": "boston-public-market"
     },
     {
       "id": "4a6711fa8d",
@@ -5383,6 +5348,45 @@ window.EVENTS_DATA = {
       "url": "https://www.mfa.org/event/gallery-activities-and-tours/discovery-cart?event=141181",
       "source": "Museum of Fine Arts",
       "sourceId": "mfa"
+    },
+    {
+      "id": "fc26e26c5f",
+      "title": "Holiday Hot Cocoa Sampling",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-05",
+      "startTime": "11:00",
+      "endTime": "13:00",
+      "category": "food & drink",
+      "url": "https://bostonpublicmarket.org/bpm-events/holiday-hot-cocoa-sampling/2026-12-05/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
+      "id": "fa4d298b2f",
+      "title": "Tea Blending Experience",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-05",
+      "startTime": "11:00",
+      "endTime": "18:00",
+      "category": "food & drink",
+      "url": "https://bostonpublicmarket.org/bpm-events/tea-blending-experience-curio/2026-12-05/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
+      "id": "5d8038be17",
+      "title": "Holiday Pop-Up Market",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-05",
+      "startTime": "11:00",
+      "endTime": "18:00",
+      "category": "festivals & markets",
+      "url": "https://bostonpublicmarket.org/bpm-events/holiday-pop-up-market/2026-12-05/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
     },
     {
       "id": "182ca40f8b",
@@ -5822,6 +5826,21 @@ window.EVENTS_DATA = {
       "sourceId": "mfa"
     },
     {
+      "id": "459db511fe",
+      "title": "Boston Ugly Sweater Bar Crawl 2026",
+      "city": "Boston",
+      "venue": "Cheeky Monkey Brewing Company",
+      "address": "3 Lansdowne Street, Boston, MA",
+      "date": "2026-12-05",
+      "startTime": "13:00",
+      "endTime": "20:00",
+      "category": "food & drink",
+      "url": "https://www.eventbrite.com/e/boston-ugly-sweater-bar-crawl-2026-tickets-2005131445129",
+      "description": "The Boston Ugly Sweater Bar Crawl 2026 is the biggest holiday bar crawl in Boston!",
+      "source": "Eventbrite Boston (days 9-10)",
+      "sourceId": "eventbrite-boston-4"
+    },
+    {
       "id": "6ca4a208ee",
       "title": "Reindeer Chat",
       "city": "Medford",
@@ -6081,6 +6100,21 @@ window.EVENTS_DATA = {
       "sourceId": "somerville-city"
     },
     {
+      "id": "d99824adff",
+      "title": "Waterworks Museum:  SPECIAL ACCESS TOUR",
+      "city": "Boston",
+      "venue": "Metropolitan Waterworks Museum",
+      "address": "2450 Beacon Street, Boston, MA",
+      "date": "2026-12-05",
+      "startTime": "14:00",
+      "endTime": "16:00",
+      "category": "tech & talks",
+      "url": "https://www.eventbrite.com/e/waterworks-museum-special-access-tour-tickets-2005405982277",
+      "description": "One hour guided tour with SPECIAL ACCESS to basement level pumps and upper levels of the engines.",
+      "source": "Eventbrite Boston (days 9-10)",
+      "sourceId": "eventbrite-boston-4"
+    },
+    {
       "id": "f071296e9d",
       "title": "Boston Rooftop Series @ Envoy Rooftop - The Aprés Ski Party",
       "city": "Boston",
@@ -6259,18 +6293,6 @@ window.EVENTS_DATA = {
       "sourceId": "do617"
     },
     {
-      "id": "816f151289",
-      "title": "Berklee Music Live at BPM: Isaac Roughton",
-      "city": "Boston",
-      "venue": "Boston Public Market",
-      "date": "2026-12-05",
-      "startTime": "17:00",
-      "category": "music",
-      "url": "https://bostonpublicmarket.org/bpm-events/berklee-music-live-at-bpm-isaac-roughton/",
-      "source": "Boston Public Market",
-      "sourceId": "boston-public-market"
-    },
-    {
       "id": "0143a101fc",
       "title": "Piano Master Class with David Witten",
       "city": "Brookline",
@@ -6378,14 +6400,15 @@ window.EVENTS_DATA = {
       "sourceId": "do617"
     },
     {
-      "id": "6be11f3698",
-      "title": "Holiday Spice Blending Class with Curio Spice Co.",
+      "id": "816f151289",
+      "title": "Berklee Music Live at BPM: Isaac Roughton",
       "city": "Boston",
       "venue": "Boston Public Market",
       "date": "2026-12-05",
-      "startTime": "18:00",
-      "category": "food & drink",
-      "url": "https://bostonpublicmarket.org/bpm-events/holiday-spice-blending-class-with-curio-spice-co/",
+      "startTime": "17:00",
+      "endTime": "19:00",
+      "category": "music",
+      "url": "https://bostonpublicmarket.org/bpm-events/berklee-music-live-at-bpm-isaac-roughton/",
       "source": "Boston Public Market",
       "sourceId": "boston-public-market"
     },
@@ -6460,13 +6483,26 @@ window.EVENTS_DATA = {
       "sourceId": "northeastern"
     },
     {
+      "id": "6be11f3698",
+      "title": "Holiday Spice Blending Class with Curio Spice Co.",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-05",
+      "startTime": "18:00",
+      "endTime": "19:15",
+      "category": "family",
+      "url": "https://bostonpublicmarket.org/bpm-events/holiday-spice-blending-class-with-curio-spice-co/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
       "id": "969c191bdc",
       "title": "Ward 7 Tree Lighting",
       "city": "Malden",
       "venue": "Anderson Field & Lincoln Commons",
       "date": "2026-12-05",
       "startTime": "18:00",
-      "category": "festivals & markets",
+      "category": "family",
       "url": "https://www.cityofmalden.org/Calendar.aspx?EID=6485&month=12&year=2026&day=4&calType=0",
       "source": "Patch Malden Calendar",
       "sourceId": "patch-malden"
@@ -7219,7 +7255,7 @@ window.EVENTS_DATA = {
       "id": "2b3858c455",
       "title": "Salsa Pal Barrio ( Fiesta Roja )",
       "city": "Malden",
-      "venue": "Mixx 360 Nightlife",
+      "venue": "Mixx 360 Nightlife, 665 Broadway",
       "date": "2026-12-05",
       "startTime": "21:00",
       "category": "music",
@@ -7489,19 +7525,6 @@ window.EVENTS_DATA = {
       "url": "https://allevents.in/boston/brett-goldstein-at-wang-theatre/2400030607533635",
       "source": "Allevents Boston",
       "sourceId": "allevents-boston"
-    },
-    {
-      "id": "8ed55a5874",
-      "title": "Holiday Market",
-      "city": "Boston",
-      "venue": "Samuel Adams Boston Brewery",
-      "address": "30 Germania St, Boston, MA",
-      "date": "2026-12-06",
-      "category": "festivals & markets",
-      "url": "https://allevents.in/boston/holiday-market/100002004013721989",
-      "source": "Allevents Boston",
-      "sourceId": "allevents-boston",
-      "startTime": "12:00"
     },
     {
       "id": "97abc5fa44",
@@ -7999,18 +8022,6 @@ window.EVENTS_DATA = {
       "sourceId": "do617-2"
     },
     {
-      "id": "0f17b68aba",
-      "title": "Face Painting by FaceArt",
-      "city": "Boston",
-      "venue": "Boston Public Market",
-      "date": "2026-12-06",
-      "startTime": "10:30",
-      "category": "family",
-      "url": "https://bostonpublicmarket.org/bpm-events/face-painting-by-faceart-3/2026-12-06/",
-      "source": "Boston Public Market",
-      "sourceId": "boston-public-market"
-    },
-    {
       "id": "ae023fb6a3",
       "title": "Guitar Stop All Ages Student Recital",
       "city": "Somerville",
@@ -8063,38 +8074,15 @@ window.EVENTS_DATA = {
       "sourceId": "do617-2"
     },
     {
-      "id": "607db60f89",
-      "title": "Holiday Hot Cocoa Sampling",
+      "id": "0f17b68aba",
+      "title": "Face Painting by FaceArt",
       "city": "Boston",
       "venue": "Boston Public Market",
       "date": "2026-12-06",
-      "startTime": "11:00",
-      "category": "food & drink",
-      "url": "https://bostonpublicmarket.org/bpm-events/holiday-hot-cocoa-sampling/2026-12-06/",
-      "source": "Boston Public Market",
-      "sourceId": "boston-public-market"
-    },
-    {
-      "id": "a1bb1db997",
-      "title": "Holiday Pop-Up Market",
-      "city": "Boston",
-      "venue": "Boston Public Market",
-      "date": "2026-12-06",
-      "startTime": "11:00",
-      "category": "festivals & markets",
-      "url": "https://bostonpublicmarket.org/bpm-events/holiday-pop-up-market/2026-12-06/",
-      "source": "Boston Public Market",
-      "sourceId": "boston-public-market"
-    },
-    {
-      "id": "2b8f5885ee",
-      "title": "Tea Blending Experience",
-      "city": "Boston",
-      "venue": "Boston Public Market",
-      "date": "2026-12-06",
-      "startTime": "11:00",
-      "category": "food & drink",
-      "url": "https://bostonpublicmarket.org/bpm-events/tea-blending-experience-curio/2026-12-05/",
+      "startTime": "10:30",
+      "endTime": "15:00",
+      "category": "family",
+      "url": "https://bostonpublicmarket.org/bpm-events/face-painting-by-faceart-3/2026-12-06/",
       "source": "Boston Public Market",
       "sourceId": "boston-public-market"
     },
@@ -8299,6 +8287,19 @@ window.EVENTS_DATA = {
       "sourceId": "harvard"
     },
     {
+      "id": "a1bb1db997",
+      "title": "Holiday Pop-Up Market",
+      "city": "Boston",
+      "venue": "Boston Public Market",
+      "date": "2026-12-06",
+      "startTime": "11:00",
+      "endTime": "18:00",
+      "category": "festivals & markets",
+      "url": "https://bostonpublicmarket.org/bpm-events/holiday-pop-up-market/2026-12-06/",
+      "source": "Boston Public Market",
+      "sourceId": "boston-public-market"
+    },
+    {
       "id": "e8492a34dc",
       "title": "Holiday Resin Sea Glass Frame (Cambridge)",
       "city": "Cambridge",
@@ -8323,6 +8324,19 @@ window.EVENTS_DATA = {
       "url": "https://do617.com/events/2026/12/6/holiday-resin-sea-glass-frame-burlington-tickets",
       "source": "Do617 (days 2-3)",
       "sourceId": "do617-2"
+    },
+    {
+      "id": "8ed55a5874",
+      "title": "Holiday Market",
+      "city": "Boston",
+      "venue": "Samuel Adams Boston Brewery",
+      "address": "30 Germania St, Boston, MA",
+      "date": "2026-12-06",
+      "category": "festivals & markets",
+      "url": "https://allevents.in/boston/holiday-market/100002004013721989",
+      "source": "Allevents Boston",
+      "sourceId": "allevents-boston",
+      "startTime": "12:00"
     },
     {
       "id": "9f826ee21f",
@@ -8453,7 +8467,7 @@ window.EVENTS_DATA = {
       "id": "34b0fefcab",
       "title": "Climb and Vibe Series: Rock Spot Malden",
       "city": "Malden",
-      "venue": "Rock Spot Climbing Malden",
+      "venue": "Rock Spot Climbing Malden, 195 Exchange Street",
       "date": "2026-12-06",
       "startTime": "12:00",
       "category": "sports & outdoors",
@@ -8478,7 +8492,7 @@ window.EVENTS_DATA = {
       "id": "6fdadb4a77",
       "title": "Pilates for a Cause",
       "city": "Malden",
-      "venue": "MOTIV8 Pilates",
+      "venue": "MOTIV8 Pilates, 888 Eastern Avenue",
       "date": "2026-12-06",
       "startTime": "12:30",
       "category": "sports & outdoors",
@@ -9426,7 +9440,7 @@ window.EVENTS_DATA = {
       "id": "d1027c0175",
       "title": "9th Annual Malden Public Menorah Lighting",
       "city": "Malden",
-      "venue": "Malden City Hall",
+      "venue": "Malden City Hall, 215 Pleasant St.",
       "date": "2026-12-06",
       "startTime": "17:30",
       "category": "family",
@@ -12665,20 +12679,6 @@ window.EVENTS_DATA = {
       "sourceId": "do617-3"
     },
     {
-      "id": "a4e65fb215",
-      "title": "The Notebook - The Musical - Boston",
-      "city": "Boston",
-      "venue": "Emerson Colonial Theatre",
-      "address": "106 Boylston St, Boston, MA 02116, US, Boston, MA",
-      "date": "2026-12-09",
-      "endDate": "2026-12-20",
-      "category": "arts & theater",
-      "url": "https://allevents.in/boston/the-notebook-the-musical-boston/3200029601892333",
-      "source": "Allevents Boston",
-      "sourceId": "allevents-boston",
-      "startTime": "19:00"
-    },
-    {
       "id": "a803ac5e90",
       "title": "Fenway Tree Lighting",
       "city": "Boston",
@@ -13800,6 +13800,20 @@ window.EVENTS_DATA = {
       "sourceId": "tufts"
     },
     {
+      "id": "a4e65fb215",
+      "title": "The Notebook - The Musical - Boston",
+      "city": "Boston",
+      "venue": "Emerson Colonial Theatre",
+      "address": "106 Boylston St, Boston, MA 02116, US, Boston, MA",
+      "date": "2026-12-09",
+      "endDate": "2026-12-20",
+      "category": "arts & theater",
+      "url": "https://allevents.in/boston/the-notebook-the-musical-boston/3200029601892333",
+      "source": "Allevents Boston",
+      "sourceId": "allevents-boston",
+      "startTime": "19:00"
+    },
+    {
       "id": "35f849c317",
       "title": "Gallant",
       "city": "Boston",
@@ -14366,20 +14380,6 @@ window.EVENTS_DATA = {
       "sourceId": "do617-3"
     },
     {
-      "id": "25c98b53cf",
-      "title": "ANDREA BOCELLI \"Romanza - 30th Anniversary World Tour\"",
-      "city": "Boston",
-      "venue": "TD Garden",
-      "address": "Boston, MA",
-      "date": "2026-12-10",
-      "category": "sports & outdoors",
-      "url": "https://allevents.in/boston/andrea-bocelli-romanza-30th-anniversary-world-tour/210001204637433",
-      "description": "Nearby AttractionsAndrea Bocelli has 31 upcoming events.Note: Guests attending TD Garden events are advised that only small bags, clutches, crossbodies, and wristlets measuring 6\"x4\"x1.5\" or smaller are pe",
-      "source": "Allevents Boston",
-      "sourceId": "allevents-boston",
-      "startTime": "20:00"
-    },
-    {
       "id": "6f307a672c",
       "title": "FreeVerse Collective",
       "city": "Boston",
@@ -14868,18 +14868,6 @@ window.EVENTS_DATA = {
       "url": "https://do617.com/events/2026/12/10/conservators-in-action-tickets",
       "source": "Do617 (days 6-7)",
       "sourceId": "do617-4"
-    },
-    {
-      "id": "4c207e242e",
-      "title": "YA and Youth Pokemon Card Exchange",
-      "city": "Malden",
-      "venue": "Malden Public Library",
-      "date": "2026-12-10",
-      "startTime": "15:00",
-      "category": "family",
-      "url": "https://maldenpubliclibrary.assabetinteractive.com/calendar/ya-and-youth-pokemon-card-exchange/",
-      "source": "Patch Malden Calendar",
-      "sourceId": "patch-malden"
     },
     {
       "id": "ca812951cf",
@@ -15953,6 +15941,20 @@ window.EVENTS_DATA = {
       "sourceId": "eventbrite-boston-3"
     },
     {
+      "id": "25c98b53cf",
+      "title": "ANDREA BOCELLI \"Romanza - 30th Anniversary World Tour\"",
+      "city": "Boston",
+      "venue": "TD Garden",
+      "address": "Boston, MA",
+      "date": "2026-12-10",
+      "category": "sports & outdoors",
+      "url": "https://allevents.in/boston/andrea-bocelli-romanza-30th-anniversary-world-tour/210001204637433",
+      "description": "Nearby AttractionsAndrea Bocelli has 31 upcoming events.Note: Guests attending TD Garden events are advised that only small bags, clutches, crossbodies, and wristlets measuring 6\"x4\"x1.5\" or smaller are pe",
+      "source": "Allevents Boston",
+      "sourceId": "allevents-boston",
+      "startTime": "20:00"
+    },
+    {
       "id": "535cced1a8",
       "title": "Ornithology - A Stand-Up Comedy Show with Live Music",
       "city": "Cambridge",
@@ -16553,6 +16555,18 @@ window.EVENTS_DATA = {
       "sourceId": "do617-4"
     },
     {
+      "id": "80b1f29c75",
+      "title": "Arabic Stories & Songs",
+      "city": "Malden",
+      "venue": "Malden Public Library, 36 Salem Street",
+      "date": "2026-12-11",
+      "startTime": "11:00",
+      "category": "family",
+      "url": "https://maldenpubliclibrary.assabetinteractive.com/calendar/arabic-stories-songs-263/",
+      "source": "Patch Malden Calendar",
+      "sourceId": "patch-malden"
+    },
+    {
       "id": "2dbe607f82",
       "title": "Christmas Tree Farm",
       "city": "Somerville",
@@ -16853,7 +16867,7 @@ window.EVENTS_DATA = {
       "id": "410f8c674e",
       "title": "Cask of 34",
       "city": "Malden",
-      "venue": "Idle Hands Craft Ales",
+      "venue": "Idle Hands Craft Ales, 89 Commercial Street",
       "date": "2026-12-11",
       "startTime": "16:00",
       "category": "food & drink",
@@ -17144,6 +17158,21 @@ window.EVENTS_DATA = {
       "description": "Come see the MIT Logarhythms’ FREE acapella concert “Late Night Telogvision” in Kresge Auditorium on Dec 11th! Doors open at 5:30PM. MIT's dance team, MOCHA MOVES, will be performing as an opener (Competitive Dance Team Est. 1999, host of Ring The Alarm) and MIT LATTE LAB will be providing Espresso Martini Mocktails + Spiced Hot Chocolate, first come first serve with RSVP! \nOur set features arrang",
       "source": "MIT Events",
       "sourceId": "mit"
+    },
+    {
+      "id": "9636dddb66",
+      "title": "Holiday Art  Shopping Experience:  Feel The Art. The Energy. The Taste!",
+      "city": "Boston",
+      "venue": "The Hidden Art Gallery: The Jewel Box: The Tiny Art Shop",
+      "address": "25 MYRTLE STREET, BOSTON, MA, 02114, Boston, MA",
+      "date": "2026-12-11",
+      "startTime": "18:00",
+      "endTime": "19:00",
+      "category": "arts & theater",
+      "url": "https://www.eventbrite.com/e/holiday-art-shopping-experience-feel-the-art-the-energy-the-taste-tickets-2005397056580",
+      "description": "THE ART SHOPPING EXPERIENCE Art. The Energy\nDiscover something truly extraordinary. Paint your own gift, shop, art and find your treasure",
+      "source": "Eventbrite Boston (days 9-10)",
+      "sourceId": "eventbrite-boston-4"
     },
     {
       "id": "989a4c56f2",
@@ -18160,6 +18189,21 @@ window.EVENTS_DATA = {
       "sourceId": "eventbrite-boston-5"
     },
     {
+      "id": "6f3265045e",
+      "title": "ICON FRIDAYS - Icon Nightclub (Boston)",
+      "city": "Boston",
+      "venue": "ICON Nightclub",
+      "address": "100 Warrenton St., Boston, MA",
+      "date": "2026-12-11",
+      "endDate": "2026-12-12",
+      "startTime": "22:30",
+      "category": "music",
+      "url": "https://www.eventbrite.com/e/icon-fridays-icon-nightclub-boston-tickets-1982294519269",
+      "description": "Join us at ICON every FRIDAY for ICON FRIDAYS! Rotating local and guest  DJ's playing hip hop, Latin, Afro Beats and open format music!",
+      "source": "Eventbrite Boston (days 9-10)",
+      "sourceId": "eventbrite-boston-4"
+    },
+    {
       "id": "7361121fb0",
       "title": "Christmas Party- SPIN BOSTON",
       "city": "Boston",
@@ -18488,7 +18532,7 @@ window.EVENTS_DATA = {
       "id": "0dcf5aa6b6",
       "title": "Holiday Book Sale",
       "city": "Malden",
-      "venue": "Malden Public Library",
+      "venue": "Malden Public Library, 36 Salem Street",
       "date": "2026-12-12",
       "startTime": "10:00",
       "category": "family",
@@ -19132,6 +19176,21 @@ window.EVENTS_DATA = {
       "sourceId": "eventbrite-boston-5"
     },
     {
+      "id": "82bf2ed08d",
+      "title": "ILONA  DRAG BRUNCH- Dec 12th",
+      "city": "Boston",
+      "venue": "ilona",
+      "address": "783 Tremont Street, Boston, MA",
+      "date": "2026-12-12",
+      "startTime": "12:00",
+      "endTime": "14:30",
+      "category": "food & drink",
+      "url": "https://www.eventbrite.com/e/ilona-drag-brunch-dec-12th-tickets-2004972536830",
+      "description": "JOIN US FOR AT ILONA FOR DRAG BRUNCH, DAY DRINKING, FUN DANCING!",
+      "source": "Eventbrite Boston (days 9-10)",
+      "sourceId": "eventbrite-boston-4"
+    },
+    {
       "id": "5a985fa9eb",
       "title": "Flamingo Chat",
       "city": "Medford",
@@ -19297,18 +19356,6 @@ window.EVENTS_DATA = {
       "description": "Come cheer on the women's basketball team at the Cabot Center!",
       "source": "Northeastern University Calendar",
       "sourceId": "northeastern"
-    },
-    {
-      "id": "3a74ce0d9d",
-      "title": "Discover the Magic of Argentine Tango - for Free! (OPEN HOUSE)",
-      "city": "Malden",
-      "venue": "Ultimate Tango New Location",
-      "date": "2026-12-12",
-      "startTime": "13:00",
-      "category": "music",
-      "url": "https://www.eventbrite.com/e/discover-the-magic-of-argentine-tango-for-free-open-house-tickets-2005019279639",
-      "source": "Patch Malden Calendar",
-      "sourceId": "patch-malden"
     },
     {
       "id": "675cf9d6ad",
@@ -19595,7 +19642,7 @@ window.EVENTS_DATA = {
       "id": "1933b4e238",
       "title": "The Prayers of Black Folk: a free marimba recital with Steph Davis",
       "city": "Malden",
-      "venue": "Malden Public Library",
+      "venue": "Malden Public Library, 36 Salem Street",
       "date": "2026-12-12",
       "startTime": "14:00",
       "category": "music",
@@ -19726,6 +19773,21 @@ window.EVENTS_DATA = {
       "description": "A beloved Boston tradition since 1909, Candlelight Carols celebrates the birth of Christ through Scripture readings, carols, and anthems.",
       "source": "Eventbrite Boston (days 6-8)",
       "sourceId": "eventbrite-boston-3"
+    },
+    {
+      "id": "ee1658b863",
+      "title": "Common Heights",
+      "city": "Boston",
+      "venue": "Moxy Boston Downtown",
+      "address": "240 Tremont Street, Boston, MA",
+      "date": "2026-12-12",
+      "startTime": "16:00",
+      "endTime": "21:30",
+      "category": "music",
+      "url": "https://www.eventbrite.com/e/common-heights-tickets-2001031591356",
+      "description": "Common Heights is a rooftop day party at Moxy Boston Downtown (240 Tremont St) on Saturday, December 12, from 4:00 PM to 9:30 PM",
+      "source": "Eventbrite Boston (days 9-10)",
+      "sourceId": "eventbrite-boston-4"
     },
     {
       "id": "340422b1d5",
@@ -20311,7 +20373,7 @@ window.EVENTS_DATA = {
       "id": "f85306621a",
       "title": "Blizzard of Blues III",
       "city": "Medford",
-      "venue": "Arts Collaborative Medford",
+      "venue": "Arts Collaborative Medford, 162 Mystic Ave",
       "date": "2026-12-12",
       "startTime": "19:00",
       "category": "music",
@@ -21480,21 +21542,6 @@ window.EVENTS_DATA = {
       "sourceId": "do617-5"
     },
     {
-      "id": "40cde55dc9",
-      "title": "The Liberty Christmas Stroll: Second Annual Holiday Marketplace",
-      "city": "Boston",
-      "venue": "The Liberty",
-      "address": "a Luxury Collection Hotel, Boston, 215 Charles Street, Boston, MA",
-      "date": "2026-12-13",
-      "startTime": "13:00",
-      "endTime": "18:00",
-      "category": "festivals & markets",
-      "url": "https://www.eventbrite.com/e/the-liberty-christmas-stroll-second-annual-holiday-marketplace-tickets-2003937671520",
-      "description": "A festive holiday stroll featuring local artisans, seasonal treats, and holiday charm under The Liberty’s iconic upside-down trees.",
-      "source": "Eventbrite Boston (days 9-10)",
-      "sourceId": "eventbrite-boston-4"
-    },
-    {
       "id": "ae5d49cf88",
       "title": "Midwinter Revels 2026: American Crossroads - A Solstice Celebration",
       "city": "Cambridge",
@@ -21511,6 +21558,21 @@ window.EVENTS_DATA = {
       "sourceId": "harvard"
     },
     {
+      "id": "40cde55dc9",
+      "title": "The Liberty Christmas Stroll: Second Annual Holiday Marketplace",
+      "city": "Boston",
+      "venue": "The Liberty",
+      "address": "a Luxury Collection Hotel, Boston, 215 Charles Street, Boston, MA",
+      "date": "2026-12-13",
+      "startTime": "13:00",
+      "endTime": "18:00",
+      "category": "festivals & markets",
+      "url": "https://www.eventbrite.com/e/the-liberty-christmas-stroll-second-annual-holiday-marketplace-tickets-2003937671520",
+      "description": "A festive holiday stroll featuring local artisans, seasonal treats, and holiday charm under The Liberty’s iconic upside-down trees.",
+      "source": "Eventbrite Boston (days 9-10)",
+      "sourceId": "eventbrite-boston-4"
+    },
+    {
       "id": "894cfb9a82",
       "title": "The Polar Express",
       "city": "Somerville",
@@ -21522,6 +21584,21 @@ window.EVENTS_DATA = {
       "url": "https://do617.com/events/2026/12/13/the-polar-express-tickets",
       "source": "Do617 (days 8-10)",
       "sourceId": "do617-5"
+    },
+    {
+      "id": "f98d2d2cd6",
+      "title": "Free Rock Climbing- Central Rock Cambridge",
+      "city": "Cambridge",
+      "venue": "Central Rock Gym - Cambridge",
+      "address": "170 Alewife Brook Parkway, Cambridge, MA",
+      "date": "2026-12-13",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "category": "sports & outdoors",
+      "url": "https://www.eventbrite.com/e/free-rock-climbing-central-rock-cambridge-tickets-1998810154980",
+      "description": "Come learn to rock climb with a 30-minute instructional course and unlimited climbing after!",
+      "source": "Eventbrite Boston (days 9-10)",
+      "sourceId": "eventbrite-boston-4"
     },
     {
       "id": "39d82fdece",
@@ -21669,21 +21746,6 @@ window.EVENTS_DATA = {
       "url": "https://do617.com/events/2026/12/13/secret-show-in-bow-s-courtyard-tickets",
       "source": "Do617 (days 8-10)",
       "sourceId": "do617-5"
-    },
-    {
-      "id": "0e1161abf0",
-      "title": "Gingerbread House Building at Aeronaut",
-      "city": "Somerville",
-      "venue": "Aeronaut Brewing Company",
-      "address": "14 Tyler Street, Somerville, MA",
-      "date": "2026-12-13",
-      "startTime": "14:00",
-      "endTime": "20:00",
-      "category": "festivals & markets",
-      "url": "https://www.eventbrite.com/e/gingerbread-house-building-at-aeronaut-tickets-2004322250807",
-      "description": "Spread the holiday cheer and construct your own winter wonderland gingerbread house at Aeronaut!",
-      "source": "Eventbrite Boston (days 9-10)",
-      "sourceId": "eventbrite-boston-4"
     },
     {
       "id": "b553459ab8",
@@ -22101,21 +22163,6 @@ window.EVENTS_DATA = {
       "description": "Meet 8–12 local singles in one fun night of speed dating in Boston",
       "source": "Eventbrite Boston (days 6-8)",
       "sourceId": "eventbrite-boston-3"
-    },
-    {
-      "id": "4d82da1d47",
-      "title": "Copy of ONE VOICE NIGHT 2.0",
-      "city": "Somerville",
-      "venue": "100 Temple St",
-      "address": "100 Temple Street, Somerville, MA",
-      "date": "2026-12-13",
-      "startTime": "18:00",
-      "endTime": "21:30",
-      "category": "music",
-      "url": "https://www.eventbrite.com/e/copy-of-one-voice-night-20-tickets-2003450194463",
-      "description": "Together, we make the night unforgettable! Join ONE VOICE NIGHT 2.0 for an incredible evening of live music, talent, and community. Be part",
-      "source": "Eventbrite Boston (days 9-10)",
-      "sourceId": "eventbrite-boston-4"
     },
     {
       "id": "6c7c9231c8",
@@ -22600,6 +22647,21 @@ window.EVENTS_DATA = {
       "sourceId": "cambridge-city"
     },
     {
+      "id": "393ac0f28f",
+      "title": "GET LIT Witherspoon Holiday Book Party & Artist Show - Ekua Holmes",
+      "city": "Boston",
+      "venue": "Roxbury Branch of the Boston Public Library",
+      "address": "149 Dudley Street, Boston, MA",
+      "date": "2026-12-14",
+      "startTime": "15:30",
+      "endTime": "19:00",
+      "category": "music",
+      "url": "https://www.eventbrite.com/e/get-lit-witherspoon-holiday-book-party-artist-show-ekua-holmes-tickets-2005111589741",
+      "description": "Celebrate the holidays with books, art, and a festive in-person appearance by artist Ekua Holmes!",
+      "source": "Eventbrite Boston (days 9-10)",
+      "sourceId": "eventbrite-boston-4"
+    },
+    {
       "id": "04e7dbc765",
       "title": "Gingerbread House Making Party",
       "city": "Boston",
@@ -22722,7 +22784,7 @@ window.EVENTS_DATA = {
       "id": "f33eda36db",
       "title": "Muppet Christmas Carol and Cozy Holiday Hang",
       "city": "Malden",
-      "venue": "Malden Public Library",
+      "venue": "Malden Public Library, 36 Salem Street",
       "date": "2026-12-14",
       "startTime": "18:00",
       "category": "family",
@@ -23463,6 +23525,21 @@ window.EVENTS_DATA = {
       "sourceId": "luma-boston"
     },
     {
+      "id": "fc727da9ba",
+      "title": "Skill Clinics 101: Budget & Budget-Tracking",
+      "city": "Boston",
+      "venue": "94 Green St",
+      "address": "94 Green Street, Boston, MA",
+      "date": "2026-12-15",
+      "startTime": "18:00",
+      "endTime": "20:00",
+      "category": "tech & talks",
+      "url": "https://www.eventbrite.com/e/skill-clinics-101-budget-budget-tracking-tickets-2003943524025",
+      "description": "Master your budget and keep tabs on your spending without the fear!",
+      "source": "Eventbrite Boston (days 9-10)",
+      "sourceId": "eventbrite-boston-4"
+    },
+    {
       "id": "9a8d2180fa",
       "title": "Makers & Mocktails: Snow Globe Candle Workshop",
       "city": "Somerville",
@@ -24051,10 +24128,10 @@ window.EVENTS_DATA = {
       "id": "e3fe4b55ec",
       "title": "Free Movie Night At The Malden Public Library",
       "city": "Malden",
-      "venue": "Malden Public Library",
+      "venue": "Malden Public Library, 36 Salem St",
       "date": "2026-12-16",
       "startTime": "18:00",
-      "category": "arts & theater",
+      "category": "family",
       "url": "https://patch.com/massachusetts/malden/calendar/event/20261216/a5b644dd-709c-4994-b771-1e32b1f6e8af/free-movie-night-at-the-malden-public-library",
       "source": "Patch Malden Calendar",
       "sourceId": "patch-malden"
@@ -24495,7 +24572,7 @@ window.EVENTS_DATA = {
       "id": "67722d3d7c",
       "title": "“Say Hello to Animals Around the World” Art Exhibit and Reception with Chie Yasuda",
       "city": "Malden",
-      "venue": "The Gallery@57",
+      "venue": "The Gallery@57, 57 Pleasant St",
       "date": "2026-12-17",
       "startTime": "17:30",
       "category": "arts & theater",
@@ -25014,10 +25091,10 @@ window.EVENTS_DATA = {
       "id": "25bc89598a",
       "title": "The Truck at Idle Hands Craft Ales",
       "city": "Malden",
-      "venue": "Idle Hands Craft Ales",
+      "venue": "Idle Hands Craft Ales, 89 Commercial St",
       "date": "2026-12-18",
       "startTime": "16:00",
-      "category": "food & drink",
+      "category": "music",
       "url": "https://www.revelryboston.com/schedule/yrt873j967a9w64c0lv7hq70cavn23-x4rln-nmkry-pt8pw-f86jt-teskz-pb6hz-t5x2l-6654b-99ksb-kaa22-z6w5f-94zra-35taj-bffbg-6b5h8-yrfgw-d9cxf-ayygr-znpnp-p6xtt-w47lr",
       "source": "Patch Malden Calendar",
       "sourceId": "patch-malden"
@@ -25767,7 +25844,7 @@ window.EVENTS_DATA = {
       "id": "c70968c242",
       "title": "Simultaneity: Baroque and Contemporary Flute Music",
       "city": "Malden",
-      "venue": "Malden Public Library",
+      "venue": "Malden Public Library, 36 Salem Street",
       "date": "2026-12-19",
       "startTime": "14:00",
       "category": "music",
@@ -26012,6 +26089,18 @@ window.EVENTS_DATA = {
       "description": "¡Parranda Navideña con Rumbaland! DJ Panda, coquito frozen, Pachanga y Salsa On 2. Early Bird $12, puerta $18.",
       "source": "Eventbrite Boston (days 11-end)",
       "sourceId": "eventbrite-boston-5"
+    },
+    {
+      "id": "a810703071",
+      "title": "R&B REMIX HOLIDAY PARTY! 90’s HIP HOP vs. 2000’s R&B!",
+      "city": "Malden",
+      "venue": "Mixx 360, 665 Broadway",
+      "date": "2026-12-19",
+      "startTime": "21:00",
+      "category": "music",
+      "url": "https://www.eventbrite.com/e/rb-remix-holiday-party-90s-hip-hop-vs-2000s-rb-sat-1219-tickets-2005395493906",
+      "source": "Patch Malden Calendar",
+      "sourceId": "patch-malden"
     },
     {
       "id": "45368ccdd2",
@@ -28004,10 +28093,10 @@ window.EVENTS_DATA = {
       "id": "dab89d1e3f",
       "title": "MIRACLE AT MYSTIC STATION",
       "city": "Malden",
-      "venue": "Mystic Station Eatery & Bar",
+      "venue": "Mystic Station Eatery & Bar, 139 Pleasant St",
       "date": "2026-12-25",
       "startTime": "11:30",
-      "category": "family",
+      "category": "arts & theater",
       "url": "https://www.mysticstationmalden.com/happenings/2026/11/20/miracle-at-mystic-station",
       "source": "Patch Malden Calendar",
       "sourceId": "patch-malden"
@@ -28470,7 +28559,7 @@ window.EVENTS_DATA = {
       "id": "7b717371a6",
       "title": "RUMBA FIN DE AÑO",
       "city": "Malden",
-      "venue": "Mixx 360 Nightlife",
+      "venue": "Mixx 360 Nightlife, 665 Broadway",
       "date": "2026-12-26",
       "startTime": "21:00",
       "category": "music",
@@ -30603,6 +30692,36 @@ window.EVENTS_DATA = {
       "sourceId": "eventbrite-boston-5"
     },
     {
+      "id": "48f27a68cf",
+      "title": "Boston New Years Eve 2027 at Westin Copley: Boston Resolution Ball (21+)",
+      "city": "Boston",
+      "venue": "Westin Hotel Copley Place",
+      "address": "10 Huntington Avenue, Boston, MA",
+      "date": "2026-12-31",
+      "endDate": "2027-01-01",
+      "startTime": "19:00",
+      "category": "festivals & markets",
+      "url": "https://www.eventbrite.com/e/boston-new-years-eve-2027-at-westin-copley-boston-resolution-ball-21-tickets-1980378208532",
+      "description": "Boston's Best New Years Eve Party, The Resolution Ball featuring the best DJ's spinning the dance music you are craving!",
+      "source": "Eventbrite Boston (days 9-10)",
+      "sourceId": "eventbrite-boston-4"
+    },
+    {
+      "id": "34771593ff",
+      "title": "New Year's Eve 2027 - ALL ACCESS Bar Crawl - Faneuil Hall  & TD Garden",
+      "city": "Boston",
+      "venue": "West End Johnnie’s",
+      "address": "138 Portland Street, Boston, MA",
+      "date": "2026-12-31",
+      "endDate": "2027-01-01",
+      "startTime": "19:00",
+      "category": "festivals & markets",
+      "url": "https://www.eventbrite.com/e/new-years-eve-2027-all-access-bar-crawl-faneuil-hall-td-garden-tickets-2004500589222",
+      "description": "The Ultimate NYE Bar Crawl in Boston's Famous Fanueil Hall & West End Neighborhoods!",
+      "source": "Eventbrite Boston (days 9-10)",
+      "sourceId": "eventbrite-boston-4"
+    },
+    {
       "id": "07d33ebdb9",
       "title": "Boston Baroque: New Year's Celebration 2027",
       "city": "Cambridge",
@@ -31051,6 +31170,21 @@ window.EVENTS_DATA = {
       "description": "Spend New Year's Eve 2027 at Boston's premier upscale lounge inside The Liberty Hotel. Tickets available now!",
       "source": "Eventbrite Boston (days 11-end)",
       "sourceId": "eventbrite-boston-5"
+    },
+    {
+      "id": "df4cf09d3a",
+      "title": "New Year’s Eve: Christine Fawson Quartet at The Mad Monkfish",
+      "city": "Cambridge",
+      "venue": "The Mad Monkfish",
+      "address": "524 Massachusetts Avenue, Cambridge, MA",
+      "date": "2026-12-31",
+      "startTime": "21:00",
+      "endTime": "23:59",
+      "category": "music",
+      "url": "https://www.eventbrite.com/e/new-years-eve-christine-fawson-quartet-at-the-mad-monkfish-tickets-2004994416272",
+      "description": "She’s played with Adele and at Carnegie Hall. Now Christine Fawson brings her trumpet and voice to your Midnight Countdown 2027!",
+      "source": "Eventbrite Boston (days 9-10)",
+      "sourceId": "eventbrite-boston-4"
     },
     {
       "id": "19ae3d5722",
