@@ -29,7 +29,7 @@ Square boxes are scripts (`node scripts/run.mjs <step>`); hexagons are Claude.
 | Step | Who | What it does |
 |---|---|---|
 | `prepare` | script | Fetches every source but Eventbrite into `work/` (about a minute). Feeds, Do617 and JSON-LD pages become events directly; the rest are split into chunks listed in `work/todo.md`. |
-| `prepare --late` | script | Fetches Eventbrite (about one request a second, ~15 min) in the background while Claude works; `merge` waits for it. |
+| `prepare --late` | script | Fetches Eventbrite (about one request a second, ~5 min; slower if it answers 429) in the background while Claude works; `merge` waits for it. |
 | `venues`, `triage`, `add` | Claude | Places new venues, drops off-topic feed titles, and extracts events from page chunks (Haiku subagents; Sonnet for `heavy` sources). |
 | `gaps <id>` | script, then Claude | Lists a source's chunks whose event links were mostly unused; the subagent that extracted the source rereads them for missed events. |
 | `merge` | script | Checks every record against the fetched page, merges, drops dead links, and lists unclear duplicate pairs. |
@@ -40,7 +40,7 @@ Venue and triage answers are saved in `data/venues.json` and `data/triage.json`,
 
 ## Run it
 
-In Claude Code, from the repository root, ask to refresh the events (or run `/collect-events`). The skill runs every step above, then commits `app/data/`, `data/venues.json` and `data/triage.json`. It works the same locally and in a Claude cloud session. `prepare` takes about a minute and `prepare --late` about 15 more in the background; the rest depends on how many page sources need extracting.
+In Claude Code, from the repository root, ask to refresh the events (or run `/collect-events`). The skill runs every step above, then commits `app/data/`, `data/venues.json` and `data/triage.json`. It works the same locally and in a Claude cloud session. `prepare` takes about a minute and `prepare --late` about 5 more in the background; the rest depends on how many page sources need extracting.
 
 The script steps also run on their own, for example to test one source before a full run:
 

@@ -12,7 +12,7 @@ short line. Keep your own reasoning and output minimal. Run every command from t
 root. Steps 2–4 don't depend on each other: start the subagents for step 4, then do 2 and 3 while
 they run.
 
-## 1. Prepare (script, ~1–2 min, then ~15 min more in the background)
+## 1. Prepare (script, ~1 min, then ~5 min more in the background)
 
 ```sh
 node scripts/run.mjs prepare
