@@ -15,9 +15,10 @@ The app is a single HTML file with no build step. Open `app/index.html` locally,
 ```mermaid
 flowchart LR
   S[(sources.json)] --> P[prepare<br/>fetch + parse]
-  P --> C{{Claude<br/>venues · triage · extract pages}}
-  C --> G{{Claude<br/>reread gaps}}
-  G --> M[merge<br/>check · dedupe · dead links]
+  S --> L[prepare --late<br/>Eventbrite, in background]
+  P --> C{{Claude<br/>venues · triage · extract pages + gaps}}
+  C --> M[merge<br/>check · dedupe · dead links]
+  L --> M
   M --> D{{Claude<br/>unclear duplicates}}
   D --> F[finish<br/>gate · export]
   F --> A[(app/data)]
@@ -27,18 +28,19 @@ Square boxes are scripts (`node scripts/run.mjs <step>`); hexagons are Claude.
 
 | Step | Who | What it does |
 |---|---|---|
-| `prepare` | script | Fetches every source into `work/`. Feeds, Do617, Eventbrite and JSON-LD pages become events directly; the rest are split into chunks listed in `work/todo.md`. |
+| `prepare` | script | Fetches every source but Eventbrite into `work/` (about a minute). Feeds, Do617 and JSON-LD pages become events directly; the rest are split into chunks listed in `work/todo.md`. |
+| `prepare --late` | script | Fetches Eventbrite (about one request a second, ~5 min; slower if it answers 429) in the background while Claude works; `merge` waits for it. |
 | `venues`, `triage`, `add` | Claude | Places new venues, drops off-topic feed titles, and extracts events from page chunks (Haiku subagents; Sonnet for `heavy` sources). |
-| `gaps` | script, then Claude | Lists chunks whose event links were mostly unused; a Sonnet subagent rereads them for missed events. |
+| `gaps <id>` | script, then Claude | Lists a source's chunks whose event links were mostly unused; the subagent that extracted the source rereads them for missed events. |
 | `merge` | script | Checks every record against the fetched page, merges, drops dead links, and lists unclear duplicate pairs. |
-| `dupes` | Claude | Decides which of those pairs are the same event. |
+| `dupes` | Claude | Decides which of those pairs are the same event (itself for up to 25 pairs, a Sonnet subagent beyond that). |
 | `finish --publish` | script | Runs the gate, exports to `app/data/`, then deletes `work/`. |
 
 Venue and triage answers are saved in `data/venues.json` and `data/triage.json`, so each venue or feed title is asked about only once. Each run replaces the previous data.
 
 ## Run it
 
-In Claude Code, from the repository root, ask to refresh the events (or run `/collect-events`). The skill runs every step above, then commits `app/data/`, `data/venues.json` and `data/triage.json`. It works the same locally and in a Claude cloud session. `prepare` takes about 7–11 minutes; the rest depends on how many page sources need extracting.
+In Claude Code, from the repository root, ask to refresh the events (or run `/collect-events`). The skill runs every step above, then commits `app/data/`, `data/venues.json` and `data/triage.json`. It works the same locally and in a Claude cloud session. `prepare` takes about a minute and `prepare --late` about 5 more in the background; the rest depends on how many page sources need extracting.
 
 The script steps also run on their own, for example to test one source before a full run:
 

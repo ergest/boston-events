@@ -1,2 +1,2 @@
 status: ok
-Parsed by script (ics): 62 in window, 45 kept; dropped 4 without a url, 4 outside the cities; triage dropped 7.
+Parsed by script (ics): 42 in window, 35 kept; dropped 2 without a url; triage dropped 4.

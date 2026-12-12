@@ -4,9 +4,12 @@
 //   node scripts/add-sources.mjs /tmp/extra [app/data]
 // Each source's events replace that source's old ones. Records are checked with the same rules as
 // check.mjs; invalid ones and duplicates of events already there are skipped and reported.
+import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { copyFileSync, existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { recordKey, recordProblems } from './record.mjs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 const [root, out = 'app/data'] = process.argv.slice(2);
 if (!root) {
@@ -42,5 +45,6 @@ for (const id of ids) {
 }
 events.sort((a, b) => (a.date + (a.startTime ?? '')).localeCompare(b.date + (b.startTime ?? '')));
 writeFileSync(`${out}/events.json`, JSON.stringify(events, null, 2) + '\n');
-writeFileSync(`${out}/events.js`, `window.EVENTS_DATA = ${JSON.stringify({ generatedAt: new Date().toISOString(), window, events }, null, 2)};\n`);
+// events.js is written by export.mjs, so it has the same compact form as after a full run.
+spawnSync('node', [join(dirname(fileURLToPath(import.meta.url)), 'export.mjs')], { cwd: out, stdio: 'inherit' });
 console.log(`${out}: ${events.length} events.`);

@@ -74,43 +74,107 @@ if (source.fetch === 'ics') {
   for (let i = 0, d = new Date(`${window.start}T12:00:00Z`); d.toISOString().slice(0, 10) <= window.end; i++, d.setUTCDate(d.getUTCDate() + 1)) if (i >= firstDay && i <= lastDay) days.push(d.toISOString().slice(0, 10));
   const seen = new Set();
   const found = [];
-  const fetchDay = async (day) => {
-    let count = 0;
-    for (let page = 1; page <= pagesFor(day); page++) {
-      const url = listUrl(day, page);
-      if (eb) await new Promise((r) => setTimeout(r, 1000));
-      let html;
-      for (let attempt = 1; !html; attempt++) {
-        try {
-          const res = await fetch(url, { headers: { 'user-agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(60000) });
-          if (!res.ok) throw new Error(`HTTP ${res.status}`);
-          html = await res.text();
-        } catch (err) {
-          if (attempt < (eb ? 7 : 4)) await new Promise((r) => setTimeout(r, (eb ? 4000 : 1500) * attempt));
-          else {
-            errors.push(`${url}: ${err.message}`);
-            break;
-          }
+  // Eventbrite answers 429 when asked too fast, and sooner to a client that looks like a bot. Requests carry
+  // a browser's headers and keep the cookies the site sets. Pace and cookies are shared by all its slices
+  // (raw/eventbrite-pace.json, as run.mjs fetches them one after another): the gap between requests doubles
+  // after a 429 (up to 8 s) and eases back after a few successes. A day that still fails goes to the back of the queue and resumes from the page
+  // that failed, so a burst of 429s delays a day instead of losing it.
+  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+  const PACE = 'raw/eventbrite-pace.json';
+  const pace = { gap: 1000, ok: 0, cookies: {} };
+  if (eb) try { Object.assign(pace, JSON.parse(readFileSync(PACE, 'utf8')), { ok: 0 }); } catch {}
+  const savePace = () => eb && writeFileSync(PACE, JSON.stringify({ gap: pace.gap, cookies: pace.cookies }) + '\n');
+  const setGap = (ms) => { pace.gap = Math.round(Math.min(8000, Math.max(1000, ms))); savePace(); };
+  const BROWSER = {
+    'user-agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+    accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+    'accept-language': 'en-US,en;q=0.9',
+  };
+  const headers = () => (eb ? { ...BROWSER, ...(Object.keys(pace.cookies).length ? { cookie: Object.entries(pace.cookies).map(([k, v]) => `${k}=${v}`).join('; ') } : {}) } : { 'user-agent': 'Mozilla/5.0' });
+  const keepCookies = (res) => {
+    if (!eb) return;
+    for (const c of res.headers.getSetCookie?.() ?? []) {
+      const [pair] = c.split(';');
+      const i = pair.indexOf('=');
+      if (i > 0) pace.cookies[pair.slice(0, i).trim()] = pair.slice(i + 1).trim();
+    }
+    if (res.headers.getSetCookie?.().length) savePace();
+  };
+  const retryAfter = (res) => {
+    const v = res.headers.get('retry-after');
+    if (!v) return 0;
+    const ms = /^\d+$/.test(v) ? +v * 1000 : Date.parse(v) - Date.now();
+    return Number.isFinite(ms) ? Math.min(Math.max(ms, 0), 120000) : 0;
+  };
+  // Returns { html } or, once its retries are used up, { error }.
+  const get = async (url) => {
+    const tries = eb ? 3 : 4;
+    let lastError = '';
+    for (let attempt = 1; attempt <= tries; attempt++) {
+      if (eb) await sleep(pace.gap);
+      try {
+        const res = await fetch(url, { headers: headers(), signal: AbortSignal.timeout(60000) });
+        keepCookies(res);
+        if (res.status === 429 && eb) {
+          setGap(pace.gap * 2);
+          pace.ok = 0;
+          lastError = 'HTTP 429';
+          await sleep(Math.max(retryAfter(res), 5000 * attempt));
+          continue;
         }
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const html = await res.text();
+        if (eb && ++pace.ok >= 4) { pace.ok = 0; setGap(pace.gap * 0.6); }
+        return { html };
+      } catch (err) {
+        lastError = err.message;
+        if (attempt < tries) await sleep((eb ? 4000 : 1500) * attempt);
       }
-      if (!html) break;
+    }
+    return { error: lastError };
+  };
+  // Fetches a day from startPage on; returns { page, error } for the page that failed (to resume from), or null when done.
+  const fetchDay = async (day, startPage = 1) => {
+    for (let page = startPage; page <= pagesFor(day); page++) {
+      const url = listUrl(day, page);
+      const { html, error } = await get(url);
+      if (!html) return { page, error };
       const parsed = parse(html, base);
       // null = the page loaded but its listing data is missing or unreadable: the site's markup changed.
       // Past the last page that is normal, so only the first page of a day is an error.
       if (parsed === null) {
         if (page === 1) errors.push(`${url}: page loaded but its listing data could not be parsed (the site's markup may have changed; update ${eb ? 'parseEventbrite' : 'parseDoStuff'} in scripts/fetch-source.mjs)`);
-        break;
+        return null;
       }
       const cards = parsed.filter((e) => !seen.has(e.url + e.date));
-      if (!cards.length) break;
+      if (!cards.length) return null;
       for (const e of cards) seen.add(e.url + e.date);
       found.push(...cards);
-      count += cards.length;
     }
-    return count;
+    return null;
   };
-  const lanes = eb ? 1 : 5; // Eventbrite answers 429 under heavier load
-  for (let i = 0; i < days.length; i += lanes) await Promise.all(days.slice(i, i + lanes).map(fetchDay));
+  if (eb) {
+    const queue = days.map((day) => ({ day, page: 1, round: 0 }));
+    const ROUNDS = 3;
+    let requeued = 0;
+    for (let job; (job = queue.shift()); ) {
+      // Before going back to a day that failed, give the site a rest.
+      if (job.round > 0) await sleep(30000);
+      const failed = await fetchDay(job.day, job.page);
+      if (!failed) continue;
+      if (job.round + 1 < ROUNDS) { queue.push({ day: job.day, page: failed.page, round: job.round + 1 }); requeued++; }
+      else errors.push(`${listUrl(job.day, failed.page)}: ${failed.error} (gave up after ${ROUNDS} rounds)`);
+    }
+    if (requeued) console.log(`${id}: ${requeued} day(s) retried later after 429s; request gap now ${pace.gap} ms`);
+  } else {
+    // Do617 handles 5 days at a time; a page that fails is recorded and the day stops there.
+    for (let i = 0; i < days.length; i += 5) {
+      await Promise.all(days.slice(i, i + 5).map(async (day) => {
+        const failed = await fetchDay(day);
+        if (failed) errors.push(`${listUrl(day, failed.page)}: ${failed.error}`);
+      }));
+    }
+  }
   // Cards name their city; drop other known cities (Boston neighborhoods count as Boston) but keep cards with no city.
   const hoods = ['Allston', 'Back Bay', 'Brighton', 'Charlestown', 'Chinatown', 'Dorchester', 'East Boston', 'Fenway', 'Hyde Park', 'Jamaica Plain', 'Mattapan', 'Mission Hill', 'Roslindale', 'Roxbury', 'South Boston', 'South End', 'West Roxbury'];
   const wanted = new Set([...window.cities, ...hoods].map((c) => c.toLowerCase()));

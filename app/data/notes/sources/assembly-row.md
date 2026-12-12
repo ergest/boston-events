@@ -1,2 +1,2 @@
 status: ok
-Parsed by script (ics): 14 in window, 14 kept.
+Parsed by script (ics): 12 in window, 12 kept.

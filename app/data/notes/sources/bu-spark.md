@@ -1,2 +1,2 @@
-status: thin
-Extracted by Claude: 1 events.
+status: ok
+Extracted by Claude: 13 events.

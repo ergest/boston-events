@@ -71,7 +71,8 @@
   /* Agenda */
   h2 { font-size: .95rem; margin: 22px 0 4px; padding-bottom: 4px; border-bottom: 2px solid var(--fg); display: flex; justify-content: space-between; align-items: baseline; scroll-margin-top: 150px; }
   h2 small { color: var(--muted); font-weight: 400; font-size: .8rem; }
-  .ongoing h2 { border-bottom-color: var(--line); }
+  h2.ongoing { border-bottom-color: var(--line); }
+  .cities label.hood { padding-left: 26px; font-size: .84rem; }
   .ev { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 0 12px; padding: 8px 6px; border-bottom: 1px solid var(--line); cursor: pointer; border-radius: 6px; }
   .ev:hover { background: var(--hover); }
   .time { font-variant-numeric: tabular-nums; font-size: .85rem; font-weight: 600; padding-top: 1px; }
@@ -118,10 +119,12 @@
   <div id="slot"><div class="filters" id="filters">
     <input type="search" id="q" placeholder="Search events, venues…">
     <div class="row">
+      <button class="chip" data-quick="tonight">Tonight</button>
+      <button class="chip" data-quick="tomorrow">Tomorrow</button>
+      <button class="chip" data-quick="weekend">This weekend</button>
       <button class="chip" data-quick="morning">Morning</button>
       <button class="chip" data-quick="afternoon">Afternoon</button>
       <button class="chip" data-quick="evening">Evening</button>
-      <button class="chip" data-quick="weekend">This weekend</button>
       <button class="chip" data-quick="free">Free</button>
       <button class="chip" data-quick="ongoing">Ongoing</button>
       <details class="cities" id="cities"><summary class="chip" id="citiesLabel">All cities</summary><div class="menu" id="cityMenu"></div></details>
@@ -141,54 +144,97 @@
 
   const TZ = 'America/New_York';
   const today = new Date().toLocaleDateString('en-CA', { timeZone: TZ });
+  const nowHM = new Date().toLocaleTimeString('en-GB', { timeZone: TZ, hour12: false }).slice(0, 5);
   const addDays = (iso, n) => { const d = new Date(iso + 'T12:00:00'); d.setDate(d.getDate() + n); return d.toISOString().slice(0, 10); };
+  const tomorrow = addDays(today, 1);
   const dow = (iso) => new Date(iso + 'T12:00:00').getDay();
   const esc = (s = '') => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
   const fmtDay = (iso) => new Date(iso + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
   const fmtShort = (iso) => new Date(iso + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
   const fmtTime = (t) => { const [h, m] = t.split(':').map(Number); return `${((h + 11) % 12) + 1}${m ? ':' + String(m).padStart(2, '0') : ''}${h < 12 ? 'am' : 'pm'}`; };
+  const plusHours = (t, n) => { const [h, m] = t.split(':').map(Number); const mins = Math.min(h * 60 + m + n * 60, 24 * 60 - 1); return `${String(Math.floor(mins / 60)).padStart(2, '0')}:${String(mins % 60).padStart(2, '0')}`; };
   const isFree = (e) => /^free\b/i.test(e.price || '');
   const CAT_VAR = { music: 'music', 'arts & theater': 'arts', 'food & drink': 'food', 'festivals & markets': 'fest', family: 'family', 'tech & talks': 'tech', 'sports & outdoors': 'sports' };
   const catColor = (c) => CAT_VAR[c] ? `var(--c-${CAT_VAR[c]})` : 'var(--muted)';
 
-  const events = data.events.filter((e) => (e.endDate || e.date) >= today).sort((a, b) => (a.date + (a.startTime || '99')).localeCompare(b.date + (b.startTime || '99')));
-  events.forEach((e, i) => (e._i = i));
+  // A run (exhibition, festival) has an endDate: it is on every day from date through endDate.
+  const isRun = (e) => e.endDate && e.endDate > e.date;
+  // Today's timed events drop off once they're over (their end time, or two hours after the start).
+  const ended = (e) => e.date === today && !isRun(e) && !!e.startTime && (e.endTime && e.endTime > e.startTime ? e.endTime : plusHours(e.startTime, 2)) < nowHM;
+  const events = data.events.filter((e) => (e.endDate || e.date) >= today && !ended(e))
+    .sort((a, b) => (a.date + (a.startTime || '99')).localeCompare(b.date + (b.startTime || '99')));
 
-  // Repeats: the same title at the same place on 3+ dates is shown once, under "Ongoing & recurring".
+  // Boston neighborhoods, from the zip code, the listing's area name or a neighborhood named in the venue
+  // or address (not a street: "Dorchester Ave" is in South Boston). Small ones fold into "Other Boston".
+  const ZIP_HOOD = { '02108': 'Beacon Hill', '02109': 'Downtown', '02110': 'Downtown', '02111': 'Chinatown', '02113': 'North End', '02114': 'West End', '02115': 'Fenway', '02116': 'Back Bay', '02118': 'South End', '02119': 'Roxbury', '02120': 'Mission Hill', '02121': 'Dorchester', '02122': 'Dorchester', '02124': 'Dorchester', '02125': 'Dorchester', '02126': 'Mattapan', '02127': 'South Boston', '02128': 'East Boston', '02129': 'Charlestown', '02130': 'Jamaica Plain', '02131': 'Roslindale', '02132': 'West Roxbury', '02134': 'Allston', '02135': 'Brighton', '02136': 'Hyde Park', '02163': 'Allston', '02199': 'Back Bay', '02210': 'Seaport', '02215': 'Fenway' };
+  const HOODS = ['West Roxbury', 'Jamaica Plain', 'South Boston', 'East Boston', 'Mission Hill', 'Beacon Hill', 'Charlestown', 'Roslindale', 'South End', 'North End', 'West End', 'Hyde Park', 'Dorchester', 'Chinatown', 'Back Bay', 'Mattapan', 'Downtown', 'Allston', 'Brighton', 'Roxbury', 'Seaport', 'Fenway']
+    .map((h) => [new RegExp(`\\b${h}\\b(?!\\s+(ave|avenue|st|street|rd|road|blvd|music|hall|turnpike))`, 'i'), h]);
+  const HOOD_ALIAS = [[/\bkenmore\b/i, 'Fenway'], [/financial district|downtown crossing|government center|faneuil/i, 'Downtown'], [/fort point|innovation district/i, 'Seaport'], [/\bsouthie\b/i, 'South Boston']];
+  function hoodOf(e) {
+    const text = `${e.venue || ''}, ${e.address || ''}`;
+    const zip = text.match(/\b(02\d{3})(-\d{4})?\b/)?.[1];
+    if (ZIP_HOOD[zip]) return ZIP_HOOD[zip];
+    for (const [re, h] of [...HOODS, ...HOOD_ALIAS]) if (re.test(text)) return h;
+    return 'Other Boston';
+  }
+  const hoodCounts = {};
+  for (const e of events) if (e.city === 'Boston') { e._hood = hoodOf(e); hoodCounts[e._hood] = (hoodCounts[e._hood] || 0) + 1; }
+  for (const e of events) if (e._hood && e._hood !== 'Other Boston' && hoodCounts[e._hood] < 5) { hoodCounts[e._hood]--; e._hood = 'Other Boston'; hoodCounts['Other Boston'] = (hoodCounts['Other Boston'] || 0) + 1; }
+  const hoods = Object.keys(hoodCounts).filter((h) => hoodCounts[h] > 0 && h !== 'Other Boston').sort().concat(hoodCounts['Other Boston'] ? ['Other Boston'] : []);
+
+  events.forEach((e, i) => {
+    e._i = i;
+    e._hay = [e.title, e.venue, e.description, e.source, e.city, e._hood].join(' ').toLowerCase();
+  });
+
+  // Repeats: the same title at the same place on 3+ dates is shown once, under "On view & recurring".
   const seriesKey = (e) => [e.title.toLowerCase().replace(/\s+/g, ' ').trim(), e.city, (e.venue || '').toLowerCase()].join('|');
   const groups = new Map();
   for (const e of events) groups.set(seriesKey(e), [...(groups.get(seriesKey(e)) || []), e]);
-  const isSeries = (e) => groups.get(seriesKey(e)).length >= 3;
-  // A run (exhibition, festival) has an endDate: it is on every day from date through endDate.
-  const isRun = (e) => e.endDate && e.endDate > e.date;
+  for (const e of events) e._series = groups.get(seriesKey(e)).length >= 3;
   const onDay = (e, d) => (isRun(e) ? e.date <= d && d <= e.endDate : e.date === d);
   const overlaps = (e, from, to) => e.date <= to && (e.endDate || e.date) >= from;
 
   $('sub').textContent = `${events.length} upcoming events · ${fmtShort(data.window.start)}–${fmtShort(data.window.end)} · updated ${new Date(data.generatedAt).toLocaleString('en-US', { dateStyle: 'medium', timeStyle: 'short' })}`;
 
-  // State
-  const state = { q: '', day: '', quick: '', time: '', free: false, ongoing: false, cats: new Set(), cities: new Set() };
+  // State. quick is one of tonight / tomorrow / weekend and excludes a picked day.
+  const state = { q: '', day: '', quick: '', time: '', free: false, ongoing: false, cats: new Set(), cities: new Set(), hoods: new Set() };
+  const words = () => state.q.split(/\s+/).filter(Boolean);
 
   // Time of day by start time; events without one (all day, on view) don't match.
   const SLOTS = { morning: ['00:00', '12:00'], afternoon: ['12:00', '17:00'], evening: ['17:00', '24:00'] };
   const inSlot = (e, s) => !!e.startTime && e.startTime >= SLOTS[s][0] && e.startTime < SLOTS[s][1];
 
+  // A neighborhood narrows Boston; other cities then show only when picked themselves.
+  const placeMatch = (e) => {
+    if (e.city === 'Boston' && state.hoods.size) return state.hoods.has(e._hood);
+    if (state.hoods.size && !state.cities.size) return false;
+    return !state.cities.size || state.cities.has(e.city);
+  };
   // Filters that apply before the day choice (so the day strip can show counts).
-  const baseMatch = (e) =>
-    (!state.cities.size || state.cities.has(e.city)) &&
+  const baseMatch = (e, ws) =>
+    placeMatch(e) &&
     (!state.cats.size || state.cats.has(e.category)) &&
     (!state.time || inSlot(e, state.time)) &&
     (!state.free || isFree(e)) &&
-    (!state.ongoing || isRun(e) || isSeries(e)) &&
-    (!state.q || [e.title, e.venue, e.description, e.source, e.city].join(' ').toLowerCase().includes(state.q));
+    (!state.ongoing || isRun(e) || e._series) &&
+    ws.every((w) => e._hay.includes(w));
+  // This weekend: Friday from 5pm through Sunday (from today once it has started).
   function weekend() {
     const d = dow(today);
-    const sunday = addDays(today, d === 0 ? 0 : 7 - d);
-    return { start: d === 0 || d === 6 ? today : addDays(sunday, -2), end: sunday };
+    const fri = d === 5 ? today : d === 6 ? addDays(today, -1) : d === 0 ? addDays(today, -2) : addDays(today, 5 - d);
+    return { fri, start: d === 6 || d === 0 ? today : fri, end: addDays(fri, 2) };
   }
   const dayMatch = (e) => {
     if (state.day) return onDay(e, state.day);
-    if (state.quick === 'weekend') { const w = weekend(); return overlaps(e, w.start, w.end); }
+    if (state.quick === 'tomorrow') return onDay(e, tomorrow);
+    if (state.quick === 'tonight') return e.date === today && !isRun(e) && !!e.startTime && e.startTime >= '17:00';
+    if (state.quick === 'weekend') {
+      const w = weekend();
+      if (!overlaps(e, w.start, w.end)) return false;
+      if (!isRun(e) && e.date === w.fri && w.start === w.fri) return !!e.startTime && e.startTime >= '17:00';
+      return true;
+    }
     return true;
   };
 
@@ -199,19 +245,63 @@
   const cats = data.window.categories.filter((c) => events.some((e) => e.category === c));
   $('cats').innerHTML = cats.map((c) => `<button class="chip cat" style="--c:${catColor(c)}" data-cat="${esc(c)}">${esc(c)}</button>`).join('') +
     '<button class="clear" id="clear" hidden>Clear filters</button><span class="count" id="count"></span>';
-  // City menu
+  // City menu, with Boston's neighborhoods under Boston.
   const cityCounts = Object.fromEntries(data.window.cities.map((c) => [c, events.filter((e) => e.city === c).length]));
-  $('cityMenu').innerHTML = data.window.cities.filter((c) => cityCounts[c])
-    .map((c) => `<label><input type="checkbox" value="${esc(c)}">${esc(c)}<span>${cityCounts[c]}</span></label>`).join('');
+  $('cityMenu').innerHTML = data.window.cities.filter((c) => cityCounts[c]).map((c) =>
+    `<label><input type="checkbox" value="${esc(c)}">${esc(c)}<span>${cityCounts[c]}</span></label>` +
+    (c === 'Boston' ? hoods.map((h) => `<label class="hood"><input type="checkbox" data-hood value="${esc(h)}">${esc(h)}<span>${hoodCounts[h]}</span></label>`).join('') : '')).join('');
+
+  // Filters live in the URL hash, so a view can be bookmarked or shared and the back button undoes a change.
+  function toHash() {
+    const p = new URLSearchParams();
+    if (state.q) p.set('q', state.q);
+    if (state.day) p.set('day', state.day);
+    if (state.quick) p.set('when', state.quick);
+    if (state.time) p.set('time', state.time);
+    if (state.free) p.set('free', '1');
+    if (state.ongoing) p.set('ongoing', '1');
+    if (state.cats.size) p.set('cat', [...state.cats].join(','));
+    if (state.cities.size) p.set('city', [...state.cities].join(','));
+    if (state.hoods.size) p.set('hood', [...state.hoods].join(','));
+    return p.toString();
+  }
+  function fromHash() {
+    const p = new URLSearchParams(location.hash.slice(1));
+    const list = (k, allowed) => new Set((p.get(k) || '').split(',').filter((v) => allowed.includes(v)));
+    Object.assign(state, {
+      q: (p.get('q') || '').toLowerCase(),
+      day: days.includes(p.get('day')) ? p.get('day') : '',
+      quick: ['tonight', 'tomorrow', 'weekend'].includes(p.get('when')) ? p.get('when') : '',
+      time: p.get('time') in SLOTS ? p.get('time') : '',
+      free: p.get('free') === '1',
+      ongoing: p.get('ongoing') === '1',
+      cats: list('cat', cats), cities: list('city', data.window.cities), hoods: list('hood', hoods),
+    });
+    if (state.day) state.quick = '';
+    $('q').value = state.q;
+    $('cityMenu').querySelectorAll('input').forEach((i) => (i.checked = (i.hasAttribute('data-hood') ? state.hoods : state.cities).has(i.value)));
+  }
+  let lastHash = null;
+  function saveHash(push) {
+    const h = toHash();
+    if (h === lastHash) return;
+    lastHash = h;
+    history[push ? 'pushState' : 'replaceState'](null, '', h ? '#' + h : location.pathname + location.search);
+  }
+  addEventListener('popstate', () => { fromHash(); lastHash = toHash(); render(); });
 
   // Events
-  $('q').addEventListener('input', (ev) => { state.q = ev.target.value.toLowerCase(); render(); });
+  let typing;
+  $('q').addEventListener('input', (ev) => {
+    clearTimeout(typing);
+    typing = setTimeout(() => { state.q = ev.target.value.toLowerCase().trim(); render(false); }, 150);
+  });
   $('days').addEventListener('click', (ev) => {
     const b = ev.target.closest('[data-day]');
     if (!b) return;
     state.day = state.day === b.dataset.day ? '' : b.dataset.day;
     if (state.day) state.quick = '';
-    render();
+    render(true);
     window.scrollTo({ top: 0 });
   });
   document.querySelectorAll('[data-quick]').forEach((b) => b.addEventListener('click', () => {
@@ -220,20 +310,24 @@
     else if (q === 'ongoing') state.ongoing = !state.ongoing;
     else if (q in SLOTS) { state.time = state.time === q ? '' : q; }
     else { state.quick = state.quick === q ? '' : q; if (state.quick) state.day = ''; }
-    render();
+    render(true);
   }));
   $('cats').addEventListener('click', (ev) => {
     const b = ev.target.closest('[data-cat]');
-    if (b) { state.cats.has(b.dataset.cat) ? state.cats.delete(b.dataset.cat) : state.cats.add(b.dataset.cat); render(); }
+    if (b) { state.cats.has(b.dataset.cat) ? state.cats.delete(b.dataset.cat) : state.cats.add(b.dataset.cat); render(true); }
     if (ev.target.id === 'clear') {
       Object.assign(state, { q: '', day: '', quick: '', time: '', free: false, ongoing: false });
-      state.cats.clear(); state.cities.clear();
+      state.cats.clear(); state.cities.clear(); state.hoods.clear();
       $('q').value = '';
       $('cityMenu').querySelectorAll('input').forEach((i) => (i.checked = false));
-      render();
+      render(true);
     }
   });
-  $('cityMenu').addEventListener('change', (ev) => { ev.target.checked ? state.cities.add(ev.target.value) : state.cities.delete(ev.target.value); render(); });
+  $('cityMenu').addEventListener('change', (ev) => {
+    const set = ev.target.hasAttribute('data-hood') ? state.hoods : state.cities;
+    ev.target.checked ? set.add(ev.target.value) : set.delete(ev.target.value);
+    render(true);
+  });
   document.addEventListener('click', (ev) => {
     for (const d of document.querySelectorAll('details[open]')) if (!d.contains(ev.target)) d.open = false;
     if (!controls.contains(ev.target)) setPeek(false);
@@ -268,16 +362,11 @@
 
   // Calendar links
   const compact = (date, time) => date.replace(/-/g, '') + (time ? 'T' + time.replace(':', '') + '00' : '');
-  function endOf(e) {
-    if (e.endTime) return e.endTime;
-    const [h, m] = e.startTime.split(':').map(Number);
-    const mins = h * 60 + m + 120;
-    return mins >= 24 * 60 ? '23:59' : `${String(Math.floor(mins / 60)).padStart(2, '0')}:${String(mins % 60).padStart(2, '0')}`;
-  }
-  const location = (e) => [e.venue, e.address, e.city + ', MA'].filter(Boolean).join(', ');
+  const endOf = (e) => e.endTime || (plusHours(e.startTime, 2) < e.startTime ? '23:59' : plusHours(e.startTime, 2));
+  const location_ = (e) => [e.venue, e.address, e.city + ', MA'].filter(Boolean).join(', ');
   function googleUrl(e) {
     const dates = e.startTime ? `${compact(e.date, e.startTime)}/${compact(e.date, endOf(e))}` : `${compact(e.date)}/${compact(addDays(e.date, 1))}`;
-    const p = new URLSearchParams({ action: 'TEMPLATE', text: e.title, dates, ctz: TZ, location: location(e), details: [e.description, e.registerUrl || e.url].filter(Boolean).join('\n\n') });
+    const p = new URLSearchParams({ action: 'TEMPLATE', text: e.title, dates, ctz: TZ, location: location_(e), details: [e.description, e.registerUrl || e.url].filter(Boolean).join('\n\n') });
     return 'https://calendar.google.com/calendar/render?' + p;
   }
   const icsText = (s) => String(s).replace(/\\/g, '\\\\').replace(/[,;]/g, (c) => '\\' + c).replace(/\n/g, '\\n');
@@ -288,7 +377,7 @@
     const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//boston-events//EN', 'BEGIN:VEVENT',
       `UID:${e.id || compact(e.date) + Math.random().toString(36).slice(2)}@boston-events`,
       `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '')}`, ...when,
-      `SUMMARY:${icsText(e.title)}`, `LOCATION:${icsText(location(e))}`, `URL:${e.registerUrl || e.url}`,
+      `SUMMARY:${icsText(e.title)}`, `LOCATION:${icsText(location_(e))}`, `URL:${e.registerUrl || e.url}`,
       `DESCRIPTION:${icsText([e.description, e.url].filter(Boolean).join('\n\n'))}`, 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
     const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(new Blob([ics], { type: 'text/calendar' })), download: e.title.replace(/[^\w]+/g, '-').slice(0, 60) + '.ics' });
     a.click();
@@ -298,7 +387,7 @@
   // Rendering
   function row(e, series) {
     const time = isRun(e) ? '<div class="time tba">On view</div>' : e.startTime ? `<div class="time">${esc(fmtTime(e.startTime))}</div>` : '<div class="time tba">All day</div>';
-    const place = `${e.venue && e.venue !== e.city ? esc(e.venue) + ', ' : ''}${esc(e.city)}`;
+    const place = `${e.venue && e.venue !== e.city ? esc(e.venue) + ', ' : ''}${esc(e._hood && e._hood !== 'Other Boston' ? e._hood : e.city)}`;
     const sub = [
       `<span class="tag" style="--c:${catColor(e.category)}">${esc(e.category)}</span>`,
       isFree(e) ? '<span class="free">FREE</span>' : e.price ? `<span>${esc(e.price)}</span>` : '',
@@ -338,11 +427,26 @@
     return ds.length <= 4 ? ds.map(fmtShort).join(', ') : `${ds.length} dates, ${fmtShort(ds[0])}–${fmtShort(ds.at(-1))}`;
   }
 
-  function render() {
-    const base = events.filter(baseMatch);
-    // Day strip with counts under the current non-day filters.
+  // The list is built as HTML pieces and put on the page a batch at a time as you scroll near its end.
+  const BATCH = 120;
+  let pieces = [];
+  let shownUpTo = 0;
+  const sentinel = document.createElement('div');
+  const more = new IntersectionObserver((entries) => { if (entries.some((x) => x.isIntersecting)) appendBatch(); }, { rootMargin: '1200px' });
+  function appendBatch() {
+    sentinel.remove();
+    $('list').insertAdjacentHTML('beforeend', pieces.slice(shownUpTo, shownUpTo + BATCH).join(''));
+    shownUpTo += BATCH;
+    if (shownUpTo < pieces.length) { $('list').append(sentinel); more.observe(sentinel); }
+  }
+
+  function render(push = false) {
+    const ws = words();
+    const base = events.filter((e) => baseMatch(e, ws));
+    // Day strip counts: the single events that day, the same ones its section lists (recurring and
+    // on-view events are listed together below the days).
     const perDay = {};
-    for (const e of base) if (!isRun(e)) perDay[e.date] = (perDay[e.date] || 0) + 1;
+    for (const e of base) if (!isRun(e) && !e._series) perDay[e.date] = (perDay[e.date] || 0) + 1;
     $('days').innerHTML = days.map((d, i) => {
       const n = perDay[d] || 0;
       const label = d === today ? 'Today' : new Date(d + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'short' });
@@ -354,39 +458,47 @@
     const pressed = { free: state.free, ongoing: state.ongoing, ...Object.fromEntries(Object.keys(SLOTS).map((k) => [k, state.time === k])) };
     document.querySelectorAll('[data-quick]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.quick in pressed ? pressed[b.dataset.quick] : state.quick === b.dataset.quick));
     document.querySelectorAll('[data-cat]').forEach((b) => b.setAttribute('aria-pressed', state.cats.has(b.dataset.cat)));
-    $('citiesLabel').textContent = !state.cities.size ? 'All cities' : state.cities.size <= 2 ? [...state.cities].join(', ') : `${state.cities.size} cities`;
-    $('citiesLabel').setAttribute('aria-pressed', state.cities.size > 0);
-    $('clear').hidden = !(state.q || state.day || state.quick || state.time || state.free || state.ongoing || state.cats.size || state.cities.size);
-    const active = [state.q, state.quick, state.time, state.free, state.ongoing].filter(Boolean).length + state.cats.size + state.cities.size;
+    const places = [...[...state.cities].filter((c) => !(c === 'Boston' && state.hoods.size)), ...state.hoods];
+    $('citiesLabel').textContent = !places.length ? 'All cities' : places.length <= 2 ? places.join(', ') : `${places.length} places`;
+    $('citiesLabel').setAttribute('aria-pressed', places.length > 0);
+    const active = [state.q, state.quick, state.time, state.free, state.ongoing].filter(Boolean).length + state.cats.size + state.cities.size + state.hoods.size;
+    $('clear').hidden = !(active || state.day);
     $('toggle').textContent = active ? `Filters · ${active}` : 'Filters';
+    saveHash(push);
 
     const shown = base.filter(dayMatch);
-    const single = shown.filter((e) => !isSeries(e) && !isRun(e));
+    const single = shown.filter((e) => !e._series && !isRun(e));
     // One row per series that has any date in view.
     const seriesShown = new Map();
-    for (const e of shown.filter((e) => isSeries(e) && !isRun(e))) if (!seriesShown.has(seriesKey(e))) seriesShown.set(seriesKey(e), e);
+    for (const e of shown) if (e._series && !isRun(e) && !seriesShown.has(seriesKey(e))) seriesShown.set(seriesKey(e), e);
     const runs = shown.filter(isRun).sort((a, b) => a.endDate.localeCompare(b.endDate));
     $('count').textContent = `${single.length + seriesShown.size + runs.length} shown`;
+    more.disconnect();
+    shownUpTo = 0;
+    $('list').innerHTML = '';
     if (!single.length && !seriesShown.size && !runs.length) { $('list').innerHTML = '<p class="empty">No events match these filters.</p>'; return; }
 
-    let html = '';
+    const perShownDay = {};
+    for (const e of single) perShownDay[e.date] = (perShownDay[e.date] || 0) + 1;
+    pieces = [];
     let day = '';
-    single.forEach((e) => {
+    for (const e of single) {
       if (e.date !== day) {
         day = e.date;
-        const n = single.filter((x) => x.date === day).length;
-        html += `<h2 id="d-${day}">${esc(day === today ? 'Today · ' + fmtDay(day) : fmtDay(day))}<small>${n} event${n === 1 ? '' : 's'}</small></h2>`;
+        const n = perShownDay[day];
+        pieces.push(`<h2 id="d-${day}">${esc(day === today ? 'Today · ' + fmtDay(day) : fmtDay(day))}<small>${n} event${n === 1 ? '' : 's'}</small></h2>`);
       }
-      html += row(e);
-    });
-    if (seriesShown.size || runs.length) {
-      html += `<section class="ongoing"><h2>On view &amp; recurring<small>${seriesShown.size + runs.length}</small></h2>` +
-        runs.map((e) => row(e)).join('') +
-        [...seriesShown].map(([k, e]) => row(e, groups.get(k))).join('') + '</section>';
+      pieces.push(row(e));
     }
-    $('list').innerHTML = html;
+    if (seriesShown.size || runs.length) {
+      pieces.push(`<h2 class="ongoing">On view &amp; recurring<small>${seriesShown.size + runs.length}</small></h2>`);
+      for (const e of runs) pieces.push(row(e));
+      for (const [k, e] of seriesShown) pieces.push(row(e, groups.get(k)));
+    }
+    appendBatch();
   }
-  render();
+  fromHash();
+  render(false);
 })();
 </script>
 </body>

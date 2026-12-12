@@ -1,2 +1,2 @@
 status: ok
-Parsed by script (ics): 41 in window, 27 kept; triage dropped 12.
+Parsed by script (ics): 34 in window, 19 kept; triage dropped 15.
