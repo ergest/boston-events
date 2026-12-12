@@ -1,3 +1,2 @@
 status: ok
-Parsed by script (eventbrite): 57 in window, 57 kept.
-Fetch problems: https://www.eventbrite.com/d/ma--boston/events--2026-12-20/?page=1: HTTP 429
+Parsed by script (eventbrite): 102 in window, 101 kept; dropped 1 with no matching category.
