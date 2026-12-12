@@ -82,6 +82,9 @@
   .title a:hover { text-decoration: underline; }
   .sub { color: var(--muted); font-size: .82rem; margin-top: 1px; display: flex; flex-wrap: wrap; gap: 0 8px; align-items: center; }
   .tag { color: var(--c); font-weight: 600; }
+  .now { display: inline-block; margin-top: 3px; font-size: .66rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #fff; background: #c62f2f; border-radius: 4px; padding: 1px 5px; }
+  .ics { font-size: .76rem; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; }
+  .ics:hover { text-decoration: underline; }
   .free { font-size: .72rem; font-weight: 700; color: var(--c-family); border: 1px solid currentColor; border-radius: 4px; padding: 0 4px; }
   .more { grid-column: 2; display: none; }
   .ev.open { background: var(--panel); box-shadow: 0 1px 0 var(--line), 0 0 0 1px var(--line); }
@@ -161,6 +164,16 @@
   const isRun = (e) => e.endDate && e.endDate > e.date;
   // Today's timed events drop off once they're over (their end time, or two hours after the start).
   const ended = (e) => e.date === today && !isRun(e) && !!e.startTime && (e.endTime && e.endTime > e.startTime ? e.endTime : plusHours(e.startTime, 2)) < nowHM;
+  // On now: today's timed event that has started and not yet ended.
+  const endHM = (e) => (e.endTime && e.endTime > e.startTime ? e.endTime : plusHours(e.startTime, 2));
+  const isNow = (e) => e.date === today && !isRun(e) && !!e.startTime && e.startTime <= nowHM && nowHM < endHM(e);
+  // Ticketed or RSVP events get no one-click calendar link (the event page is where you sign up).
+  const SIGNUP_HOSTS = /(^|\.)(eventbrite\.[a-z.]+|lu\.ma|luma\.com|feverup\.com|ticketmaster\.com|livenation\.com|axs\.com|dice\.fm|seetickets\.us|etix\.com|tixr\.com|universe\.com|ticketweb\.com|showclix\.com|eventim\.us|partiful\.com|meetup\.com)$/i;
+  const needsSignup = (e) => {
+    if (e.registerUrl) return true;
+    try { if (SIGNUP_HOSTS.test(new URL(e.url).hostname)) return true; } catch {}
+    return !!e.price && !isFree(e);
+  };
   const events = data.events.filter((e) => (e.endDate || e.date) >= today && !ended(e))
     .sort((a, b) => (a.date + (a.startTime || '99')).localeCompare(b.date + (b.startTime || '99')));
 
@@ -354,7 +367,7 @@
   $('toggle').addEventListener('click', () => setPeek(!peeking()));
   $('list').addEventListener('click', (ev) => {
     const ics = ev.target.closest('[data-ics]');
-    if (ics) { downloadIcs(events[+ics.dataset.ics]); ics.closest('details').open = false; return; }
+    if (ics) { downloadIcs(events[+ics.dataset.ics]); const d = ics.closest('details'); if (d) d.open = false; return; }
     if (ev.target.closest('a, button, details')) return;
     const row = ev.target.closest('.ev');
     if (row) row.classList.toggle('open');
@@ -365,7 +378,7 @@
   const endOf = (e) => e.endTime || (plusHours(e.startTime, 2) < e.startTime ? '23:59' : plusHours(e.startTime, 2));
   const location_ = (e) => [e.venue, e.address, e.city + ', MA'].filter(Boolean).join(', ');
   function googleUrl(e) {
-    const dates = e.startTime ? `${compact(e.date, e.startTime)}/${compact(e.date, endOf(e))}` : `${compact(e.date)}/${compact(addDays(e.date, 1))}`;
+    const dates = e.startTime ? `${compact(e.date, e.startTime)}/${compact(e.date, endOf(e))}` : `${compact(e.date)}/${compact(addDays(isRun(e) ? e.endDate : e.date, 1))}`;
     const p = new URLSearchParams({ action: 'TEMPLATE', text: e.title, dates, ctz: TZ, location: location_(e), details: [e.description, e.registerUrl || e.url].filter(Boolean).join('\n\n') });
     return 'https://calendar.google.com/calendar/render?' + p;
   }
@@ -373,7 +386,7 @@
   function downloadIcs(e) {
     const when = e.startTime
       ? [`DTSTART;TZID=${TZ}:${compact(e.date, e.startTime)}`, `DTEND;TZID=${TZ}:${compact(e.date, endOf(e))}`]
-      : [`DTSTART;VALUE=DATE:${compact(e.date)}`, `DTEND;VALUE=DATE:${compact(addDays(e.date, 1))}`];
+      : [`DTSTART;VALUE=DATE:${compact(e.date)}`, `DTEND;VALUE=DATE:${compact(addDays(isRun(e) ? e.endDate : e.date, 1))}`];
     const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//boston-events//EN', 'BEGIN:VEVENT',
       `UID:${e.id || compact(e.date) + Math.random().toString(36).slice(2)}@boston-events`,
       `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '')}`, ...when,
@@ -386,11 +399,12 @@
 
   // Rendering
   function row(e, series) {
-    const time = isRun(e) ? '<div class="time tba">On view</div>' : e.startTime ? `<div class="time">${esc(fmtTime(e.startTime))}</div>` : '<div class="time tba">All day</div>';
+    const time = isRun(e) ? '<div class="time tba">On view</div>' : e.startTime ? `<div class="time">${esc(fmtTime(e.startTime))}${isNow(e) ? '<br><span class="now">Now</span>' : ''}</div>` : '<div class="time tba">All day</div>';
     const place = `${e.venue && e.venue !== e.city ? esc(e.venue) + ', ' : ''}${esc(e._hood && e._hood !== 'Other Boston' ? e._hood : e.city)}`;
     const sub = [
       `<span class="tag" style="--c:${catColor(e.category)}">${esc(e.category)}</span>`,
       isFree(e) ? '<span class="free">FREE</span>' : e.price ? `<span>${esc(e.price)}</span>` : '',
+      !series && !needsSignup(e) ? `<button class="ics" data-ics="${e._i}" title="Download an .ics file for Apple Calendar, Outlook or Google">+ Calendar</button>` : '',
     ].join('');
     const when = series ? `<div class="dates">${esc(seriesDates(series))}${e.startTime ? ' · ' + esc(fmtTime(e.startTime)) : ''}</div>`
       : isRun(e) ? `<div class="dates">${e.date > today ? `${esc(fmtShort(e.date))}–${esc(fmtShort(e.endDate))}` : `Through ${esc(fmtShort(e.endDate))}`}${e.startTime ? ' · from ' + esc(fmtTime(e.startTime)) : ''}</div>` : '';
