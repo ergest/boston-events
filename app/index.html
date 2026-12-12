@@ -174,11 +174,21 @@
   // Ticketed or RSVP events get no one-click calendar link (the event page is where you sign up).
   const SIGNUP_HOSTS = /(^|\.)(eventbrite\.[a-z.]+|lu\.ma|luma\.com|feverup\.com|ticketmaster\.com|livenation\.com|axs\.com|dice\.fm|seetickets\.us|etix\.com|tixr\.com|universe\.com|ticketweb\.com|showclix\.com|eventim\.us|partiful\.com|meetup\.com)$/i;
   const HOST_NAMES = { eventbrite: 'Eventbrite', lu: 'Luma', luma: 'Luma', feverup: 'Fever', ticketmaster: 'Ticketmaster', livenation: 'Live Nation', axs: 'AXS', dice: 'DICE', seetickets: 'See Tickets', etix: 'Etix', tixr: 'Tixr', universe: 'Universe', ticketweb: 'TicketWeb', showclix: 'ShowClix', eventim: 'Eventim', partiful: 'Partiful', meetup: 'Meetup' };
+  const NO_SIGNUP = /\b(no|without)\s+(\w+\s+)?(registration|rsvp|tickets?|sign[- ]?up)|(registration|rsvp|tickets?)\s+(is\s+|are\s+)?(not|un)\s*(required|needed|necessary)|drop[- ]in|\bfree (admission|event|to attend)/i;
   // Returns why an event needs signup ('' when it doesn't), shown in place of the calendar link.
+  const hostOf = (u) => { try { return new URL(u).hostname; } catch { return ''; } };
   const needsSignup = (e) => {
     if (e.registerUrl) return 'Registration required';
     try { const m = new URL(e.url).hostname.match(SIGNUP_HOSTS); if (m) return `Sign up on ${HOST_NAMES[m[2].split('.')[0].toLowerCase()] || m[2]}`; } catch {}
-    return e.price && !isFree(e) ? 'Tickets required' : '';
+    if (e.price && !isFree(e)) return 'Tickets required';
+    if (/(^|\.)(bostix\.org|bochcenter\.org|bso\.org|huntingtontheatre\.org|americanrepertorytheater\.org|thewilbur\.com|boxoffice\.harvard\.edu)$/i.test(hostOf(e.url))) return 'Tickets required';
+    // No price/link data: fall back on what the description says.
+    const d = e.description || '';
+    if (!e.price && !NO_SIGNUP.test(d)) {
+      if (/\bregistration\b[^.]{0,40}\b(required|necessary|is open|opens)|\b(register|rsvp|sign up|book)\b[^.]{0,30}\b(required|in advance|to attend|to reserve)|\bpre-?regist/i.test(d)) return 'Registration required';
+      if (/\btickets?\b[^.]{0,30}(\$\d|required|on sale|available at)|\bticket (web )?link\b|\bcost:\s*\$\d|\$\d[\d.,]*\s+(admission|per person|ticket)|\b(museum )?admission (rates )?(apply|applies|is)\b|\bregular admission\b/i.test(d)) return 'Tickets required';
+    }
+    return '';
   };
   const events = data.events.filter((e) => (e.endDate || e.date) >= today && !ended(e))
     .sort((a, b) => (a.date + (a.startTime || '99')).localeCompare(b.date + (b.startTime || '99')));
