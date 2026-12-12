@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:040df064a2@boston-events
+DTSTAMP:20270106T000000Z
+DTSTART;TZID=America/New_York:20270106T120000
+DTEND;TZID=America/New_York:20270106T140000
+SUMMARY:Tokenization of Real World Assets using Blockchain | Boston
+LOCATION:Boston\, Online Event\, Boston\, MA
+URL:https://www.eventbrite.com/e/tokenization-of-real-world-assets-using-bl
+ ockchain-boston-tickets-1964578642605
+DESCRIPTION:2-hours live online training to explain the concept of tokeniza
+ tion of real world assets using blockchain technology!\n\nhttps://www.even
+ tbrite.com/e/tokenization-of-real-world-assets-using-blockchain-boston-tic
+ kets-1964578642605
+END:VEVENT
+END:VCALENDAR

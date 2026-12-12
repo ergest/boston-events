@@ -85,6 +85,10 @@
   .now { display: inline-block; margin-top: 3px; font-size: .66rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #fff; background: #c62f2f; border-radius: 4px; padding: 1px 5px; }
   .ics { font-size: .76rem; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; }
   .ics:hover { text-decoration: underline; }
+  .sub .cal { display: inline-block; }
+  .sub .cal .menu { font-style: normal; }
+  .signup { font-size: .76rem; color: var(--muted, #777); font-style: italic; text-decoration: none; }
+  .signup:hover { text-decoration: underline; }
   .free { font-size: .72rem; font-weight: 700; color: var(--c-family); border: 1px solid currentColor; border-radius: 4px; padding: 0 4px; }
   .more { grid-column: 2; display: none; }
   .ev.open { background: var(--panel); box-shadow: 0 1px 0 var(--line), 0 0 0 1px var(--line); }
@@ -169,10 +173,12 @@
   const isNow = (e) => e.date === today && !isRun(e) && !!e.startTime && e.startTime <= nowHM && nowHM < endHM(e);
   // Ticketed or RSVP events get no one-click calendar link (the event page is where you sign up).
   const SIGNUP_HOSTS = /(^|\.)(eventbrite\.[a-z.]+|lu\.ma|luma\.com|feverup\.com|ticketmaster\.com|livenation\.com|axs\.com|dice\.fm|seetickets\.us|etix\.com|tixr\.com|universe\.com|ticketweb\.com|showclix\.com|eventim\.us|partiful\.com|meetup\.com)$/i;
+  const HOST_NAMES = { eventbrite: 'Eventbrite', lu: 'Luma', luma: 'Luma', feverup: 'Fever', ticketmaster: 'Ticketmaster', livenation: 'Live Nation', axs: 'AXS', dice: 'DICE', seetickets: 'See Tickets', etix: 'Etix', tixr: 'Tixr', universe: 'Universe', ticketweb: 'TicketWeb', showclix: 'ShowClix', eventim: 'Eventim', partiful: 'Partiful', meetup: 'Meetup' };
+  // Returns why an event needs signup ('' when it doesn't), shown in place of the calendar link.
   const needsSignup = (e) => {
-    if (e.registerUrl) return true;
-    try { if (SIGNUP_HOSTS.test(new URL(e.url).hostname)) return true; } catch {}
-    return !!e.price && !isFree(e);
+    if (e.registerUrl) return 'Registration required';
+    try { const m = new URL(e.url).hostname.match(SIGNUP_HOSTS); if (m) return `Sign up on ${HOST_NAMES[m[2].split('.')[0].toLowerCase()] || m[2]}`; } catch {}
+    return e.price && !isFree(e) ? 'Tickets required' : '';
   };
   const events = data.events.filter((e) => (e.endDate || e.date) >= today && !ended(e))
     .sort((a, b) => (a.date + (a.startTime || '99')).localeCompare(b.date + (b.startTime || '99')));
@@ -365,9 +371,13 @@
   addEventListener('scroll', onScroll, { passive: true });
   addEventListener('resize', onScroll);
   $('toggle').addEventListener('click', () => setPeek(!peeking()));
+  document.addEventListener('click', (ev) => {
+    for (const d of document.querySelectorAll('details.cal[open]')) if (!d.contains(ev.target)) d.open = false;
+  });
   $('list').addEventListener('click', (ev) => {
     const ics = ev.target.closest('[data-ics]');
-    if (ics) { downloadIcs(events[+ics.dataset.ics]); const d = ics.closest('details'); if (d) d.open = false; return; }
+    if (ics) downloadIcs(events[+ics.dataset.ics]);
+    if (ev.target.closest('.cal .menu a, .cal .menu button')) { ev.target.closest('details').open = false; return; }
     if (ev.target.closest('a, button, details')) return;
     const row = ev.target.closest('.ev');
     if (row) row.classList.toggle('open');
@@ -376,11 +386,34 @@
   // Calendar links
   const compact = (date, time) => date.replace(/-/g, '') + (time ? 'T' + time.replace(':', '') + '00' : '');
   const endOf = (e) => e.endTime || (plusHours(e.startTime, 2) < e.startTime ? '23:59' : plusHours(e.startTime, 2));
-  const location_ = (e) => [e.venue, e.address, e.city + ', MA'].filter(Boolean).join(', ');
+  const location_ = (e) => [e.venue, e.address, !e.address?.includes(e.city) && e.city + ', MA'].filter(Boolean).join(', ');
   function googleUrl(e) {
     const dates = e.startTime ? `${compact(e.date, e.startTime)}/${compact(e.date, endOf(e))}` : `${compact(e.date)}/${compact(addDays(isRun(e) ? e.endDate : e.date, 1))}`;
     const p = new URLSearchParams({ action: 'TEMPLATE', text: e.title, dates, ctz: TZ, location: location_(e), details: [e.description, e.registerUrl || e.url].filter(Boolean).join('\n\n') });
     return 'https://calendar.google.com/calendar/render?' + p;
+  }
+  // ET offset on a date, e.g. -05:00, for Outlook's start/end times
+  const etOffset = (date) => new Intl.DateTimeFormat('en-US', { timeZone: TZ, timeZoneName: 'longOffset' })
+    .formatToParts(new Date(date + 'T12:00:00Z')).find((p) => p.type === 'timeZoneName').value.replace('GMT', '') || '+00:00';
+  function outlookUrl(e, host) {
+    const p = e.startTime
+      ? { startdt: `${e.date}T${e.startTime}:00${etOffset(e.date)}`, enddt: `${e.date}T${endOf(e)}:00${etOffset(e.date)}` }
+      : { startdt: e.date, enddt: addDays(isRun(e) ? e.endDate : e.date, 1), allday: 'true' };
+    return `https://${host}/calendar/0/deeplink/compose?` + new URLSearchParams({ path: '/calendar/action/compose', rru: 'addevent',
+      subject: e.title, location: location_(e), body: [e.description, e.registerUrl || e.url].filter(Boolean).join('\n\n'), ...p });
+  }
+  // On the website the .ics is a real file (export writes data/ics/<id>.ics), which iPhone and Mac open in
+  // Calendar; opened from disk, the app makes the file itself.
+  const hosted = location.protocol.startsWith('http');
+  const android = /Android/i.test(navigator.userAgent);
+  function calMenu(e, summary) {
+    const apple = hosted
+      ? `<a href="data/ics/${encodeURIComponent(e.ics || e.id)}.ics">Apple Calendar (.ics)</a>`
+      : `<button data-ics="${e._i}">Apple Calendar (.ics)</button>`;
+    const google = `<a href="${esc(googleUrl(e))}" target="_blank" rel="noopener">Google Calendar</a>`;
+    const outlook = `<a href="${esc(outlookUrl(e, 'outlook.live.com'))}" target="_blank" rel="noopener">Outlook.com</a>`
+      + `<a href="${esc(outlookUrl(e, 'outlook.office.com'))}" target="_blank" rel="noopener">Outlook (work or school)</a>`;
+    return `<details class="cal">${summary}<div class="menu">${android ? google + apple : apple + google}${outlook}</div></details>`;
   }
   const icsText = (s) => String(s).replace(/\\/g, '\\\\').replace(/[,;]/g, (c) => '\\' + c).replace(/\n/g, '\\n');
   function downloadIcs(e) {
@@ -404,7 +437,7 @@
     const sub = [
       `<span class="tag" style="--c:${catColor(e.category)}">${esc(e.category)}</span>`,
       isFree(e) ? '<span class="free">FREE</span>' : e.price ? `<span>${esc(e.price)}</span>` : '',
-      !series && !needsSignup(e) ? `<button class="ics" data-ics="${e._i}" title="Download an .ics file for Apple Calendar, Outlook or Google">+ Calendar</button>` : '',
+      series ? '' : (e._signup = needsSignup(e)) ? `<a class="signup" href="${esc(e.registerUrl || e.url)}" target="_blank" rel="noopener" title="No one-click calendar file: sign up first, then add it from the event page">${esc(e._signup)}</a>` : calMenu(e, '<summary class="ics" title="Add to Apple Calendar, Google or Outlook">+ Calendar</summary>'),
     ].join('');
     const when = series ? `<div class="dates">${esc(seriesDates(series))}${e.startTime ? ' · ' + esc(fmtTime(e.startTime)) : ''}</div>`
       : isRun(e) ? `<div class="dates">${e.date > today ? `${esc(fmtShort(e.date))}–${esc(fmtShort(e.endDate))}` : `Through ${esc(fmtShort(e.endDate))}`}${e.startTime ? ' · from ' + esc(fmtTime(e.startTime)) : ''}</div>` : '';
@@ -422,10 +455,7 @@
         <div class="actions">
           ${e.registerUrl ? `<a class="btn primary" href="${esc(e.registerUrl)}" target="_blank" rel="noopener">Tickets / register</a>` : ''}
           <a class="btn" href="${esc(e.url)}" target="_blank" rel="noopener">Event page</a>
-          <details class="cal"><summary class="btn">Add to calendar ▾</summary><div class="menu">
-            <a href="${esc(googleUrl(e))}" target="_blank" rel="noopener">Google Calendar</a>
-            <button data-ics="${e._i}">Apple / Outlook (.ics)</button>
-          </div></details>
+          ${calMenu(e, '<summary class="btn">Add to calendar ▾</summary>')}
           <span class="via">via ${esc(e.source)}</span>
         </div>
       </div>

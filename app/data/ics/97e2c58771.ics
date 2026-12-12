@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:97e2c58771@boston-events
+DTSTAMP:20261227T000000Z
+DTSTART;TZID=America/New_York:20261227T120000
+DTEND;TZID=America/New_York:20261227T130000
+SUMMARY:Make Your Own Dungeons and Dragons Dice Set (Cambridge)
+LOCATION:Craft Loft (Cambridge Store)\, 100 Cambridgeside Place\, Cambridge
+ \, MA
+URL:https://www.eventbrite.com/e/make-your-own-dungeons-and-dragons-dice-se
+ t-cambridge-tickets-2003611664424
+DESCRIPTION:Come join us to learn how to craft your own Dungeons and Dragon
+ s dice set from scratch at our workshop!\n\nhttps://www.eventbrite.com/e/m
+ ake-your-own-dungeons-and-dragons-dice-set-cambridge-tickets-2003611664424
+END:VEVENT
+END:VCALENDAR

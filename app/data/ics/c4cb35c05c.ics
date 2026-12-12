@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c4cb35c05c@boston-events
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Hall of Fame Boston: Syracuse vs Providence
+LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA 02114\, US\, Boston\, MA
+URL:https://allevents.in/boston/hall-of-fame-boston-syracuse-vs-providence/
+ 3200030199976138
+DESCRIPTION:https://allevents.in/boston/hall-of-fame-boston-syracuse-vs-pro
+ vidence/3200030199976138
+END:VEVENT
+END:VCALENDAR

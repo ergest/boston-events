@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5d59cfed8c@boston-events
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:A Night in Bethlehem: Free Christmas Show in Cambridge
+LOCATION:St. Francis of Assisi Parish Hall\, Cambridge\, MA
+URL:https://www.thebostoncalendar.com/events/a-night-in-bethlehem-free-chri
+ stmas-show-in-cambridge
+DESCRIPTION:https://www.thebostoncalendar.com/events/a-night-in-bethlehem-f
+ ree-christmas-show-in-cambridge
+END:VEVENT
+END:VCALENDAR

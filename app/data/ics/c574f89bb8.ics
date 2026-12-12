@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c574f89bb8@boston-events
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=America/New_York:20261215T170000
+DTEND;TZID=America/New_York:20261215T190000
+SUMMARY:Boston DAO Holiday Meetup
+LOCATION:Flat Top Johnny's\, 238 Main St\, Cambridge\, MA 02142\, USA
+URL:https://luma.com/lzuyco7i
+DESCRIPTION:Get up-to-date information at: https://luma.com/lzuyco7i\n\nAdd
+ ress:\nFlat Top Johnny's\nCambridge\, MA\nUnited States\n\nAbout This Even
+ t\nJoin your fellow members of the Boston DAO community at our monthly mee
+ tup!\nWhether you're a founder\, developer\, investor\, or just crypto-cur
+ ious\, this is your spot to connect with the people building the onchain f
+ uture right here in Boston. Expect good conversation\, g\n\nhttps://luma.c
+ om/lzuyco7i
+END:VEVENT
+END:VCALENDAR

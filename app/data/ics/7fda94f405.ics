@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7fda94f405@boston-events
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Fun Candle Making With Instructor Neemah - Candle Making Class by C
+ lasspop!
+LOCATION:Long Live Beerworks\, Boston\, MA
+URL:https://www.thebostoncalendar.com/events/fun-candle-making-with-instruc
+ tor-neemah-candle-making-class-by-classpop
+DESCRIPTION:https://www.thebostoncalendar.com/events/fun-candle-making-with
+ -instructor-neemah-candle-making-class-by-classpop
+END:VEVENT
+END:VCALENDAR

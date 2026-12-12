@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a099a2334b@boston-events
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=America/New_York:20261231T200000
+DTEND;TZID=America/New_York:20261231T220000
+SUMMARY:Y2K27: A 90s New Year's Eve Dance Party at Portico Brewing
+LOCATION:Portico Brewing\, 101 South St.\, Somerville\, MA
+URL:https://www.eventbrite.com/e/y2k27-a-90s-new-years-eve-dance-party-at-p
+ ortico-brewing-tickets-2000034016583
+DESCRIPTION:1999 called. Told us to throw a party. Ring in 2027 with a thro
+ wback NYE party inspired by the jams and nostalgia of the late 90s!\n\nhtt
+ ps://www.eventbrite.com/e/y2k27-a-90s-new-years-eve-dance-party-at-portico
+ -brewing-tickets-2000034016583
+END:VEVENT
+END:VCALENDAR

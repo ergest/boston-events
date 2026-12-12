@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a65c9ff387@boston-events
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:New Jersey Devils at Boston Bruins at TD Garden
+LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA 02114\, Boston\, MA
+URL:https://allevents.in/boston/new-jersey-devils-at-boston-bruins-at-td-ga
+ rden/2400027756687706
+DESCRIPTION:https://allevents.in/boston/new-jersey-devils-at-boston-bruins-
+ at-td-garden/2400027756687706
+END:VEVENT
+END:VCALENDAR

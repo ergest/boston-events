@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1b68ff991a@boston-events
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:North End Pizza Tour
+LOCATION:North End\, Boston\, MA
+URL:https://www.bostoncentral.com/events/food/p63994.php
+DESCRIPTION:https://www.bostoncentral.com/events/food/p63994.php
+END:VEVENT
+END:VCALENDAR

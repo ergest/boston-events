@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9cdc61afd0@boston-events
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=America/New_York:20261215T180000
+DTEND;TZID=America/New_York:20261215T200000
+SUMMARY:Cheer & Transit 2026
+LOCATION:Upstairs at Bow\, Upstairs\, 1 Bow Mkt Wy\, Somerville\, MA 02143\
+ , USA
+URL:https://luma.com/n6rmgy8q
+DESCRIPTION:Get up-to-date information at: https://luma.com/n6rmgy8q\n\nAdd
+ ress:\nUpstairs at Bow\nSomerville\, MA\nUnited States\n\nAll aboard for C
+ heer & Transit 2026! 🚇🎉\nJoin us Tuesday\, December 15\, from 6–8 
+ PM at Upstairs at Bow Market in Somerville for TransitMatters' annual holi
+ day celebration!\nCome celebrate another year of progress toward better pu
+ blic transportation with fellow advocates\, volunteers\, supp\n\nhttps://l
+ uma.com/n6rmgy8q
+END:VEVENT
+END:VCALENDAR

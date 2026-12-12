@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d18b4b5281@boston-events
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/New_York:20261222T180000
+DTEND;TZID=America/New_York:20261222T203000
+SUMMARY:Tastes of Memory: An Interactive Culinary Art Experience by ArtEats
+LOCATION:Nibble Kitchen\, 1 Bow Market Way\, Somerville\, MA
+URL:https://www.eventbrite.com/e/tastes-of-memory-an-interactive-culinary-a
+ rt-experience-by-arteats-tickets-2005293746577
+DESCRIPTION:Join ArtEats @ Nibble Kitchen and use natural ingredients to cr
+ eate edible works of art and explore the relationships of memory and flavo
+ r.\n\nhttps://www.eventbrite.com/e/tastes-of-memory-an-interactive-culinar
+ y-art-experience-by-arteats-tickets-2005293746577
+END:VEVENT
+END:VCALENDAR

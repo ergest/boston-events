@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:07b8b1e747@boston-events
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=America/New_York:20261231T113000
+DTEND;TZID=America/New_York:20261231T123000
+SUMMARY:Vacation Week: Noon Year's Eve Party (Valente)
+LOCATION:Valente Branch\, 826 Cambridge St.\, Cambridge\, MA 02141
+URL:https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar
+ /2026/12/31/vacationweeknoonyearsevepartyvalente
+DESCRIPTION:Celebrate the beginning of the new year\, 12 hours early! Famil
+ ies with children of all ages are invited to join us for a craft\, activit
+ ies\, and a Noon Year's Eve countdown! \n For more information - https://w
+ ww.cambridgema.gov/Departments/cambridgepubliclibrary/calendar/2026/12/31/
+ vacationweeknoonyearsevepartyvalente\n\nhttps://www.cambridgema.gov/Depart
+ ments/cambridgepubliclibrary/calendar/2026/12/31/vacationweeknoonyearsevep
+ artyvalente
+END:VEVENT
+END:VCALENDAR

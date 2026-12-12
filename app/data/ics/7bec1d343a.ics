@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7bec1d343a@boston-events
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Street Stage at Moakley Park
+LOCATION:Moakley Park\, Boston\, MA
+URL:https://www.bostoncentral.com/events/music/p79076.php
+DESCRIPTION:https://www.bostoncentral.com/events/music/p79076.php
+END:VEVENT
+END:VCALENDAR

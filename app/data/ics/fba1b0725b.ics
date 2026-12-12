@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fba1b0725b@boston-events
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:19th Annual Everyone Loves Latkes Hanukkah
+LOCATION:Boston Central\, Cambridge\, MA
+URL:https://www.bostoncentral.com/events/food/p86020.php
+DESCRIPTION:https://www.bostoncentral.com/events/food/p86020.php
+END:VEVENT
+END:VCALENDAR

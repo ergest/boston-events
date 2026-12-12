@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:96179320d0@boston-events
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270403
+SUMMARY:Boston Celtics vs. Miami Heat
+LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
+URL:https://allevents.in/boston/boston-celtics-vs-miami-heat/23000270089572
+ 07
+DESCRIPTION:https://allevents.in/boston/boston-celtics-vs-miami-heat/230002
+ 7008957207
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:79e4c76480@boston-events
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=America/New_York:20261213T110000
+DTEND;TZID=America/New_York:20261213T170000
+SUMMARY:Winter Vintage Wonderland Pop-up Thrift Market @ Revere Hotel
+LOCATION:Revere Hotel Boston Common\, 200 Stuart Street\, Boston\, MA
+URL:https://www.eventbrite.com/e/winter-vintage-wonderland-pop-up-thrift-ma
+ rket-revere-hotel-tickets-2005575464202
+DESCRIPTION:BOSTON\, we are hosting back to back HUGE Vintage Markets at th
+ e Revere 5 minutes from the Commons!\n\nhttps://www.eventbrite.com/e/winte
+ r-vintage-wonderland-pop-up-thrift-market-revere-hotel-tickets-20055754642
+ 02
+END:VEVENT
+END:VCALENDAR

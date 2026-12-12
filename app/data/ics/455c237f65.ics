@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:455c237f65@boston-events
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=America/New_York:20261219T190000
+DTEND;TZID=America/New_York:20261219T210000
+SUMMARY:Binge Thinking x Powerpoint Night (Round 4)
+LOCATION:First Street Market\, 59 First St\, Cambridge\, MA 02141\, USA
+URL:https://luma.com/y7qrq3m4
+DESCRIPTION:Get up-to-date information at: https://luma.com/y7qrq3m4\n\nAdd
+ ress:\nFirst Street Market\nCambridge\, MA\nUnited States\n\n🎤 Want to 
+ present? Submit your PPT idea here: https://forms.gle/hpNWdXZfzLDhN1ys9\nP
+ PT Night 🎤\nThere's a trend where people give PowerPoint presentations 
+ in their living rooms with friends\, just for fun. We're bringing it to Bo
+ ston.\n8 strangers. 8 random topics. 5 minutes and 5 slid\n\nhttps://luma.
+ com/y7qrq3m4
+END:VEVENT
+END:VCALENDAR

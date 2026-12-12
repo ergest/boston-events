@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b833f00d7d@boston-events
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=America/New_York:20261213T180000
+DTEND;TZID=America/New_York:20261213T200000
+SUMMARY:Speed Dating In Cambridge! Ages 30-42\, 1 Drink Included
+LOCATION:Theory Bar & Lounge\, 120 Broadway\, Cambridge\, MA
+URL:https://www.eventbrite.com/e/speed-dating-in-cambridge-ages-30-42-1-dri
+ nk-included-tickets-2004438165511
+DESCRIPTION:Replace the apps with real in person dates! Meet like minded si
+ ngles at a fun\, safe\, and expertly hosted private event.\n\nhttps://www.
+ eventbrite.com/e/speed-dating-in-cambridge-ages-30-42-1-drink-included-tic
+ kets-2004438165511
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:64841afc75@boston-events
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Candlelight: Christmas Carols on Strings
+LOCATION:Simons Theatre\, 1 Central Wharf\, Boston// 02110\, Boston\, MA
+URL:https://allevents.in/boston/candlelight-christmas-carols-on-strings/270
+ 0030490233542
+DESCRIPTION:https://allevents.in/boston/candlelight-christmas-carols-on-str
+ ings/2700030490233542
+END:VEVENT
+END:VCALENDAR

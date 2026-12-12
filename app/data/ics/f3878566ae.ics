@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f3878566ae@boston-events
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20270111
+SUMMARY:Cynthia Daignault: Valley
+LOCATION:ICA Boston\, Boston\, MA
+URL:https://www.icaboston.org/exhibitions/cynthia-daignault/
+DESCRIPTION:https://www.icaboston.org/exhibitions/cynthia-daignault/
+END:VEVENT
+END:VCALENDAR

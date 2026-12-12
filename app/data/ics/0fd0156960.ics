@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0fd0156960@boston-events
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Hideout Comedy Presents: Best of Boston Standup!!
+LOCATION:The White Bull Tavern Comedy Club Boston\, 1 Union Street\, Boston
+ \, MA
+URL:https://allevents.in/boston/hideout-comedy-presents-best-of-boston-stan
+ dup/100001982992937256
+DESCRIPTION:https://allevents.in/boston/hideout-comedy-presents-best-of-bos
+ ton-standup/100001982992937256
+END:VEVENT
+END:VCALENDAR

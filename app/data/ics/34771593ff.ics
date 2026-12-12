@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:34771593ff@boston-events
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T210000
+SUMMARY:New Year's Eve 2027 - ALL ACCESS Bar Crawl - Faneuil Hall  & TD Gar
+ den
+LOCATION:West End Johnnie’s\, 138 Portland Street\, Boston\, MA
+URL:https://www.eventbrite.com/e/new-years-eve-2027-all-access-bar-crawl-fa
+ neuil-hall-td-garden-tickets-2004500589222
+DESCRIPTION:The Ultimate NYE Bar Crawl in Boston's Famous Fanueil Hall & We
+ st End Neighborhoods!\n\nhttps://www.eventbrite.com/e/new-years-eve-2027-a
+ ll-access-bar-crawl-faneuil-hall-td-garden-tickets-2004500589222
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c2e727121c@boston-events
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=America/New_York:20261218T200000
+DTEND;TZID=America/New_York:20261218T213000
+SUMMARY:Overtime Comedy at The Substation – Live Stand-Up Show in Roslind
+ ale
+LOCATION:The Substation\, 4228 Washington Street\, Boston\, MA
+URL:https://www.eventbrite.com/e/overtime-comedy-at-the-substation-live-sta
+ nd-up-show-in-roslindale-tickets-2004389523020
+DESCRIPTION:A Stand-Up comedy show in an intimate co-working space in the h
+ eart of Roslindale.\n\nhttps://www.eventbrite.com/e/overtime-comedy-at-the
+ -substation-live-stand-up-show-in-roslindale-tickets-2004389523020
+END:VEVENT
+END:VCALENDAR

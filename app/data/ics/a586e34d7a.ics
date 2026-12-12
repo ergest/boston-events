@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a586e34d7a@boston-events
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=America/New_York:20261211T190000
+DTEND;TZID=America/New_York:20261211T220000
+SUMMARY:Cocktails + Convo: Cambridge | A Night Out with New Friends
+LOCATION:Bar of the Week\, Hampshire Street\, Cambridge\, MA
+URL:https://www.eventbrite.com/e/cocktails-convo-cambridge-a-night-out-with
+ -new-friends-tickets-1990357308288
+DESCRIPTION:Cheers to a good night\, great drinks\, + fantastic company.  E
+ ach week a different location.\n\nhttps://www.eventbrite.com/e/cocktails-c
+ onvo-cambridge-a-night-out-with-new-friends-tickets-1990357308288
+END:VEVENT
+END:VCALENDAR

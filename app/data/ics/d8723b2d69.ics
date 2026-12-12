@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d8723b2d69@boston-events
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Aardvark 54th Annual Christmas Concert
+LOCATION:Church of the Covenant\, 67 Newbury St\, Boston\, Massachusetts\, 
+ Boston\, MA
+URL:https://allevents.in/boston/aardvark-54th-annual-christmas-concert/2000
+ 31104527551
+DESCRIPTION:https://allevents.in/boston/aardvark-54th-annual-christmas-conc
+ ert/200031104527551
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a0c1bc53d0@boston-events
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Boston Celtics vs. Detroit Pistons
+LOCATION:TD Garden\, 100 Legends Way\, Boston\, Massachusetts\, Boston\, MA
+URL:https://allevents.in/boston/boston-celtics-vs-detroit-pistons/200030973
+ 699241
+DESCRIPTION:Please adhere to the published ticket limits. Guests attending 
+ TD Garden events are advised that only small bags\, clutches\, crossbodies
+ \, and wristlets measuring 6" x 4" x1.5" or smaller are permitted into the
+  arena. Laptops\, tablets\, backpacks\, luggage\, b\n\nhttps://allevents.i
+ n/boston/boston-celtics-vs-detroit-pistons/200030973699241
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:08b52354a8@boston-events
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T210000
+SUMMARY:Boston New Years Eve Party | 30+ Back Bay Ball 2026-2027
+LOCATION:The Westin Copley Place\, Boston\, 10 Huntington Ave\, Boston\, MA
+URL:https://www.eventbrite.com/e/boston-new-years-eve-party-30-back-bay-bal
+ l-2026-2027-tickets-2004935720712
+DESCRIPTION:Join us at Boston's only 30+ New Years Eve event featuring live
+  music at the Grand Ballroom Westin Copley Place!\n\nhttps://www.eventbrit
+ e.com/e/boston-new-years-eve-party-30-back-bay-ball-2026-2027-tickets-2004
+ 935720712
+END:VEVENT
+END:VCALENDAR

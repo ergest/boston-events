@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f32e62eb39@boston-events
+DTSTAMP:20270108T000000Z
+DTSTART;TZID=America/New_York:20270108T193000
+DTEND;TZID=America/New_York:20270108T213000
+SUMMARY:Kendall Square Orchestra presents Worlds Within and Without
+LOCATION:Sanders Theatre\, 45 Quincy St.\, Cambridge
+URL:https://boxoffice.harvard.edu/Online/default.asp?BOparam::WScontent::lo
+ adArticle::permalink=kendall-square-orchestra-Worlds-Within-and-Without,
+DESCRIPTION:Gazette Classification: Music\, Organization/Sponsor: Kendall S
+ quare Orchestra\, Cost: ADVANCE Full Price: $50\, $30\;  Students: $15 (in
+  $30 section)\, Seniors: 20% off   AT DOOR  Full Price: $55\, $35\;  Stude
+ nts: $15 (in $35 section)\, Seniors: 20% off\, Ticket Web Link: https://bo
+ xoffice.harvard.edu/Online/default.asp?BOparam::WScontent::loadArticle::pe
+ rmalink=kendall-square-orchestra-Worlds-Within-and\n\nhttps://boxoffice.ha
+ rvard.edu/Online/default.asp?BOparam::WScontent::loadArticle::permalink=ke
+ ndall-square-orchestra-Worlds-Within-and-Without\,
+END:VEVENT
+END:VCALENDAR

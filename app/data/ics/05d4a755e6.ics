@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:05d4a755e6@boston-events
+DTSTAMP:20261216T000000Z
+DTSTART;TZID=America/New_York:20261216T193000
+DTEND;TZID=America/New_York:20261216T210000
+SUMMARY:Dried Botanical Glass Ornament Night!
+LOCATION:Lupine Flower Company\, 1298 Cambridge Street\, Cambridge\, MA
+URL:https://www.eventbrite.com/e/dried-botanical-glass-ornament-night-ticke
+ ts-2004665738187
+DESCRIPTION:Join us at Lupine Flower Company  for a fun and festive evening
+  making everlasting dried floral ornaments!\n\nhttps://www.eventbrite.com/
+ e/dried-botanical-glass-ornament-night-tickets-2004665738187
+END:VEVENT
+END:VCALENDAR

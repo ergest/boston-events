@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7351c7ae4e@boston-events
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Feet of Clay Holiday Show and Sale 2026
+LOCATION:Feet of Clay Pottery\, Boston\, MA
+URL:https://www.thebostoncalendar.com/events/feet-of-clay-holiday-show-and-
+ sale-2026
+DESCRIPTION:https://www.thebostoncalendar.com/events/feet-of-clay-holiday-s
+ how-and-sale-2026
+END:VEVENT
+END:VCALENDAR

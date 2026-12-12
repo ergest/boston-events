@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a409f03630@boston-events
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20261223T190000
+DTEND;TZID=America/New_York:20261223T220000
+SUMMARY:Boston Singles Wine and Speed Date - Millennials and Gen Z
+LOCATION:Miracle of Science Bar + Grill\, 321 Massachusetts Avenue\, Cambri
+ dge\, MA
+URL:https://www.eventbrite.com/e/boston-singles-wine-and-speed-date-millenn
+ ials-and-gen-z-tickets-2005772316994
+DESCRIPTION:Boston Singles - Millennials and Gen Z - Meet someone amazing t
+ he modern way!\n\nhttps://www.eventbrite.com/e/boston-singles-wine-and-spe
+ ed-date-millennials-and-gen-z-tickets-2005772316994
+END:VEVENT
+END:VCALENDAR

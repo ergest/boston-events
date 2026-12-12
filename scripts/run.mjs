@@ -738,6 +738,8 @@ function finish() {
     const out = join(ROOT, 'app/data');
     for (const f of ['events.js', 'events.json', 'flagged.json', 'window.json']) cpSync(join(WORK, f), join(out, f));
     cpSync(join(WORK, 'notes'), join(out, 'notes'), { recursive: true });
+    rmSync(join(out, 'ics'), { recursive: true, force: true });
+    cpSync(join(WORK, 'ics'), join(out, 'ics'), { recursive: true });
     console.log(`Published to ${out}.`);
     // Everything worth keeping is now in app/data/ and data/; the fetched pages, chunks and logs
     // aren't. Keep them after a forced publish past a failed gate, or with --keep.

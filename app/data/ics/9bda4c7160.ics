@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9bda4c7160@boston-events
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:SoWa Winter Festival & Holiday Market 2026
+LOCATION:SoWa\, Boston\, MA
+URL:https://www.bostoncentral.com/events/sowa-holiday-market-boston-sowa-wi
+ nter-festival/p13478.php
+DESCRIPTION:https://www.bostoncentral.com/events/sowa-holiday-market-boston
+ -sowa-winter-festival/p13478.php
+END:VEVENT
+END:VCALENDAR

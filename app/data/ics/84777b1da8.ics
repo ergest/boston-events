@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:84777b1da8@boston-events
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Historic Boston Pubs Crawl (21+)
+LOCATION:Boston Central\, Boston\, MA
+URL:https://www.bostoncentral.com/events/barcrawls/p91127.php
+DESCRIPTION:https://www.bostoncentral.com/events/barcrawls/p91127.php
+END:VEVENT
+END:VCALENDAR

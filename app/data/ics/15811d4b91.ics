@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:15811d4b91@boston-events
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=America/New_York:20261231T210000
+DTEND;TZID=America/New_York:20261231T230000
+SUMMARY:Boston New Year's Eve 2027 @ Borrachito Taqueria & Spirits
+LOCATION:Borrachito Taqueria & Spirits\, 70 Pier 4 Boulevard\, Boston\, MA
+URL:https://www.eventbrite.com/e/boston-new-years-eve-2027-borrachito-taque
+ ria-spirits-tickets-2004988232777
+DESCRIPTION:Celebrate NYE 2027 at Borrachito\,  the best speakeasy lounge i
+ n Boston's Seaport District. Tickets and VIP tables available now!\n\nhttp
+ s://www.eventbrite.com/e/boston-new-years-eve-2027-borrachito-taqueria-spi
+ rits-tickets-2004988232777
+END:VEVENT
+END:VCALENDAR

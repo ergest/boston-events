@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:66a844e1a9@boston-events
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261221
+SUMMARY:Charles Dickens' "A Christmas Carol"
+LOCATION:Emerson Cutler Majestic Theatre\, Boston\, MA
+URL:https://www.bochcenter.org/events/detail/charles-dickens-a-christmas-ca
+ rol
+DESCRIPTION:https://www.bochcenter.org/events/detail/charles-dickens-a-chri
+ stmas-carol
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ded6928790@boston-events
+DTSTAMP:20261217T000000Z
+DTSTART;TZID=America/New_York:20261217T183000
+DTEND;TZID=America/New_York:20261217T193000
+SUMMARY:Cookbook Club and Community Potluck (Central Square)
+LOCATION:Central Square Branch\, 45 Pearl St.\, Cambridge\, MA 02139
+URL:https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar
+ /2026/12/17/cookbookclubandcommunitypotluckcentralsquare
+DESCRIPTION:Join Central Square's cookbook club! This month\, we're cooking
+  from Dinner Party Animal: Recipes to Make Every Day a Celebration by Jake
+  Cohen. Bring a dish to share or just come to talk about your experience w
+ ith this cookbook. \n\nCopies are available for pickup at the Branch. \n\n
+ For questions\, email Ruby (rvail@cambridgema.gov)\n For more information 
+ - https://www.cambridgema.gov/Departments/cambri\n\nhttps://www.cambridgem
+ a.gov/Departments/cambridgepubliclibrary/calendar/2026/12/17/cookbookcluba
+ ndcommunitypotluckcentralsquare
+END:VEVENT
+END:VCALENDAR

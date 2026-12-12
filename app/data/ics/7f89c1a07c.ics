@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7f89c1a07c@boston-events
+DTSTAMP:20270106T000000Z
+DTSTART;TZID=America/New_York:20270106T121500
+DTEND;TZID=America/New_York:20270106T130000
+SUMMARY:Lunchtime Recital
+LOCATION:The Memorial Church of Harvard University\, One Harvard Yard\, Cam
+ bridge
+URL:https://memorialchurch.harvard.edu/calendar?f%5B0%5D=event_hwp_c_events
+ ervicetypes%3A6226
+DESCRIPTION:Gazette Classification: Concerts\,Music\, Organization/Sponsor:
+  The Memorial Church of Harvard University\, Cost: Free and open to the pu
+ blic\, Contact Info: Phone: 617-495-5508 memorialchurch@harvard.edu\, Harv
+ ard Key Required: No\, Link: https://memorialchurch.harvard.edu/calendar?f
+ %5B0%5D=event_hwp_c_eventservicetypes%3A6226\, Carson Cooman\, Research As
+ sociate in Music and Composer in Residence at the\n\nhttps://memorialchurc
+ h.harvard.edu/calendar?f%5B0%5D=event_hwp_c_eventservicetypes%3A6226
+END:VEVENT
+END:VCALENDAR

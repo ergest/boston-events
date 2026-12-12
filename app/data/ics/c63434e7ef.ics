@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c63434e7ef@boston-events
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Boston Pops: Holiday Pops
+LOCATION:Symphony Hall\, Boston\, MA
+URL:https://www.bostoncentral.com/events/holiday_pops_boston_pops/p1082.php
+DESCRIPTION:https://www.bostoncentral.com/events/holiday_pops_boston_pops/p
+ 1082.php
+END:VEVENT
+END:VCALENDAR

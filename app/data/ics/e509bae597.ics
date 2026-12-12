@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e509bae597@boston-events
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:TIG Welding 101: Two Day Edition
+LOCATION:Artisans Asylum\, Somerville\, MA
+URL:https://www.thebostoncalendar.com/events/tig-welding-101-two-day-editio
+ n--2
+DESCRIPTION:https://www.thebostoncalendar.com/events/tig-welding-101-two-da
+ y-edition--2
+END:VEVENT
+END:VCALENDAR

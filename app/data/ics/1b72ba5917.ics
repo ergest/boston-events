@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1b72ba5917@boston-events
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20270107
+SUMMARY:Art Exhibition — Rachel King: At the Water's Edge
+LOCATION:Jamaica Plain Branch Library\, Boston\, MA
+URL:https://bpl.bibliocommons.com/v2/events/6ad26a13de300e00451ae0d1
+DESCRIPTION:https://bpl.bibliocommons.com/v2/events/6ad26a13de300e00451ae0d
+ 1
+END:VEVENT
+END:VCALENDAR

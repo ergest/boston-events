@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6f060bb265@boston-events
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270101T150000
+DTEND;TZID=America/New_York:20270101T170000
+SUMMARY:Boston Baroque: New Year's Celebration 2027
+LOCATION:Sanders Theatre\, 45 Quincy St.\, Cambridge
+URL:https://www.boxoffice.harvard.edu/Online/default.asp?BOparam::WScontent
+ ::loadArticle::permalink=boston-baroque-new-years,
+DESCRIPTION:Gazette Classification: Concerts\,Music\, Organization/Sponsor:
+  Boston Baroque\, Cost: Full Price: $125\, $85\, $50\, $25   Students: $15
+   EBT/ConnectorCare/WIC/SUN Bucks/Card-to-Culture: $5\, Ticket Web Link: h
+ ttps://www.boxoffice.harvard.edu/Online/default.asp?BOparam::WScontent::lo
+ adArticle::permalink=boston-baroque-new-years\, Harvard Key Required: No\,
+  Ring in the New Year with Boston Baroque at our a\n\nhttps://www.boxoffic
+ e.harvard.edu/Online/default.asp?BOparam::WScontent::loadArticle::permalin
+ k=boston-baroque-new-years\,
+END:VEVENT
+END:VCALENDAR

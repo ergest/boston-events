@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b4a77d4bed@boston-events
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=America/New_York:20261211T203000
+DTEND;TZID=America/New_York:20261211T223000
+SUMMARY:EL BONCHE’S CUBAN FRIDAY NIGHT - LAST EVENT OF THE YEAR!
+LOCATION:Cocomango Speakeasy\, 50 Cambridgepark Dr\, Cambridge\, MA
+URL:https://www.eventbrite.com/e/el-bonches-cuban-friday-night-last-event-o
+ f-the-year-tickets-2005562766222
+DESCRIPTION:Close out the year with Cuban music\, dancing\, live performanc
+ es\, and good vibes at El Bonche’s Cuban Friday Night in Cocomango!\n\nh
+ ttps://www.eventbrite.com/e/el-bonches-cuban-friday-night-last-event-of-th
+ e-year-tickets-2005562766222
+END:VEVENT
+END:VCALENDAR

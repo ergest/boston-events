@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:702ebf9d54@boston-events
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=America/New_York:20261214T153000
+DTEND;TZID=America/New_York:20261214T170000
+SUMMARY:Making Holiday Cards and Wrapping Paper (O'Neill)
+LOCATION:O'Neill Branch\, 70 Rindge Ave.\, Cambridge\, MA 02140
+URL:https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar
+ /2026/12/14/makingholidaycardsandwrappingpaperoneill
+DESCRIPTION:Kids in 6th\, 7th and 8th grade can come to the Library to crea
+ te hand-made cards and wrapping paper using print-making techniques! Snack
+ s provided. No registration necessary.\n For more information - https://ww
+ w.cambridgema.gov/Departments/cambridgepubliclibrary/calendar/2026/12/14/m
+ akingholidaycardsandwrappingpaperoneill\n\nhttps://www.cambridgema.gov/Dep
+ artments/cambridgepubliclibrary/calendar/2026/12/14/makingholidaycardsandw
+ rappingpaperoneill
+END:VEVENT
+END:VCALENDAR

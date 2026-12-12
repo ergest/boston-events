@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:dfd73cdbad@boston-events
+DTSTAMP:20261216T000000Z
+DTSTART;TZID=America/New_York:20261216T180000
+DTEND;TZID=America/New_York:20261216T190000
+SUMMARY:Cookbook Club (Boudreau)
+LOCATION:Boudreau Branch\, 245 Concord Ave.\, Cambridge\, MA 02138
+URL:https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar
+ /2026/12/16/cookbookclubboudreau
+DESCRIPTION:December Selections: The King Arthur Baking Company Essential C
+ ookie Companion and Dorie's Cookies.\n\nJoin friends and neighbors for a c
+ ookie swap! Try a recipe and bring your results or thoughts to share and d
+ iscuss with other cooks. All experience levels welcome. \n\nBooks will be 
+ available for pick up at the Boudreau and Collins Branches during library 
+ hours.\n\nThis event will take place indoors at\n\nhttps://www.cambridgema
+ .gov/Departments/cambridgepubliclibrary/calendar/2026/12/16/cookbookclubbo
+ udreau
+END:VEVENT
+END:VCALENDAR

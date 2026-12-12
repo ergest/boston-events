@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:eac6c79eb2@boston-events
+DTSTAMP:20270105T000000Z
+DTSTART;TZID=America/New_York:20270105T193000
+DTEND;TZID=America/New_York:20270105T223000
+SUMMARY:Blues Dance Lesson and Social - Bluesy Tuesy
+LOCATION:504 Medford St\, 504 Medford Street\, Somerville\, MA
+URL:https://www.eventbrite.com/e/blues-dance-lesson-and-social-bluesy-tuesy
+ -tickets-1974526140840
+DESCRIPTION:Bluesy Tuesy is a friendly weekly social partner dance held on 
+ Tuesdays in Magoun Square at NESFA (504 Medford St\, Somerville\, MA).\n\n
+ https://www.eventbrite.com/e/blues-dance-lesson-and-social-bluesy-tuesy-ti
+ ckets-1974526140840
+END:VEVENT
+END:VCALENDAR

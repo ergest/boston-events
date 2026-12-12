@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5d22326dbf@boston-events
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=America/New_York:20261212T100000
+DTEND;TZID=America/New_York:20261212T120000
+SUMMARY:The Way We Never Were: The American Professional Photographers Coll
+ ection
+LOCATION:Harvard Art Museums\, 32 Quincy St.\, Cambridge
+URL:https://harvardartmuseums.org/exhibitions/6622/the-way-we-never-were-th
+ e-american-professional-photographers-collection?utm_source=gazette&utm_me
+ dium=listing&utm_campaign=APPC&utm_id=The+Way+We+Never+Were%3A+The+America
+ n+Professional+Photographers+Collec
+DESCRIPTION:Gazette Classification: Art/Design\,Exhibitions\, Organization/
+ Sponsor: Harvard Art Museums\, Cost: Free admission\, Contact Info: am_reg
+ ister@harvard.edu\, Harvard Key Required: No\, Link: https://harvardartmus
+ eums.org/exhibitions/6622/the-way-we-never-were-the-american-professional-
+ photographers-collection?utm_source=gazette&utm_medium=listing&utm_campaig
+ n=APPC&utm_id=The+Way+We+Never+Were%3A+The+Amer\n\nhttps://harvardartmuseu
+ ms.org/exhibitions/6622/the-way-we-never-were-the-american-professional-ph
+ otographers-collection?utm_source=gazette&utm_medium=listing&utm_campaign=
+ APPC&utm_id=The+Way+We+Never+Were%3A+The+American+Professional+Photographe
+ rs+Collec
+END:VEVENT
+END:VCALENDAR

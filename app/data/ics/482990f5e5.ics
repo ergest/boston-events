@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:482990f5e5@boston-events
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20270111
+SUMMARY:Alfonso Ossorio: Line and Lineage
+LOCATION:Harvard Art Museums\, 32 Quincy St.\, Cambridge
+URL:https://harvardartmuseums.org/exhibitions/6696/alfonso-ossorio-line-and
+ -lineage?utm_source=gazette&utm_medium=listing&utm_campaign=Ossorio&utm_id
+ =Alfonso+Ossorio%3A+Line+and+Lineage
+DESCRIPTION:Gazette Classification: Art/Design\,Exhibitions\, Organization/
+ Sponsor: Harvard Art Museums\, Cost: Free admission\, Ticket Web Link: htt
+ ps://harvardartmuseums.org/visit\, Contact Info: am_register@harvard.edu o
+ r 617-495-9400\, Harvard Key Required: No\, Link: https://harvardartmuseum
+ s.org/exhibitions/6696/alfonso-ossorio-line-and-lineage?utm_source=gazette
+ &utm_medium=listing&utm_campaign=Ossorio&utm_id=\n\nhttps://harvardartmuse
+ ums.org/exhibitions/6696/alfonso-ossorio-line-and-lineage?utm_source=gazet
+ te&utm_medium=listing&utm_campaign=Ossorio&utm_id=Alfonso+Ossorio%3A+Line+
+ and+Lineage
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fcb96bf4a1@boston-events
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Boston's Secret Society: Outdoor Conspiracy Escape Game
+LOCATION:40 Battery St\, 40 Battery St\, Boston\, MA 02109\, United States\
+ , Boston\, MA
+URL:https://allevents.in/boston/bostons-secret-society-outdoor-conspiracy-e
+ scape-game-tickets/80008889204026
+DESCRIPTION:Become an undercover detective for a night and infiltrate Bosto
+ n's Secret Society that controls every important person in the city: from 
+ mayor to judges\, priests\, business owners\, doctors - everyone is in the
+ ir pocket.\n\nhttps://allevents.in/boston/bostons-secret-society-outdoor-c
+ onspiracy-escape-game-tickets/80008889204026
+END:VEVENT
+END:VCALENDAR
