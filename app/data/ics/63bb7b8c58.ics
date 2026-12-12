@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:63bb7b8c58@boston-events
+DTSTAMP:20270104T000000Z
+DTSTART;TZID=America/New_York:20270104T200000
+DTEND;TZID=America/New_York:20270104T220000
+SUMMARY:Boston - Jumpstart to Generational Wealth thru Real Estate Investin
+ g
+LOCATION:Boston\, ONLINE\, Boston\, MA
+URL:https://www.eventbrite.com/e/boston-jumpstart-to-generational-wealth-th
+ ru-real-estate-investing-tickets-2004500481901
+DESCRIPTION:Are you in control of your time\, finances\, and schedule? Are 
+ you wanting to become time and financially flexible?\n\nhttps://www.eventb
+ rite.com/e/boston-jumpstart-to-generational-wealth-thru-real-estate-invest
+ ing-tickets-2004500481901
+END:VEVENT
+END:VCALENDAR

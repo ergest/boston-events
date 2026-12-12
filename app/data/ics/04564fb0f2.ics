@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:04564fb0f2@boston-events
+DTSTAMP:20270110T000000Z
+DTSTART;TZID=America/New_York:20270110T140000
+DTEND;TZID=America/New_York:20270110T150000
+SUMMARY:Japanese Tea Ceremony
+LOCATION:Building 10\, 105\, Cambridge\, MA
+URL:https://calendar.mit.edu/event/copy-of-japanese-tea-ceremony-4224
+DESCRIPTION:Join us for a Japanese tea ceremony performed by Mrs. Kyoko Wad
+ a\, who has been studying the Japanese Tea Ceremony for more than 40 years
+ . She will share "the happiness of the tea ceremony" with you and invite y
+ ou to take this opportunity to leave your worries and problems at the door
+ . Be transported to Japan by the calligraphy\, ceramics\, flowers\, lacque
+ r\, and incense. Experience the four elements \n\nhttps://calendar.mit.edu
+ /event/copy-of-japanese-tea-ceremony-4224
+END:VEVENT
+END:VCALENDAR

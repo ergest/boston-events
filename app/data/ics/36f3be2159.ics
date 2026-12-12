@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:36f3be2159@boston-events
+DTSTAMP:20270108T000000Z
+DTSTART;TZID=America/New_York:20270108T160000
+DTEND;TZID=America/New_York:20270108T170000
+SUMMARY:Kids' Zine Collective (O'Neill)
+LOCATION:O'Neill Branch\, 70 Rindge Ave.\, Cambridge\, MA 02140
+URL:https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar
+ /2027/01/08/kidszinecollectiveoneill
+DESCRIPTION:What's a zine? And how do I make one? Come find out!\n\nKids ar
+ e invited to explore making\, copying\, sharing\, and swapping zines. Maki
+ ng zines will include activities like writing\, drawing\, and using a phot
+ ocopier.\n\nFor kids ages 7 and up.\n\nSnacks are provided!\n For more inf
+ ormation - https://www.cambridgema.gov/Departments/cambridgepubliclibrary/
+ calendar/2027/01/08/kidszinecollectiveoneill\n\nhttps://www.cambridgema.go
+ v/Departments/cambridgepubliclibrary/calendar/2027/01/08/kidszinecollectiv
+ eoneill
+END:VEVENT
+END:VCALENDAR

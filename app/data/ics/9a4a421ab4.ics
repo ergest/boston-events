@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9a4a421ab4@boston-events
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20261223T180000
+DTEND;TZID=America/New_York:20261223T185000
+SUMMARY:Beginner's Pilates: All I Want for Christmas Is Abs!
+LOCATION:wesleaf\, 458 Salem Street\, Medford\, MA
+URL:https://www.eventbrite.com/e/beginners-pilates-all-i-want-for-christmas
+ -is-abs-tickets-2004933209200
+DESCRIPTION:Join us for a festive\, core-focused Pilates class designed to 
+ strengthen your abs\, improve stability\, and bring the holiday burn!\n\nh
+ ttps://www.eventbrite.com/e/beginners-pilates-all-i-want-for-christmas-is-
+ abs-tickets-2004933209200
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e3b9f02fd4@boston-events
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20270111
+SUMMARY:Leilah Babirye: Embaga ya Naki ne Naki (Wedding of Naki and Naki)
+LOCATION:ICA Boston\, Boston\, MA
+URL:https://www.icaboston.org/exhibitions/leilah-babirye/
+DESCRIPTION:https://www.icaboston.org/exhibitions/leilah-babirye/
+END:VEVENT
+END:VCALENDAR

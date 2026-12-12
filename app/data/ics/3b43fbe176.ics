@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3b43fbe176@boston-events
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270111
+SUMMARY:How To Be a Better Perfectionist
+LOCATION:Building 2\, 139\, Cambridge\, MA
+URL:https://calendar.mit.edu/event/how-to-be-a-better-perfectionist-6783
+DESCRIPTION:HOW TO REGISTER: please e-mail healthymind1000@gmail.com with d
+ ates you are planning to attend\n\n \n\nDate: The workshop is an 8 part se
+ ries on Tuesays and Thursdays (Jan\, 5\, 7\, 12\, 14\, 19\, 21\, 26\, 28)T
+ ime: 5-7pmLimit: 30 people.   \n\nThe standards you hold responsible for g
+ etting you into MIT maybe standing between you and your best work. Here ar
+ e the signs:\n\nYou procrastiate on work that matters mos\n\nhttps://calen
+ dar.mit.edu/event/how-to-be-a-better-perfectionist-6783
+END:VEVENT
+END:VCALENDAR

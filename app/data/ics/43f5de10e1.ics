@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:43f5de10e1@boston-events
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T190000
+SUMMARY:Sea Wave Resin Serving Tray (Cambridge)
+LOCATION:Craft Loft (Cambridge Store)\, 100 Cambridgeside Place\, Cambridge
+ \, MA
+URL:https://www.eventbrite.com/e/sea-wave-resin-serving-tray-cambridge-tick
+ ets-2003611561115
+DESCRIPTION:Join us for a fun resin art workshop where you'll create your o
+ wn beautiful sea wave serving tray!\n\nhttps://www.eventbrite.com/e/sea-wa
+ ve-resin-serving-tray-cambridge-tickets-2003611561115
+END:VEVENT
+END:VCALENDAR

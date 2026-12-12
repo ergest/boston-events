@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:98cbb37192@boston-events
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261221T130000
+DTEND;TZID=America/New_York:20261221T150000
+SUMMARY:Tour of Charlesgate Park with the Emerald Necklace Conservancy and 
+ Charlesgate Alliance
+LOCATION:The Grove\, Charlesgate\, Boston\, MA
+URL:https://do617.com/events/2026/12/21/tour-of-charlesgate-park-with-the-e
+ merald-necklace-conservancy-and-charlesgate-alliance-tickets
+DESCRIPTION:https://do617.com/events/2026/12/21/tour-of-charlesgate-park-wi
+ th-the-emerald-necklace-conservancy-and-charlesgate-alliance-tickets
+END:VEVENT
+END:VCALENDAR

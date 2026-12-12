@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b80aabd445@boston-events
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=America/New_York:20261229T140000
+DTEND;TZID=America/New_York:20261229T154500
+SUMMARY:Family Movie at the Library (O'Neill)
+LOCATION:O'Neill Branch\, 70 Rindge Ave.\, Cambridge\, MA 02140
+URL:https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar
+ /2026/12/29/familymovieatthelibraryoneill
+DESCRIPTION:Join us over winter vacation for a family movie at the Library!
+ \n\nWe will be screening The Peanuts Movie - G  (20th Century Fox\, 2015).
+  Snacks will be provided.\n\n \n\n \n For more information - https://www.c
+ ambridgema.gov/Departments/cambridgepubliclibrary/calendar/2026/12/29/fami
+ lymovieatthelibraryoneill\n\nhttps://www.cambridgema.gov/Departments/cambr
+ idgepubliclibrary/calendar/2026/12/29/familymovieatthelibraryoneill
+END:VEVENT
+END:VCALENDAR

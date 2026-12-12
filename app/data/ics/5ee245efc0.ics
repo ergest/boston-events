@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5ee245efc0@boston-events
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=America/New_York:20261213T140000
+DTEND;TZID=America/New_York:20261213T160000
+SUMMARY:Boston College Women's Basketball at Quinnipiac
+LOCATION:Hamden\, Conn.\, Boston\, MA
+URL:https://events.bc.edu/event/boston-college-womens-basketball-at-quinnip
+ iac
+DESCRIPTION:Boston College Women's Basketball at Quinnipiac \nStreaming Vid
+ eo: https://www.espn.com/watch/player/_/id/17dd2e59-3e8c-462a-95c9-9a869a1
+ 639c5\n\nhttps://events.bc.edu/event/boston-college-womens-basketball-at-q
+ uinnipiac
+END:VEVENT
+END:VCALENDAR

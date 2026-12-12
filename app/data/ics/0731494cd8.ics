@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0731494cd8@boston-events
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=America/New_York:20261219T190000
+DTEND;TZID=America/New_York:20261219T210000
+SUMMARY:Drag Me To Bingo at Trident Booksellers & Cafe | December 19th
+LOCATION:Trident Booksellers & Cafe\, 338 Newbury Street\, Boston\, MA
+URL:https://www.eventbrite.com/e/drag-me-to-bingo-at-trident-booksellers-ca
+ fe-december-19th-tickets-2005165265286
+DESCRIPTION:Get ready for a fabulous night of bingo\, laughs\, and drag at 
+ Trident Booksellers & Cafe (featuring La Paloma and Étoile)\n\nhttps://ww
+ w.eventbrite.com/e/drag-me-to-bingo-at-trident-booksellers-cafe-december-1
+ 9th-tickets-2005165265286
+END:VEVENT
+END:VCALENDAR

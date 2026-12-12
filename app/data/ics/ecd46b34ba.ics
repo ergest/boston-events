@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ecd46b34ba@boston-events
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20261223T180000
+DTEND;TZID=America/New_York:20261223T210000
+SUMMARY:Vinyl Paint Night at Headroom Hi-Fi Lounge
+LOCATION:Headroom Hi-Fi Lounge at Trillium Fort Point\, 50 Thomson Place\, 
+ Boston\, MA
+URL:https://www.eventbrite.com/e/vinyl-paint-night-at-headroom-hi-fi-lounge
+ -tickets-2006053869124
+DESCRIPTION:Give an upcycled vinyl record a new spin at this casual\, in-pe
+ rson paint night at Headroom Hi-Fi Lounge.\n\nhttps://www.eventbrite.com/e
+ /vinyl-paint-night-at-headroom-hi-fi-lounge-tickets-2006053869124
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6ad5d02a5d@boston-events
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Snowmazing! at Boston Children's Museum
+LOCATION:Boston Children's Museum\, Boston\, MA
+URL:https://www.bostoncentral.com/events/snowmazing-at-boston-childrens-mus
+ eum/p58756.php
+DESCRIPTION:https://www.bostoncentral.com/events/snowmazing-at-boston-child
+ rens-museum/p58756.php
+END:VEVENT
+END:VCALENDAR

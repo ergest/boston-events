@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c756d431ed@boston-events
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T233000
+SUMMARY:Movie Night (double feature) & BINGO (When Harry Met Sally + The Ho
+ liday)
+LOCATION:Loretta's Last Call\, 1 Lansdowne Street\, Boston\, MA
+URL:https://www.eventbrite.com/e/movie-night-double-feature-bingo-when-harr
+ y-met-sally-the-holiday-tickets-2004050032595
+DESCRIPTION:Catch two rom-coms\, enjoy a welcome cocktail and charcuterie\,
+  and play themed bingo for prizes during each film.\n\nhttps://www.eventbr
+ ite.com/e/movie-night-double-feature-bingo-when-harry-met-sally-the-holida
+ y-tickets-2004050032595
+END:VEVENT
+END:VCALENDAR

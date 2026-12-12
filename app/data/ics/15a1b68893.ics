@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:15a1b68893@boston-events
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/New_York:20261230T193000
+DTEND;TZID=America/New_York:20261230T210000
+SUMMARY:It's A Date - Boston's Hottest Comedy Dating Show at Castle Island 
+ Brew
+LOCATION:Castle Island Brewing - South Boston\, 10 Old Colony Avenue\, Bost
+ on\, MA
+URL:https://www.eventbrite.com/e/its-a-date-bostons-hottest-comedy-dating-s
+ how-at-castle-island-brew-tickets-2005594948480
+DESCRIPTION:Four volunteering singles go on a blind date\, blindfolded. Get
+  ready for a hilarious evening of romance and chaos!\n\nhttps://www.eventb
+ rite.com/e/its-a-date-bostons-hottest-comedy-dating-show-at-castle-island-
+ brew-tickets-2005594948480
+END:VEVENT
+END:VCALENDAR

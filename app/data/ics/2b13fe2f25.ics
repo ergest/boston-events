@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2b13fe2f25@boston-events
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Fenway Bowl: James Madison vs Pittsburgh
+LOCATION:Fenway Park\, Boston\, MA
+URL:https://allevents.in/boston/fenway-bowl-james-madison-vs-pittsburgh/210
+ 001617383459
+DESCRIPTION:https://allevents.in/boston/fenway-bowl-james-madison-vs-pittsb
+ urgh/210001617383459
+END:VEVENT
+END:VCALENDAR

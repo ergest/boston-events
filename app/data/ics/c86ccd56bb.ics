@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c86ccd56bb@boston-events
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Boston Ballet - The Nutcracker ("Elevated Nutcracker Experience")
+LOCATION:Citizens Bank Opera House\, 539 Washington Street\, Boston\, MA 02
+ 111\, US\, Boston\, MA
+URL:https://allevents.in/boston/boston-ballet-the-nutcracker-elevated-nutcr
+ acker-experience/3200030345034927
+DESCRIPTION:📍 Venue: Citizens Bank Opera House 🏠 Address: 539 Washing
+ ton Street\, Boston\, MA 02111 🌆 City: Boston 📍 Location: 42.354\, -
+ 71.0623✨ Enter a world of endless possibilities at Boston Ballet - The N
+ utcracker ("Elevated Nutcracker Experience")\n\nhttps://allevents.in/bosto
+ n/boston-ballet-the-nutcracker-elevated-nutcracker-experience/320003034503
+ 4927
+END:VEVENT
+END:VCALENDAR

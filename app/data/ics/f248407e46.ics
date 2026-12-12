@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f248407e46@boston-events
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=America/New_York:20261214T090000
+DTEND;TZID=America/New_York:20261214T163000
+SUMMARY:Cooking Up Change: Women’s Agency and Community Building Through 
+ Cookbooks
+LOCATION:Lia and William Poorvu Gallery\, Schlesinger Library\, 3 James St.
+ \, Cambridge
+URL:https://www.radcliffe.harvard.edu/event/2026-cooking-up-change-exhibiti
+ on
+DESCRIPTION:Gazette Classification: Art/Design\,Diversity and Inclusion\,Ex
+ hibitions\, Organization/Sponsor: Harvard Radcliffe Institute\, Cost: Free
+ \, Contact Info: info@radcliffe.harvard.edu\, Link: https://www.radcliffe.
+ harvard.edu/event/2026-cooking-up-change-exhibition\, Drawn from the Schle
+ singer Library’s collection of more than 4\,300 community cookbooks\, 
+ ‘Cooking Up Change: Women’s Agency and Community Build\n\nhttps://www.
+ radcliffe.harvard.edu/event/2026-cooking-up-change-exhibition
+END:VEVENT
+END:VCALENDAR

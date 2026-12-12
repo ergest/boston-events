@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:df8b219f3c@boston-events
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=America/New_York:20261211T190000
+DTEND;TZID=America/New_York:20261211T210000
+SUMMARY:Merlin’s Academy of Magic and Mysticism
+LOCATION:CambridgeSide\, 100 CambridgeSide Place\, MA\, 02141\, USA
+URL:https://cambridgeusa.org/event/merlins-academy-of-magic-and-mysticism-2
+ /
+DESCRIPTION:Calling all aspiring wizards\, witches and magical adventurers!
+  Discover what it takes to become a wizard at Merlin’s Academy of Magic 
+ and Mysticism\, now at CambridgeSide through January 3\, 2027. Part escape
+  room\, part live theatre and all magic\, this immersive\, interactive exp
+ erience invites visitors to enter a legendary wizarding school and complet
+ e a series of magical challenges to earn their ac\n\nhttps://cambridgeusa.
+ org/event/merlins-academy-of-magic-and-mysticism-2/
+END:VEVENT
+END:VCALENDAR

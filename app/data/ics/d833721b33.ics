@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d833721b33@boston-events
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=America/New_York:20261212T100000
+DTEND;TZID=America/New_York:20261212T170000
+SUMMARY:Exhibition: Remembering the Future
+LOCATION:MIT Museum\, MIT Museum 265 Massachusetts Ave Cambridge\, MA 02139
+ \, Cambridge\, MA\, 02139\, United States
+URL:https://cambridgeusa.org/event/exhibition-remembering-the-future-2/2026
+ -12-12/
+DESCRIPTION:Janet Echelman’s Remembering the Future widens our perspectiv
+ e in time\, giving sculptural form to the history of the Earth’s climate
+  from the last ice age to the present moment\, and then branching out to v
+ isualize multiple potential futures. Constructed from colored twines and 
+ ropes that are braided\, knotted and hand-spliced to create a three-dimens
+ ional form\, the immersive artwork greets visitors\n\nhttps://cambridgeusa
+ .org/event/exhibition-remembering-the-future-2/2026-12-12/
+END:VEVENT
+END:VCALENDAR

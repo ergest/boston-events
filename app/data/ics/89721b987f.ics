@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:89721b987f@boston-events
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=America/New_York:20261213T160000
+DTEND;TZID=America/New_York:20261213T170000
+SUMMARY:The Art of Slow Viewing with Cécile Ganne
+LOCATION:Sowa Studio #214\, 450 Harrison Avenue\, Boston\, MA
+URL:https://www.eventbrite.com/e/the-art-of-slow-viewing-with-cecile-ganne-
+ tickets-2002566155278
+DESCRIPTION:Stay with one painting until it shows you more. An hour of slow
+  viewing in my SoWa studio: a lesson in attention\, not technique.\n\nhttp
+ s://www.eventbrite.com/e/the-art-of-slow-viewing-with-cecile-ganne-tickets
+ -2002566155278
+END:VEVENT
+END:VCALENDAR

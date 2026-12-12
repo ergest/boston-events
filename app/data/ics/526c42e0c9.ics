@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:526c42e0c9@boston-events
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Free Wine Tastings - VinoDiVino Kenmore
+LOCATION:VinoDiVino - Kenmore Square\, Boston\, MA
+URL:https://www.thebostoncalendar.com/events/free-wine-tastings-vinodivino-
+ kenmore--49
+DESCRIPTION:https://www.thebostoncalendar.com/events/free-wine-tastings-vin
+ odivino-kenmore--49
+END:VEVENT
+END:VCALENDAR

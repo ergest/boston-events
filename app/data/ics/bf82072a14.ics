@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bf82072a14@boston-events
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=America/New_York:20261231T180000
+DTEND;TZID=America/New_York:20261231T200000
+SUMMARY:Cambridge New Years Eve Bar Crawl 2027
+LOCATION:730 Tavern\, Kitchen & Patio\, 730 Massachusetts Avenue\, Cambridg
+ e\, MA
+URL:https://www.eventbrite.com/e/cambridge-new-years-eve-bar-crawl-2027-tic
+ kets-2003959071528
+DESCRIPTION:Celebrate Cambridge New Year's Eve in style with the best NYE b
+ ar crawl! Join us on December 31st 2026 for unforgettable memories!\n\nhtt
+ ps://www.eventbrite.com/e/cambridge-new-years-eve-bar-crawl-2027-tickets-2
+ 003959071528
+END:VEVENT
+END:VCALENDAR

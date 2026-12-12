@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:95041cdd14@boston-events
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:12 Bars of Christmas Sweepstakes
+LOCATION:Satellite\, Boston\, MA
+URL:https://www.thebostoncalendar.com/events/12-bars-of-christmas-sweepstak
+ es
+DESCRIPTION:https://www.thebostoncalendar.com/events/12-bars-of-christmas-s
+ weepstakes
+END:VEVENT
+END:VCALENDAR

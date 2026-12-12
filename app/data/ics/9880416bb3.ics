@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9880416bb3@boston-events
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20261223T200000
+DTEND;TZID=America/New_York:20261223T220000
+SUMMARY:Holiday Couple's Art Night @ Muse Paintbar
+LOCATION:Muse Paintbar\, 461 Artisan Way\, Somerville\, MA\, 02145\, United
+  States
+URL:https://assemblyrow.com/event/twinkling-snowfall-muse-paintbar/
+DESCRIPTION:Grab your bestie\, your hot date\, or your crew and paint this 
+ collaborative masterpiece. \nThe theme for this class is Twinkling Snowfal
+ l. \nMuse Paintbar instructors will show you how to each create part of th
+ e painting for a finished product that will hang together (we know\, soooo
+  cute\, right?). \nPainting solo? No problem! You can create the entire pa
+ inting on your own as well\, no art experience re\n\nhttps://assemblyrow.c
+ om/event/twinkling-snowfall-muse-paintbar/
+END:VEVENT
+END:VCALENDAR

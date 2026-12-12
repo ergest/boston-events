@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:00346de722@boston-events
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:The Art of Everyday Things: Student Exhibit
+LOCATION:Hyde Park Branch\, Boston\, MA
+URL:https://bpl.bibliocommons.com/v2/events/6b1028adc3c08a003368eedc
+DESCRIPTION:https://bpl.bibliocommons.com/v2/events/6b1028adc3c08a003368eed
+ c
+END:VEVENT
+END:VCALENDAR

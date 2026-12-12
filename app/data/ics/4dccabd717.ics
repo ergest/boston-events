@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4dccabd717@boston-events
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=America/New_York:20261214T190000
+DTEND;TZID=America/New_York:20261214T204000
+SUMMARY:Ashes and Diamonds
+LOCATION:Harvard Film Archive\, 24 Quincy St.\, Cambridge
+URL:https://harvardfilmarchive.org/calendar/ashes-and-diamonds-2026-12
+DESCRIPTION:Gazette Classification: Film\, Organization/Sponsor: Harvard Fi
+ lm Archive\, Cost: $10 / $8 seniors & non-Harvard students / Harvard stude
+ nts free\, Ticket Web Link: https://harvardfilmarchive.org/calendar/ashes-
+ and-diamonds-2026-12\, Contact Info: bgravely@fas.harvard.edu\, Harvard Ke
+ y Required: No\, Link: https://harvardfilmarchive.org/calendar/ashes-and-d
+ iamonds-2026-12\, Ashes and Diamonds adapts Jerz\n\nhttps://harvardfilmarc
+ hive.org/calendar/ashes-and-diamonds-2026-12
+END:VEVENT
+END:VCALENDAR

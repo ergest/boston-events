@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e33177ebdf@boston-events
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=America/New_York:20261211T193000
+DTEND;TZID=America/New_York:20261211T203000
+SUMMARY:Orchestra Chamber Music Concert
+LOCATION:Fenway Center\, Boston\, MA
+URL:https://calendar.northeastern.edu/event/orchestra-chamber-music-concert
+DESCRIPTION:Join Northeastern University's chamber musicians for an evening
+  of orchestral chamber music under the direction of Professor Evan Bennett
+ .\n\nhttps://calendar.northeastern.edu/event/orchestra-chamber-music-conce
+ rt
+END:VEVENT
+END:VCALENDAR

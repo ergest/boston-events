@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8f5c0c4e0a@boston-events
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=America/New_York:20261215T170000
+DTEND;TZID=America/New_York:20261215T190000
+SUMMARY:The Broadway Express | A Holiday Party for Little Elves
+LOCATION:The Broadway\, 726 East Broadway\, Boston\, MA
+URL:https://www.eventbrite.com/e/the-broadway-express-a-holiday-party-for-l
+ ittle-elves-tickets-2004918790072
+DESCRIPTION:All aboard the Broadway Express!  A festive holiday party fille
+ d with cookies\, cocoa\, golden tickets & Christmas movie magic!\n\nhttps:
+ //www.eventbrite.com/e/the-broadway-express-a-holiday-party-for-little-elv
+ es-tickets-2004918790072
+END:VEVENT
+END:VCALENDAR

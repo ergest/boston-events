@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:98c8123ffd@boston-events
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=America/New_York:20261226T190000
+DTEND;TZID=America/New_York:20261226T210000
+SUMMARY:New England Winter Gala 2026: Ginuwine + Funk Flex | Sat\, Dec. 26 
+ at Royale
+LOCATION:Royale\, 279 Tremont Street\, Boston\, MA
+URL:https://www.eventbrite.com/e/new-england-winter-gala-2026-ginuwine-funk
+ -flex-sat-dec-26-at-royale-tickets-1999805146025
+DESCRIPTION:New England’s biggest Black Tie celebration is back! The Wint
+ er Gala returns 12/26 at Royale Boston with Ginuwine\, Funk Flex & more!\n
+ \nhttps://www.eventbrite.com/e/new-england-winter-gala-2026-ginuwine-funk-
+ flex-sat-dec-26-at-royale-tickets-1999805146025
+END:VEVENT
+END:VCALENDAR

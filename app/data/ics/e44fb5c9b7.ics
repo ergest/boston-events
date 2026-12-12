@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e44fb5c9b7@boston-events
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20270119
+SUMMARY:Suzanne Jackson: What Is Love
+LOCATION:Museum of Fine Arts\, Boston\, MA
+URL:https://www.mfa.org/exhibition/suzanne-jackson-what-is-love
+DESCRIPTION:https://www.mfa.org/exhibition/suzanne-jackson-what-is-love
+END:VEVENT
+END:VCALENDAR

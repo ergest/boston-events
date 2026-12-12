@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c078a8c118@boston-events
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=America/New_York:20261213T090000
+DTEND;TZID=America/New_York:20261213T120000
+SUMMARY:Exclusive Holiday Shopping Event at Brooks Brothers
+LOCATION:Brooks Brothers\, 660 Assembly Row\, Somerville\, MA\, 02145\, Uni
+ ted States
+URL:https://assemblyrow.com/event/exclusive-holiday-shopping-event-at-brook
+ s-brothers/
+DESCRIPTION:As a special thank you for being one of our valued customers\, 
+ we are delighted to invite you to an exclusive 12 Days Before Christmas Ea
+ rly Morning Shopping Event At Brooks Brothers \nVisit Brooks Brothers this
+  Sunday 12/13 for a little extra time to shop\, enjoy the holiday atmosphe
+ re\, and find something special for everyone on your list. Plus\, extra 10
+ % off from 9am-12pm \nAs our invited guest\, you\n\nhttps://assemblyrow.co
+ m/event/exclusive-holiday-shopping-event-at-brooks-brothers/
+END:VEVENT
+END:VCALENDAR

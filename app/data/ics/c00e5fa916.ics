@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c00e5fa916@boston-events
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=America/New_York:20261214T100000
+DTEND;TZID=America/New_York:20261214T170000
+SUMMARY:Adam Smith and the other revolution of 1776
+LOCATION:Houghton Library\, Harvard Yard\, Cambridge
+URL:https://library.harvard.edu/exhibits/adam-smith-and-other-revolution-17
+ 76
+DESCRIPTION:Gazette Classification: Exhibitions\, Organization/Sponsor: Hou
+ ghton Library\, Harvard Key Required: No\, Link: https://library.harvard.e
+ du/exhibits/adam-smith-and-other-revolution-1776\, This exhibition feature
+ s two items by the Scottish moral philosopher Adam Smith: his monumental t
+ wo-volume "Inquiry into the Nature and Causes of the Wealth of Nations" (1
+ 776) and a signed letter to his publisher\, Wi\n\nhttps://library.harvard.
+ edu/exhibits/adam-smith-and-other-revolution-1776
+END:VEVENT
+END:VCALENDAR

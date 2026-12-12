@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:035e992b5c@boston-events
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261213
+SUMMARY:Urban Nutcracker
+LOCATION:Shubert Theatre At The Boch Center\, 265 Tremont St\, Boston\, MA
+URL:https://allevents.in/boston/urban-nutcracker/2300026835205403
+DESCRIPTION:https://allevents.in/boston/urban-nutcracker/2300026835205403
+END:VEVENT
+END:VCALENDAR

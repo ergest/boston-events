@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:49616badfd@boston-events
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:90s vs. Y2K NYE Party: Time Out Market Boston
+LOCATION:Time Out Market Boston\, Park Drive\, Boston\, 02215 Massachusetts
+ \, United States\, Boston\, MA
+URL:https://allevents.in/boston/90s-vs-y2k-nye-party-time-out-market-boston
+ -tickets/80002769003401
+DESCRIPTION:✨ Get ready to celebrate like it’s the end of the world at 
+ Millennium Clash: 90s vs. Y2K NYE Party! Join us for a night filled with v
+ ibrant nostalgia and unforgettable memories at the iconic Time Out Market 
+ in Boston! On December 31\n\nhttps://allevents.in/boston/90s-vs-y2k-nye-pa
+ rty-time-out-market-boston-tickets/80002769003401
+END:VEVENT
+END:VCALENDAR

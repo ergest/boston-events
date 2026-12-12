@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cbb40a3caa@boston-events
+DTSTAMP:20261217T000000Z
+DTSTART;TZID=America/New_York:20261217T150000
+DTEND;TZID=America/New_York:20261217T170000
+SUMMARY:After-School Craft: 3D Pens (Boudreau)
+LOCATION:Boudreau Branch\, 245 Concord Ave.\, Cambridge\, MA 02138
+URL:https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar
+ /2026/12/17/afterschoolcraft3dpensboudreau
+DESCRIPTION:Stop by the Boudreau Branch in the afternoon to create somethin
+ g using 3D pens! This drop-in event is intended for school aged children a
+ nd their families.\n For more information - https://www.cambridgema.gov/De
+ partments/cambridgepubliclibrary/calendar/2026/12/17/afterschoolcraft3dpen
+ sboudreau\n\nhttps://www.cambridgema.gov/Departments/cambridgepubliclibrar
+ y/calendar/2026/12/17/afterschoolcraft3dpensboudreau
+END:VEVENT
+END:VCALENDAR

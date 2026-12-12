@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4e7bce476f@boston-events
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261214
+SUMMARY:Lost Weekend Planetarium Experience
+LOCATION:Museum of Science\, Boston\, MA
+URL:https://www.mos.org/events/lost-weekend-planetarium-experience
+DESCRIPTION:https://www.mos.org/events/lost-weekend-planetarium-experience
+END:VEVENT
+END:VCALENDAR

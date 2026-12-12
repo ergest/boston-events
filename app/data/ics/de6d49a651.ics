@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:de6d49a651@boston-events
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Prezza Holiday Lunches and Feast of the Seven Fishes
+LOCATION:Prezza\, Boston\, MA
+URL:https://www.thebostoncalendar.com/events/prezza-brings-holiday-lunches-
+ and-a-special-feast-of-the-seven-fishes-to-boston-s-north-end-every-friday
+ -and-saturday-in-december
+DESCRIPTION:https://www.thebostoncalendar.com/events/prezza-brings-holiday-
+ lunches-and-a-special-feast-of-the-seven-fishes-to-boston-s-north-end-ever
+ y-friday-and-saturday-in-december
+END:VEVENT
+END:VCALENDAR

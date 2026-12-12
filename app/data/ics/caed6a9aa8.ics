@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:caed6a9aa8@boston-events
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Boston Pops Holiday Pops Kids Matinees
+LOCATION:Symphony Hall\, Boston\, MA
+URL:https://www.bostoncentral.com/events/boston-pops-holiday-pops-kids-mati
+ nees/p2093.php
+DESCRIPTION:https://www.bostoncentral.com/events/boston-pops-holiday-pops-k
+ ids-matinees/p2093.php
+END:VEVENT
+END:VCALENDAR

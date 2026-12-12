@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7e4836ad7b@boston-events
+DTSTAMP:20261217T000000Z
+DTSTART;TZID=America/New_York:20261217T140000
+DTEND;TZID=America/New_York:20261217T150000
+SUMMARY:Low-stress Crafting for Adults: Bow Garlands (Valente)
+LOCATION:Valente Branch\, 826 Cambridge St.\, Cambridge\, MA 02141
+URL:https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar
+ /2026/12/17/lowstresscraftingforadultsbowgarlandsvalente
+DESCRIPTION:Join us at the Valente Branch for a simple craft. This month we
+  will be making bow garlands.\n\nSupplies are limited. Registration is req
+ uired.\n For more information - https://www.cambridgema.gov/Departments/ca
+ mbridgepubliclibrary/calendar/2026/12/17/lowstresscraftingforadultsbowgarl
+ andsvalente\n\nhttps://www.cambridgema.gov/Departments/cambridgepubliclibr
+ ary/calendar/2026/12/17/lowstresscraftingforadultsbowgarlandsvalente
+END:VEVENT
+END:VCALENDAR

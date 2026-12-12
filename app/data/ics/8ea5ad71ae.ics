@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8ea5ad71ae@boston-events
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=America/New_York:20261218T190000
+DTEND;TZID=America/New_York:20261218T220000
+SUMMARY:Big Ballers | Dinner with Entrepreneurs: Boston
+LOCATION:Restaurant of the Night\, Boston\, Boston\, MA
+URL:https://www.eventbrite.com/e/big-ballers-dinner-with-entrepreneurs-bost
+ on-tickets-1808411670989
+DESCRIPTION:Join us for a cozy dinner with local entrepreneurs to network\,
+  share experiences\, and make new connections!\n\nhttps://www.eventbrite.c
+ om/e/big-ballers-dinner-with-entrepreneurs-boston-tickets-1808411670989
+END:VEVENT
+END:VCALENDAR

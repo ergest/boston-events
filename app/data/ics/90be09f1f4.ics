@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:90be09f1f4@boston-events
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Bachata & Salsa Lessons\, Dancing & Parties at Havana Club
+LOCATION:Club Havana\, Cambridge\, MA
+URL:https://www.thebostoncalendar.com/events/bachata-salsa-lessons-dancing-
+ parties-6-nights-a-week-at-havana-club-in-cambridge-everything-under-15
+DESCRIPTION:https://www.thebostoncalendar.com/events/bachata-salsa-lessons-
+ dancing-parties-6-nights-a-week-at-havana-club-in-cambridge-everything-und
+ er-15
+END:VEVENT
+END:VCALENDAR

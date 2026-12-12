@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3a4c5b2151@boston-events
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Puppet Showplace Theater Presents: The Troll
+LOCATION:Puppet Showplace Theater\, Brookline\, MA
+URL:https://www.bostoncentral.com/events/performances/p90103.php
+DESCRIPTION:https://www.bostoncentral.com/events/performances/p90103.php
+END:VEVENT
+END:VCALENDAR

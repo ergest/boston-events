@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b5eb9ecec1@boston-events
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270403
+SUMMARY:Miami Heat at Boston Celtics at TD Garden
+LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA 02114\, Boston\, MA
+URL:https://allevents.in/boston/miami-heat-at-boston-celtics-at-td-garden/2
+ 400027756031928
+DESCRIPTION:https://allevents.in/boston/miami-heat-at-boston-celtics-at-td-
+ garden/2400027756031928
+END:VEVENT
+END:VCALENDAR

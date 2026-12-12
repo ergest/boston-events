@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9c25ae87b9@boston-events
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=America/New_York:20261229T183000
+DTEND;TZID=America/New_York:20261229T203000
+SUMMARY:2D Animated Collage Workshop with Gif-O-Grafs for Adults (Main)
+LOCATION:Main Library\, 449 Broadway\, Cambridge\, MA 02138
+URL:https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar
+ /2026/12/29/2danimatedcollageworkshopwithgifografsforadultsmain
+DESCRIPTION:Join the Gif-O-Graf workshop and make your own animated collage
+ ! Use paper cutouts and simple 2D animation tools to bring your ideas to l
+ ife.\n\nOpen to adults 18 and older.\n\n  \n\n \n For more information - h
+ ttps://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar/202
+ 6/12/29/2danimatedcollageworkshopwithgifografsforadultsmain\n\nhttps://www
+ .cambridgema.gov/Departments/cambridgepubliclibrary/calendar/2026/12/29/2d
+ animatedcollageworkshopwithgifografsforadultsmain
+END:VEVENT
+END:VCALENDAR

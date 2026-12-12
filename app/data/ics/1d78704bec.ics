@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1d78704bec@boston-events
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:BeeFriend Earth Movement Workshop
+LOCATION:West Roxbury\, Boston\, MA\, USA\, 1961 Centre St\, West Roxbury\,
+  MA 02132\, Boston\, MA
+URL:https://allevents.in/boston/beefriend-earth-movement-workshop-tickets/8
+ 0007014228111
+DESCRIPTION:✨ Join Us for the BeeFriend Earth Movement clinic ✨Don’t 
+ miss the chance to be part of something special! Grab your tickets now on 
+ AllEvents and join the movement before they sell out. Let's create a brigh
+ ter\, greener future togethe\n\nhttps://allevents.in/boston/beefriend-eart
+ h-movement-workshop-tickets/80007014228111
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ef712646e7@boston-events
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:View Boston's Holiday Wellness Series
+LOCATION:View Boston\, Boston\, MA
+URL:https://www.bostoncentral.com/events/fitness/p91026.php
+DESCRIPTION:https://www.bostoncentral.com/events/fitness/p91026.php
+END:VEVENT
+END:VCALENDAR

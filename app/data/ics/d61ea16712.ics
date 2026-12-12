@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d61ea16712@boston-events
+DTSTAMP:20270106T000000Z
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T203000
+SUMMARY:Brewery Book Club (Lamplighter)
+LOCATION:City of Cambridge calendar\, Cambridge\, MA
+URL:https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar
+ /2027/01/06/brewerybookclublamplighter
+DESCRIPTION:You’re invited to our January Brewery Book Club\, where Lampl
+ ighter and the Cambridge Public Library team up to highlight contemporary 
+ works from marginalized voices while having a beer. We meet at Lamplighter
+  Brewing Co.\, 284 Broadway\, in the back taproom.\n\nThis month we’ll r
+ ead The Last Contract of Isako by Fonda Lee.\n\nCopies of the book are ava
+ ilable at the Main Library Q&A Desk. The e-book and \n\nhttps://www.cambri
+ dgema.gov/Departments/cambridgepubliclibrary/calendar/2027/01/06/brewerybo
+ okclublamplighter
+END:VEVENT
+END:VCALENDAR

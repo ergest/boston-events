@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2fa51edcb8@boston-events
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Avra Estiatorio Special December Holiday Lunch
+LOCATION:Avra Estiatoro\, Boston\, MA
+URL:https://www.thebostoncalendar.com/events/avra-estiatorio-brings-the-hol
+ iday-spirit-to-boston-with-special-december-holiday-lunch
+DESCRIPTION:https://www.thebostoncalendar.com/events/avra-estiatorio-brings
+ -the-holiday-spirit-to-boston-with-special-december-holiday-lunch
+END:VEVENT
+END:VCALENDAR

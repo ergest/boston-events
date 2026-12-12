@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6e19bfd01b@boston-events
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Cooking Class: Sushi Making 101
+LOCATION:Trillium - Fort Point\, Boston\, MA
+URL:https://www.thebostoncalendar.com/events/cooking-class-sushi-making-101
+ --51
+DESCRIPTION:https://www.thebostoncalendar.com/events/cooking-class-sushi-ma
+ king-101--51
+END:VEVENT
+END:VCALENDAR

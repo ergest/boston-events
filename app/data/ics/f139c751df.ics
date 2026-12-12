@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f139c751df@boston-events
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Joe Gatto and Drew Lynch: Wrap It Up!
+LOCATION:The Wilbur\, Boston\, MA
+URL:https://thewilbur.com/event/joe-gatto-and-drew-lynch/
+DESCRIPTION:https://thewilbur.com/event/joe-gatto-and-drew-lynch/
+END:VEVENT
+END:VCALENDAR

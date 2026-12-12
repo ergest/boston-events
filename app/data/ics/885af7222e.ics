@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:885af7222e@boston-events
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261217
+SUMMARY:Washington Wizards at Boston Celtics at TD Garden
+LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA 02114\, Boston\, MA
+URL:https://allevents.in/boston/washington-wizards-at-boston-celtics-at-td-
+ garden/2400027759853457
+DESCRIPTION:https://allevents.in/boston/washington-wizards-at-boston-celtic
+ s-at-td-garden/2400027759853457
+END:VEVENT
+END:VCALENDAR
