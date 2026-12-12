@@ -12,17 +12,24 @@ short line. Keep your own reasoning and output minimal. Run every command from t
 root. Steps 2–4 don't depend on each other: start the subagents for step 4, then do 2 and 3 while
 they run.
 
-## 1. Prepare (script, ~7–11 min)
+## 1. Prepare (script, ~1–2 min, then ~15 min more in the background)
 
 ```sh
 node scripts/run.mjs prepare
 ```
 
-It fetches every source in `data/sources.json` into `work/`, turns calendar feeds, Do617, Eventbrite
-and pages with JSON-LD into events, applies the saved venue and triage decisions, and writes
-`work/todo.md`: page sources to extract, new feed titles to triage, new venues to place. It takes
-longer than a foreground command may run, so start it in the background and wait for its
-completion notice; never start a second copy while it runs. Don't read `work/logs/` unless it fails.
+Run it in the foreground (timeout 600000). It fetches every source in `data/sources.json` except
+Eventbrite into `work/`, turns calendar feeds, Do617 and pages with JSON-LD into events, applies
+the saved venue and triage decisions, and writes `work/todo.md`: page sources to extract, new feed
+titles to triage, new venues to place. Eventbrite allows about one request a second, so as soon as
+it returns, start its fetch in the background and go on to steps 2–4 without waiting:
+
+```sh
+node scripts/run.mjs prepare --late
+```
+
+Never start a second copy of either while it runs. `merge` refuses to run until `--late` is done.
+Don't read `work/logs/` unless something fails.
 
 ## 2. Place new venues (you)
 
@@ -84,27 +91,20 @@ parallel. Give each one this task, with its source ids filled in:
 > festival) is one line with a date range. The command prints any rejected lines with the reason:
 > fix and resend only those. If a source's chunks have no events or the page is broken/blocked, run
 > `node scripts/run.mjs status <id> broken "<one-line reason>"` (or `thin`).
-> Reply with only one line per source: `<id>: <count> events` or `<id>: broken (<reason>)`.
+> When a source's chunks are all saved, run `node scripts/run.mjs gaps <id>`. If it lists chunks,
+> reread each with the unused links it prints and `add` any event in the window that was missed
+> (repeats are ignored). Most unused links are not missed events (outside the window, galleries,
+> ticket links, navigation): skip those.
+> Reply with only one line per source: `<id>: <count> events (+<n> from gaps)` or `<id>: broken (<reason>)`.
 
 If you can't start subagents, do the same yourself, one source at a time.
 
-## 5. Reread likely gaps (subagent, after step 4)
+## 5. Late sources and venues (you, after step 4)
 
-```sh
-node scripts/run.mjs gaps
-```
+Wait for the `prepare --late` completion notice if it hasn't come. If it says there are venues to
+place, do step 2 again, answering only venues you didn't see in step 2.
 
-It lists in `work/gaps.md` the chunks whose event links were mostly unused, with those links. If
-there are any, give the whole list to one subagent with `model: "sonnet"`:
-
-> Work from the repository root. For each chunk in `work/gaps.md`, read the chunk and the unused
-> links listed under it, and save any event in the window that was missed, with
-> `node scripts/run.mjs add <id>` in the format shown in `.claude/skills/collect-events/SKILL.md`
-> step 4 (already-saved events are ignored, so repeats are harmless). Many unused links are not
-> missed events (outside the window, galleries, ticket links, navigation): skip those.
-> Reply with one line per source: `<id>: +<added>`.
-
-## 6. Merge and decide duplicates (script, then subagent)
+## 6. Merge and decide duplicates (script, then you or a subagent)
 
 ```sh
 node scripts/run.mjs merge
@@ -112,7 +112,8 @@ node scripts/run.mjs merge
 
 It checks every source, merges, drops dead links, merges obvious duplicates and writes the unclear
 pairs to `work/dupes.txt` (n | date | event A || event B, each with time, venue and source). If
-there are any, give them to one subagent with `model: "sonnet"`:
+there are 25 or fewer, read the file and answer yourself with the rules below: a subagent costs more
+than the decision. If there are more, give them to one subagent with `model: "sonnet"`:
 
 > Work from the repository root. Read `work/dupes.txt`. Each line is two listings on the same day.
 > They are the same when they describe one event (the same show, market or exhibition at the same
@@ -136,5 +137,5 @@ sources failed or the event count fell below 70% of the last run), copies the re
 Commit `app/data/`, `data/venues.json` and `data/triage.json` with the message
 `Update events <window start>–<window end>` and push. In a cloud session, push to the session's
 branch and open a pull request into `main`. Report in at most five lines: total events, sources
-parsed by script vs. by Claude, events added by the gap reread, duplicates merged, broken sources
+parsed by script vs. by Claude, events added from gaps, duplicates merged, broken sources
 and gate warnings.

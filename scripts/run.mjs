@@ -6,9 +6,12 @@
 //   node scripts/run.mjs finish [--publish] [--force] [--keep]
 //                                            check, merge, gate, export; --publish copies to app/data
 //                                            and then removes the work dir (unless --keep or the gate failed)
+//   node scripts/run.mjs prepare --late     (in the background, after prepare) fetch the slow sources
+//                                            prepare deferred (Eventbrite); merge waits for it
 //   node scripts/run.mjs prepare --reparse  redo the parsing on what was already fetched (no fetching)
 //   node scripts/run.mjs compare            per-source counts against app/data, on overlapping dates
-//   node scripts/run.mjs gaps               chunks whose event links were mostly unused → work/gaps.md
+//   node scripts/run.mjs gaps [id]          chunks whose event links were mostly unused → work/gaps.md
+//                                            (with an id: that source's, printed)
 //   node scripts/run.mjs merge              check + merge; duplicate pairs for Claude → work/dupes.txt
 // Options: --only id,id  (prepare: just these sources)   --work <dir> (default work/)
 // Everything happens in the work dir, which the existing scripts (check, merge, gate, export) run in.
@@ -41,18 +44,33 @@ const node = (script, scriptArgs = [], quiet = false) => {
 
 // --- prepare -------------------------------------------------------------------------------
 
+// Late sources (Eventbrite: one request a second, ~15 min) are fetched by a second, background
+// `prepare --late`, so Claude's steps can start as soon as the rest is ready. work/late.pending lists
+// the late sources not yet done; reparse leaves them alone and merge waits for it to empty.
+const isLate = (s) => s.late ?? s.fetch === 'eventbrite';
+const LATE = () => join(WORK, 'late.pending');
+const latePending = () => (existsSync(LATE()) ? readFileSync(LATE(), 'utf8').split('\n').filter(Boolean) : []);
+
 async function prepare() {
   const only = opt('only')?.split(',').filter(Boolean);
-  if (!only && !flag('reparse')) rmSync(WORK, { recursive: true, force: true });
+  const late = flag('late');
+  if (late && !existsSync(join(WORK, 'window.json'))) fail(`No prepared run in ${WORK}; run prepare first.`);
+  if (!only && !late && !flag('reparse')) rmSync(WORK, { recursive: true, force: true });
   mkdirSync(join(WORK, 'logs'), { recursive: true });
-  cpSync(join(ROOT, 'data/config.json'), join(WORK, 'config.json'));
-  cpSync(join(ROOT, 'data/sources.json'), join(WORK, 'sources.json'));
-  const prevCoverage = join(ROOT, 'app/data/notes/coverage.md');
-  if (existsSync(prevCoverage)) cpSync(prevCoverage, join(WORK, 'previous-coverage.md'));
+  if (!late) {
+    cpSync(join(ROOT, 'data/config.json'), join(WORK, 'config.json'));
+    cpSync(join(ROOT, 'data/sources.json'), join(WORK, 'sources.json'));
+    const prevCoverage = join(ROOT, 'app/data/notes/coverage.md');
+    if (existsSync(prevCoverage)) cpSync(prevCoverage, join(WORK, 'previous-coverage.md'));
+  }
   if (!existsSync(join(WORK, 'window.json'))) node('window.mjs');
   const window = readJson(join(WORK, 'window.json'));
   const { sources } = readJson(join(WORK, 'sources.json'));
-  const todo = sources.filter((s) => !only || only.includes(s.id));
+  // --only and --reparse take sources as named; a full run defers the late ones to `prepare --late`.
+  const split = !only && !flag('reparse');
+  const todo = sources.filter((s) => (only ? only.includes(s.id) : !split || (late ? isLate(s) : !isLate(s))));
+  const deferred = split && !late ? sources.filter(isLate) : [];
+  if (deferred.length) writeFileSync(LATE(), deferred.map((s) => s.id).join('\n') + '\n');
 
   // One lane per host, so the 8 Do617 and 5 Eventbrite slices never hit their site at once.
   const byHost = new Map();
@@ -70,13 +88,30 @@ async function prepare() {
         if (!flag('reparse')) await fetchSource(s.id);
         const r = await tier1(s, window, { fresh: !flag('reparse') });
         results.push(r);
+        if (late) {
+          const left = latePending().filter((id) => id !== s.id);
+          if (left.length) writeFileSync(LATE(), left.join('\n') + '\n');
+          else rmSync(LATE(), { force: true });
+        }
         console.log(`${s.id.padEnd(26)} ${r.how.padEnd(8)} ${String(r.count ?? '-').padStart(4)} events  ${((Date.now() - t) / 1000).toFixed(0)}s${r.note ? `  (${r.note})` : ''}`);
       }
     }
   }));
 
+  const mins = ((Date.now() - t0) / 60000).toFixed(1);
+  if (late) {
+    // Reparse everything so todo.md and venues-todo.txt cover the late sources' venues too. Reload the
+    // venue and triage tables first: Claude may have answered steps 2–3 while this process ran.
+    venueTable = undefined;
+    triageData = undefined;
+    await reparse(() => false);
+    const venueCount = existsSync(join(WORK, 'venues-todo.txt')) ? readFileSync(join(WORK, 'venues-todo.txt'), 'utf8').split('\n').filter((l) => l && !l.startsWith('#')).length : 0;
+    console.log(`\nLate sources done in ${mins} min.${venueCount ? ` ${venueCount} venue(s) to place in work/venues-todo.txt.` : ' No venues to place.'}`);
+    return;
+  }
   writeTodo(results, window);
-  console.log(`\nPrepared in ${((Date.now() - t0) / 60000).toFixed(1)} min. ${WORK}/todo.md lists what is left for Claude.`);
+  console.log(`\nPrepared in ${mins} min. ${WORK}/todo.md lists what is left for Claude.`);
+  if (deferred.length) console.log(`Not fetched yet: ${deferred.map((s) => s.id).join(', ')}. Start \`node scripts/run.mjs prepare --late\` in the background now; merge waits for it.`);
 }
 
 // work/todo.md: the page sources to extract, the feeds to triage and the venues to place.
@@ -509,9 +544,10 @@ function saveSorted(file, obj) {
 async function reparse(which) {
   const window = readJson(join(WORK, 'window.json'));
   const { sources } = readJson(join(WORK, 'sources.json'));
+  const pending = new Set(latePending());
   unknownVenues.clear();
   const results = [];
-  for (const s of sources) {
+  for (const s of sources.filter((x) => !pending.has(x.id))) {
     const r = await tier1(s, window, { fresh: false });
     results.push(r);
     if (which(s) && r.how !== 'claude') console.log(`${s.id}: ${r.count} events${r.note ? ` (${r.note})` : ''}`);
@@ -564,14 +600,16 @@ function fail(msg) {
 
 // --- gaps: chunks where the extraction used few of the page's event links -------------------
 // node scripts/run.mjs gaps   → work/gaps.md, the chunks worth a second read, each with its unused links.
+// node scripts/run.mjs gaps <id>   → the same for one source, printed: the extraction agent rereads its own gaps.
 // A listing links each event once or more (title, image, tickets), so a low share alone is normal;
 // a chunk is listed when it has at least GAP_MIN unused event-like links and used under GAP_SHARE of them.
 const GAP_MIN = 6;
 const GAP_SHARE = 0.4;
-function gaps() {
+function gaps(only) {
   const { sources } = readJson(join(WORK, 'sources.json'));
+  if (only && !sources.some((x) => x.id === only)) fail(`unknown source "${only}"`);
   const out = [];
-  for (const s of sources.filter((x) => x.fetch === 'page')) {
+  for (const s of sources.filter((x) => x.fetch === 'page' && (!only || x.id === only))) {
     const dir = join(WORK, 'chunks', s.id);
     const file = join(WORK, 'events', `${s.id}.json`);
     const note = existsSync(join(WORK, 'notes/sources', `${s.id}.md`)) ? readFileSync(join(WORK, 'notes/sources', `${s.id}.md`), 'utf8') : '';
@@ -594,12 +632,17 @@ function gaps() {
       if (unused.length >= GAP_MIN && hit < links.size * GAP_SHARE) out.push({ id: s.id, chunk: `work/chunks/${s.id}/${f}`, hit, total: links.size, unused });
     }
   }
+  const listing = (g) => [`## ${g.id}: ${g.chunk} (${g.hit} of ${g.total} links used)`, '', ...g.unused.slice(0, 40).map(([u, l]) => `- ${l}: ${u}`), ''];
+  if (only) {
+    console.log(out.length ? [`${out.length} chunk(s) of ${only} used few of their event links: reread each, and add any event in the window that was missed (already-saved events are ignored). Most unused links are not missed events.`, '', ...out.flatMap(listing)].join('\n') : `${only}: no gaps.`);
+    return;
+  }
   const lines = [
     '# Chunks to reread',
     '',
     out.length ? `${out.length} chunk(s) used few of their event links. Reread each and add any event that was missed.` : 'None.',
     '',
-    ...out.flatMap((g) => [`## ${g.id}: ${g.chunk} (${g.hit} of ${g.total} links used)`, '', ...g.unused.slice(0, 40).map(([u, l]) => `- ${l}: ${u}`), '']),
+    ...out.flatMap(listing),
   ];
   writeFileSync(join(WORK, 'gaps.md'), lines.join('\n'));
   console.log(out.length ? out.map((g) => `${g.chunk}: ${g.hit}/${g.total} links used`).join('\n') + `\n${out.length} chunk(s) in work/gaps.md` : 'No gaps.');
@@ -710,6 +753,8 @@ function checkAndMerge() {
     console.error(`No prepared run in ${WORK}; run prepare first.`);
     process.exit(1);
   }
+  const pending = latePending();
+  if (pending.length) fail(`Still fetching ${pending.join(', ')}: wait for \`prepare --late\` to finish (if it isn't running, start it again).`);
   const { sources } = readJson(join(WORK, 'sources.json'));
   const failed = [];
   for (const s of sources) {
@@ -800,7 +845,7 @@ else if (cmd === 'finish') finish();
 else if (cmd === 'compare') compare();
 else if (cmd === 'add') add(args[1]);
 else if (cmd === 'venues') await addVenues();
-else if (cmd === 'gaps') gaps();
+else if (cmd === 'gaps') gaps(args[1]?.startsWith('--') ? undefined : args[1]);
 else if (cmd === 'merge') mergeStep();
 else if (cmd === 'dupes') dupes();
 else if (cmd === 'triage') await triage(args[1]);
