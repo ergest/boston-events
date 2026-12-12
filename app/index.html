@@ -85,6 +85,8 @@
   .now { display: inline-block; margin-top: 3px; font-size: .66rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #fff; background: #c62f2f; border-radius: 4px; padding: 1px 5px; }
   .ics { font-size: .76rem; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; }
   .ics:hover { text-decoration: underline; }
+  .signup { font-size: .76rem; color: var(--muted, #777); font-style: italic; text-decoration: none; }
+  .signup:hover { text-decoration: underline; }
   .free { font-size: .72rem; font-weight: 700; color: var(--c-family); border: 1px solid currentColor; border-radius: 4px; padding: 0 4px; }
   .more { grid-column: 2; display: none; }
   .ev.open { background: var(--panel); box-shadow: 0 1px 0 var(--line), 0 0 0 1px var(--line); }
@@ -169,10 +171,12 @@
   const isNow = (e) => e.date === today && !isRun(e) && !!e.startTime && e.startTime <= nowHM && nowHM < endHM(e);
   // Ticketed or RSVP events get no one-click calendar link (the event page is where you sign up).
   const SIGNUP_HOSTS = /(^|\.)(eventbrite\.[a-z.]+|lu\.ma|luma\.com|feverup\.com|ticketmaster\.com|livenation\.com|axs\.com|dice\.fm|seetickets\.us|etix\.com|tixr\.com|universe\.com|ticketweb\.com|showclix\.com|eventim\.us|partiful\.com|meetup\.com)$/i;
+  const HOST_NAMES = { eventbrite: 'Eventbrite', lu: 'Luma', luma: 'Luma', feverup: 'Fever', ticketmaster: 'Ticketmaster', livenation: 'Live Nation', axs: 'AXS', dice: 'DICE', seetickets: 'See Tickets', etix: 'Etix', tixr: 'Tixr', universe: 'Universe', ticketweb: 'TicketWeb', showclix: 'ShowClix', eventim: 'Eventim', partiful: 'Partiful', meetup: 'Meetup' };
+  // Returns why an event needs signup ('' when it doesn't), shown in place of the calendar link.
   const needsSignup = (e) => {
-    if (e.registerUrl) return true;
-    try { if (SIGNUP_HOSTS.test(new URL(e.url).hostname)) return true; } catch {}
-    return !!e.price && !isFree(e);
+    if (e.registerUrl) return 'Registration required';
+    try { const m = new URL(e.url).hostname.match(SIGNUP_HOSTS); if (m) return `Sign up on ${HOST_NAMES[m[2].split('.')[0].toLowerCase()] || m[2]}`; } catch {}
+    return e.price && !isFree(e) ? 'Tickets required' : '';
   };
   const events = data.events.filter((e) => (e.endDate || e.date) >= today && !ended(e))
     .sort((a, b) => (a.date + (a.startTime || '99')).localeCompare(b.date + (b.startTime || '99')));
@@ -404,7 +408,7 @@
     const sub = [
       `<span class="tag" style="--c:${catColor(e.category)}">${esc(e.category)}</span>`,
       isFree(e) ? '<span class="free">FREE</span>' : e.price ? `<span>${esc(e.price)}</span>` : '',
-      !series && !needsSignup(e) ? `<button class="ics" data-ics="${e._i}" title="Download an .ics file for Apple Calendar, Outlook or Google">+ Calendar</button>` : '',
+      series ? '' : (e._signup = needsSignup(e)) ? `<a class="signup" href="${esc(e.registerUrl || e.url)}" target="_blank" rel="noopener" title="No one-click calendar file: sign up first, then add it from the event page">${esc(e._signup)}</a>` : `<button class="ics" data-ics="${e._i}" title="Download an .ics file for Apple Calendar, Outlook or Google">+ Calendar</button>`,
     ].join('');
     const when = series ? `<div class="dates">${esc(seriesDates(series))}${e.startTime ? ' · ' + esc(fmtTime(e.startTime)) : ''}</div>`
       : isRun(e) ? `<div class="dates">${e.date > today ? `${esc(fmtShort(e.date))}–${esc(fmtShort(e.endDate))}` : `Through ${esc(fmtShort(e.endDate))}`}${e.startTime ? ' · from ' + esc(fmtTime(e.startTime)) : ''}</div>` : '';
