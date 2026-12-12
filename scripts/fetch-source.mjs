@@ -60,7 +60,9 @@ if (source.fetch === 'ics') {
   const eb = source.fetch === 'eventbrite';
   const listUrl = (day, page) => {
     const [y, m, dd] = day.split('-').map(Number);
-    return eb ? `${source.urls[0].replace(/\/?(\?.*)?$/, '')}--${day}/?page=${page}` : `${base}/events/${y}/${m}/${dd}?page=${page}`;
+    // Eventbrite's /events--YYYY-MM-DD/ path ignores the date (every day returned the same ranked list);
+    // /all-events/ with start_date and end_date lists only that day's events.
+    return eb ? `${source.urls[0].replace(/\/events\/?(\?.*)?$/, '/all-events/')}?start_date=${day}&end_date=${day}&page=${page}` : `${base}/events/${y}/${m}/${dd}?page=${page}`;
   };
   const parse = eb ? parseEventbrite : parseDoStuff;
   // Pages per day: Eventbrite ranks by relevance and lists ~1000 a day, so near days take maxPages and far days farMaxPages.
