@@ -1,2 +1,2 @@
 status: ok
-Extracted by Claude: 8 events.
+Extracted by Claude: 6 events.
