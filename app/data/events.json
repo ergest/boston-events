@@ -6225,14 +6225,15 @@
     "city": "Cambridge",
     "venue": "MIT Museum",
     "address": "MIT Museum 265 Massachusetts Ave Cambridge, MA 02139, Cambridge, MA, 02139, United States",
-    "date": "2026-12-12",
+    "date": "2026-12-11",
     "startTime": "10:00",
     "endTime": "17:00",
     "category": "arts & theater",
-    "url": "https://cambridgeusa.org/event/exhibition-remembering-the-future-2/2026-12-12/",
+    "url": "https://cambridgeusa.org/event/exhibition-remembering-the-future-2/2026-12-11/",
     "description": "Janet Echelman’s Remembering the Future widens our perspective in time, giving sculptural form to the history of the Earth’s climate from the last ice age to the present moment, and then branching out to visualize multiple potential futures. Constructed from colored twines and ropes that are braided, knotted and hand-spliced to create a three-dimensional form, the immersive artwork greets visitors",
     "source": "Cambridge Office for Tourism",
-    "sourceId": "cambridge-tourism"
+    "sourceId": "cambridge-tourism",
+    "endDate": "2027-01-10"
   },
   {
     "id": "e7f48c985f",
@@ -6240,14 +6241,15 @@
     "city": "Cambridge",
     "venue": "MIT Museum",
     "address": "MIT Museum 265 Massachusetts Ave Cambridge, MA 02139, Cambridge, MA, 02139, United States",
-    "date": "2026-12-12",
+    "date": "2026-12-11",
     "startTime": "10:00",
     "endTime": "17:00",
     "category": "arts & theater",
-    "url": "https://cambridgeusa.org/event/exhibition-ai-mind-the-gap-2/2026-12-12/",
+    "url": "https://cambridgeusa.org/event/exhibition-ai-mind-the-gap-2/2026-12-11/",
     "description": "The irony of artificial intelligence is that it often reveals more about human intelligence than machines themselves. Researchers at MIT have been at the forefront of this evolving field. The work presented in this exhibition builds on the pioneering contributions of figures such as Claude Shannon and Seymour Papert, while highlighting contemporary research that spans computer science, mechanical ",
     "source": "Cambridge Office for Tourism",
-    "sourceId": "cambridge-tourism"
+    "sourceId": "cambridge-tourism",
+    "endDate": "2027-01-10"
   },
   {
     "id": "41d66ec96e",
@@ -6738,14 +6740,15 @@
     "city": "Cambridge",
     "venue": "Eastern Edge Food Hall",
     "address": "290 Main Street, MA, 02142, USA",
-    "date": "2026-12-12",
+    "date": "2026-12-11",
     "startTime": "11:00",
     "endTime": "14:00",
     "category": "food & drink",
-    "url": "https://cambridgeusa.org/event/holiday-market-at-eastern-edge-food-hall/2026-12-12/",
+    "url": "https://cambridgeusa.org/event/holiday-market-at-eastern-edge-food-hall/2026-12-11/",
     "description": "Shop small during lunch! Eastern Edge is bringing a little holiday shopping to Kendall Square with a rotating lineup of seven local makers throughout December. Browse handmade jewelry, art, gifts, accessories, and more while enjoying food and drinks from the food hall. Grab lunch, discover something special, and support local businesses this holiday season.",
     "source": "Cambridge Office for Tourism",
-    "sourceId": "cambridge-tourism"
+    "sourceId": "cambridge-tourism",
+    "endDate": "2027-01-10"
   },
   {
     "id": "47730349ac",
