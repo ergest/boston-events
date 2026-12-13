@@ -38,21 +38,31 @@ const pages = [];
 const shorten = (s) => (s && s.length > DESCRIPTION_CHARS ? s.slice(0, DESCRIPTION_CHARS) + '…' : s);
 
 if (source.fetch === 'ics') {
+  // Several URLs may overlap (e.g. a calendar asked for different start dates): dedupe, then collapse runs once.
+  const all = [];
+  const seen = new Set();
+  let excludedAll = [];
+  let inWindowCount = 0;
   for (const url of source.urls.map((u) => expandUrl(u, window))) {
     try {
       const res = await fetch(url, { signal: AbortSignal.timeout(60000) });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const inWindow = parseIcs(await res.text()).filter((e) => e.date >= window.start && e.date <= window.end);
+      const inWindow = parseIcs(await res.text()).filter((e) => e.date >= window.start && e.date <= window.end && !seen.has(`${e.url}|${e.date}|${e.startTime}|${e.title}`));
+      for (const e of inWindow) seen.add(`${e.url}|${e.date}|${e.startTime}|${e.title}`);
       const { kept, excluded } = applyExclude(inWindow, source.exclude);
-      const runs = collapseRuns(kept);
-      events.push(...runs);
-      // Excluded items go next to raw/<id>/, not inside it, so the agent never sees them as source data.
-      if (excluded.length) writeFileSync(`raw/${id}.excluded.json`, JSON.stringify(excluded, null, 2) + '\n');
-      console.log(`${id}: ${inWindow.length} feed events in window from ${url}; ${excluded.length} pre-filtered out, ${kept.length} kept${runs.length < kept.length ? `, ${runs.length} after collapsing multi-day runs` : ''}`);
+      all.push(...kept);
+      excludedAll.push(...excluded);
+      inWindowCount += inWindow.length;
+      console.log(`${id}: ${inWindow.length} new feed events in window from ${url}; ${excluded.length} pre-filtered out, ${kept.length} kept`);
     } catch (err) {
       errors.push(`${url}: ${err.message}`);
     }
   }
+  const runs = collapseRuns(all);
+  events.push(...runs);
+  // Excluded items go next to raw/<id>/, not inside it, so the agent never sees them as source data.
+  if (excludedAll.length) writeFileSync(`raw/${id}.excluded.json`, JSON.stringify(excludedAll, null, 2) + '\n');
+  if (runs.length < all.length) console.log(`${id}: ${runs.length} records after collapsing multi-day runs`);
 } else if (source.fetch === 'dostuff' || source.fetch === 'eventbrite') {
   // Sites with one listing per day, paged, whose pages carry structured data (DoStuff microdata on Do617, __SERVER_DATA__ JSON on Eventbrite):
   // a script parses them and the agent only triages.
@@ -401,7 +411,7 @@ function parseIcs(text) {
 
 // An exhibition or daily program appears in a feed once per day. The same title, link and start
 // time on 3+ dates becomes one record on its first date, with endDate set to its last date.
-function collapseRuns(list, keyOf = (e) => [e.title, e.url ?? '', e.startTime ?? ''].join('|')) {
+function collapseRuns(list, keyOf = (e) => [e.title, (e.url ?? '').replace(/\/\d{4}-\d{2}-\d{2}\/?$/, ''), e.startTime ?? ''].join('|')) {
   const groups = new Map();
   for (const e of list) {
     const key = keyOf(e);
