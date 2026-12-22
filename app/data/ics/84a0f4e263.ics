@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:84a0f4e263@boston-events
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20270121
+SUMMARY:Becoming Boston: Eight Moments in the Geography of a Changing City
+LOCATION:Central Library in Copley Square\, Boston\, MA
+URL:https://bpl.bibliocommons.com/v2/events/67ed385ff97aac3d000b236d
+DESCRIPTION:https://bpl.bibliocommons.com/v2/events/67ed385ff97aac3d000b236
+ d
+END:VEVENT
+END:VCALENDAR

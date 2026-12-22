@@ -24,7 +24,7 @@ BEGIN:VEVENT
 UID:5d7138b4ca@boston-events
 DTSTAMP:20261226T000000Z
 DTSTART;TZID=America/New_York:20261226T133000
-DTEND;TZID=America/New_York:20261226T153000
+DTEND;TZID=America/New_York:20261226T143000
 SUMMARY:Modern and Contemporary Art
 LOCATION:Museum of Fine Arts\, Boston\, MA
 URL:https://www.mfa.org/event/guided-tour/modern-and-contemporary-art?event

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:16b291e1a2@boston-events
+DTSTAMP:20270114T000000Z
+DTSTART;TZID=America/New_York:20270114T180000
+DTEND;TZID=America/New_York:20270114T210000
+SUMMARY:Introduction to Screen Printing
+LOCATION:Artisan's Asylum\, 96 Holton Street\, Boston\, MA
+URL:https://www.eventbrite.com/e/introduction-to-screen-printing-tickets-20
+ 06076384468
+DESCRIPTION:This class introduces the screen printing process from start to
+  finish\, and includes tool testing to use our shop at your own discretion
+ .\n\nhttps://www.eventbrite.com/e/introduction-to-screen-printing-tickets-
+ 2006076384468
+END:VEVENT
+END:VCALENDAR

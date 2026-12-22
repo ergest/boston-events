@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:dbf875fb13@boston-events
+DTSTAMP:20270112T000000Z
+DTSTART;TZID=America/New_York:20270112T183000
+DTEND;TZID=America/New_York:20270112T193000
+SUMMARY:Kids' Books for Everyone (O'Neill)
+LOCATION:O'Neill Branch\, 70 Rindge Ave.\, Cambridge\, MA 02140
+URL:https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar
+ /2027/01/12/kidsbooksforeveryoneoneill
+DESCRIPTION:People of all ages who enjoy children's books can read and disc
+ uss together. Food will be provided. \n\nThis month we will read and discu
+ ss The Ribbon Skirt by Cameron Mukwa. Copies are available at the O'Neill 
+ Branch.  \n\nThis book group will meet in person at the O'Neill Branch Lib
+ rary. Please register below.\n For more information - https://www.cambridg
+ ema.gov/Departments/cambridgepubliclibrary/cal\n\nhttps://www.cambridgema.
+ gov/Departments/cambridgepubliclibrary/calendar/2027/01/12/kidsbooksforeve
+ ryoneoneill
+END:VEVENT
+END:VCALENDAR

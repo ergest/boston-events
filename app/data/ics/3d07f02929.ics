@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3d07f02929@boston-events
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Midwinter Revels: American Crossroads
+LOCATION:Boston Central\, Cambridge\, MA
+URL:https://www.bostoncentral.com/events/christmas_revels/p1298.php
+DESCRIPTION:https://www.bostoncentral.com/events/christmas_revels/p1298.php
+END:VEVENT
+END:VCALENDAR

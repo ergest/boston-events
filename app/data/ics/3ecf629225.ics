@@ -26,7 +26,7 @@ DTSTAMP:20270110T000000Z
 DTSTART;TZID=America/New_York:20270110T100000
 DTEND;TZID=America/New_York:20270110T170000
 SUMMARY:Boston Family Days
-LOCATION:ICA Boston\, Boston\, MA
+LOCATION:Institute of Contemporary Art\, Boston\, MA
 URL:https://www.icaboston.org/events/boston-family-days/
 DESCRIPTION:https://www.icaboston.org/events/boston-family-days/
 END:VEVENT

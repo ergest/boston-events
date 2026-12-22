@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:735a9bbc33@boston-events
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:Boston New Year's Eve Party 2027 | #1 NYE Bar Crawl | The Countdown
+  Crawl
+LOCATION:Viva Karaoke x Studios\, 204 Tremont St\, Boston\, MA 02116\, US\,
+  Viva Karaoke X Studios\, 204 Tremont St\, Boston\, MA 02116\, United Stat
+ es\, Boston\, MA
+URL:https://allevents.in/boston/boston-new-years-eve-party-2027-1-nye-bar-c
+ rawl-the-countdown-crawl/200031117182003
+DESCRIPTION:https://allevents.in/boston/boston-new-years-eve-party-2027-1-n
+ ye-bar-crawl-the-countdown-crawl/200031117182003
+END:VEVENT
+END:VCALENDAR

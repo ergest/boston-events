@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b110fc3fb8@boston-events
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T213000
+SUMMARY:Cuffing Gauntlet: Speed Dating for Skiers/Boarders [Age 33-46]
+LOCATION:Secret Indoor Venue in Union Square [address given to registered a
+ ttendees]\, Union Square\, Somerville\, MA
+URL:https://www.eventbrite.com/e/cuffing-gauntlet-speed-dating-for-skiersbo
+ arders-age-33-46-tickets-2006899998921
+DESCRIPTION:Meet single skiers/boarders over a fun series of mini social de
+ ception games!\n\nhttps://www.eventbrite.com/e/cuffing-gauntlet-speed-dati
+ ng-for-skiersboarders-age-33-46-tickets-2006899998921
+END:VEVENT
+END:VCALENDAR

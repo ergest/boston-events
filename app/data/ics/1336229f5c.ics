@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1336229f5c@boston-events
+DTSTAMP:20270105T000000Z
+DTSTART;TZID=America/New_York:20270105T190000
+DTEND;TZID=America/New_York:20270105T210000
+SUMMARY:Write Night: Fantasy Flash Fic or BYO Project
+LOCATION:Side Quest Books & Games\, 1 Bow Market Way\, Somerville\, MA
+URL:https://www.eventbrite.com/e/write-night-fantasy-flash-fic-or-byo-proje
+ ct-tickets-2006816554336
+DESCRIPTION:Let your imagination run free! Write quick\, short pieces based
+  on prompts\, or bring along your work-in-progress. Zero pressure\, just f
+ un!\n\nhttps://www.eventbrite.com/e/write-night-fantasy-flash-fic-or-byo-p
+ roject-tickets-2006816554336
+END:VEVENT
+END:VCALENDAR

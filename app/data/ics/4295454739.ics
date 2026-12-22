@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4295454739@boston-events
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:All The Feels R&B at Big Night Live
+LOCATION:Big Night Live\, 470 Atlantic Ave Floor 3\, Boston\, MA 02210\, Bo
+ ston\, MA
+URL:https://allevents.in/boston/all-the-feels-randb-at-big-night-live/24000
+ 31054575418
+DESCRIPTION:https://allevents.in/boston/all-the-feels-randb-at-big-night-li
+ ve/2400031054575418
+END:VEVENT
+END:VCALENDAR

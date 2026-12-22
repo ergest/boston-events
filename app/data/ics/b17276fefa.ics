@@ -24,12 +24,11 @@ BEGIN:VEVENT
 UID:b17276fefa@boston-events
 DTSTAMP:20261230T000000Z
 DTSTART;TZID=America/New_York:20261230T100000
-DTEND;TZID=America/New_York:20261230T120000
+DTEND;TZID=America/New_York:20261230T133000
 SUMMARY:Conservators in Action
-LOCATION:Museum of Fine Arts\, Boston\, MA
-URL:https://www.mfa.org/event/gallery-talk/conservators-in-action?event=184
- 111
-DESCRIPTION:https://www.mfa.org/event/gallery-talk/conservators-in-action?e
- vent=184111
+LOCATION:Museum of Fine Arts Boston\, Fenway / Kenmore\, Boston\, MA
+URL:https://do617.com/events/2026/12/30/conservators-in-action-tickets
+DESCRIPTION:https://do617.com/events/2026/12/30/conservators-in-action-tick
+ ets
 END:VEVENT
 END:VCALENDAR

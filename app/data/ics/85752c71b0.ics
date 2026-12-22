@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:85752c71b0@boston-events
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Boston Public Market & North End Foodie Tour with Local Guide - Tic
+ ket
+LOCATION:Tony DeMarco Statue\, 191 Hanover Street\, Boston\, 02113\, Boston
+ \, US\, Tony Demarco Statue\, 191 Hanover St\, Boston\, MA 02108\, United 
+ States\, Boston\, MA
+URL:https://allevents.in/boston/boston-public-market-and-north-end-foodie-t
+ our-with-local-guide-ticket/200031285662716
+DESCRIPTION:https://allevents.in/boston/boston-public-market-and-north-end-
+ foodie-tour-with-local-guide-ticket/200031285662716
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:53abdcfd47@boston-events
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Wrap Up Your Holiday Shopping at Catbird
+LOCATION:Boston Central\, Boston\, MA
+URL:https://www.bostoncentral.com/events/holiday/p91195.php
+DESCRIPTION:https://www.bostoncentral.com/events/holiday/p91195.php
+END:VEVENT
+END:VCALENDAR

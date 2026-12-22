@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:452b9e25d7@boston-events
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=America/New_York:20261230T150000
+DTEND;TZID=America/New_York:20261230T163000
+SUMMARY:Harvard Square Chocolate Tour – A Cambridge Chocolate Tasting Exp
+ erience
+LOCATION:Harvard Square\, Brattle Street\, Cambridge\, MA
+URL:https://www.eventbrite.com/e/harvard-square-chocolate-tour-a-cambridge-
+ chocolate-tasting-experience-tickets-1988804050452
+DESCRIPTION:Discover Harvard Square's sweetest spots on a guided chocolate 
+ tasting tour! Enjoy delicious treats\, local history and hidden gems.\n\nh
+ ttps://www.eventbrite.com/e/harvard-square-chocolate-tour-a-cambridge-choc
+ olate-tasting-experience-tickets-1988804050452
+END:VEVENT
+END:VCALENDAR

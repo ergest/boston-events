@@ -24,11 +24,12 @@ BEGIN:VEVENT
 UID:0ac0127741@boston-events
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270101T110000
-DTEND;TZID=America/New_York:20270101T130000
+DTEND;TZID=America/New_York:20270101T113000
 SUMMARY:Boston Public Market Tour
-LOCATION:Boston Public Market\, Downtown\, Boston\, MA
-URL:https://do617.com/events/2027/1/1/boston-public-market-tour-tickets
-DESCRIPTION:https://do617.com/events/2027/1/1/boston-public-market-tour-tic
- kets
+LOCATION:Boston Public Market\, Boston\, MA
+URL:https://bostonpublicmarket.org/bpm-events/boston-public-market-tour/202
+ 7-01-01/
+DESCRIPTION:https://bostonpublicmarket.org/bpm-events/boston-public-market-
+ tour/2027-01-01/
 END:VEVENT
 END:VCALENDAR

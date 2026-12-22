@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0c02c0eb65@boston-events
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=America/New_York:20270117T183000
+DTEND;TZID=America/New_York:20270117T203000
+SUMMARY:Author Event: "Keeper of the Grail" w/ Paula Lafferty
+LOCATION:Side Quest Books & Games\, 1 Bow Market Way\, Somerville\, MA
+URL:https://www.eventbrite.com/e/author-event-keeper-of-the-grail-w-paula-l
+ afferty-tickets-2007177964323
+DESCRIPTION:Join Paula Lafferty at SQBG on tour for "Keeper of the Grail\,"
+  the next installment in the Lives of Guinevere series!\n\nhttps://www.eve
+ ntbrite.com/e/author-event-keeper-of-the-grail-w-paula-lafferty-tickets-20
+ 07177964323
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f08fef53a6@boston-events
+DTSTAMP:20270105T000000Z
+DTSTART;TZID=America/New_York:20270105T140000
+DTEND;TZID=America/New_York:20270105T160000
+SUMMARY:Central Square Food and Mural Arts Tour
+LOCATION:765 Massachusetts Avenue\, Cambridge\, MA 02139\, USA\, 765 Massac
+ husetts Avenue\, Cambridge\, MA 02139\, USA\, Cambridge\, MA\, 02139\, Uni
+ ted States
+URL:https://cambridgeusa.org/event/central-square-food-and-mural-arts-tour-
+ 2/2027-01-05/
+DESCRIPTION:Everyone can be an art and food critic on the Off The Beaten Pa
+ th Food Tours’ Central Square Food and Mural Arts Tour. This fun tour ru
+ ns Tuesday at 7 p.m. and is just one of many Cambridge food tours offered 
+ by OTBPFT. Tickets must be purchased online in advance.\n\nCentral Square 
+ is home to a vibrant public art scene including iconic Graffiti Alley\, a 
+ sanctioned graffiti walkway that changes daily\n\nhttps://cambridgeusa.org
+ /event/central-square-food-and-mural-arts-tour-2/2027-01-05/
+END:VEVENT
+END:VCALENDAR

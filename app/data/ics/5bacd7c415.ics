@@ -24,12 +24,14 @@ BEGIN:VEVENT
 UID:5bacd7c415@boston-events
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270101T180000
-DTEND;TZID=America/New_York:20270101T200000
+DTEND;TZID=America/New_York:20270101T190000
 SUMMARY:Hands-On: Gnocchi al Burro al Tartufo
-LOCATION:Eataly Boston\, Back Bay\, Boston\, MA
-URL:https://do617.com/events/2027/1/1/hands-on-gnocchi-al-burro-al-tartufo-
- tickets
-DESCRIPTION:https://do617.com/events/2027/1/1/hands-on-gnocchi-al-burro-al-
- tartufo-tickets
+LOCATION:Eataly Boston\, 800 Boylston Street\, Boston\, MA
+URL:https://www.eventbrite.com/e/hands-on-gnocchi-al-burro-al-tartufo-ticke
+ ts-2001672568536
+DESCRIPTION:It’s time to get your hands messy! In our hands-on format\, o
+ ur Scuola Chef will guide you through how to prepare Gnocchi al Burro al T
+ artufo\n\nhttps://www.eventbrite.com/e/hands-on-gnocchi-al-burro-al-tartuf
+ o-tickets-2001672568536
 END:VEVENT
 END:VCALENDAR

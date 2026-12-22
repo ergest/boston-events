@@ -24,7 +24,7 @@ BEGIN:VEVENT
 UID:e35d596fa7@boston-events
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261223T133000
-DTEND;TZID=America/New_York:20261223T153000
+DTEND;TZID=America/New_York:20261223T140000
 SUMMARY:Midday Munchies
 LOCATION:Boston Public Market\, Boston\, MA
 URL:https://bostonpublicmarket.org/bpm-events/midday-munchies-5/2026-12-23/

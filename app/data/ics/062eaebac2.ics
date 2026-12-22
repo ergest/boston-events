@@ -26,10 +26,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;TZID=America/New_York:20261224T110000
 DTEND;TZID=America/New_York:20261224T130000
 SUMMARY:Holiday Pop-Up Market
-LOCATION:Boston Public Market\, Boston\, MA
-URL:https://bostonpublicmarket.org/bpm-events/holiday-pop-up-market/2026-12
- -24/
-DESCRIPTION:https://bostonpublicmarket.org/bpm-events/holiday-pop-up-market
- /2026-12-24/
+LOCATION:Boston Public Market\, Downtown\, Boston\, MA
+URL:https://do617.com/events/2026/12/21/holiday-pop-up-market-tickets
+DESCRIPTION:Runs Dec 21 - Dec 24\n\nhttps://do617.com/events/2026/12/21/hol
+ iday-pop-up-market-tickets
 END:VEVENT
 END:VCALENDAR

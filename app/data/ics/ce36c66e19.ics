@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ce36c66e19@boston-events
+DTSTAMP:20270111T000000Z
+DTSTART;TZID=America/New_York:20270111T180000
+DTEND;TZID=America/New_York:20270111T200000
+SUMMARY:Brookline Global Opportunities Fair
+LOCATION:Brookline High School\, 115 Greenough Street\, Brookline\, MA
+URL:https://www.eventbrite.com/e/brookline-global-opportunities-fair-regist
+ ration-2002765099325
+DESCRIPTION:Explore gap years\, internships\, study abroad\, summer program
+ s\, and more\, all in one place. Free to attend and open to all!\n\nhttps:
+ //www.eventbrite.com/e/brookline-global-opportunities-fair-registration-20
+ 02765099325
+END:VEVENT
+END:VCALENDAR

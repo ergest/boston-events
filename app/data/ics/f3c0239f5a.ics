@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f3c0239f5a@boston-events
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20270405
+SUMMARY:Places We Carry SMFA at Tufts Juried Student Exhibition
+LOCATION:Museum of Fine Arts\, Boston\, MA
+URL:https://www.mfa.org/exhibition/places-we-carry
+DESCRIPTION:https://www.mfa.org/exhibition/places-we-carry
+END:VEVENT
+END:VCALENDAR

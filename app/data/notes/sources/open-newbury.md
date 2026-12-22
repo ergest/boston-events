@@ -1,2 +1,2 @@
 status: thin
-only dated event is Holiday Stroll Dec 6 (outside window); Dec 13 is weather makeup only
+only summer/fall dates and Dec 6/13 Holiday Stroll, all outside the Dec 21-Jan 20 window

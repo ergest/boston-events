@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4de3cae928@boston-events
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:SoWa Winter Festival 2026
+LOCATION:Boston Central\, Boston\, MA
+URL:https://www.bostoncentral.com/events/fair/p85447.php
+DESCRIPTION:https://www.bostoncentral.com/events/fair/p85447.php
+END:VEVENT
+END:VCALENDAR

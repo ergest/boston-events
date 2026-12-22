@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ffedec0fcf@boston-events
+DTSTAMP:20270113T000000Z
+DTSTART;TZID=America/New_York:20270113T180000
+DTEND;TZID=America/New_York:20270113T210000
+SUMMARY:Boston Writer's Salon: A Live Storytelling Event
+LOCATION:The Sea Hag Restaurant & Bar\, Mount Auburn Street\, Cambridge\, M
+ A\, USA\, 49 Mount Auburn Street\, Cambridge\, MA
+URL:https://www.eventbrite.com/e/boston-writers-salon-a-live-storytelling-e
+ vent-tickets-2004908287659
+DESCRIPTION:An intimate evening of live storytelling\, poetry\, memoir\, an
+ d fiction in Harvard Square. Come for the stories\, stay for the community
+ .\n\nhttps://www.eventbrite.com/e/boston-writers-salon-a-live-storytelling
+ -event-tickets-2004908287659
+END:VEVENT
+END:VCALENDAR

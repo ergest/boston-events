@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c921eb9082@boston-events
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=America/New_York:20261231T203000
+DTEND;TZID=America/New_York:20261231T223000
+SUMMARY:90s vs. Y2K New Years Eve 2027: Time Out Market Boston
+LOCATION:Westin Hotel Copley Place\, 10 Huntington Avenue\, Boston\, MA
+URL:https://www.eventbrite.com/e/90s-vs-y2k-new-years-eve-2027-time-out-mar
+ ket-boston-tickets-2006526456646
+DESCRIPTION:Step into an immersive\, high-energy celebration where nostalgi
+ c sounds\, visuals\, and culture take over the Fenway. Dance into 2027!!!!
+ \n\nhttps://www.eventbrite.com/e/90s-vs-y2k-new-years-eve-2027-time-out-ma
+ rket-boston-tickets-2006526456646
+END:VEVENT
+END:VCALENDAR

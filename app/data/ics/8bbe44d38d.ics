@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8bbe44d38d@boston-events
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=America/New_York:20270117T153000
+DTEND;TZID=America/New_York:20270117T173000
+SUMMARY:New Year Singles Night & Speed Dating Boston | 45–59 | TheCitySet
+LOCATION:Time Out Market Boston\, 401 Park Drive\, Boston\, MA
+URL:https://www.eventbrite.com/e/new-year-singles-night-speed-dating-boston
+ -4559-thecityset-tickets-2007023494299
+DESCRIPTION:A sunday singles night near Fenway: seated\, host-led speed dat
+ ing for Boston locals ages 45–59. One short date at a time.\n\nhttps://w
+ ww.eventbrite.com/e/new-year-singles-night-speed-dating-boston-4559-thecit
+ yset-tickets-2007023494299
+END:VEVENT
+END:VCALENDAR

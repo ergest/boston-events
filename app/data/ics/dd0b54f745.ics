@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:dd0b54f745@boston-events
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=America/New_York:20261231T210000
+DTEND;TZID=America/New_York:20261231T230000
+SUMMARY:LIGHTS OUT: New Year's Eve at Night Shift Lovejoy
+LOCATION:Night Shift Brewing - Lovejoy Wharf\, 1 Lovejoy Wharf\, Boston\, M
+ A
+URL:https://www.eventbrite.com/e/lights-out-new-years-eve-at-night-shift-lo
+ vejoy-tickets-2005921655670
+DESCRIPTION:Turn the lights down and the energy up! Join us at Night Shift 
+ Lovejoy for LIGHTS OUT\, our New Year's Eve celebration!\n\nhttps://www.ev
+ entbrite.com/e/lights-out-new-years-eve-at-night-shift-lovejoy-tickets-200
+ 5921655670
+END:VEVENT
+END:VCALENDAR

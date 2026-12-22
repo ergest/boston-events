@@ -24,10 +24,12 @@ BEGIN:VEVENT
 UID:89e0209f08@boston-events
 DTSTAMP:20261224T000000Z
 DTSTART;TZID=America/New_York:20261224T100000
-DTEND;TZID=America/New_York:20261224T120000
+DTEND;TZID=America/New_York:20261224T110000
 SUMMARY:Kids Activity Hour
-LOCATION:Boston Public Market\, Downtown\, Boston\, MA
-URL:https://do617.com/events/2026/12/24/kids-activity-hour-tickets
-DESCRIPTION:https://do617.com/events/2026/12/24/kids-activity-hour-tickets
+LOCATION:Boston Public Market\, Boston\, MA
+URL:https://bostonpublicmarket.org/bpm-events/kids-activity-hour-4/2026-12-
+ 24/
+DESCRIPTION:https://bostonpublicmarket.org/bpm-events/kids-activity-hour-4/
+ 2026-12-24/
 END:VEVENT
 END:VCALENDAR

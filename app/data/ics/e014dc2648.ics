@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e014dc2648@boston-events
+DTSTAMP:20270115T000000Z
+DTSTART;TZID=America/New_York:20270115T180000
+DTEND;TZID=America/New_York:20270115T200000
+SUMMARY:Building Romance - Deconstruction!
+LOCATION:Boston Building Resources\, 100 Terrace Street\, Boston\, MA
+URL:https://www.eventbrite.com/e/building-romance-deconstruction-tickets-19
+ 94584405650
+DESCRIPTION:Tear it down thoughtfully. Learn deconstruction basics and how 
+ to salvage smart in this DIY date night\, Building Romance's season 2\, fi
+ nale!\n\nhttps://www.eventbrite.com/e/building-romance-deconstruction-tick
+ ets-1994584405650
+END:VEVENT
+END:VCALENDAR

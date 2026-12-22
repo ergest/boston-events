@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4aefbe3aca@boston-events
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=America/New_York:20270117T160000
+DTEND;TZID=America/New_York:20270117T180000
+SUMMARY:Masha Lakisova\, violin  and Yali Levy Schwartz\, piano
+LOCATION:Peabody Hall\, All Saints Church\, 209 Ashmont Street\, Dorchester
+ \, MA\, Boston\, MA
+URL:https://www.eventbrite.com/e/masha-lakisova-violin-and-yali-levy-schwar
+ tz-piano-tickets-1991224002594
+DESCRIPTION:Brahms Sonata No. 2 in A Major\; Prokofiev Sonata No. 1 in F Mi
+ nor\;\nLili Boulanger Nocturne\; Beethoven Sonata No. 10\n\nhttps://www.ev
+ entbrite.com/e/masha-lakisova-violin-and-yali-levy-schwartz-piano-tickets-
+ 1991224002594
+END:VEVENT
+END:VCALENDAR

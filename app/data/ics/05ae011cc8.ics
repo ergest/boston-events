@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:05ae011cc8@boston-events
+DTSTAMP:20270112T000000Z
+DTSTART;TZID=America/New_York:20270112T190000
+DTEND;TZID=America/New_York:20270112T203000
+SUMMARY:Side Quest Book Club: "Goblin Market"
+LOCATION:Side Quest Books & Games\, 1 Bow Market Way\, Somerville\, MA
+URL:https://www.eventbrite.com/e/side-quest-book-club-goblin-market-tickets
+ -2006815839197
+DESCRIPTION:Join Side Quest Books & Games for a discussion of A. J. Hackwit
+ h's cozy/feral fantasy\, "Goblin Market"\n\nhttps://www.eventbrite.com/e/s
+ ide-quest-book-club-goblin-market-tickets-2006815839197
+END:VEVENT
+END:VCALENDAR

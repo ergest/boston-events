@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b47c57a07d@boston-events
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Private Igloo Experience at Time Out Market...
+LOCATION:Boston Central\, Boston\, MA
+URL:https://www.bostoncentral.com/events/seasonalfun/p91059.php
+DESCRIPTION:https://www.bostoncentral.com/events/seasonalfun/p91059.php
+END:VEVENT
+END:VCALENDAR

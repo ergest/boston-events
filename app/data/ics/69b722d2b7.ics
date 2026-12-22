@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:69b722d2b7@boston-events
+DTSTAMP:20270116T000000Z
+DTSTART;TZID=America/New_York:20270116T140000
+DTEND;TZID=America/New_York:20270116T150000
+SUMMARY:Surviving Cancer: A Conversation with Dr. Maisha Grant
+LOCATION:O'Neill Branch\, 70 Rindge Ave.\, Cambridge\, MA 02140
+URL:https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar
+ /2027/01/16/survivingcanceraconversationwithdrmaishagrant
+DESCRIPTION:Join Dr. Maisha Grant\, author of Detoured: From Cancer to Chao
+ s to Cure\, for an intimate and inspiring conversation about navigating ca
+ ncer beyond the diagnosis. Through her story of faith\, resilience\, and r
+ ecovery\, Dr. Grant will explore the emotional\, social\, spiritual\, and 
+ physical challenges of cancer while creating space for participants to sha
+ re their own stories and coping strategies. Books\n\nhttps://www.cambridge
+ ma.gov/Departments/cambridgepubliclibrary/calendar/2027/01/16/survivingcan
+ ceraconversationwithdrmaishagrant
+END:VEVENT
+END:VCALENDAR

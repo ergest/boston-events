@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0462e94fca@boston-events
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261225
+SUMMARY:Holiday Pops 2026
+LOCATION:Symphony Hall\, Boston\, MA
+URL:https://www.bso.org/events/holiday-pops-2026?performance=2026-12-22-15:
+ 00
+DESCRIPTION:https://www.bso.org/events/holiday-pops-2026?performance=2026-1
+ 2-22-15:00
+END:VEVENT
+END:VCALENDAR

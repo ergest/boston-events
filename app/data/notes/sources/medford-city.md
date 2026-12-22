@@ -1,2 +1,2 @@
 status: thin
-Only in-window item was a recycling drop-off day (a service).
+December month view fetched; only board meetings, hearings and City Hall closure notices fall in 2026-12-21..2027-01-20

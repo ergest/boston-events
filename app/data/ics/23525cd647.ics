@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:23525cd647@boston-events
+DTSTAMP:20270114T000000Z
+DTSTART;TZID=America/New_York:20270114T180000
+DTEND;TZID=America/New_York:20270114T193000
+SUMMARY:52nd Annual Dr. Martin Luther King Jr. Day Lecture with Cornell Wil
+ liam Brooks (Main)
+LOCATION:Main Library\, Lecture Hall\, 449 Broadway\, Cambridge\, MA 02138
+URL:https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar
+ /2027/01/14/52ndannualdrmartinlutherkingjrdaylecturewithcornellwilliambroo
+ ksmain
+DESCRIPTION:a {\n    text-decoration: none\;\n    color: #464feb\;\n}\ntr t
+ h\, tr td {\n    border: 1px solid #e6e6e6\;\n}\ntr th {\n    background-c
+ olor: #f5f5f5\;\n}\n\n\n\nJoin the Cambridge Public Library for our 52nd A
+ nnual Dr. Martin Luther King Jr. Day Lecture\, featuring keynote speaker C
+ ornell William Brooks\, a distinguished civil rights leader\, scholar\, an
+ d advocate for social justice.\n\nA professor at Harvard Kennedy \n\nhttps
+ ://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar/2027/01
+ /14/52ndannualdrmartinlutherkingjrdaylecturewithcornellwilliambrooksmain
+END:VEVENT
+END:VCALENDAR

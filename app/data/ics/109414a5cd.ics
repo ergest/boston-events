@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:109414a5cd@boston-events
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20270103
+SUMMARY:Places Known and Remembered: An Art Exhibition by Laura Gatzos
+LOCATION:West Roxbury Branch\, Boston\, MA
+URL:https://bpl.bibliocommons.com/v2/events/6af1edbc901b02002cc8904f
+DESCRIPTION:https://bpl.bibliocommons.com/v2/events/6af1edbc901b02002cc8904
+ f
+END:VEVENT
+END:VCALENDAR

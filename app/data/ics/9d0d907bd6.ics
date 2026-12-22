@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9d0d907bd6@boston-events
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Comedy at The 88 Club (Free!) - Boston\, MA
+LOCATION:The 88 Club\, 50 Dalton Street\, Boston\, MA
+URL:https://allevents.in/boston/comedy-at-the-88-club-free-boston-ma/100001
+ 987849205485
+DESCRIPTION:https://allevents.in/boston/comedy-at-the-88-club-free-boston-m
+ a/100001987849205485
+END:VEVENT
+END:VCALENDAR

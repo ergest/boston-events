@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:22ced34c08@boston-events
+DTSTAMP:20270119T000000Z
+DTSTART;TZID=America/New_York:20270119T170000
+DTEND;TZID=America/New_York:20270119T190000
+SUMMARY:Cross-Structured Bookbinding with Grocery Scrap
+LOCATION:Artisan's Asylum\, 96 Holton Street\, Boston\, MA
+URL:https://www.eventbrite.com/e/cross-structured-bookbinding-with-grocery-
+ scrap-tickets-2005484526204
+DESCRIPTION:Have you ever noticed how boring commercially-available sketchb
+ ooks and journals are? Let's customize our own with found materials!\n\nht
+ tps://www.eventbrite.com/e/cross-structured-bookbinding-with-grocery-scrap
+ -tickets-2005484526204
+END:VEVENT
+END:VCALENDAR

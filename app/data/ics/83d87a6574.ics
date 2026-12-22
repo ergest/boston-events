@@ -23,11 +23,11 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:83d87a6574@boston-events
 DTSTAMP:20261231T000000Z
-DTSTART;TZID=America/New_York:20261231T203000
-DTEND;TZID=America/New_York:20261231T223000
+DTSTART;TZID=America/New_York:20261231T200000
+DTEND;TZID=America/New_York:20261231T220000
 SUMMARY:Queeraoke
 LOCATION:The Midway Café\, Southern Neighborhoods\, Boston\, MA
-URL:https://do617.com/events/weekly/thu/queeraoke-night
-DESCRIPTION:Weekly\n\nhttps://do617.com/events/weekly/thu/queeraoke-night
+URL:https://do617.com/events/2026/12/31/queeraoke-tickets
+DESCRIPTION:https://do617.com/events/2026/12/31/queeraoke-tickets
 END:VEVENT
 END:VCALENDAR

@@ -23,8 +23,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:9d30a98eb3@boston-events
 DTSTAMP:20261231T000000Z
-DTSTART;TZID=America/New_York:20261231T210000
-DTEND;TZID=America/New_York:20261231T230000
+DTSTART;TZID=America/New_York:20261231T200000
+DTEND;TZID=America/New_York:20261231T220000
 SUMMARY:Azure Presents: NYE at SoWa Power Station Boston w/ SISTEK
 LOCATION:SoWa Power Station\, 550 Harrison Avenue\, Boston\, MA
 URL:https://www.eventbrite.com/e/azure-presents-nye-at-sowa-power-station-b

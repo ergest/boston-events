@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6ab2d66cc1@boston-events
+DTSTAMP:20270114T000000Z
+DTSTART;TZID=America/New_York:20270114T213000
+DTEND;TZID=America/New_York:20270114T233000
+SUMMARY:Duke Levine & The Super Sweet Sounds Of The 70s Late Show
+LOCATION:Lizard Lounge\, 1667 Massachusetts Avenue\, Cambridge\, MA
+URL:https://www.eventbrite.com/e/duke-levine-the-super-sweet-sounds-of-the-
+ 70s-late-show-tickets-2005725656431
+DESCRIPTION:Duke Levine & The Super Sweet Sound of the 70's Return to the L
+ izard Lounge Jan 14th\n\nhttps://www.eventbrite.com/e/duke-levine-the-supe
+ r-sweet-sounds-of-the-70s-late-show-tickets-2005725656431
+END:VEVENT
+END:VCALENDAR

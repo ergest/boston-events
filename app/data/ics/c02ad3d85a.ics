@@ -24,11 +24,14 @@ BEGIN:VEVENT
 UID:c02ad3d85a@boston-events
 DTSTAMP:20270106T000000Z
 DTSTART;TZID=America/New_York:20270106T150000
-DTEND;TZID=America/New_York:20270106T170000
+DTEND;TZID=America/New_York:20270106T160000
 SUMMARY:Hands-On: Pasta alla Norma
-LOCATION:Eataly Boston\, Back Bay\, Boston\, MA
-URL:https://do617.com/events/2027/1/6/hands-on-pasta-alla-norma-tickets
-DESCRIPTION:https://do617.com/events/2027/1/6/hands-on-pasta-alla-norma-tic
- kets
+LOCATION:Eataly Boston\, 800 Boylston Street\, Boston\, MA
+URL:https://www.eventbrite.com/e/hands-on-pasta-alla-norma-tickets-20023928
+ 44902
+DESCRIPTION:It’s time to get your hands messy! In our hands-on format\, o
+ ur Scuola Chef will guide you through how to prepare Pasta alla Norma.\n\n
+ https://www.eventbrite.com/e/hands-on-pasta-alla-norma-tickets-20023928449
+ 02
 END:VEVENT
 END:VCALENDAR

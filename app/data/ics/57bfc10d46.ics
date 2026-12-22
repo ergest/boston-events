@@ -23,11 +23,12 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:57bfc10d46@boston-events
 DTSTAMP:20270101T000000Z
-DTSTART;TZID=America/New_York:20270101T040000
-DTEND;TZID=America/New_York:20270101T060000
+DTSTART;TZID=America/New_York:20270101T160000
+DTEND;TZID=America/New_York:20270101T180000
 SUMMARY:ZooLights
 LOCATION:Stone Zoo New England\, Greater Boston\, Medford\, MA
-URL:https://do617.com/events/2027/1/1/zoolights-tickets
-DESCRIPTION:https://do617.com/events/2027/1/1/zoolights-tickets
+URL:https://do617.com/events/2026/11/20/zoolights-1792771496
+DESCRIPTION:Runs Nov 20\, 2026 - Jan 3\, 2027\n\nhttps://do617.com/events/2
+ 026/11/20/zoolights-1792771496
 END:VEVENT
 END:VCALENDAR

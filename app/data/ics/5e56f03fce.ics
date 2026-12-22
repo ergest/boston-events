@@ -24,7 +24,7 @@ BEGIN:VEVENT
 UID:5e56f03fce@boston-events
 DTSTAMP:20261226T000000Z
 DTSTART;TZID=America/New_York:20261226T110000
-DTEND;TZID=America/New_York:20261226T130000
+DTEND;TZID=America/New_York:20261226T180000
 SUMMARY:Tea Blending Experience
 LOCATION:Boston Public Market\, Boston\, MA
 URL:https://bostonpublicmarket.org/bpm-events/tea-blending-experience-curio

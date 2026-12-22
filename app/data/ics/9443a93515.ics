@@ -23,15 +23,15 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:9443a93515@boston-events
 DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20261221T180000
-DTEND;TZID=America/New_York:20261221T193000
+DTSTART;TZID=America/New_York:20261221T200000
+DTEND;TZID=America/New_York:20261221T213000
 SUMMARY:The Nutcracker Suite at The Greatest Bar | Boston's Holiday Pop-Up
 LOCATION:The Greatest Bar\, 262 Friend Street\, Boston\, MA
 URL:https://www.eventbrite.com/e/the-nutcracker-suite-at-the-greatest-bar-b
- ostons-holiday-pop-up-tickets-2004091289997
+ ostons-holiday-pop-up-tickets-2004091291000
 DESCRIPTION:Step into The Nutcracker Suite at The Greatest Bar for festive 
  cocktails\, holiday décor\, photo ops\, and Christmas magic!\n\nhttps://w
  ww.eventbrite.com/e/the-nutcracker-suite-at-the-greatest-bar-bostons-holid
- ay-pop-up-tickets-2004091289997
+ ay-pop-up-tickets-2004091291000
 END:VEVENT
 END:VCALENDAR

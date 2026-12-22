@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b7d278c730@boston-events
+DTSTAMP:20270113T000000Z
+DTSTART;TZID=America/New_York:20270113T130000
+DTEND;TZID=America/New_York:20270113T143000
+SUMMARY:An Activist Toolbox for Fighting Misinformation
+LOCATION:Building 14\, S-130 (The Nexus)\, Cambridge\, MA
+URL:https://calendar.mit.edu/event/an-activist-toolbox-for-fighting-misinfo
+ rmation-4261
+DESCRIPTION:Whether it's fake news or AI hallucinations\, mis/disinformatio
+ n is more prevalent than ever in our current information landscape. In thi
+ s workshop\, we'll discuss the origins of misinformation and how to spot i
+ t in the wild before creating a "misinformation-countering toolbox" -- a s
+ eries of strategies you can use to combat mis/disinformation in your perso
+ nal and professional life. Leave this works\n\nhttps://calendar.mit.edu/ev
+ ent/an-activist-toolbox-for-fighting-misinformation-4261
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:54698987c3@boston-events
+DTSTAMP:20270113T000000Z
+DTSTART;TZID=America/New_York:20270113T163000
+DTEND;TZID=America/New_York:20270113T180000
+SUMMARY:Community Supper (Central Square)
+LOCATION:Central Square Branch\, 45 Pearl St.\, Cambridge\, MA 02139
+URL:https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar
+ /2027/01/13/communitysuppercentralsquare
+DESCRIPTION:Join your neighbors at the Central Square Library for a winter 
+ community supper. We’ll have food and community to share with plenty of 
+ time for folks heading to the Warming Center.\n\nGuests are welcome to bri
+ ng food to share. First come\, first served. \n For more information - htt
+ ps://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar/2027/
+ 01/13/communitysuppercentralsquare\n\nhttps://www.cambridgema.gov/Departme
+ nts/cambridgepubliclibrary/calendar/2027/01/13/communitysuppercentralsquar
+ e
+END:VEVENT
+END:VCALENDAR

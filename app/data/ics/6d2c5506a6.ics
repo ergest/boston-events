@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6d2c5506a6@boston-events
+DTSTAMP:20270114T000000Z
+DTSTART;TZID=America/New_York:20270114T190000
+DTEND;TZID=America/New_York:20270114T210000
+SUMMARY:Readin' Schemin' Night: Plan Your 2027 TBR @ SQBG
+LOCATION:Side Quest Books & Games\, 1 Bow Market Way\, Somerville\, MA
+URL:https://www.eventbrite.com/e/readin-schemin-night-plan-your-2027-tbr-sq
+ bg-tickets-2006817027752
+DESCRIPTION:Prep your reading journal\, pick your most anticipated reads\, 
+ and peruse the reading challenges on Storygraph!\n\nhttps://www.eventbrite
+ .com/e/readin-schemin-night-plan-your-2027-tbr-sqbg-tickets-2006817027752
+END:VEVENT
+END:VCALENDAR

@@ -1,400 +1,114 @@
 # Merge
 
-3051 raw → 3051 valid → 2659 after dedupe; 392 flagged.
+2721 raw → 2721 valid → 2611 after dedupe; 357 flagged.
 
-- Merged duplicate "Holiday Open House" (2026-12-11, Cambridge) from artsboston and boston-calendar
-- Merged duplicate "Film Screening: Three Wishes for Cinderella" (2026-12-11, Boston) from artsboston and boston-calendar
-- Merged duplicate "Arts at the Armory Spotlight Series Presents Tito Puente Jr." (2026-12-11, Somerville) from artsboston and boston-calendar
-- Merged duplicate "Charles Dickens' "A Christmas Carol"" (2026-12-11, Boston) from boch-center and boston-calendar
-- Merged duplicate "Kiniwe" (2026-12-11, Medford) from artsboston and boston-calendar
-- Merged duplicate "Anthony Williams' "Urban Nutcracker"" (2026-12-12, Boston) from boch-center and bostoncentral
-- Merged duplicate "Cultural Survival Bazaar" (2026-12-12, Boston) from allevents-boston and bostoncentral
-- Merged duplicate "Anthony Williams' Urban Nutcracker" (2026-12-12, Boston) from boch-center and bostoncentral
-- Merged duplicate "Commonwealth Ave and Copley Walk" (2026-12-12, Boston) from boston-gov and bostoncentral
-- Merged duplicate "2026 Holiday Pops Kids' Matinee" (2026-12-12, Boston) from bostoncentral and bso
-- Merged duplicate "MYCORRHIZA Unseen Connections opening reception" (2026-12-11, Cambridge) from boston-calendar and cambridge-city
-- Merged duplicate "Canal District Kendall Winter Market" (2026-12-12, Cambridge) from bostoncentral and cambridge-tourism
-- Merged duplicate "Harvard Square Holiday Fair" (2026-12-12, Cambridge) from bostoncentral and cambridge-tourism
-- Merged duplicate "Jeff Jam Sing-along" (2026-12-13, Boston) from boston-public-market and do617-2
-- Merged duplicate "Holiday Pop-Up Market" (2026-12-13, Boston) from boston-public-market and do617-2
-- Merged duplicate "Gingerbread House Making Party" (2026-12-14, Boston) from boston-public-market and do617-2
-- Merged duplicate "Room for Milk? with George Howell Coffee" (2026-12-15, Boston) from boston-public-market and do617-3
-- Merged duplicate "A Tree For Boston" (2026-12-15, Boston) from boston-gov and do617-3
-- Merged duplicate "Blue Man Group – A New Holiday Surprise" (2026-12-15, Boston) from boch-center and do617-3
-- Merged duplicate "Midday Munchies" (2026-12-16, Boston) from boston-public-market and do617-3
-- Merged duplicate "Boston Celtics vs. Washington Wizards" (2026-12-16, Boston) from allevents-boston and do617-3
-- Merged duplicate "Kids Activity Hour" (2026-12-17, Boston) from boston-public-market and do617-4
-- Merged duplicate "A Tree For Boston" (2026-12-17, Boston) from boston-gov and do617-4
-- Merged duplicate "Winter Exhibitions Opening Reception" (2026-12-17, Boston) from boston-gov and do617-4
-- Merged duplicate "Boston Bruins vs. St. Louis Blues" (2026-12-17, Boston) from allevents-boston and do617-4
-- Merged duplicate "Boston Public Market Tour" (2026-12-18, Boston) from boston-public-market and do617-4
-- Merged duplicate "Festive Fridays at J.P. Licks" (2026-12-18, Somerville) from assembly-row and do617-4
-- Merged duplicate "Boston Celtics vs. Utah Jazz" (2026-12-18, Boston) from allevents-boston and do617-4
-- Merged duplicate "Holiday Pop-Up Market" (2026-12-19, Boston) from boston-public-market and do617-5
-- Merged duplicate "Jeff Jam Sing-along" (2026-12-20, Boston) from boston-public-market and do617-5
-- Merged duplicate "Boston Bruins vs. Philadelphia Flyers" (2026-12-20, Boston) from allevents-boston and do617-5
-- Merged duplicate "Boston Celtics vs. Detroit Pistons" (2026-12-20, Boston) from allevents-boston and do617-5
-- Merged duplicate "Holiday Pop-Up Market" (2026-12-22, Boston) from boston-public-market and do617-6
-- Merged duplicate "Kids Activity Hour" (2026-12-24, Boston) from boston-public-market and do617-6
-- Merged duplicate "Boston Public Market Tour" (2026-12-25, Boston) from boston-public-market and do617-6
-- Merged duplicate "Boston Celtics vs. Miami Heat" (2026-12-25, Boston) from allevents-boston and do617-6
-- Merged duplicate "Merry Christmas" (2026-12-25, Boston) from do617-6 and do617-6
-- Merged duplicate "Shen Yun" (2026-12-26, Boston) from boch-center and do617-6
-- Merged duplicate "Winter Music Garden: Puppets and Song by MassOpera" (2026-12-29, Boston) from boston-public-market and do617-7
-- Merged duplicate "Boston Public Market Tour" (2027-01-01, Boston) from boston-public-market and do617-7
-- Merged duplicate "Ruckus!" (2026-12-11, Boston) from boston-calendar and do617
-- Merged duplicate "Boston Public Market Tour" (2026-12-11, Boston) from boston-public-market and do617
-- Merged duplicate "NUTCRACKER! Magical Christmas Ballet" (2026-12-11, Boston) from boston-calendar and do617
-- Merged duplicate "Comedy at Bill's Bar" (2026-12-11, Boston) from boston-calendar and do617
-- Merged duplicate "Mighty Squirrel Fenway Holiday Show!" (2026-12-11, Boston) from boston-calendar and do617
-- Merged duplicate "Somerville Winter Farmers Market" (2026-12-12, Somerville) from bostoncentral and do617
-- Merged duplicate "Cultural Survival Bazaar" (2026-12-12, Boston) from allevents-boston and do617
-- Merged duplicate "The Airborne Comedians" (2026-12-12, Brookline) from bostoncentral and do617
-- Merged duplicate "Canal District Kendall Winter Market" (2026-12-12, Cambridge) from cambridge-tourism and do617
-- Merged duplicate "Holiday Pop-Up Market" (2026-12-12, Boston) from boston-public-market and do617
-- Merged duplicate "Vintage Winter Wonderland" (2026-12-12, Boston) from bostoncentral and do617
-- Merged duplicate "Boston Bruins vs. New Jersey Devils" (2026-12-12, Boston) from allevents-boston and do617
-- Merged duplicate "Commonwealth Ave and Copley Walk" (2026-12-12, Boston) from boston-gov and do617
-- Merged duplicate "Candlelight Carols" (2026-12-12, Boston) from bostoncentral and do617
-- Merged duplicate "Anthony Williams' Urban Nutcracker" (2026-12-12, Boston) from boch-center and do617
-- Merged duplicate "NieR: Orchestra Concert 12026 [YoRHa]" (2026-12-12, Boston) from boch-center and do617
-- Merged duplicate "The 8-Bit Big Band: The Great Video Game Songbook" (2026-12-12, Boston) from bostoncentral and do617
-- Merged duplicate "GIRLS NIGHT OUT: Sleigh All Night" (2026-12-11, Boston) from boston-calendar and eventbrite-boston-2
-- Merged duplicate "Seaport Holiday Stroll" (2026-12-12, Boston) from do617 and eventbrite-boston-2
-- Merged duplicate "Clamb "Quiche Mountain"  Release w/Targus Targus and Digital Awareness" (2026-12-12, Cambridge) from do617 and eventbrite-boston-2
-- Merged duplicate "DJ SPADE AT THE GRAND SATURDAYS" (2026-12-12, Boston) from allevents-boston and eventbrite-boston-2
-- Merged duplicate "Winter Exhibitions Opening Reception" (2026-12-17, Boston) from boston-gov and eventbrite-boston-2
-- Merged duplicate "Jake Manzi/Lux Deluxe" (2026-12-17, Cambridge) from do617-4 and eventbrite-boston-2
-- Merged duplicate "Christmas Eve at Reunion BBQ Holiday Buffet & Community Table" (2026-12-24, Boston) from do617-6 and eventbrite-boston-2
-- Merged duplicate "Christmas Eve After Dark with DJ Ballack" (2026-12-24, Boston) from do617-6 and eventbrite-boston-2
-- Merged duplicate "Boston New Year's Eve Party 2027 | #1 NYE Bar Crawl | The Countdown Crawl" (2026-12-31, Boston) from allevents-boston and eventbrite-boston-2
-- Merged duplicate "New Year's Eve 2027 - ALL ACCESS Bar Crawl - Faneuil Hall  & TD Garden" (2026-12-31, Boston) from allevents-boston and eventbrite-boston-2
-- Merged duplicate "EL BONCHE’S CUBAN FRIDAY NIGHT - LAST EVENT OF THE YEAR!" (2026-12-11, Cambridge) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "THE ULTIMATE END OF SEMESTER SEND OFF @ ROYALE -  18+ | 21" (2026-12-11, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "GIRLS NIGHT OUT: Sleigh All Night" (2026-12-11, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "Congreso de Damas: Mujer Tu Vales Más 2026!" (2026-12-12, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "Art & Longevity: A Morning at the Museum with Longevity Cities" (2026-12-12, Cambridge) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "Seaport Holiday Stroll" (2026-12-12, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "GRAND SPIRITS TASTING AT BULLY BOY DISTILLERS SATURDAY 12/12" (2026-12-12, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "Official Cambridge Holiday  Bar Crawl" (2026-12-12, Cambridge) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "劍橋合唱團 2026 冬季音樂會《星穹輝熠》| CCCS 2026 Winter Concert: Warm Starry Dome" (2026-12-12, Cambridge) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "The Trials of Atlas" (2026-12-12, Cambridge) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "Christmas in Word and Song 2026" (2026-12-12, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "Candlelight Carols Dec 12 7pm" (2026-12-12, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "That's a Wrap!" (2026-12-12, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "Kendall Seasonal Wine Preview: Tasting Extravaganza!" (2026-12-12, Cambridge) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "Premiere Series: Oysters, Bubbly, and Caviar" (2026-12-12, Cambridge) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "Back Sacadas – 8-Week Pre-Advanced Argentine Tango Course! | Sundays 11am" (2026-12-13, Malden) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "Sunday Run at Medford Brewing Company" (2026-12-13, Medford) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "Taylor Swift Era's Tour Watch Party Brunch All Ages Boston" (2026-12-13, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "Boston Meets Goa - Journey To Moksha (FREE - Goa Psytrance Night)" (2026-12-13, Cambridge) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "Commonwealth Seminar Supporter & Partner "Thank You" Homecoming Reception" (2026-12-14, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "The Ugly Sweater - Mahj & Mingle" (2026-12-16, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "2026 Annual Member Meeting & Industry Networking Reception" (2026-12-17, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "THE SPIRIT OF CHRISTMAS PAST: FOUR CENTURIES OF CHRISTMAS IN AMERICA" (2026-12-17, Somerville) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "Antonio Brown Comedy Show" (2026-12-18, Cambridge) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "METROPOLIS with Live Electronic Music" (2026-12-18, Somerville) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "The EXTRA CHAIR Project" (2026-12-19, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "2027 3D Vision Board Party with Tarot & Aura Photography" (2026-12-19, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "Christmas Eve at Reunion BBQ Holiday Buffet & Community Table" (2026-12-24, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "New England Winter Gala 2026: Ginuwine + Funk Flex | Sat, Dec. 26 at Royale" (2026-12-26, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "Untidy 20th anniversary show feat. Hallway" (2026-12-30, Cambridge) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "30+ Back Bay Ball: New Years Eve  at Westin Copley Grand Ballroom" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "Boston New Years Eve 2027 at Westin Copley: Boston Resolution Ball (21+)" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "New Year's Eve 2027 - ALL ACCESS Bar Crawl - Faneuil Hall  & TD Garden" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "A Midnight STRIKE at URBAN WILD - New Year's Eve 2027" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "Boston New Years Eve Party | 30+ Back Bay Ball 2026-2027" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "A MIDNIGHT STRIKE @ URBAN WILD | BOSTON NEW YEARS EVE 2027 | CAMBRIDGE" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "Central Wharf Co - New Years Eve 2027 - All Access Bar Crawl" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "NIGHT IN VEGAS @ THE W HOTEL | BOSTON NEW YEARS EVE 2027 | THEATER DISTRICT" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "BOOTS & BUBBLY @ OFF THE RAILS | BOSTON NYE YEARS EVE 2027 | DOWNTOWN" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "HOTEL LOBBY @ THE GALLERY (W HOTEL) | BOSTON NEW YEARS EVE 2027" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "HUE YEAR'S EVE: NYE 2027 CELEBRATION" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "THE GREEN DRAGON - New Years Eve 2027 - (Faneuil Hall)" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "Ring in The New Year  at The Bell in Hand 2027!" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "Midnight in Glamour | New Year’s Eve at Reunion After Dark" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "Speaker Series:  The Artists Of ECTOMIES: Constructing The Body" (2027-01-04, Boston) from eventbrite-boston-2 and eventbrite-boston-3
-- Merged duplicate "EL BONCHE’S CUBAN FRIDAY NIGHT - LAST EVENT OF THE YEAR!" (2026-12-11, Cambridge) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "R&B Night @ Reunion After Dark (21+)" (2026-12-11, Boston) from boston-calendar and eventbrite-boston-4
-- Merged duplicate "4th Annual Black Business Holiday Marketplace in Harvard Square- FREE!" (2026-12-12, Cambridge) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "GRAND SPIRITS TASTING AT BULLY BOY DISTILLERS SATURDAY 12/12" (2026-12-12, Boston) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "Official Cambridge Holiday  Bar Crawl" (2026-12-12, Cambridge) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "Christmas in Word and Song 2026" (2026-12-12, Boston) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "That's a Wrap!" (2026-12-12, Boston) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "Dante Alighieri Christmas Party" (2026-12-12, Cambridge) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "Kendall Seasonal Wine Preview: Tasting Extravaganza!" (2026-12-12, Cambridge) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "Premiere Series: Oysters, Bubbly, and Caviar" (2026-12-12, Cambridge) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "Fashionably Late: Boston Fashion Nights" (2026-12-17, Boston) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "Boogie Wonderland at Howl at the Moon Boston" (2026-12-18, Boston) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "Breakfast with Santa - Boston Marriott Long Wharf 12/19/2026" (2026-12-19, Boston) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "MATZOBALL® BOSTON XMAS EVE ages 21-49 December 24, 2026" (2026-12-24, Boston) from allevents-boston and eventbrite-boston-4
-- Merged duplicate "New England Winter Gala 2026: Ginuwine + Funk Flex | Sat, Dec. 26 at Royale" (2026-12-26, Boston) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "SWINGERS - New Years Eve 2027 - Mini Golf & Arcade + All Access Bar Crawl" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "Boston New Years Eve Party | The Resolution Ball 2026–2027" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "Boston New Years Eve 2027 at Westin Copley: Boston Resolution Ball (21+)" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "Boston New Years Eve Party | 30+ Back Bay Ball 2026-2027" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "Central Wharf Co - New Years Eve 2027 - All Access Bar Crawl" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "30+ Back Bay Ball: New Years Eve  at Westin Copley Grand Ballroom" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "Off the Rails Boston - A New Years Eve Experience - Crawl Check In Location" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "A Midnight STRIKE at URBAN WILD - New Year's Eve 2027" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "New Year's Eve 2027 - ALL ACCESS Bar Crawl - Faneuil Hall  & TD Garden" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "BOSTON NEW YEARS EVE 2027 ANNUAL BAR CRAWL | FANEUIL HALL & TD GARDEN" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "NIGHT IN VEGAS @ THE W HOTEL | BOSTON NEW YEARS EVE 2027 | THEATER DISTRICT" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "BOOTS & BUBBLY @ OFF THE RAILS | BOSTON NYE YEARS EVE 2027 | DOWNTOWN" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "HUE YEAR'S EVE: NYE 2027 CELEBRATION" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "Ring in The New Year  at The Bell in Hand 2027!" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "FENWAY 3 WAY CRAWL | BOSTON NEW YEARS EVE 2027 | FENWAY" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "Boston Harbor Fireworks Boat Party (Exclusive/Limited Capacity)" (2026-12-31, Boston) from allevents-boston and eventbrite-boston-4
-- Merged duplicate "D16 Midnight Masquerade - NYE 2026" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "NEW YEARS EVE 2027 @ MIGHTY SQUIRREL TAPROOM & KITCHEN | BOSTON FENWAY" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "Midnight in Glamour | New Year’s Eve at Reunion After Dark" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-4
-- Merged duplicate "Holiday Party Payment" (2026-12-11, Boston) from eventbrite-boston-3 and eventbrite-boston-5
-- Merged duplicate "2026 GABC Holiday Gala" (2026-12-11, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "Chill and Vibe Night" (2026-12-11, Cambridge) from eventbrite-boston-3 and eventbrite-boston-5
-- Merged duplicate "EL BONCHE’S CUBAN FRIDAY NIGHT - LAST EVENT OF THE YEAR!" (2026-12-11, Cambridge) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "THE ULTIMATE END OF SEMESTER SEND OFF @ ROYALE -  18+ | 21" (2026-12-11, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "GIRLS NIGHT OUT: Sleigh All Night" (2026-12-11, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "R&B Night @ Reunion After Dark (21+)" (2026-12-11, Boston) from eventbrite-boston-4 and eventbrite-boston-5
-- Merged duplicate "BAD SOCA: Naughty List Edition" (2026-12-11, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "Congreso de Damas: Mujer Tu Vales Más 2026!" (2026-12-12, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "4th Annual Black Business Holiday Marketplace in Harvard Square- FREE!" (2026-12-12, Cambridge) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "History within Photography with Bill Rosauer - Leica Store Boston" (2026-12-12, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "GRAND SPIRITS TASTING AT BULLY BOY DISTILLERS SATURDAY 12/12" (2026-12-12, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "Seaport Holiday Stroll" (2026-12-12, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "Official Cambridge Holiday  Bar Crawl" (2026-12-12, Cambridge) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "The Trials of Atlas" (2026-12-12, Cambridge) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "Christmas in Word and Song 2026" (2026-12-12, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "2026  Peter Mayer  Benefit Concert & Nonprofit Showcase" (2026-12-12, Cambridge) from do617 and eventbrite-boston-5
-- Merged duplicate "Dante Alighieri Christmas Party" (2026-12-12, Cambridge) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "Candlelight Carols Dec 12 7pm" (2026-12-12, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "That's a Wrap!" (2026-12-12, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "Kendall Seasonal Wine Preview: Tasting Extravaganza!" (2026-12-12, Cambridge) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "Frozen Jr" (2026-12-12, Medford) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "Premiere Series: Oysters, Bubbly, and Caviar" (2026-12-12, Cambridge) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "An Evening in Haiti" (2026-12-12, Boston) from bostoncentral and eventbrite-boston-5
-- Merged duplicate "DJ SPADE AT THE GRAND SATURDAYS" (2026-12-12, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "FERAL 360 - MANGO AND GINGER  ☆ The Iconic Brazilian DJ Duo Is Coming!" (2026-12-12, Boston) from do617 and eventbrite-boston-5
-- Merged duplicate "Seaport Smalls" (2026-12-13, Boston) from do617-2 and eventbrite-boston-5
-- Merged duplicate "Back Sacadas – 8-Week Pre-Advanced Argentine Tango Course! | Sundays 11am" (2026-12-13, Malden) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "Gingerbread House Building at Aeronaut" (2026-12-13, Somerville) from eventbrite-boston-4 and eventbrite-boston-5
-- Merged duplicate "SOLSTICE 2026" (2026-12-13, Cambridge) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "Commonwealth Seminar Supporter & Partner "Thank You" Homecoming Reception" (2026-12-14, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "I2SL New England – 2026 Conference Poster Session" (2026-12-16, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "The Ugly Sweater - Mahj & Mingle" (2026-12-16, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "2026 Annual Member Meeting & Industry Networking Reception" (2026-12-17, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "Winter Exhibitions Opening Reception" (2026-12-17, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "Fashionably Late: Boston Fashion Nights" (2026-12-17, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "METROPOLIS with Live Electronic Music" (2026-12-18, Somerville) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "Antonio Brown Comedy Show" (2026-12-18, Cambridge) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "Breakfast with Santa - Boston Marriott Long Wharf 12/19/2026" (2026-12-19, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "2027 3D Vision Board Party with Tarot & Aura Photography" (2026-12-19, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "Christmas Eve at Reunion BBQ Holiday Buffet & Community Table" (2026-12-24, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "MATZOBALL® BOSTON XMAS EVE ages 21-49 December 24, 2026" (2026-12-24, Boston) from eventbrite-boston-4 and eventbrite-boston-5
-- Merged duplicate "Christmas Eve After Dark with DJ Ballack" (2026-12-24, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "Boston Artisan Market" (2026-12-25, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "New England Winter Gala 2026: Ginuwine + Funk Flex | Sat, Dec. 26 at Royale" (2026-12-26, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "KIZONPA TO THE WORLD" (2026-12-26, Boston) from eventbrite-boston-3 and eventbrite-boston-5
-- Merged duplicate "Untidy 20th anniversary show feat. Hallway" (2026-12-30, Cambridge) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "SWINGERS - New Years Eve 2027 - Mini Golf & Arcade + All Access Bar Crawl" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "Boston  New Years Eve Bar Crawl 2026" (2026-12-31, Boston) from eventbrite-boston-4 and eventbrite-boston-5
-- Merged duplicate "Cambridge New Years Eve Bar Crawl 2027" (2026-12-31, Cambridge) from eventbrite-boston-4 and eventbrite-boston-5
-- Merged duplicate "Boston New Years Eve Party | The Resolution Ball 2026–2027" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "Boston New Years Eve Party | 30+ Back Bay Ball 2026-2027" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "BOSTON NEW YEARS EVE 2027 ANNUAL BAR CRAWL | FANEUIL HALL & TD GARDEN" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "30+ Back Bay Ball: New Years Eve  at Westin Copley Grand Ballroom" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "Boston New Years Eve 2027 at Westin Copley: Boston Resolution Ball (21+)" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "A Midnight STRIKE at URBAN WILD - New Year's Eve 2027" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "New Year's Eve 2027 - ALL ACCESS Bar Crawl - Faneuil Hall  & TD Garden" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "A MIDNIGHT STRIKE @ URBAN WILD | BOSTON NEW YEARS EVE 2027 | CAMBRIDGE" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "Central Wharf Co - New Years Eve 2027 - All Access Bar Crawl" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "NYE 2027 at Howl at the Moon Boston" (2026-12-31, Boston) from eventbrite-boston-4 and eventbrite-boston-5
-- Merged duplicate "Off the Rails Boston - A New Years Eve Experience - Crawl Check In Location" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "NEW YEARS EVE 2027 @ CENTRAL WHARF CO | BOSTON FANEUIL HALL" (2026-12-31, Boston) from eventbrite-boston-4 and eventbrite-boston-5
-- Merged duplicate "Boston New Year's Eve Party 2027 | #1 NYE Bar Crawl | The Countdown Crawl" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "NIGHT IN VEGAS @ THE W HOTEL | BOSTON NEW YEARS EVE 2027 | THEATER DISTRICT" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "BOOTS & BUBBLY @ OFF THE RAILS | BOSTON NYE YEARS EVE 2027 | DOWNTOWN" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "HOTEL LOBBY @ THE GALLERY (W HOTEL) | BOSTON NEW YEARS EVE 2027" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "NEW YEARS EVE 2027 @ GREEN DRAGON TAVERN | BOSTON FANEUIL HALL" (2026-12-31, Boston) from eventbrite-boston-4 and eventbrite-boston-5
-- Merged duplicate "HUE YEAR'S EVE: NYE 2027 CELEBRATION" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "THE GREEN DRAGON - New Years Eve 2027 - (Faneuil Hall)" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "Mighty Squirrel Fenway's New Years Eve Party!" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "Coogan's NYE 2026" (2026-12-31, Boston) from eventbrite-boston-4 and eventbrite-boston-5
-- Merged duplicate "Boston New Year's Eve 2027 @ The Envoy Rooftop" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "Ring in The New Year  at The Bell in Hand 2027!" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "NEW YEARS EVE 2027 @ MIGHTY SQUIRREL TAPROOM & KITCHEN | BOSTON FENWAY" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "Midnight in Glamour | New Year’s Eve at Reunion After Dark" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "Midnight in Stereo | NYE Party at Lou's" (2026-12-31, Cambridge) from eventbrite-boston-4 and eventbrite-boston-5
-- Merged duplicate "NEW YEARS EVE 2027 @ CITRUS & SALT | BOSTON SEAPORT" (2026-12-31, Boston) from eventbrite-boston-4 and eventbrite-boston-5
-- Merged duplicate "✨ Move, Manifest & Make Space ✨" (2027-01-10, Somerville) from eventbrite-boston-2 and eventbrite-boston-5
-- Merged duplicate "January 10th, 2027- Drag Me To Bunch @ Carrie Nation" (2027-01-10, Boston) from eventbrite-boston-4 and eventbrite-boston-5
-- Merged duplicate "2026 GABC Holiday Gala" (2026-12-11, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "Holiday Gala featuring The Electric Soul Band" (2026-12-11, Cambridge) from eventbrite-boston-5 and eventbrite-boston
-- Merged duplicate "EL BONCHE’S CUBAN FRIDAY NIGHT - LAST EVENT OF THE YEAR!" (2026-12-11, Cambridge) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "THE ULTIMATE END OF SEMESTER SEND OFF @ ROYALE -  18+ | 21" (2026-12-11, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "GIRLS NIGHT OUT: Sleigh All Night" (2026-12-11, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "R&B Night @ Reunion After Dark (21+)" (2026-12-11, Boston) from eventbrite-boston-4 and eventbrite-boston
-- Merged duplicate "Congreso de Damas: Mujer Tu Vales Más 2026!" (2026-12-12, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "4th Annual Black Business Holiday Marketplace in Harvard Square- FREE!" (2026-12-12, Cambridge) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "History within Photography with Bill Rosauer - Leica Store Boston" (2026-12-12, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "History of Boston Through Paintings | Art Tour" (2026-12-12, Boston) from eventbrite-boston-5 and eventbrite-boston
-- Merged duplicate "GRAND SPIRITS TASTING AT BULLY BOY DISTILLERS SATURDAY 12/12" (2026-12-12, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "Official Cambridge Holiday  Bar Crawl" (2026-12-12, Cambridge) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "劍橋合唱團 2026 冬季音樂會《星穹輝熠》| CCCS 2026 Winter Concert: Warm Starry Dome" (2026-12-12, Cambridge) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "From Strangers to Neighbors" (2026-12-12, Malden) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "A Charlie Brown Christmas Concert (December 12, 13, and 20)" (2026-12-12, Boston) from allevents-boston and eventbrite-boston
-- Merged duplicate "Candlelight Carols Dec 12 4pm" (2026-12-12, Boston) from eventbrite-boston-5 and eventbrite-boston
-- Merged duplicate "Christmas in Word and Song 2026" (2026-12-12, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "The Trials of Atlas" (2026-12-12, Cambridge) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "Dante Alighieri Christmas Party" (2026-12-12, Cambridge) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "Candlelight Carols Dec 12 7pm" (2026-12-12, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "That's a Wrap!" (2026-12-12, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "Kendall Seasonal Wine Preview: Tasting Extravaganza!" (2026-12-12, Cambridge) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "Merry & Macabre: Tales of Victorian Holiday Horror" (2026-12-12, Boston) from do617 and eventbrite-boston
-- Merged duplicate "Premiere Series: Oysters, Bubbly, and Caviar" (2026-12-12, Cambridge) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "DJ SPADE AT THE GRAND SATURDAYS" (2026-12-12, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "Back Sacadas – 8-Week Pre-Advanced Argentine Tango Course! | Sundays 11am" (2026-12-13, Malden) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "Sunday Run at Medford Brewing Company" (2026-12-13, Medford) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "December 13th,  2026 - Drag Me To Bunch @ Carrie Nation" (2026-12-13, Boston) from eventbrite-boston-5 and eventbrite-boston
-- Merged duplicate "Taylor Swift Era's Tour Watch Party Brunch All Ages Boston" (2026-12-13, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "Gingerbread House Building at Aeronaut" (2026-12-13, Somerville) from eventbrite-boston-4 and eventbrite-boston
-- Merged duplicate "Speed Dating In Cambridge! Ages 30-42, 1 Drink Included" (2026-12-13, Cambridge) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "Little Mania Wrestling: Big Action, Tiny Wrestlers! Medford, MA!" (2026-12-13, Medford) from eventbrite-boston-4 and eventbrite-boston
-- Merged duplicate "Boston Meets Goa - Journey To Moksha (FREE - Goa Psytrance Night)" (2026-12-13, Cambridge) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "SOLSTICE 2026" (2026-12-13, Cambridge) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "Newtowne School Tours" (2026-12-15, Cambridge) from eventbrite-boston-5 and eventbrite-boston
-- Merged duplicate "I2SL New England – 2026 Conference Poster Session" (2026-12-16, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "2026 Annual Member Meeting & Industry Networking Reception" (2026-12-17, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "Learn Argentine Tango and build new friendships! - 8 weeks Beginner course" (2026-12-17, Malden) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "Roll'n Punches Comedy Show 12.17.26" (2026-12-17, Boston) from eventbrite-boston-3 and eventbrite-boston
-- Merged duplicate "Fashionably Late: Boston Fashion Nights" (2026-12-17, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "Opening Reception: Ectomies - Constructing the Body" (2026-12-18, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "Boogie Wonderland at Howl at the Moon Boston" (2026-12-18, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "METROPOLIS with Live Electronic Music" (2026-12-18, Somerville) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "Breakfast with Santa - Boston Marriott Long Wharf 12/19/2026" (2026-12-19, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "The EXTRA CHAIR Project" (2026-12-19, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "Open Gallery: Ectomies: Constructing The Body" (2026-12-19, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "2027 3D Vision Board Party with Tarot & Aura Photography" (2026-12-19, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "SpeedBoston Dating | Ages 27–42 | Boston’s Speed Dating" (2026-12-19, Cambridge) from eventbrite-boston-5 and eventbrite-boston
-- Merged duplicate "12/21 Dani's Queer Bar" (2026-12-21, Boston) from eventbrite-boston-4 and eventbrite-boston
-- Merged duplicate "Christmas Eve at Reunion BBQ Holiday Buffet & Community Table" (2026-12-24, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "Boston Artisan Market" (2026-12-25, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "New England Winter Gala 2026: Ginuwine + Funk Flex | Sat, Dec. 26 at Royale" (2026-12-26, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "Untidy 20th anniversary show feat. Hallway" (2026-12-30, Cambridge) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "SWINGERS - New Years Eve 2027 - Mini Golf & Arcade + All Access Bar Crawl" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "BOSTON NEW YEARS EVE 2027 ANNUAL BAR CRAWL | FANEUIL HALL & TD GARDEN" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "A MIDNIGHT STRIKE @ URBAN WILD | BOSTON NEW YEARS EVE 2027 | CAMBRIDGE" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "Central Wharf Co - New Years Eve 2027 - All Access Bar Crawl" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "New Year's Eve 2027 - ALL ACCESS Bar Crawl - Faneuil Hall  & TD Garden" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "Off the Rails Boston - A New Years Eve Experience - Crawl Check In Location" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "A Midnight STRIKE at URBAN WILD - New Year's Eve 2027" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "NEW YEARS EVE 2027 @ CENTRAL WHARF CO | BOSTON FANEUIL HALL" (2026-12-31, Boston) from eventbrite-boston-4 and eventbrite-boston
-- Merged duplicate "Boston New Years Eve Party | The Resolution Ball 2026–2027" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "Boston New Year's Eve Party 2027 | #1 NYE Bar Crawl | The Countdown Crawl" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "Boston New Years Eve Party | 30+ Back Bay Ball 2026-2027" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "30+ Back Bay Ball: New Years Eve  at Westin Copley Grand Ballroom" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "Boston New Years Eve 2027 at Westin Copley: Boston Resolution Ball (21+)" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "NEW YEARS EVE 2027 @ ICON NIGHTCLUB | BOSTON DOWNTOWN" (2026-12-31, Boston) from eventbrite-boston-5 and eventbrite-boston
-- Merged duplicate "HUE YEAR'S EVE: NYE 2027 CELEBRATION" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "THE GREEN DRAGON - New Years Eve 2027 - (Faneuil Hall)" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "NEW YEARS EVE 2027 @ MIGHTY SQUIRREL TAPROOM & KITCHEN | BOSTON FENWAY" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "Midnight in Glamour | New Year’s Eve at Reunion After Dark" (2026-12-31, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "Comedy at Bill's Bar ($12) - Boston, MA" (2027-01-02, Boston) from do617-7 and eventbrite-boston
-- Merged duplicate "Speaker Series:  The Artists Of ECTOMIES: Constructing The Body" (2027-01-04, Boston) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "✨ Move, Manifest & Make Space ✨" (2027-01-10, Somerville) from eventbrite-boston-2 and eventbrite-boston
-- Merged duplicate "Candlelight: Christmas Carols on Strings" (2026-12-19, Boston) from allevents-boston and fever-boston
-- Merged duplicate "The Greenway Carousel" (2026-12-12, Boston) from bostoncentral and greenway
-- Merged duplicate "Mexodus" (2026-12-11, Cambridge) from do617 and harvard
-- Merged duplicate "Au: Origins Unearthed" (2026-12-12, Cambridge) from cambridge-tourism and harvard
-- Merged duplicate "Collecting Wonders: Tomorrow’s Discoveries" (2026-12-12, Cambridge) from bostoncentral and harvard
-- Merged duplicate "Pop Quiz: 1776" (2026-12-12, Cambridge) from bostoncentral and harvard
-- Merged duplicate "Adia & Clora Snatch Joy" (2026-12-11, Boston) from boston-calendar and huntington
-- Merged duplicate "Steve Way: Make Another Wish" (2026-12-12, Boston) from do617 and huntington
-- Merged duplicate "The Inevitable Return: Exploding Plastic Revisited" (2026-12-11, Boston) from do617 and ica
-- Merged duplicate "Perfect Memory" (2026-12-12, Boston) from do617 and ica
-- Merged duplicate "Perfect Memory" (2026-12-19, Boston) from do617-5 and ica
-- Merged duplicate "Boston Family Days" (2026-12-13, Boston) from do617-2 and ica
-- Merged duplicate "Family ART-trek" (2027-01-10, Boston) from do617-8 and ica
-- Merged duplicate "Online Series: Eyes on Art" (2026-12-15, Boston) from do617-3 and ica
-- Merged duplicate "ICA Free Thursday Night" (2026-12-17, Boston) from do617-4 and ica
-- Merged duplicate "ICA Free Thursday Night" (2027-01-07, Boston) from do617-8 and ica
-- Merged duplicate "Sundance Film Festival Shorts" (2026-12-18, Boston) from do617-4 and ica
-- Merged duplicate "From Strangers to Neighbors" (2026-12-12, Malden) from eventbrite-boston-2 and malden-events
-- Merged duplicate "Conservators in Action" (2026-12-11, Boston) from do617 and mfa
-- Merged duplicate "Boston Stories" (2026-12-11, Boston) from do617 and mfa
-- Merged duplicate "Gallery Highlights" (2026-12-11, Boston) from do617 and mfa
-- Merged duplicate "America at 250" (2026-12-11, Boston) from do617 and mfa
-- Merged duplicate "Millennium Gospel Choir" (2026-12-11, Boston) from do617 and mfa
-- Merged duplicate "Drop-In Art Making" (2026-12-12, Boston) from do617 and mfa
-- Merged duplicate "In-Person Museum Moments: Tour for Visitors with Memory Loss and Their Care Partners" (2026-12-12, Boston) from do617 and mfa
-- Merged duplicate "Conservators in Action" (2026-12-12, Boston) from do617 and mfa
-- Merged duplicate "Beyond the Spectrum Kids" (2026-12-12, Boston) from do617 and mfa
-- Merged duplicate "Discovery Cart" (2026-12-12, Boston) from do617 and mfa
-- Merged duplicate "Boston Stories" (2026-12-12, Boston) from do617 and mfa
-- Merged duplicate "Member Holiday Tea" (2026-12-12, Boston) from do617 and mfa
-- Merged duplicate "Gallery Highlights" (2026-12-12, Boston) from do617 and mfa
-- Merged duplicate "America at 250" (2026-12-12, Boston) from do617 and mfa
-- Merged duplicate "Modern and Contemporary Art" (2026-12-12, Boston) from do617 and mfa
-- Merged duplicate "Millennium Gospel Choir" (2026-12-12, Boston) from do617 and mfa
-- Merged duplicate "Story Hour" (2026-12-13, Boston) from do617-2 and mfa
-- Merged duplicate "Boston Stories" (2026-12-13, Boston) from do617-2 and mfa
-- Merged duplicate "Member Holiday Tea" (2026-12-13, Boston) from do617-2 and mfa
-- Merged duplicate "Gallery Highlights" (2026-12-13, Boston) from do617-2 and mfa
-- Merged duplicate "America at 250" (2026-12-13, Boston) from do617-2 and mfa
-- Merged duplicate "Discovery Cart" (2026-12-14, Boston) from do617-2 and mfa
-- Merged duplicate "Boston Stories" (2026-12-14, Boston) from do617-2 and mfa
-- Merged duplicate "Art Play!" (2026-12-16, Boston) from do617-3 and mfa
-- Merged duplicate "Boston Stories" (2026-12-16, Boston) from do617-3 and mfa
-- Merged duplicate "Gallery Highlights" (2026-12-16, Boston) from do617-3 and mfa
-- Merged duplicate "America at 250" (2026-12-16, Boston) from do617-3 and mfa
-- Merged duplicate "Modern and Contemporary Art" (2026-12-16, Boston) from do617-3 and mfa
-- Merged duplicate "Boston Stories" (2026-12-17, Boston) from do617-4 and mfa
-- Merged duplicate "Gallery Highlights" (2026-12-17, Boston) from do617-4 and mfa
-- Merged duplicate "Conservators in Action" (2026-12-18, Boston) from do617-4 and mfa
-- Merged duplicate "Boston Stories" (2026-12-18, Boston) from do617-4 and mfa
-- Merged duplicate "Gallery Highlights" (2026-12-18, Boston) from do617-4 and mfa
-- Merged duplicate "America at 250" (2026-12-18, Boston) from do617-4 and mfa
-- Merged duplicate "Millennium Gospel Choir" (2026-12-18, Boston) from do617-4 and mfa
-- Merged duplicate "Drop-In Art Making" (2026-12-19, Boston) from do617-5 and mfa
-- Merged duplicate "Beyond the Spectrum Teens" (2026-12-19, Boston) from do617-5 and mfa
-- Merged duplicate "Boston Stories" (2026-12-19, Boston) from do617-5 and mfa
-- Merged duplicate "Discovery Cart" (2026-12-19, Boston) from do617-5 and mfa
-- Merged duplicate "Member Holiday Tea" (2026-12-19, Boston) from do617-5 and mfa
-- Merged duplicate "Gallery Highlights" (2026-12-19, Boston) from do617-5 and mfa
-- Merged duplicate "America at 250" (2026-12-19, Boston) from do617-5 and mfa
-- Merged duplicate "Modern and Contemporary Art" (2026-12-19, Boston) from do617-5 and mfa
-- Merged duplicate "Millennium Gospel Choir" (2026-12-19, Boston) from do617-5 and mfa
-- Merged duplicate "Drop-In Art Making" (2026-12-20, Boston) from do617-5 and mfa
-- Merged duplicate "Member Holiday Tea" (2026-12-20, Boston) from do617-5 and mfa
-- Merged duplicate "Conservators in Action" (2026-12-20, Boston) from do617-5 and mfa
-- Merged duplicate "Discovery Cart" (2026-12-21, Boston) from do617-5 and mfa
-- Merged duplicate "Conservators in Action" (2026-12-21, Boston) from do617-5 and mfa
-- Merged duplicate "Conservators in Action" (2026-12-23, Boston) from do617-6 and mfa
-- Merged duplicate "Boston Stories" (2026-12-23, Boston) from do617-6 and mfa
-- Merged duplicate "Gallery Highlights" (2026-12-23, Boston) from do617-6 and mfa
-- Merged duplicate "America at 250" (2026-12-23, Boston) from do617-6 and mfa
-- Merged duplicate "Modern and Contemporary Art" (2026-12-23, Boston) from do617-6 and mfa
-- Merged duplicate "Boston Stories" (2026-12-24, Boston) from do617-6 and mfa
-- Merged duplicate "Gallery Highlights" (2026-12-24, Boston) from do617-6 and mfa
-- Merged duplicate "America at 250" (2026-12-24, Boston) from do617-6 and mfa
-- Merged duplicate "Modern and Contemporary Art" (2026-12-24, Boston) from do617-6 and mfa
-- Merged duplicate "Drop-In Art Making" (2026-12-28, Boston) from do617-7 and mfa
-- Merged duplicate "Boston Stories" (2026-12-28, Boston) from do617-7 and mfa
-- Merged duplicate "Gallery Highlights" (2026-12-28, Boston) from do617-7 and mfa
-- Merged duplicate "America at 250" (2026-12-28, Boston) from do617-7 and mfa
-- Merged duplicate "Conservators in Action" (2026-12-28, Boston) from do617-7 and mfa
-- Merged duplicate "Drop-In Art Making" (2027-01-02, Boston) from do617-7 and mfa
-- Merged duplicate "Beyond the Spectrum Kids" (2027-01-02, Boston) from do617-7 and mfa
-- Merged duplicate "Drop-In Art Making" (2027-01-03, Boston) from do617-8 and mfa
-- Merged duplicate "The Trials of Atlas" (2026-12-12, Cambridge) from eventbrite-boston-2 and mit
-- Merged duplicate "Lost Weekend Planetarium Experience" (2026-12-11, Boston) from boston-calendar and mos
-- Merged duplicate "Art, Connection, and Wellness (Pipe Cleaner Ornaments)" (2026-12-23, Malden) from malden-events and patch-malden
-- Merged duplicate "Arts at the Armory Spotlight Series Presents Tito Puente Jr." (2026-12-11, Somerville) from boston-calendar and somerville-city
-- Merged duplicate "Christmas With The Celts" (2026-12-17, Boston) from do617-4 and wilbur
-- Merged duplicate "Jacques ze Whipper: Circus Kid and the Secret Show Send-Off" (2026-12-18, Boston) from do617-4 and wilbur
-- Merged duplicate "Godfrey" (2026-12-19, Boston) from do617-5 and wilbur
-- Merged duplicate "Bob Marley Comedian" (2026-12-26, Boston) from do617-6 and wilbur
-- Merged duplicate "Craig Conant" (2027-01-09, Boston) from do617-8 and wilbur
-
-## Dropped for dead links (1)
-
-- Sounds Made & Found: Projects by Students in Music & Nature and Intro to Music Engineering (2026-12-16): https://tufts.libcal.com/event/18116494,
+- Merged duplicate "La Estrella: A Hispanic Christmas" (2026-12-21, Cambridge) from artsboston and boston-calendar
+- Merged duplicate "Mia McIntosh at Boston's Snowport Holiday Market" (2026-12-21, Boston) from artsboston and boston-calendar
+- Merged duplicate "Solstice Teahouse" (2026-12-21, Cambridge) from artsboston and boston-calendar
+- Merged duplicate "Boston Arts Academy Foundation: The Art of Possibility with Ronnie Devoe" (2026-12-21, Boston) from artsboston and boston-calendar
+- Merged duplicate "T.3: Holiday Harmonies" (2026-12-21, Boston) from artsboston and boston-calendar
+- Merged duplicate "SOLSTICE: Reflections on Winter Light" (2026-12-21, Cambridge) from artsboston and boston-calendar
+- Merged duplicate "Blue Man Group – A New Holiday Surprise" (2026-12-21, Boston) from artsboston and boston-calendar
+- Merged duplicate "Puppet Showplace Theater Presents: The Holiday Sing-Along! by Sarah Nolen & Phil Berman" (2026-12-21, Brookline) from artsboston and boston-calendar
+- Merged duplicate "Blue Man Group: A New Holiday Surprise" (2026-12-22, Boston) from boch-center and bostoncentral
+- Merged duplicate "Oh, Mary!" (2026-12-22, Boston) from allevents-boston and bostoncentral
+- Merged duplicate "Au: Origins Unearthed" (2026-12-21, Cambridge) from boston-calendar and cambridge-tourism
+- Merged duplicate "Midday Munchies" (2026-12-23, Boston) from boston-public-market and do617-2
+- Merged duplicate "Boston Celtics vs. Portland Trail Blazers" (2026-12-23, Boston) from allevents-boston and do617-2
+- Merged duplicate "Kids Activity Hour" (2026-12-24, Boston) from boston-public-market and do617-2
+- Merged duplicate "Boston Public Market Tour" (2026-12-25, Boston) from boston-public-market and do617-3
+- Merged duplicate "Boston Celtics vs. Miami Heat" (2026-12-25, Boston) from allevents-boston and do617-3
+- Merged duplicate "Merry Christmas" (2026-12-25, Boston) from do617-3 and do617-3
+- Merged duplicate "Boston Bruins vs. New York Islanders" (2026-12-26, Boston) from allevents-boston and do617-3
+- Merged duplicate "Shen Yun" (2026-12-26, Boston) from boch-center and do617-3
+- Merged duplicate "Jeff Jam Sing-along" (2026-12-27, Boston) from boston-public-market and do617-4
+- Merged duplicate "Holiday Puppet Show by Rosalita’s Puppets" (2026-12-28, Boston) from boston-public-market and do617-4
+- Merged duplicate "Winter Music Garden: Puppets and Song by MassOpera" (2026-12-29, Boston) from boston-public-market and do617-5
+- Merged duplicate "Midday Munchies" (2026-12-30, Boston) from boston-public-market and do617-5
+- Merged duplicate "Boston Bruins vs. Edmonton Oilers" (2026-12-30, Boston) from allevents-boston and do617-5
+- Merged duplicate "Jeff Jam Sing-along" (2026-12-31, Boston) from boston-public-market and do617-5
+- Merged duplicate "Face Painting by FaceArt" (2026-12-31, Boston) from boston-public-market and do617-5
+- Merged duplicate "NYE Dinner & Dance Party at Marzae Cellar + Provisions" (2026-12-31, Boston) from boston-public-market and do617-5
+- Merged duplicate "Clifford The Big Red Dog: The Musical" (2027-01-16, Boston) from do617-8 and do617-8
+- Merged duplicate "Holiday Pop-Up Market" (2026-12-21, Boston) from boston-public-market and do617
+- Merged duplicate "Tour of Charlesgate Park with the Emerald Necklace Conservancy and Charlesgate Alliance" (2026-12-21, Boston) from boston-calendar and do617
+- Merged duplicate "Blue Man Group – A New Holiday Surprise" (2026-12-21, Boston) from artsboston and do617
+- Merged duplicate "Oh, Mary!" (2026-12-21, Boston) from boston-calendar and do617
+- Merged duplicate "T.3: Holiday Harmonies" (2026-12-21, Boston) from boston-calendar and do617
+- Merged duplicate "Boston Arts Academy Foundation: The Art of Possibility with Ronnie Devoe" (2026-12-21, Boston) from boston-calendar and do617
+- Merged duplicate "Holiday Cookie Pairings with George Howell Coffee" (2026-12-22, Boston) from boston-public-market and do617
+- Merged duplicate "Blue Man Group – A New Holiday Surprise" (2026-12-22, Boston) from boch-center and do617
+- Merged duplicate "Oh, Mary!" (2026-12-22, Boston) from allevents-boston and do617
+- Merged duplicate "Christmas Eve at Reunion BBQ Holiday Buffet & Community Table" (2026-12-24, Boston) from do617-2 and eventbrite-boston-2
+- Merged duplicate "Hands-On: Tagliatelle alla Bolognese" (2026-12-24, Boston) from do617-2 and eventbrite-boston-2
+- Merged duplicate "MATZOBALL® BOSTON XMAS EVE ages 21-49 December 24, 2026" (2026-12-24, Boston) from allevents-boston and eventbrite-boston-2
+- Merged duplicate "Christmas Eve After Dark with DJ Ballack" (2026-12-24, Boston) from do617-2 and eventbrite-boston-2
+- Merged duplicate "Master Public Speaking & captivate any room with confidence  *Online Event*" (2026-12-25, Boston) from eventbrite-boston-2 and eventbrite-boston-2
+- Merged duplicate "RNB me  "Pajama Party"" (2026-12-25, Boston) from allevents-boston and eventbrite-boston-2
+- Merged duplicate "Friday Night BLOCK PARTY - Icon, Venu, Hava, Crown & Off the Rails!" (2026-12-25, Boston) from eventbrite-boston-2 and eventbrite-boston-2
+- Merged duplicate "Downtown Comedy Club: Post-Xmas Hangover" (2026-12-26, Boston) from do617-3 and eventbrite-boston-2
+- Merged duplicate "Like A G6 with Kori King   |   Boston's Y2K Throwback Party!" (2026-12-26, Boston) from do617-3 and eventbrite-boston-2
+- Merged duplicate "Keepsake Resin Necklace (Cambridge)" (2026-12-27, Cambridge) from do617-4 and eventbrite-boston-3
+- Merged duplicate "Lizard Lounge Poetry Jam-Blake Newman Group" (2026-12-27, Cambridge) from do617-4 and eventbrite-boston-3
+- Merged duplicate "Master Public Speaking & captivate any room with confidence  *Online Event*" (2026-12-28, Boston) from eventbrite-boston-3 and eventbrite-boston-3
+- Merged duplicate "Master Public Speaking & captivate any room with confidence  *Online Event*" (2026-12-29, Boston) from eventbrite-boston-3 and eventbrite-boston-3
+- Merged duplicate "Media and Business Networking | Elevating Your Potential - Boston" (2026-12-30, Boston) from do617-5 and eventbrite-boston-4
+- Merged duplicate "Real Estate and Business Networking | Elevating Your Potential - Boston" (2026-12-30, Boston) from do617-5 and eventbrite-boston-4
+- Merged duplicate "Healthcare and Business Networking | Elevating Your Potential - Boston" (2026-12-30, Boston) from do617-5 and eventbrite-boston-4
+- Merged duplicate "General Business Networking | Elevating Your Potential - Boston" (2026-12-30, Boston) from do617-5 and eventbrite-boston-4
+- Merged duplicate "Hands-On: Tiramisù Classico" (2026-12-30, Boston) from do617-5 and eventbrite-boston-4
+- Merged duplicate "Multi-Vertical Business Networking | Elevating Your Potential - Boston" (2026-12-30, Boston) from do617-5 and eventbrite-boston-4
+- Merged duplicate "Finance and Business Networking | Elevating Your Potential - Boston" (2026-12-30, Boston) from do617-5 and eventbrite-boston-4
+- Merged duplicate "Fashion and Business Networking | Elevating Your Potential - Boston" (2026-12-30, Boston) from do617-5 and eventbrite-boston-4
+- Merged duplicate "Wailer Wednesdays with The Duppy Conquerors" (2026-12-30, Cambridge) from do617-5 and eventbrite-boston-4
+- Merged duplicate "Fenway NYE All Access - Boston New Year's Eve 2027" (2026-12-31, Boston) from do617-5 and eventbrite-boston-4
+- Merged duplicate "New Year's Eve 2027 - ALL ACCESS Bar Crawl - Faneuil Hall  & TD Garden" (2026-12-31, Boston) from allevents-boston and eventbrite-boston-4
+- Merged duplicate "Boston New Years Eve 2027 at Westin Copley: Boston Resolution Ball (21+)" (2026-12-31, Boston) from do617-5 and eventbrite-boston-4
+- Merged duplicate "Ward Hayden & The Outliers NYE" (2026-12-31, Cambridge) from do617-5 and eventbrite-boston-4
+- Merged duplicate "90s vs. Y2K New Years Eve 2027: Time Out Market Boston" (2026-12-31, Boston) from allevents-boston and eventbrite-boston-4
+- Merged duplicate "FERAL NYE |  SL*TS FROM OUTER SPACE   --  BOSTON'S LGBTQ RAGER!" (2026-12-31, Boston) from do617-5 and eventbrite-boston-4
+- Merged duplicate "Friday Night BLOCK PARTY - Icon, Venu, Hava, Crown & Off the Rails!" (2027-01-01, Boston) from eventbrite-boston-5 and eventbrite-boston-5
+- Merged duplicate "Master Public Speaking & captivate any room with confidence  *Online Event*" (2027-01-04, Boston) from eventbrite-boston-5 and eventbrite-boston-5
+- Merged duplicate "Katie Cotugno with Lucy Keating: Daisy" (2027-01-05, Brookline) from do617-6 and eventbrite-boston-5
+- Merged duplicate "Dead To The Core" (2027-01-07, Cambridge) from do617-7 and eventbrite-boston-5
+- Merged duplicate "Hideout Comedy Presents: Best of Boston Standup!!" (2027-01-08, Boston) from allevents-boston and eventbrite-boston-5
+- Merged duplicate "The Ghouls/Tyler and the Names/Our Home the Aviary" (2027-01-08, Cambridge) from do617-7 and eventbrite-boston-5
+- Merged duplicate "Cheese and Wine 101" (2027-01-09, Cambridge) from do617-7 and eventbrite-boston-5
+- Merged duplicate "Kendall Annette with Kelly Andrew: Tylor Whitlock Just Won't Die" (2027-01-10, Brookline) from do617-7 and eventbrite-boston-5
+- Merged duplicate "A Court of Forgotten Melody Midnight Release Party!" (2027-01-11, Brookline) from do617-7 and eventbrite-boston-5
+- Merged duplicate "Marc-David Munk: Urgent Calls from Distant Places" (2027-01-12, Brookline) from do617-7 and eventbrite-boston-5
+- Merged duplicate "Wayétu Moore with Uzodinma Iweala: Habila" (2027-01-13, Brookline) from do617-8 and eventbrite-boston-5
+- Merged duplicate "Duke Levine & The Super Sweet Sounds Of The 70s Early Show" (2027-01-14, Cambridge) from do617-8 and eventbrite-boston-5
+- Merged duplicate "Ohm Foam/Dead Flowers/Dolata" (2027-01-15, Cambridge) from do617-8 and eventbrite-boston-5
+- Merged duplicate "Masha Lakisova, violin  and Yali Levy Schwartz, piano" (2027-01-17, Boston) from do617-8 and eventbrite-boston-5
+- Merged duplicate "Hands-On: Tagliatelle alla Bolognese" (2027-01-19, Boston) from do617-8 and eventbrite-boston-5
+- Merged duplicate "Paula Apsell and David Chanoff: They Fought Back" (2027-01-20, Brookline) from do617-8 and eventbrite-boston-5
+- Merged duplicate "Winter Solstice Night" (2026-12-21, Boston) from boston-calendar and eventbrite-boston
+- Merged duplicate "Master Public Speaking & captivate any room with confidence  *Online Event*" (2026-12-21, Boston) from eventbrite-boston and eventbrite-boston
+- Merged duplicate "The Jack Simon Show" (2026-12-21, Cambridge) from boston-calendar and eventbrite-boston
+- Merged duplicate "Hands-On: Pizza al Padellino" (2026-12-22, Boston) from do617 and eventbrite-boston
+- Merged duplicate "Master Public Speaking & captivate any room with confidence  *Online Event*" (2026-12-22, Boston) from eventbrite-boston and eventbrite-boston
+- Merged duplicate "U-People | Maya Ghose | Sam Welch" (2026-12-22, Somerville) from do617 and eventbrite-boston
+- Merged duplicate "Sol Fyah Christmas : A Jazzy Reggae Night With Safiya" (2026-12-23, Cambridge) from do617-2 and eventbrite-boston
+- Merged duplicate "Candlelight: 90s Hip-Hop on Strings" (2027-01-16, Boston) from allevents-boston and fever-boston
+- Merged duplicate "North End Pizza Tour" (2026-12-22, Boston) from bostoncentral and fever-boston
+- Merged duplicate "Mexodus" (2026-12-22, Cambridge) from do617 and harvard
+- Merged duplicate "Collecting Wonders: Tomorrow’s Discoveries" (2026-12-22, Cambridge) from bostoncentral and harvard
+- Merged duplicate "Pop Quiz: 1776" (2026-12-22, Cambridge) from bostoncentral and harvard
+- Merged duplicate "Perfect Memory" (2026-12-26, Boston) from do617-3 and ica
+- Merged duplicate "Martin Luther King Jr. Day: Free Admission" (2027-01-18, Boston) from do617-8 and ica
+- Merged duplicate "Discovery Cart" (2026-12-21, Boston) from do617 and mfa
+- Merged duplicate "Boston Stories" (2026-12-21, Boston) from do617 and mfa
+- Merged duplicate "Gallery Highlights" (2026-12-21, Boston) from do617 and mfa
+- Merged duplicate "America at 250" (2026-12-21, Boston) from do617 and mfa
+- Merged duplicate "Modern and Contemporary Art" (2026-12-23, Boston) from do617-2 and mfa
+- Merged duplicate "Conservators in Action" (2026-12-21, Boston) from do617 and mfa
+- Merged duplicate "Drop-In Art Making" (2026-12-27, Boston) from do617-4 and mfa
+- Merged duplicate "Beyond the Spectrum Kids" (2027-01-02, Boston) from do617-6 and mfa
+- Merged duplicate "Art Play!" (2027-01-06, Boston) from do617-6 and mfa
+- Merged duplicate "In-Person Museum Moments: Tour for Visitors with Memory Loss and Their Care Partners" (2027-01-09, Boston) from do617-7 and mfa
+- Merged duplicate "Story Hour" (2027-01-10, Boston) from do617-7 and mfa
+- Merged duplicate "TheIsland Saturday Vibes in Malden" (2026-12-26, Malden) from eventbrite-boston-2 and patch-malden
+- Merged duplicate "Murder Mystery Dinner Theater Show at Exchange St. Bistro (Boston/Malden)" (2027-01-15, Malden) from eventbrite-boston-5 and patch-malden
+- Merged duplicate "Bob Marley Comedian" (2026-12-26, Boston) from do617-3 and wilbur
+- Merged duplicate "Craig Conant" (2027-01-09, Boston) from do617-7 and wilbur

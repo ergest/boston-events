@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eb20e501d6@boston-events
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20271118
+SUMMARY:Bubble Planet - An Immersive Experience in Boston - Birthday
+LOCATION:Cambridge Bubble Planet\, Cambridge\, MA
+URL:https://feverup.com/m/850779
+DESCRIPTION:https://feverup.com/m/850779
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8beaf51d55@boston-events
+DTSTAMP:20270113T000000Z
+DTSTART;TZID=America/New_York:20270113T183000
+DTEND;TZID=America/New_York:20270113T203000
+SUMMARY:Wednesday Night Creative Writing Group (Main)
+LOCATION:Main Library\, Community Room\, 449 Broadway\, Cambridge\, MA 0213
+ 8
+URL:https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar
+ /2027/01/13/wednesdaynightcreativewritinggroupmain
+DESCRIPTION:Writers of all experience levels are invited to join a casual\,
+  peer-supported writing group.\n\nIn this group\, participants take turns 
+ bringing short in-progress or completed pieces of any genre. The group rea
+ ds several pieces each month\, sharing feedback and constructive criticism
+  in a supportive and inclusive environment. We may practice in-class writi
+ ng exercises and read samples of published wri\n\nhttps://www.cambridgema.
+ gov/Departments/cambridgepubliclibrary/calendar/2027/01/13/wednesdaynightc
+ reativewritinggroupmain
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:56f6e50b34@boston-events
+DTSTAMP:20270111T000000Z
+DTSTART;TZID=America/New_York:20270111T120000
+DTEND;TZID=America/New_York:20270111T133000
+SUMMARY:Legal Dos and Don'ts: What to Know When Starting Your Startup
+LOCATION:Building 32\, Stata Center\, 155\, Cambridge\, MA
+URL:https://calendar.mit.edu/event/legal-dos-and-donts-what-to-know-when-st
+ arting-your-start-up
+DESCRIPTION:Starting a company is not just about technology! \n\nIncrease y
+ our knowledge and attend the Deshpande Center’s IAP course\, “Legal Do
+ s and Don’ts: What to Know When Starting Your Startup.” This seminar w
+ ill feature expert insight into the legal issues to consider and minefield
+ s to avoid when you start a company.\n\nhttps://calendar.mit.edu/event/leg
+ al-dos-and-donts-what-to-know-when-starting-your-start-up
+END:VEVENT
+END:VCALENDAR

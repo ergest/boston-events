@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e097350c25@boston-events
+DTSTAMP:20270107T000000Z
+DTSTART;TZID=America/New_York:20270107T170000
+DTEND;TZID=America/New_York:20270107T190000
+SUMMARY:IAP Workshop: Brazilian Culture Through Rhythm
+LOCATION:Building 4\, 4-152\, Cambridge\, MA
+URL:https://calendar.mit.edu/event/iap-workshop-brazilian-culture-through-r
+ hythm
+DESCRIPTION:This hands-on class will use percussion and movement to explore
+  some of Brazil’s influential Native Brazilian and Afro-Brazilian cultur
+ al traditions with contemporary percussionist and educator Marcus Santos. 
+ Organized with the help of MIT IAP mini-grant\, and student groups BR@MIT 
+ and Latin Music Society\n\nParticipants will practice call and responses\,
+  ensemble playing\, and embody rhythms that have\n\nhttps://calendar.mit.e
+ du/event/iap-workshop-brazilian-culture-through-rhythm
+END:VEVENT
+END:VCALENDAR

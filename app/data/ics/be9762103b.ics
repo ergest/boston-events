@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:be9762103b@boston-events
+DTSTAMP:20270112T000000Z
+DTSTART;TZID=America/New_York:20270112T100000
+DTEND;TZID=America/New_York:20270112T113000
+SUMMARY:Hands-On Workshop:  Agentic AI Workflows with MATLAB and Simulink
+LOCATION:5-134\, Cambridge\, MA
+URL:https://calendar.mit.edu/event/hands-on-workshop-agentic-ai-workflows-w
+ ith-matlab-and-simulink
+DESCRIPTION:Artificial Intelligence is transforming how engineers approach 
+ problem-solving. In this hands-on workshop\, explore how AI agents can int
+ eract with MATLAB and Simulink to automate engineering tasks\, execute cod
+ e\, build models\, run simulations\, and iteratively refine solutions.   T
+ hrough guided exercises\, participants will learn the fundamentals of agen
+ tic AI\, connect AI agents to MATLAB and Simulin\n\nhttps://calendar.mit.e
+ du/event/hands-on-workshop-agentic-ai-workflows-with-matlab-and-simulink
+END:VEVENT
+END:VCALENDAR

@@ -24,12 +24,12 @@ BEGIN:VEVENT
 UID:3e4e08380c@boston-events
 DTSTAMP:20261222T000000Z
 DTSTART;TZID=America/New_York:20261222T180000
-DTEND;TZID=America/New_York:20261222T200000
+DTEND;TZID=America/New_York:20261222T210000
 SUMMARY:U-People | Maya Ghose | Sam Welch
-LOCATION:The Jungle Community Music Club\, Greater Boston\, Somerville\, MA
-URL:https://do617.com/events/2026/12/22/u-people-maya-ghose-sam-welch-ticke
- ts
-DESCRIPTION:https://do617.com/events/2026/12/22/u-people-maya-ghose-sam-wel
- ch-tickets
+LOCATION:The Jungle\, 6 Sanborn Court\, Somerville\, MA
+URL:https://www.eventbrite.com/e/u-people-maya-ghose-sam-welch-tickets-2003
+ 868955990
+DESCRIPTION:Live Music at The Jungle\n\nhttps://www.eventbrite.com/e/u-peop
+ le-maya-ghose-sam-welch-tickets-2003868955990
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eb01cd9076@boston-events
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:New Year's Eve Wedding Ceremonies at Dearly
+LOCATION:Dearly Studio\, Somerville\, MA
+URL:https://do617.com/events/2026/12/31/new-year-s-eve-wedding-ceremonies-a
+ t-dearly-tickets
+DESCRIPTION:https://do617.com/events/2026/12/31/new-year-s-eve-wedding-cere
+ monies-at-dearly-tickets
+END:VEVENT
+END:VCALENDAR

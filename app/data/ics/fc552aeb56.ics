@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fc552aeb56@boston-events
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=America/New_York:20261229T100000
+DTEND;TZID=America/New_York:20261229T113000
+SUMMARY:Babes in the Woods Hike • Flynn Rink
+LOCATION:Flynn Rink\, 300 Elm Street\, Medford\, MA
+URL:https://www.eventbrite.com/e/babes-in-the-woods-hike-flynn-rink-tickets
+ -2005419055379
+DESCRIPTION:Babes in the Woods is the Friends of the Fells’ free popular 
+ weekday family hiking program for caregivers carrying babies.\n\nhttps://w
+ ww.eventbrite.com/e/babes-in-the-woods-hike-flynn-rink-tickets-20054190553
+ 79
+END:VEVENT
+END:VCALENDAR

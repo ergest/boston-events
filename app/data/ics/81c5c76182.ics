@@ -26,10 +26,8 @@ DTSTAMP:20270107T000000Z
 DTSTART;TZID=America/New_York:20270107T170000
 DTEND;TZID=America/New_York:20270107T210000
 SUMMARY:ICA Free Thursday Night
-LOCATION:The Institute Of Contemporary Art/Boston\, Seaport / Fort Point\, 
- Boston\, MA
-URL:https://do617.com/events/2027/1/7/ica-free-thursday-night-tickets
-DESCRIPTION:https://do617.com/events/2027/1/7/ica-free-thursday-night-ticke
- ts
+LOCATION:Institute of Contemporary Art\, Boston\, MA
+URL:https://www.icaboston.org/events/ica-free-thursday-night/
+DESCRIPTION:https://www.icaboston.org/events/ica-free-thursday-night/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b995162ffe@boston-events
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261226
+SUMMARY:Dumpling Making Party In Massachusetts (Fridays)
+LOCATION:The Historic Windsor Inn\, Cambridge\, MA
+URL:https://bostix.org/event/dumpling-making-party-in-massachusetts-fridays
+ -6/
+DESCRIPTION:https://bostix.org/event/dumpling-making-party-in-massachusetts
+ -fridays-6/
+END:VEVENT
+END:VCALENDAR

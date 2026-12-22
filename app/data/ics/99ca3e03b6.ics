@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:99ca3e03b6@boston-events
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20270622
+SUMMARY:The Banner Project: Joiri Minaya
+LOCATION:Museum of Fine Arts\, Boston\, MA
+URL:https://www.mfa.org/exhibition/the-banner-project-joiri-minaya
+DESCRIPTION:https://www.mfa.org/exhibition/the-banner-project-joiri-minaya
+END:VEVENT
+END:VCALENDAR

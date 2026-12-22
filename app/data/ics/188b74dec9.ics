@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:188b74dec9@boston-events
+DTSTAMP:20270105T000000Z
+DTSTART;TZID=America/New_York:20270105T130000
+DTEND;TZID=America/New_York:20270105T160000
+SUMMARY:Make your own chip inside the MIT.nano cleanroom
+LOCATION:Building 12\, 3005\, Cambridge\, MA
+URL:https://calendar.mit.edu/event/make-your-own-chip-inside-the-mitnano-cl
+ eanroom
+DESCRIPTION:Step inside MIT.nano's fab to create a 1x1 inch chip with your 
+ favorite image to take home with you. We will work inside the MIT.nano cle
+ anroom where you will learn how to gown up\, become familiar with differen
+ t fab tools\, and use them to pattern a 50nm thin layer of aluminum with y
+ our design. At the end\, we will separate out the chips from the wafer\, a
+ nd you will be able to frame it and take it w\n\nhttps://calendar.mit.edu/
+ event/make-your-own-chip-inside-the-mitnano-cleanroom
+END:VEVENT
+END:VCALENDAR

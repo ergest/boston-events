@@ -24,11 +24,10 @@ BEGIN:VEVENT
 UID:36a5a1afe0@boston-events
 DTSTAMP:20261230T000000Z
 DTSTART;TZID=America/New_York:20261230T120000
-DTEND;TZID=America/New_York:20261230T140000
+DTEND;TZID=America/New_York:20261230T130000
 SUMMARY:Gallery Highlights
-LOCATION:Museum of Fine Arts\, Boston\, MA
-URL:https://www.mfa.org/event/guided-tour/gallery-highlights?event=179871
-DESCRIPTION:https://www.mfa.org/event/guided-tour/gallery-highlights?event=
- 179871
+LOCATION:Museum of Fine Arts Boston\, Fenway / Kenmore\, Boston\, MA
+URL:https://do617.com/events/2026/12/30/gallery-highlights-tickets
+DESCRIPTION:https://do617.com/events/2026/12/30/gallery-highlights-tickets
 END:VEVENT
 END:VCALENDAR

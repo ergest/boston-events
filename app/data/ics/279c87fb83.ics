@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:279c87fb83@boston-events
+DTSTAMP:20270120T000000Z
+DTSTART;TZID=America/New_York:20270120T180000
+DTEND;TZID=America/New_York:20270120T200000
+SUMMARY:Kick off the year with your current and future favorite IG handles
+LOCATION:Local 149\, 149 P St\, Boston\, MA
+URL:https://www.eventbrite.com/e/kick-off-the-year-with-your-current-and-fu
+ ture-favorite-ig-handles-tickets-2005700056862
+DESCRIPTION:Secret Boston members get in free: RSVP at https://secretboston
+ .co/meetups/local-149-meetup/\n\nhttps://www.eventbrite.com/e/kick-off-the
+ -year-with-your-current-and-future-favorite-ig-handles-tickets-20057000568
+ 62
+END:VEVENT
+END:VCALENDAR

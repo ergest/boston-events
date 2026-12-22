@@ -24,7 +24,7 @@ BEGIN:VEVENT
 UID:4f635d86ab@boston-events
 DTSTAMP:20261227T000000Z
 DTSTART;TZID=America/New_York:20261227T100000
-DTEND;TZID=America/New_York:20261227T120000
+DTEND;TZID=America/New_York:20261227T103000
 SUMMARY:Jeff Jam Sing-along
 LOCATION:Boston Public Market\, Boston\, MA
 URL:https://bostonpublicmarket.org/bpm-events/jeff-jam-sing-along/2026-12-2

@@ -24,11 +24,10 @@ BEGIN:VEVENT
 UID:fb64ef1394@boston-events
 DTSTAMP:20261231T000000Z
 DTSTART;TZID=America/New_York:20261231T130000
-DTEND;TZID=America/New_York:20261231T150000
+DTEND;TZID=America/New_York:20261231T140000
 SUMMARY:America at 250
-LOCATION:Museum of Fine Arts\, Boston\, MA
-URL:https://www.mfa.org/event/guided-tour/america-at-250?event=181031
-DESCRIPTION:https://www.mfa.org/event/guided-tour/america-at-250?event=1810
- 31
+LOCATION:Museum of Fine Arts Boston\, Fenway / Kenmore\, Boston\, MA
+URL:https://do617.com/events/2026/12/31/america-at-250-tickets
+DESCRIPTION:https://do617.com/events/2026/12/31/america-at-250-tickets
 END:VEVENT
 END:VCALENDAR

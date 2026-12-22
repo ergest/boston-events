@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:99937c775a@boston-events
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270321
+SUMMARY:Candlelight: 90s Hip-Hop on Strings
+LOCATION:Simons Theatre\, 1 Central Wharf\, Boston\, IMAX\, 1 Central Whrf\
+ , Boston\, MA 02110\, United States\, Boston\, MA
+URL:https://feverup.com/m/472230
+DESCRIPTION:https://feverup.com/m/472230
+END:VEVENT
+END:VCALENDAR

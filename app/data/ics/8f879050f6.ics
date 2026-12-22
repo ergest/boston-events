@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8f879050f6@boston-events
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270312
+SUMMARY:Dining in the Dark: A Unique Blindfolded Dining Experience at Premi
+ ere on Broadway
+LOCATION:Premiere on Broadway\, Boston\, MA
+URL:https://feverup.com/m/143452
+DESCRIPTION:https://feverup.com/m/143452
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7c588df705@boston-events
+DTSTAMP:20270111T000000Z
+DTSTART;TZID=America/New_York:20270111T090000
+DTEND;TZID=America/New_York:20270111T170000
+SUMMARY:Wild Wealth Summit by Boston Business Women
+LOCATION:Four Seasons Hotel Boston\, 200 Boylston Street\, Boston\, MA
+URL:https://www.eventbrite.com/e/wild-wealth-summit-by-boston-business-wome
+ n-tickets-2005741725494
+DESCRIPTION:Wild Wealth Summit brings people together in person to explore 
+ bold ideas for building wealth and living well.\n\nhttps://www.eventbrite.
+ com/e/wild-wealth-summit-by-boston-business-women-tickets-2005741725494
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f9be08eeb1@boston-events
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261224
+SUMMARY:The Jingle Bar Boston at Pazza on Porter
+LOCATION:Pazza on Porter\, Boston\, MA
+URL:https://www.thebostoncalendar.com/events/the-jingle-bar-boston-at-pazza
+ -on-porter
+DESCRIPTION:https://www.thebostoncalendar.com/events/the-jingle-bar-boston-
+ at-pazza-on-porter
+END:VEVENT
+END:VCALENDAR

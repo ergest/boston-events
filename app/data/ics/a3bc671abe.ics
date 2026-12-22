@@ -24,11 +24,12 @@ BEGIN:VEVENT
 UID:a3bc671abe@boston-events
 DTSTAMP:20261225T000000Z
 DTSTART;TZID=America/New_York:20261225T110000
-DTEND;TZID=America/New_York:20261225T130000
+DTEND;TZID=America/New_York:20261225T113000
 SUMMARY:Boston Public Market Tour
-LOCATION:Boston Public Market\, Downtown\, Boston\, MA
-URL:https://do617.com/events/2026/12/25/boston-public-market-tour-tickets
-DESCRIPTION:https://do617.com/events/2026/12/25/boston-public-market-tour-t
- ickets
+LOCATION:Boston Public Market\, Boston\, MA
+URL:https://bostonpublicmarket.org/bpm-events/boston-public-market-tour/202
+ 6-12-25/
+DESCRIPTION:https://bostonpublicmarket.org/bpm-events/boston-public-market-
+ tour/2026-12-25/
 END:VEVENT
 END:VCALENDAR

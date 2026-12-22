@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d07f090380@boston-events
+DTSTAMP:20270119T000000Z
+DTSTART;TZID=America/New_York:20270119T180000
+DTEND;TZID=America/New_York:20270119T190000
+SUMMARY:Seafood and Sparkling Wine Tasting with Commonwealth Wine School
+LOCATION:Boston Provisions Market\, 1 Boston Wharf Road\, Boston\, MA
+URL:https://www.eventbrite.com/e/seafood-and-sparkling-wine-tasting-with-co
+ mmonwealth-wine-school-tickets-2005054535089
+DESCRIPTION:Seafood and Sparkling Wine Tasting with Boston Provisions Marke
+ t and Commonwealth Wine School\n\nhttps://www.eventbrite.com/e/seafood-and
+ -sparkling-wine-tasting-with-commonwealth-wine-school-tickets-200505453508
+ 9
+END:VEVENT
+END:VCALENDAR

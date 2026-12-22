@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d6f23f74ec@boston-events
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Peter Pan Goes Wrong at Lyric Stage Boston...
+LOCATION:Boston Central\, Boston\, MA
+URL:https://www.bostoncentral.com/events/theater/p90564.php
+DESCRIPTION:https://www.bostoncentral.com/events/theater/p90564.php
+END:VEVENT
+END:VCALENDAR

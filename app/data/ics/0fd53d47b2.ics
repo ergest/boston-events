@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0fd53d47b2@boston-events
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T203000
+SUMMARY:Matisse Paint Night in a Real Artist's Studio | SoWa\, Boston
+LOCATION:SoWa Artists Studios\, 450 Harrison Avenue\, Boston\, MA
+URL:https://www.eventbrite.com/e/matisse-paint-night-in-a-real-artists-stud
+ io-sowa-boston-tickets-2006630547986
+DESCRIPTION:All-levels acrylic painting night (beginners welcome!) for 8 gu
+ ests in a real artist's studio in SoWa. Materials included.\n\nhttps://www
+ .eventbrite.com/e/matisse-paint-night-in-a-real-artists-studio-sowa-boston
+ -tickets-2006630547986
+END:VEVENT
+END:VCALENDAR

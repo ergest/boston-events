@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a2cddd0b59@boston-events
+DTSTAMP:20270113T000000Z
+DTSTART;TZID=America/New_York:20270113T180000
+DTEND;TZID=America/New_York:20270113T193000
+SUMMARY:Beginner Needle Felting (Cambridge)
+LOCATION:Craft Loft (Cambridge Store)\, 100 Cambridgeside Place\, Cambridge
+ \, MA
+URL:https://www.eventbrite.com/e/beginner-needle-felting-cambridge-tickets-
+ 2005156025650
+DESCRIPTION:Learn the art of needle felting in this hands-on workshop! We'l
+ l discuss various techniques for felting with a focus on needle felting.\n
+ \nhttps://www.eventbrite.com/e/beginner-needle-felting-cambridge-tickets-2
+ 005156025650
+END:VEVENT
+END:VCALENDAR

@@ -1,359 +1,48 @@
 [
   {
-    "id": "ff90e76401",
-    "title": "Boston Ballet: The Nutcracker",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://allevents.in/boston/boston-ballet-the-nutcracker/2300026469883905",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "035e992b5c",
-    "title": "Urban Nutcracker",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://allevents.in/boston/urban-nutcracker/2300026835205403",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "1a42e2b6c3",
-    "title": "NEC New Music Ensemble + Claire Chase",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://bostix.org/event/nec-new-music-ensemble-claire-chase/",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "66a844e1a9",
-    "title": "Charles Dickens' \"A Christmas Carol\"",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.bochcenter.org/events/detail/charles-dickens-a-christmas-carol",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "4e7bce476f",
-    "title": "Lost Weekend Planetarium Experience",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.mos.org/events/lost-weekend-planetarium-experience",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "526c42e0c9",
-    "title": "Free Wine Tastings - VinoDiVino Kenmore",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/free-wine-tastings-vinodivino-kenmore--49",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "c9520e43b5",
-    "title": "Free Wine Tastings - VinoDiVino Beacon Hill",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/free-wine-tastings-vinodivino-beacon-hill--49",
-    "reasons": [
-      "no start time",
-      "possible duplicate of 526c42e0c9 \"Free Wine Tastings - VinoDiVino Kenmore\""
-    ]
-  },
-  {
-    "id": "ea66350b07",
-    "title": "Free Wine Tastings - VinoDiVino Brookline",
-    "date": "2026-12-11",
-    "city": "Brookline",
-    "url": "https://www.thebostoncalendar.com/events/free-wine-tastings-vinodivino-brookline--49",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "4f93f14d58",
-    "title": "KARAOKE THURSDAY-SATURDAY @SIDEBAR BOSTON",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/karaoke-weekly-sidebar-boston--366",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "addf3daef4",
-    "title": "Adia & Clora Snatch Joy",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.huntingtontheatre.org/whats-on/adia-clora-snatch-joy/",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "3195823fe4",
-    "title": "Mudflat Holiday Pottery Sale",
-    "date": "2026-12-11",
-    "city": "Somerville",
-    "url": "https://www.thebostoncalendar.com/events/mudflat-holiday-pottery-sale",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "4329052b6c",
-    "title": "View Boston's Holiday Wellness Series",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/view-boston-s-holiday-wellness-series",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "d2e85c8eb2",
-    "title": "A Charlie Brown Christmas - Live Concert",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/a-charlie-brown-christmas-live-concert",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "5d59cfed8c",
-    "title": "A Night in Bethlehem: Free Christmas Show in Cambridge",
-    "date": "2026-12-11",
-    "city": "Cambridge",
-    "url": "https://www.thebostoncalendar.com/events/a-night-in-bethlehem-free-christmas-show-in-cambridge",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "b5d1c862ae",
-    "title": "Pop Star Party - GeoRace at Christopher Columbus Waterfront Park",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/pop-star-party-georace-at-christopher-columbus-waterfront-park",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "3d2ec13e93",
-    "title": "Ceramics Program Winter Show and Sale",
-    "date": "2026-12-11",
-    "city": "Cambridge",
-    "url": "https://www.thebostoncalendar.com/events/ceramics-program-winter-show-and-sale-2026",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "8a48e22e20",
-    "title": "Sewing 101",
-    "date": "2026-12-11",
-    "city": "Somerville",
-    "url": "https://www.thebostoncalendar.com/events/sewing-101",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "b75384b68f",
-    "title": "Carolers & Cocoa at the Prudential Center",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/carolers-cocoa-at-the-prudential-center",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "e509bae597",
-    "title": "TIG Welding 101: Two Day Edition",
-    "date": "2026-12-11",
-    "city": "Somerville",
-    "url": "https://www.thebostoncalendar.com/events/tig-welding-101-two-day-edition--2",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "58b84f571c",
-    "title": "1776: Declaring Independence",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/1776-declaring-independence",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "7fda94f405",
-    "title": "Fun Candle Making With Instructor Neemah - Candle Making Class by Classpop!",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/fun-candle-making-with-instructor-neemah-candle-making-class-by-classpop",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "47427e6af3",
-    "title": "Roxbury Crossing Farmers Market",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/roxbury-crossing-farmers-market--2",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "3cf89edcfb",
-    "title": "Blockbuster Sci-fi Films in the Mugar Omni Theater",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/blockbuster-films-in-the-mugar-omni-theater",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "2fa51edcb8",
-    "title": "Avra Estiatorio Special December Holiday Lunch",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/avra-estiatorio-brings-the-holiday-spirit-to-boston-with-special-december-holiday-lunch",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "8aab993fe9",
-    "title": "Digital Photography Intensive (Lights, Cameras, Prints)",
-    "date": "2026-12-11",
-    "city": "Somerville",
-    "url": "https://www.thebostoncalendar.com/events/digital-photography-intensive-lights-cameras-prints",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "1c4636ec6e",
-    "title": "Evening Holiday Art Shopping Experience",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/evening-holiday-art-shopping-experience-feel-the-art-the-energy-the-taste",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "2671af89ac",
-    "title": "Santa in the City at the Prudential Center",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/santa-in-the-city-at-the-prudential-center",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "cdb8c04551",
-    "title": "CanalSide Food + Drink at CambridgeSide: Food Hall",
-    "date": "2026-12-11",
-    "city": "Cambridge",
-    "url": "https://www.thebostoncalendar.com/events/canalside-food-drink-at-cambridgeside-food-hall-in-cambridge-now-open",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "90be09f1f4",
-    "title": "Bachata & Salsa Lessons, Dancing & Parties at Havana Club",
-    "date": "2026-12-11",
-    "city": "Cambridge",
-    "url": "https://www.thebostoncalendar.com/events/bachata-salsa-lessons-dancing-parties-6-nights-a-week-at-havana-club-in-cambridge-everything-under-15",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "6e19bfd01b",
-    "title": "Cooking Class: Sushi Making 101",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/cooking-class-sushi-making-101--51",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "cd2d801622",
-    "title": "8 Week Videography Intensive",
-    "date": "2026-12-11",
-    "city": "Somerville",
-    "url": "https://www.thebostoncalendar.com/events/8-week-videography-intensive",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "6cf6b11b0c",
-    "title": "Gingerbread Standard Construction",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/gingerbread-standard-construction--2",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "7351c7ae4e",
-    "title": "Feet of Clay Holiday Show and Sale 2026",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/feet-of-clay-holiday-show-and-sale-2026",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "0d6ed105b9",
-    "title": "JP Holiday Light Show",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/jp-holiday-light-show--3",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "4bc81439cf",
+    "id": "39db95817f",
     "title": "SOLSTICE: Reflections on Winter Light",
-    "date": "2026-12-11",
+    "date": "2026-12-21",
     "city": "Cambridge",
-    "url": "https://www.thebostoncalendar.com/events/solstice-reflections-on-winter-light--4",
+    "url": "https://bostix.org/event/solstice-reflections-on-winter-light/",
     "reasons": [
       "no start time"
     ]
   },
   {
-    "id": "229ccbe29b",
+    "id": "a5c0452c98",
+    "title": "Mia McIntosh at Boston's Snowport Holiday Market",
+    "date": "2026-12-21",
+    "city": "Boston",
+    "url": "https://bostix.org/event/mia-mcintosh-at-bostons-snowport-holiday-market/",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "88d771df8c",
+    "title": "Puppet Showplace Theater Presents: The Holiday Sing-Along! by Sarah Nolen & Phil Berman",
+    "date": "2026-12-21",
+    "city": "Brookline",
+    "url": "https://bostix.org/event/puppet-showplace-theater-presents-the-holiday-sing-along-by-sarah-nolen-phil-berman/",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "b995162ffe",
+    "title": "Dumpling Making Party In Massachusetts (Fridays)",
+    "date": "2026-12-21",
+    "city": "Cambridge",
+    "url": "https://bostix.org/event/dumpling-making-party-in-massachusetts-fridays-6/",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "f9be08eeb1",
     "title": "The Jingle Bar Boston at Pazza on Porter",
-    "date": "2026-12-11",
+    "date": "2026-12-21",
     "city": "Boston",
     "url": "https://www.thebostoncalendar.com/events/the-jingle-bar-boston-at-pazza-on-porter",
     "reasons": [
@@ -361,49 +50,9 @@
     ]
   },
   {
-    "id": "0e58a06c52",
-    "title": "The Nutcracker Suite Holiday Pop Up",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/the-nutcracker-suite-holiday-pop-up",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "053da6a199",
-    "title": "Boston UGG Pop-Up: Special Holiday Experiences",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/boston-ugg-pop-up-ugg-brings-holiday-cheer-with-special-holiday-experiences",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "3b39112d67",
-    "title": "Boston Public Market Holiday Pop-Up Market!",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/boston-public-market-holiday-pop-up-market",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "95041cdd14",
-    "title": "12 Bars of Christmas Sweepstakes",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/12-bars-of-christmas-sweepstakes",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "17a4c2cf02",
+    "id": "62e5c54d74",
     "title": "Holiday Pops at Symphony Hall",
-    "date": "2026-12-11",
+    "date": "2026-12-21",
     "city": "Boston",
     "url": "https://www.thebostoncalendar.com/events/holiday-pops-at-symphony-hall",
     "reasons": [
@@ -411,9 +60,9 @@
     ]
   },
   {
-    "id": "046893d4b1",
+    "id": "57c1187a8e",
     "title": "The Merriest Month",
-    "date": "2026-12-11",
+    "date": "2026-12-21",
     "city": "Somerville",
     "url": "https://www.thebostoncalendar.com/events/the-merriest-month--2",
     "reasons": [
@@ -421,39 +70,9 @@
     ]
   },
   {
-    "id": "836c148ac9",
-    "title": "BYOB Holiday Lights Trolley Tours - Boston",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/byob-holiday-lights-trolley-tours-boston",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "de6d49a651",
-    "title": "Prezza Holiday Lunches and Feast of the Seven Fishes",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/prezza-brings-holiday-lunches-and-a-special-feast-of-the-seven-fishes-to-boston-s-north-end-every-friday-and-saturday-in-december",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "4828c87fe7",
-    "title": "Count Orlok's Nightmare Gallery 2026",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/count-orlok-s-nightmare-gallery-2022",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "cc70f325e8",
+    "id": "e46b5fcb76",
     "title": "Holly Jolly Bar at West End Johnnie's",
-    "date": "2026-12-11",
+    "date": "2026-12-21",
     "city": "Boston",
     "url": "https://www.thebostoncalendar.com/events/holly-jolly-bar-at-west-end-johnnie-s",
     "reasons": [
@@ -461,9 +80,9 @@
     ]
   },
   {
-    "id": "bd05b81b66",
+    "id": "ddc4d0c4fd",
     "title": "Avery Bar Chocolat returns to The Ritz-Carlton, Boston",
-    "date": "2026-12-11",
+    "date": "2026-12-21",
     "city": "Boston",
     "url": "https://www.thebostoncalendar.com/events/avery-bar-chocolat-returns-to-the-ritz-carlton-boston--2",
     "reasons": [
@@ -471,9 +90,9 @@
     ]
   },
   {
-    "id": "4824b89e32",
+    "id": "84a0f4e263",
     "title": "Becoming Boston: Eight Moments in the Geography of a Changing City",
-    "date": "2026-12-11",
+    "date": "2026-12-21",
     "city": "Boston",
     "url": "https://bpl.bibliocommons.com/v2/events/67ed385ff97aac3d000b236d",
     "reasons": [
@@ -481,9 +100,9 @@
     ]
   },
   {
-    "id": "aa9083603d",
+    "id": "d46916dcf6",
     "title": "Lexicon",
-    "date": "2026-12-11",
+    "date": "2026-12-21",
     "city": "Boston",
     "url": "https://bpl.bibliocommons.com/v2/events/6a5fa79acca66c2f00a4f766",
     "reasons": [
@@ -491,9 +110,19 @@
     ]
   },
   {
-    "id": "1b72ba5917",
+    "id": "cab54b9160",
+    "title": "Where Workshop",
+    "date": "2026-12-21",
+    "city": "Boston",
+    "url": "https://bpl.bibliocommons.com/v2/events/6af88d036d7b4d002c674d1c",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "fe422d8ca0",
     "title": "Art Exhibition — Rachel King: At the Water's Edge",
-    "date": "2026-12-11",
+    "date": "2026-12-21",
     "city": "Boston",
     "url": "https://bpl.bibliocommons.com/v2/events/6ad26a13de300e00451ae0d1",
     "reasons": [
@@ -501,9 +130,9 @@
     ]
   },
   {
-    "id": "ba4a135440",
+    "id": "438ba5b43d",
     "title": "50 Years of First Night",
-    "date": "2026-12-11",
+    "date": "2026-12-21",
     "city": "Boston",
     "url": "https://bpl.bibliocommons.com/v2/events/6b1192ab12cb5700450a33d6",
     "reasons": [
@@ -511,119 +140,29 @@
     ]
   },
   {
-    "id": "1221bd738c",
+    "id": "109414a5cd",
     "title": "Places Known and Remembered: An Art Exhibition by Laura Gatzos",
-    "date": "2026-12-11",
+    "date": "2026-12-21",
     "city": "Boston",
-    "url": "https://bpl.bibliocommons.com/v2/events/6af1edbc901b02002cc89068",
+    "url": "https://bpl.bibliocommons.com/v2/events/6af1edbc901b02002cc8904f",
     "reasons": [
       "no start time"
     ]
   },
   {
-    "id": "00346de722",
+    "id": "bfc22cfb47",
     "title": "The Art of Everyday Things: Student Exhibit",
-    "date": "2026-12-11",
+    "date": "2026-12-21",
     "city": "Boston",
-    "url": "https://bpl.bibliocommons.com/v2/events/6b1028adc3c08a003368eedc",
+    "url": "https://bpl.bibliocommons.com/v2/events/6b1028adc3c08a003368eed2",
     "reasons": [
       "no start time"
     ]
   },
   {
-    "id": "10055c66f4",
-    "title": "Demo Day",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.bu.edu/spark/events/demo-day/",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "43b945dc57",
-    "title": "Midwinter Revels",
-    "date": "2026-12-11",
-    "city": "Cambridge",
-    "url": "https://cambridgeusa.org/event/midwinter-revels-2026/",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "f321ff42a9",
-    "title": "Mexodus",
-    "date": "2026-12-11",
-    "city": "Cambridge",
-    "url": "https://americanrepertorytheater.org/shows-events/mexodus/",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "482990f5e5",
-    "title": "Alfonso Ossorio: Line and Lineage",
-    "date": "2026-12-11",
-    "city": "Cambridge",
-    "url": "https://harvardartmuseums.org/exhibitions/6696/alfonso-ossorio-line-and-lineage?utm_source=gazette&utm_medium=listing&utm_campaign=Ossorio&utm_id=Alfonso+Ossorio%3A+Line+and+Lineage",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "f3878566ae",
-    "title": "Cynthia Daignault: Valley",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.icaboston.org/exhibitions/cynthia-daignault/",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "e3b9f02fd4",
-    "title": "Leilah Babirye: Embaga ya Naki ne Naki (Wedding of Naki and Naki)",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.icaboston.org/exhibitions/leilah-babirye/",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "e3ec31adb2",
-    "title": "90 YEARS",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.icaboston.org/exhibitions/90-years/",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "47e0bdc2f7",
-    "title": "My ICA Story",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.icaboston.org/exhibitions/my-ica-story/",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "be9662c3fd",
-    "title": "Caroline Monnet: Man-made Land",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.icaboston.org/exhibitions/caroline-monnet-man-made-land/",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "17ed050f48",
+    "id": "9f0a722bdc",
     "title": "To My Best Friend",
-    "date": "2026-12-11",
+    "date": "2026-12-21",
     "city": "Boston",
     "url": "https://www.icaboston.org/exhibitions/to-my-best-friend/",
     "reasons": [
@@ -631,9 +170,59 @@
     ]
   },
   {
-    "id": "9ab4f12cde",
-    "title": "Picasso, Miro, Dali: Unbound",
-    "date": "2026-12-11",
+    "id": "62f55b2960",
+    "title": "Cynthia Daignault: Valley",
+    "date": "2026-12-21",
+    "city": "Boston",
+    "url": "https://www.icaboston.org/exhibitions/cynthia-daignault/",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "f902097528",
+    "title": "Leilah Babirye: Embaga ya Naki ne Naki (Wedding of Naki and Naki)",
+    "date": "2026-12-21",
+    "city": "Boston",
+    "url": "https://www.icaboston.org/exhibitions/leilah-babirye/",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "aad22e1b79",
+    "title": "90 YEARS",
+    "date": "2026-12-21",
+    "city": "Boston",
+    "url": "https://www.icaboston.org/exhibitions/90-years/",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "740d1e87c6",
+    "title": "My ICA Story",
+    "date": "2026-12-21",
+    "city": "Boston",
+    "url": "https://www.icaboston.org/exhibitions/my-ica-story/",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "c83606f4cb",
+    "title": "Caroline Monnet: Man-made Land",
+    "date": "2026-12-21",
+    "city": "Boston",
+    "url": "https://www.icaboston.org/exhibitions/caroline-monnet-man-made-land/",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "3f82a51a09",
+    "title": "Picasso, Miró, Dalí: Unbound",
+    "date": "2026-12-21",
     "city": "Boston",
     "url": "https://www.mfa.org/exhibition/picasso-miro-dali-unbound",
     "reasons": [
@@ -641,9 +230,9 @@
     ]
   },
   {
-    "id": "e44fb5c9b7",
+    "id": "5d7aba9890",
     "title": "Suzanne Jackson: What Is Love",
-    "date": "2026-12-11",
+    "date": "2026-12-21",
     "city": "Boston",
     "url": "https://www.mfa.org/exhibition/suzanne-jackson-what-is-love",
     "reasons": [
@@ -651,9 +240,9 @@
     ]
   },
   {
-    "id": "b2a878ebcf",
+    "id": "e251ed8aed",
     "title": "Unvarnished: Conserving a Dutch Group Portrait",
-    "date": "2026-12-11",
+    "date": "2026-12-21",
     "city": "Boston",
     "url": "https://www.mfa.org/exhibition/unvarnished-conserving-a-dutch-group-portrait",
     "reasons": [
@@ -661,9 +250,9 @@
     ]
   },
   {
-    "id": "fc6e36e8a7",
+    "id": "f3c0239f5a",
     "title": "Places We Carry SMFA at Tufts Juried Student Exhibition",
-    "date": "2026-12-11",
+    "date": "2026-12-21",
     "city": "Boston",
     "url": "https://www.mfa.org/exhibition/places-we-carry",
     "reasons": [
@@ -671,9 +260,9 @@
     ]
   },
   {
-    "id": "9b171022c8",
+    "id": "af87d90105",
     "title": "Kawada Kikuji: Chizu (The Map)",
-    "date": "2026-12-11",
+    "date": "2026-12-21",
     "city": "Boston",
     "url": "https://www.mfa.org/exhibition/kawada-kikuji-chizu-the-map",
     "reasons": [
@@ -681,9 +270,9 @@
     ]
   },
   {
-    "id": "593f793dec",
-    "title": "Naoko Matsubara's Woodblock Worlds",
-    "date": "2026-12-11",
+    "id": "94999f70f1",
+    "title": "Naoko Matsubara’s Woodblock Worlds",
+    "date": "2026-12-21",
     "city": "Boston",
     "url": "https://www.mfa.org/exhibition/naoko-matsubaras-woodblock-worlds",
     "reasons": [
@@ -691,9 +280,9 @@
     ]
   },
   {
-    "id": "2dd94d0100",
-    "title": "Oyvind Fahlstrom: Are You Happy?",
-    "date": "2026-12-11",
+    "id": "c2bcf99ffd",
+    "title": "Öyvind Fahlström: Are You Happy?",
+    "date": "2026-12-21",
     "city": "Boston",
     "url": "https://www.mfa.org/exhibition/oyvind-fahlstrom-are-you-happy",
     "reasons": [
@@ -701,9 +290,9 @@
     ]
   },
   {
-    "id": "bdb7ced5c1",
+    "id": "99ca3e03b6",
     "title": "The Banner Project: Joiri Minaya",
-    "date": "2026-12-11",
+    "date": "2026-12-21",
     "city": "Boston",
     "url": "https://www.mfa.org/exhibition/the-banner-project-joiri-minaya",
     "reasons": [
@@ -711,9 +300,9 @@
     ]
   },
   {
-    "id": "2d237f150a",
+    "id": "1ab26fc343",
     "title": "Donna Ferrato: 'Living with the Enemy' and the Power of Women",
-    "date": "2026-12-11",
+    "date": "2026-12-21",
     "city": "Boston",
     "url": "https://www.mfa.org/exhibition/donna-ferrato-living-with-the-enemy-and-the-power-of-women",
     "reasons": [
@@ -721,2004 +310,66 @@
     ]
   },
   {
-    "id": "8c6a265768",
+    "id": "b1485a002a",
     "title": "Christmas Market",
-    "date": "2026-12-11",
+    "date": "2026-12-21",
     "city": "Boston",
     "url": "https://do617.com/events/2026/11/20/winter-festival-1793383898",
     "reasons": [
-      "possible duplicate of a75e3b31fa \"11th Annual SoWa Christmas Market\"",
-      "possible duplicate of 6a0e3cc99a \"SoWa Sundays / SoWa Christmas Market\""
+      "possible duplicate of 27b853f999 \"SoWa Sundays/ SoWa Christmas Market\"",
+      "possible duplicate of ca5175657d \"11th Annual SoWa Christmas Market - November 20–December 27\""
     ]
   },
   {
-    "id": "ffea1b6ca0",
-    "title": "Boston Public Market Tour",
-    "date": "2026-12-11",
+    "id": "377211c3e4",
+    "title": "Holiday Pop-Up Market",
+    "date": "2026-12-21",
     "city": "Boston",
-    "url": "https://do617.com/events/2026/12/11/boston-public-market-tour-tickets",
+    "url": "https://do617.com/events/2026/12/21/holiday-pop-up-market-tickets",
     "reasons": [
-      "possible duplicate of 3b39112d67 \"Boston Public Market Holiday Pop-Up Market!\""
+      "possible duplicate of 66c66b1545 \"Boston Public Market Holiday Pop-Up Market!\""
     ]
   },
   {
-    "id": "8b34b3e03a",
+    "id": "b0254815b6",
     "title": "Snowport",
-    "date": "2026-12-11",
+    "date": "2026-12-21",
     "city": "Boston",
     "url": "https://do617.com/events/2026/11/6/snowport-1792609296",
     "reasons": [
-      "possible duplicate of 614d3ce08f \"The Holiday Market at Snowport 2026\"",
-      "possible duplicate of 437fe603f8 \"Snowport Tree Market\""
+      "possible duplicate of a5c0452c98 \"Mia McIntosh at Boston's Snowport Holiday Market\"",
+      "possible duplicate of 5a6adbd625 \"The Holiday Market at Snowport 2026\"",
+      "possible duplicate of 6e3f6e3455 \"Snowport Tree Market\""
     ]
   },
   {
-    "id": "30f3ad4255",
-    "title": "Holiday Market",
-    "date": "2026-12-11",
+    "id": "4240efaa87",
+    "title": "Winter Solstice Night at Marzae Cellar + Provisions",
+    "date": "2026-12-21",
     "city": "Boston",
-    "url": "https://do617.com/events/weekly/fri/holiday-market-at-faneuil-hall-marketplace-tickets",
+    "url": "https://bostonpublicmarket.org/bpm-events/winter-solstice-night-at-marzae-cellar-provisions/",
     "reasons": [
-      "possible duplicate of 614d3ce08f \"The Holiday Market at Snowport 2026\"",
-      "possible duplicate of 5ae74f2890 \"Mission Hill Artists Collective 6th Annual Holiday Market\""
+      "possible duplicate of 8a833dc71a \"Winter Solstice Night\""
     ]
   },
   {
-    "id": "8b48c495c9",
-    "title": "Holiday Fair",
-    "date": "2026-12-11",
-    "city": "Cambridge",
-    "url": "https://do617.com/events/2026/12/11/holiday-fair-1796754889",
-    "reasons": [
-      "possible duplicate of 3a6d9e2d76 \"Harvard Square Holiday Fair\""
-    ]
-  },
-  {
-    "id": "3f7c2dcd2f",
-    "title": "Ula Cafe Holiday Market",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/ula-cafe-holiday-market",
-    "reasons": [
-      "possible duplicate of 30f3ad4255 \"Holiday Market\""
-    ]
-  },
-  {
-    "id": "6665d17d34",
-    "title": "Opening Reception - Station Street Studios Holiday Market",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/opening-reception-station-street-studios-holiday-market",
-    "reasons": [
-      "possible duplicate of 30f3ad4255 \"Holiday Market\""
-    ]
-  },
-  {
-    "id": "6fdc38398c",
+    "id": "833cdf9ec1",
     "title": "Mariah Carey’s Holiday Bar",
-    "date": "2026-12-11",
+    "date": "2026-12-21",
     "city": "Boston",
     "url": "https://do617.com/events/2026/11/27/mariah-careys-holiday-bar-tickets",
     "reasons": [
-      "possible duplicate of 821e6689d0 \"Mariah Carey's Holiday Bar: Boston, MA\""
+      "possible duplicate of a30b6b67dd \"Mariah Carey's Holiday Bar: Boston, MA\""
     ]
   },
   {
-    "id": "21cd625267",
-    "title": "New England Americana Fest",
-    "date": "2026-12-11",
-    "city": "Medford",
-    "url": "https://do617.com/events/2026/12/11/new-england-americana-fest-tickets",
-    "reasons": [
-      "possible duplicate of c6a7136d28 \"New England Americana Fest's Songwriter Showcase (Benefit for the Boston Children's Hospital)\""
-    ]
-  },
-  {
-    "id": "df8b219f3c",
-    "title": "Merlin’s Academy of Magic and Mysticism",
-    "date": "2026-12-11",
-    "city": "Cambridge",
-    "url": "https://cambridgeusa.org/event/merlins-academy-of-magic-and-mysticism-2/",
-    "reasons": [
-      "possible duplicate of 350ebc45f8 \"Merlin's Academy of Magic & Mysticism\""
-    ]
-  },
-  {
-    "id": "6feebe50d4",
-    "title": "Smokey Robinson: Legacy of Love Tour",
-    "date": "2026-12-11",
-    "city": "Medford",
-    "url": "https://do617.com/events/2026/12/11/smokey-robinson-legacy-of-love-tour-tickets",
-    "reasons": [
-      "possible duplicate of bf29c5ee2b \"Smokey Robinson\""
-    ]
-  },
-  {
-    "id": "ebc322a570",
-    "title": "John Kiriakou",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/12/11/john-kiriakou-tickets",
-    "reasons": [
-      "possible duplicate of 8fdc3e5187 \"An Evening with John Kiriakou\""
-    ]
-  },
-  {
-    "id": "376d0ce033",
-    "title": "Charles Dickens' \"A Christmas Carol\" - at Emerson Cutler Majestic Theatre",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/12/11/charles-dickens-a-christmas-carol-tickets",
-    "reasons": [
-      "possible duplicate of 66a844e1a9 \"Charles Dickens' \"A Christmas Carol\"\""
-    ]
-  },
-  {
-    "id": "104c0cfd9b",
-    "title": "Tito Puente Jr.",
-    "date": "2026-12-11",
-    "city": "Somerville",
-    "url": "https://do617.com/events/2026/12/11/tito-puente-jr-tickets",
-    "reasons": [
-      "possible duplicate of 6f3569bea9 \"Arts at the Armory Spotlight Series Presents Tito Puente Jr.\""
-    ]
-  },
-  {
-    "id": "b879b6b606",
-    "title": "Vivo Performing Arts presents Jeremy Denk, piano",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://www.thebostoncalendar.com/events/vivo-performing-arts-presents-jeremy-denk-piano",
-    "reasons": [
-      "possible duplicate of deb9eadf44 \"Jeremy Denk, piano\""
-    ]
-  },
-  {
-    "id": "ed744ed9fc",
-    "title": "The Notebook",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/12/11/the-notebook-tickets",
-    "reasons": [
-      "possible duplicate of bd4ac0910e \"The Notebook - The Musical\""
-    ]
-  },
-  {
-    "id": "0873b8e77c",
-    "title": "Jay Jurden (Stand-Up)",
-    "date": "2026-12-11",
-    "city": "Cambridge",
-    "url": "https://www.thebostoncalendar.com/events/jay-jurden-stand-up--2",
-    "reasons": [
-      "possible duplicate of 6e9e22925a \"Jay Jurden (Stand-Up from NBC, Comedy Central, HBO)\""
-    ]
-  },
-  {
-    "id": "c4fbf6cda4",
-    "title": "Costa",
-    "date": "2026-12-11",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/12/11/costa-tickets",
-    "reasons": [
-      "possible duplicate of fdc0a2b261 \"Wicked Rippah w Costa\""
-    ]
-  },
-  {
-    "id": "7361121fb0",
-    "title": "Christmas Party- SPIN BOSTON",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://allevents.in/boston/christmas-party-spin-boston/100002004714065736",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "d8723b2d69",
-    "title": "Aardvark 54th Annual Christmas Concert",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://allevents.in/boston/aardvark-54th-annual-christmas-concert/200031104527551",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "a65c9ff387",
-    "title": "New Jersey Devils at Boston Bruins at TD Garden",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://allevents.in/boston/new-jersey-devils-at-boston-bruins-at-td-garden/2400027756687706",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "b20880cf28",
-    "title": "Urban Nutcracker at Shubert Theatre Boston",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://allevents.in/boston/urban-nutcracker-at-shubert-theatre-boston/2400028263274855",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "fcb96bf4a1",
-    "title": "Boston's Secret Society: Outdoor Conspiracy Escape Game",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://allevents.in/boston/bostons-secret-society-outdoor-conspiracy-escape-game-tickets/80008889204026",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "c86ccd56bb",
-    "title": "Boston Ballet - The Nutcracker (\"Elevated Nutcracker Experience\")",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://allevents.in/boston/boston-ballet-the-nutcracker-elevated-nutcracker-experience/3200030345034927",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "18573493a1",
-    "title": "2026 Holiday Pops Kids' Matinee",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/seasonalfun/p90972.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "c382a95e31",
-    "title": "Cookies & Carols Cruise",
-    "date": "2026-12-12",
-    "city": "Cambridge",
-    "url": "https://www.bostoncentral.com/events/seasonalfun/p90961.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "57c5441fec",
-    "title": "Ebenezer's Holiday Escape at Omni Parker",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/seasonalfun/p91027.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "b7c3cd5af3",
-    "title": "Frostival Ferris Wheel on The Greenway",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/seasonalfun/p91102.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "2e7866b419",
-    "title": "Holiday Lights Trip to New England Botanic Garden",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/seasonalfun/p91079.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "e9080e5098",
-    "title": "Mariah Carey's Holiday Bar - Boston",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/seasonalfun/p91025.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "a9f887d54c",
-    "title": "Newbury Woods at Lyrik Back Bay",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/seasonalfun/p91060.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "643ef10963",
-    "title": "Pancakes & Pajamas with the Grinch",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/seasonalfun/p90983.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "b431db7af4",
-    "title": "Private Igloo Experience at Time Out Market",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/seasonalfun/p91059.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "6ad5d02a5d",
-    "title": "Snowmazing! at Boston Children's Museum",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/snowmazing-at-boston-childrens-museum/p58756.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "f93cf28885",
-    "title": "SOLSTICE: Reflections on Winter Light",
-    "date": "2026-12-12",
-    "city": "Cambridge",
-    "url": "https://www.bostoncentral.com/events/seasonalfun/p90986.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "9bda4c7160",
-    "title": "SoWa Winter Festival & Holiday Market 2026",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/sowa-holiday-market-boston-sowa-winter-festival/p13478.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "47d8568b1f",
-    "title": "Comedy at Summer Shack ($15 + Free Parking!)",
-    "date": "2026-12-12",
-    "city": "Cambridge",
-    "url": "https://www.bostoncentral.com/events/adult/p82882.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "de08d2eaa7",
-    "title": "Miracle Pop-Up Bar at Kimpton Marlowe Hotel",
-    "date": "2026-12-12",
-    "city": "Cambridge",
-    "url": "https://www.bostoncentral.com/events/adult/p91023.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "c6f3247574",
-    "title": "Franklin Park Zoo Winter Activities & Exhibits",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/annimals/p45406.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "d88aeb5b3f",
-    "title": "Kids' Pottery + Painting Party",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/art/p88580.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "84777b1da8",
-    "title": "Historic Boston Pubs Crawl (21+)",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/barcrawls/p91127.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "3e613916e7",
-    "title": "50 Years of First Night Exhibition at Boston",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/exhibit/p91065.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "3a5d908601",
-    "title": "90 Years: ICA Boston's 90th Anniversary Exhibition",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/exhibit/p90317.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "fd1b1b3ad2",
-    "title": "All Aboard! Trains at Science Park",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/exhibit/p80523.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "13afbc2a2e",
-    "title": "Patriots of Color Exhibition",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/exhibit/p87525.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "4fdb074915",
-    "title": "The Pigeon Comes to Boston: A Mo Willems Exhibit",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/exhibit/p89302.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "e710357201",
-    "title": "The Road to Revolution: Massachusetts and the American Revolution",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/exhibit/p86914.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "740aef98cb",
-    "title": "Pottery Wheel Class - One Time",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/art/p86310.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "48de4f9f72",
-    "title": "Boston Public Market",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/boston-public-market/p43105.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "b0643249ef",
-    "title": "Holiday Movie Day: Polar Express",
-    "date": "2026-12-12",
-    "city": "Cambridge",
-    "url": "https://www.bostoncentral.com/events/film/p90769.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "ef712646e7",
-    "title": "View Boston's Holiday Wellness Series",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/fitness/p91026.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "fba1b0725b",
-    "title": "19th Annual Everyone Loves Latkes Hanukkah",
-    "date": "2026-12-12",
-    "city": "Cambridge",
-    "url": "https://www.bostoncentral.com/events/food/p86020.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "216d3d5a01",
-    "title": "Boston SeaFoodie Stroll",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/food/p91125.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "c023bd5277",
-    "title": "Breakfast with Santa on the Charles",
-    "date": "2026-12-12",
-    "city": "Cambridge",
-    "url": "https://www.bostoncentral.com/events/food/p90737.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "8f488e1804",
-    "title": "Holiday Lights Pizza Tour",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/food/p91124.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "a0514bd3b7",
-    "title": "Krampus Christmas",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/food/p90841.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "05b3187768",
-    "title": "Loyall Counting Room",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/food/p87440.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "1b68ff991a",
-    "title": "North End Pizza Tour",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/food/p63994.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "b7d2f318ff",
-    "title": "Caring Partners' Coats for Kids and Families",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/fundraiser/p90341.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "ca9abc1b0c",
-    "title": "Soundbath with Acupuncture",
-    "date": "2026-12-12",
-    "city": "Somerville",
-    "url": "https://www.bostoncentral.com/events/health/p91083.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "16c0922f6d",
-    "title": "Photos with Santa at Assembly Row",
-    "date": "2026-12-12",
-    "city": "Somerville",
-    "url": "https://www.bostoncentral.com/events/holiday/p90796.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "8a21a214b9",
-    "title": "2026 Black Business Holiday Marketplace",
-    "date": "2026-12-12",
-    "city": "Cambridge",
-    "url": "https://www.bostoncentral.com/events/holidaymarkets/p90700.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "7ffbd70439",
-    "title": "Downtown Crossing Holiday Market 2026",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/holidaymarkets/p23185.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "63bdcd7874",
-    "title": "Annual Kendall Square Holiday on Ice Celebration",
-    "date": "2026-12-12",
-    "city": "Cambridge",
-    "url": "https://www.bostoncentral.com/events/kendall-square-holiday-on-ice-celebration/p44831.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "c8ce3c60df",
-    "title": "Ice Rink at 401 Park in the Fenway",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/boston-rink-at-401-park-fenway-ice-skating/p62783.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "5a6b2a8f9d",
-    "title": "Ice Skating on DCR Kelly Outdoor Rink",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/ice/p71615.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "5ca0ec3b0d",
-    "title": "Larz Anderson (Kirrane) Ice Skating Rink",
-    "date": "2026-12-12",
-    "city": "Brookline",
-    "url": "https://www.bostoncentral.com/events/larz-anderson-kirrane-ice-skating-rink-brookline/p58947.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "e43ecaffb3",
-    "title": "Dumpling Making Party In Massachusetts",
-    "date": "2026-12-12",
-    "city": "Cambridge",
-    "url": "https://www.bostoncentral.com/events/learn/p90572.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "e6d6cd8c09",
-    "title": "Making Paleolithic Cave Art: Teen Saturdays",
-    "date": "2026-12-12",
-    "city": "Cambridge",
-    "url": "https://www.bostoncentral.com/events/learn/p90683.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "caed6a9aa8",
-    "title": "Boston Pops Holiday Pops Kids Matinees",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/boston-pops-holiday-pops-kids-matinees/p2093.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "c63434e7ef",
-    "title": "Boston Pops: Holiday Pops",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/holiday_pops_boston_pops/p1082.php",
-    "reasons": [
-      "no start time",
-      "possible duplicate of caed6a9aa8 \"Boston Pops Holiday Pops Kids Matinees\""
-    ]
-  },
-  {
-    "id": "a08401ca36",
-    "title": "Family and Children's Concert: Tufts University",
-    "date": "2026-12-12",
-    "city": "Medford",
-    "url": "https://www.bostoncentral.com/events/music/p90303.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "37a401e029",
-    "title": "Free Thursday Nights at Isabella Stewart Gardner Museum",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/music/p43102.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "ae69143c01",
-    "title": "ICP Holiday Concert",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/music/p90813.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "7bec1d343a",
-    "title": "Street Stage at Moakley Park",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/music/p79076.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "83f583df8a",
-    "title": "The Greenway Carousel",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/nature/p91115.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "ea2ab8d6f0",
-    "title": "Coolidge Corner Kids Shows",
-    "date": "2026-12-12",
-    "city": "Brookline",
-    "url": "https://www.bostoncentral.com/events/performances/p1431.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "d034611ff5",
-    "title": "Finding Nemo at Wheelock Family Theatre",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/performances/p89843.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "c8871481b0",
-    "title": "Kendall Square Annual Holiday On Ice Show",
-    "date": "2026-12-12",
-    "city": "Cambridge",
-    "url": "https://www.bostoncentral.com/events/performances/p80670.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "e3fa6337b2",
-    "title": "Peter Mayer Benefit Concert and Nonprofit",
-    "date": "2026-12-12",
-    "city": "Cambridge",
-    "url": "https://www.bostoncentral.com/events/performances/p90489.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "3a4c5b2151",
-    "title": "Puppet Showplace Theater Presents: The Troll",
-    "date": "2026-12-12",
-    "city": "Brookline",
-    "url": "https://www.bostoncentral.com/events/performances/p90103.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "07ec8284a7",
-    "title": "Sister's Christmas Catechism: The Mystery",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/performances/p90181.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "e2996e5bcb",
-    "title": "Vivo Performing Arts presents Jorge Santiago",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/performances/p89642.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "ed9217f97f",
-    "title": "Seaport Smalls",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/preschool/p84904.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "639276fedf",
-    "title": "Donate to Toys for Tots at View Boston",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/sales/p90951.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "a80766cbc7",
-    "title": "2026 BYOB Holiday Lights Trolley - Boston",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/special/p90511.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "8321872b4d",
-    "title": "ICA Free Thursday Nights",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/special/p77620.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "5b4713dfdf",
-    "title": "Merlin's Academy of Magic and Mysticism",
-    "date": "2026-12-12",
-    "city": "Cambridge",
-    "url": "https://www.bostoncentral.com/events/special/p91123.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "7a1ed1b994",
-    "title": "Rudolph the Red-Nosed Reindeer 4-D",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/special/p91108.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "619a1f12d3",
-    "title": "Sprouts Kids Club at American Flatbread Brighton",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/special/p90421.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "f08283731e",
-    "title": "Animal Stories from the Past: Teen Saturdays",
-    "date": "2026-12-12",
-    "city": "Cambridge",
-    "url": "https://www.bostoncentral.com/events/teens/p90989.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "1cbf9fac3a",
-    "title": "Adia & Clora Snatch Joy",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/theater/p91109.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "0cb422c8b9",
-    "title": "Black Nativity 2026",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/black-nativity-boston/p39337.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "2ffa570162",
-    "title": "Boston Ballet presents Mikko Nissinen's The Nutcracker",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/boston-ballet-the-nutcracker/p27482.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "f6bade2b17",
-    "title": "Charles Dickens' A Christmas Carol",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/theater/p80709.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "92f5754232",
-    "title": "Midwinter Revels: American Crossroads",
-    "date": "2026-12-12",
-    "city": "Cambridge",
-    "url": "https://www.bostoncentral.com/events/christmas_revels/p1298.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "673b04d97b",
-    "title": "Peter Pan Goes Wrong at Lyric Stage Boston",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/theater/p90564.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "b63197b6cc",
-    "title": "Tony Williams' Urban Nutcracker 2026",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/theater/p61242.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "3c3c6a747a",
-    "title": "Boston 250 Pass at Revolutionary Spaces",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/tour/p87942.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "7bd6a533c2",
-    "title": "Boston 250 Tour Pass at Revolutionary Spaces",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/tour/p87910.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "9f0fba324d",
-    "title": "Historic Walking Tours of Jamaica Plain",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.bostoncentral.com/events/tour/p66758.php",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "bb1e37411f",
-    "title": "Places Known and Remembered: An Art Exhibition by Laura Gatzos",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://bpl.bibliocommons.com/v2/events/6af1edbc901b02002cc89069",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "ad2a2a3d4e",
-    "title": "The Art of Everyday Things: Student Exhibit",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://bpl.bibliocommons.com/v2/events/6b1028adc3c08a003368eedd",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "a97b76bcaf",
-    "title": "New England Aquarium: Entry Ticket",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://feverup.com/m/404961",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "ece9dbb3cd",
-    "title": "Ghosts & Gravestones Boston",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://feverup.com/m/135660",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "bb2b23dfe0",
-    "title": "Boston Signature Dinner Cruise",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://feverup.com/m/135687",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "8475494cc4",
-    "title": "Boston Harbor: 1-Hour Historic Sightseeing Cruise",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://feverup.com/m/650114",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "42a967af3e",
-    "title": "Old Town Trolley Hop-on Hop-off Boston",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://feverup.com/m/137806",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "0946a403bc",
-    "title": "Museum of Ice Cream Boston: Entry Ticket",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://feverup.com/m/587480",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "c82637f4f3",
-    "title": "Fenway Park: Guided Tour",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://feverup.com/m/135712",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "0aa07e029d",
-    "title": "View Boston Observation Deck Admission Tickets",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://feverup.com/m/164889",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "0cff7ed714",
-    "title": "Boston's Old State House & Old South Meeting House Museums",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://feverup.com/m/404963",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "3687463a36",
-    "title": "The Legend of the Titanic Experience",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://feverup.com/m/792773",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "34ff8c62a0",
-    "title": "The Art of Banksy",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://feverup.com/m/833937",
-    "reasons": [
-      "no start time",
-      "possible duplicate of 037f0fe56f \"The Art of Banksy at Saunders Castle in Boston\""
-    ]
-  },
-  {
-    "id": "7e2ebd0bdf",
-    "title": "The Brunch Sessions Vol.1",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://feverup.com/m/863917",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "591a10db11",
-    "title": "Jingle Bar - Boston",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://feverup.com/m/819301",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "8f73d1958f",
-    "title": "Underground North End Pizza Tour",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://feverup.com/m/106574",
-    "reasons": [
-      "no start time",
-      "possible duplicate of 1b68ff991a \"North End Pizza Tour\""
-    ]
-  },
-  {
-    "id": "ab9e74fa5b",
-    "title": "Historic Boston: Taverns Tour",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://feverup.com/m/137824",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "7e4e2bdcdb",
-    "title": "Boston North End: Food Tour",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://feverup.com/m/135497",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "2a3c0be1f8",
-    "title": "Private North End Neighborhood Tour",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://feverup.com/m/168111",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "763613be25",
-    "title": "Tremont Nights",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://feverup.com/m/874869",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "d61668cb3c",
-    "title": "Bubble Planet: An Immersive Experience in Boston",
-    "date": "2026-12-12",
-    "city": "Cambridge",
-    "url": "https://feverup.com/m/779126",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "4a44666113",
-    "title": "Franklin Park Zoo: Entry Ticket",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://feverup.com/m/404964",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "e4ae6ca189",
-    "title": "Tour of Historic Fenway Park",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://feverup.com/m/167850",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "df152f261b",
-    "title": "Boston Freedom Trail Self-Guided Walking Audio Tour",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://feverup.com/m/650123",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "57ba692ffa",
-    "title": "North End Food and History Tour",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://feverup.com/m/167896",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "f718eb743b",
-    "title": "Iconic Boston Food Tasting and History Tour On the Freedom Trail",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://feverup.com/m/168090",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "2163babefe",
-    "title": "Food Tasting and History Tour of Boston's South End",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://feverup.com/m/168206",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "c441a85b59",
-    "title": "Small-Group Food & History North End Freedom Trail Walking Tour",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://feverup.com/m/118914",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "e62d108e55",
-    "title": "Public North End Neighborhood Tour",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://feverup.com/m/172810",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "2a912e268e",
-    "title": "ART BEATZ - LOCA HABIBI",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://feverup.com/m/863353",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "3e1ab9366c",
-    "title": "Holiday Kingdom",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/11/30/holiday-kingdom-1796075674",
-    "reasons": [
-      "possible duplicate of 67de9e80b4 \"Holiday Kingdom at Downtown Crossing (DTX)\""
-    ]
-  },
-  {
-    "id": "ce254ecd09",
-    "title": "Cultural Survival Bazaar",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/12/12/cultural-survival-bazaar-1796235562",
-    "reasons": [
-      "possible duplicate of 95f6b21981 \"Cultural Survival Bazaar (Cyclorama Holiday Market)\""
-    ]
-  },
-  {
-    "id": "f6eaaa3c9b",
-    "title": "Ruckus!",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/7/2/ruckus-general-museum-admission-to-the-old-south-meeting-house-old-state-house-tickets",
-    "reasons": [
-      "possible duplicate of 2a16fe1b2f \"Ruckus! at Old South Meeting House\""
-    ]
-  },
-  {
-    "id": "7ab98685cc",
-    "title": "Brunch with Santa",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/12/12/brunch-with-santa-1794866892",
-    "reasons": [
-      "possible duplicate of b4b1d1e422 \"Brunch with Santa at High Street Place Food Hall\""
-    ]
-  },
-  {
-    "id": "d1498cfdeb",
-    "title": "Snowport",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/11/6/snowport-1792609296",
-    "reasons": [
-      "possible duplicate of c3230a964c \"Snowport: Boston Seaport's Winter Wonderland\"",
-      "possible duplicate of ae20259769 \"Snowport Holiday Market\"",
-      "possible duplicate of d68bb3d4da \"Snowport Tree Market\""
-    ]
-  },
-  {
-    "id": "d16617095a",
-    "title": "The Rink",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/11/27/the-rink-1795522201",
-    "reasons": [
-      "possible duplicate of 5514a04b6d \"The Rink at Tall Ship Boston\"",
-      "possible duplicate of 450f28985b \"The Rink at The Tall Ship 2026-2027 Season\""
-    ]
-  },
-  {
-    "id": "ad2f3f07db",
-    "title": "Santa Speedo Run Hosted by BronCore Fitness",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/12/12/santa-speedo-run-hosted-by-broncore-fitness-tickets",
-    "reasons": [
-      "possible duplicate of db68392a1b \"Santa Speedo Run\""
-    ]
-  },
-  {
-    "id": "db16d9248f",
-    "title": "ICA × Curio Spice Co. Spice Tea Blending Experience",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.icaboston.org/events/ica-x-curio-spice-co-spice-tea-blending-experience/",
-    "reasons": [
-      "possible duplicate of 332d247b02 \"Tea Blending Experience\""
-    ]
-  },
-  {
-    "id": "fcbf40a470",
-    "title": "Winter Oasis",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/11/21/winter-oasis-at-view-boston-tickets",
-    "reasons": [
-      "possible duplicate of 08dd8a549f \"Stratus Winter Oasis at View Boston\"",
-      "possible duplicate of 7181a24958 \"Winter Oasis at View Boston (21+)\""
-    ]
-  },
-  {
-    "id": "3cdee15f6f",
-    "title": "Animal Stories from the Past: Teen Saturdays Workshop",
-    "date": "2026-12-12",
-    "city": "Cambridge",
-    "url": "https://hmsc.harvard.edu/calendar_event/animal-stories-from-the-past-teen-saturdays-workshop/",
-    "reasons": [
-      "possible duplicate of f08283731e \"Animal Stories from the Past: Teen Saturdays\""
-    ]
-  },
-  {
-    "id": "2be1533f92",
-    "title": "The Notebook",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/12/12/the-notebook-tickets",
-    "reasons": [
-      "possible duplicate of bebe923d7b \"The Notebook - The Musical\""
-    ]
-  },
-  {
-    "id": "95e39ab274",
-    "title": "The Great Brewery Bake Off - Holiday Edition",
-    "date": "2026-12-12",
-    "city": "Cambridge",
-    "url": "https://www.eventbrite.com/e/the-great-brewery-bake-off-holiday-edition-tickets-2004719110826",
-    "reasons": [
-      "possible duplicate of 2014f57b0d \"Great Brewery Bake Off\""
-    ]
-  },
-  {
-    "id": "ca5e1a8b11",
-    "title": "Candlelight Carols Dec 12 4pm",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.eventbrite.com/e/candlelight-carols-dec-12-4pm-tickets-2002575702835",
-    "reasons": [
-      "possible duplicate of fec09db7b1 \"Candlelight Carols\""
-    ]
-  },
-  {
-    "id": "3300ba4efc",
-    "title": "Mariah Carey’s Holiday Bar",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/11/27/mariah-careys-holiday-bar-tickets",
-    "reasons": [
-      "possible duplicate of e9080e5098 \"Mariah Carey's Holiday Bar - Boston\""
-    ]
-  },
-  {
-    "id": "54d518f5fd",
-    "title": "Holiday Drone Show",
-    "date": "2026-12-12",
+    "id": "2dbfed2e41",
+    "title": "Holiday Light Show",
+    "date": "2026-12-21",
     "city": "Boston",
-    "url": "https://do617.com/events/weekly/sat/holiday-drone-show-1796132808",
-    "reasons": [
-      "possible duplicate of b5fbf9982d \"Frostival Holiday Drone Shows on Boston Common\""
-    ]
-  },
-  {
-    "id": "6d77104641",
-    "title": "Charles Dickens' \"A Christmas Carol\" - at Emerson Cutler Majestic Theatre",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/12/11/charles-dickens-a-christmas-carol-tickets",
-    "reasons": [
-      "possible duplicate of f6bade2b17 \"Charles Dickens' A Christmas Carol\""
-    ]
-  },
-  {
-    "id": "4fd3721f90",
-    "title": "Candlelight Carols Dec 12 7pm",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://www.eventbrite.com/e/candlelight-carols-dec-12-7pm-tickets-2002576167224",
-    "reasons": [
-      "possible duplicate of fec09db7b1 \"Candlelight Carols\"",
-      "possible duplicate of ca5e1a8b11 \"Candlelight Carols Dec 12 4pm\""
-    ]
-  },
-  {
-    "id": "97f2879241",
-    "title": "Kendall Seasonal Wine Preview: Tasting Extravaganza!",
-    "date": "2026-12-12",
-    "city": "Cambridge",
-    "url": "https://www.eventbrite.com/e/kendall-seasonal-wine-preview-tasting-extravaganza-tickets-1997489616213",
-    "reasons": [
-      "possible duplicate of 2182f617e6 \"Kendall Seasonal Wine Preview: Tasting Extravaganza! $50\""
-    ]
-  },
-  {
-    "id": "d7002d765a",
-    "title": "Premiere Series: Oysters, Bubbly, and Caviar",
-    "date": "2026-12-12",
-    "city": "Cambridge",
-    "url": "https://www.eventbrite.com/e/premiere-series-oysters-bubbly-and-caviar-tickets-1998092412192",
-    "reasons": [
-      "possible duplicate of f8afafd0b5 \"Premiere Series: Oysters, Champagne and Caviar\""
-    ]
-  },
-  {
-    "id": "5270acdd16",
-    "title": "Timmy Trumpet",
-    "date": "2026-12-12",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/12/12/timmy-trumpet-tickets",
-    "reasons": [
-      "possible duplicate of 0eefdcab82 \"Timmy Trumpet at Big Night Live\""
-    ]
-  },
-  {
-    "id": "f30a8d97ac",
-    "title": "CARDIVÁLLE Collectors' Corner, Holiday Edition at Time Out Market",
-    "date": "2026-12-13",
-    "city": "Boston",
-    "url": "https://allevents.in/boston/cardiv%C3%81lle-collectors-corner-holiday-edition-at-time-out-market-tickets/80003775185898",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "38784a9733",
-    "title": "Candlelight: Tribute to Dolly Parton",
-    "date": "2026-12-13",
-    "city": "Boston",
-    "url": "https://feverup.com/m/747029",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "462b8a0c17",
-    "title": "Candlelight: Christmas Classics",
-    "date": "2026-12-13",
-    "city": "Boston",
-    "url": "https://feverup.com/m/828227",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "625ba38b71",
-    "title": "Boston's Revolutionary and Drunken Past with Ye Olde Tavern Tours",
-    "date": "2026-12-13",
-    "city": "Boston",
-    "url": "https://feverup.com/m/167950",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "bee627de53",
-    "title": "Breakfast with Santa at Kings Burlington",
-    "date": "2026-12-13",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/12/13/breakfast-with-santa-at-kings-burlington-tickets",
-    "reasons": [
-      "possible duplicate of 91729d31ba \"Breakfast with Santa\""
-    ]
-  },
-  {
-    "id": "f6c1087c35",
-    "title": "Family Holiday Party at Boston Public Market",
-    "date": "2026-12-13",
-    "city": "Boston",
-    "url": "https://www.eventbrite.com/e/family-holiday-party-at-boston-public-market-tickets-2004613084699",
-    "reasons": [
-      "possible duplicate of b5813233a9 \"Family Holiday Party\""
-    ]
-  },
-  {
-    "id": "e2b2f79d1d",
-    "title": "Snowport",
-    "date": "2026-12-13",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/11/6/snowport-1792609296",
-    "reasons": [
-      "possible duplicate of 0bf178a9b3 \"Snowport Tree Market\""
-    ]
-  },
-  {
-    "id": "a975632694",
-    "title": "December 13th,  2026 - Drag Me To Bunch @ Carrie Nation",
-    "date": "2026-12-13",
-    "city": "Boston",
-    "url": "https://www.eventbrite.com/e/december-13th-2026-drag-me-to-bunch-carrie-nation-tickets-2003087211772",
-    "reasons": [
-      "possible duplicate of 2593bc0f0a \"2026 - Drag Me To Bunch @ Carrie Nation\""
-    ]
-  },
-  {
-    "id": "40cde55dc9",
-    "title": "The Liberty Christmas Stroll: Second Annual Holiday Marketplace",
-    "date": "2026-12-13",
-    "city": "Boston",
-    "url": "https://www.eventbrite.com/e/the-liberty-christmas-stroll-second-annual-holiday-marketplace-tickets-2003937671520",
-    "reasons": [
-      "possible duplicate of 199c354947 \"Christmas Stroll\""
-    ]
-  },
-  {
-    "id": "0e1161abf0",
-    "title": "Gingerbread House Building at Aeronaut",
-    "date": "2026-12-13",
-    "city": "Somerville",
-    "url": "https://www.eventbrite.com/e/gingerbread-house-building-at-aeronaut-tickets-2004322250807",
-    "reasons": [
-      "possible duplicate of 47affe13f7 \"Gingerbread House Building\""
-    ]
-  },
-  {
-    "id": "ae6b88cfc1",
-    "title": "Holiday Resin Sea Glass Frame (Burlington)",
-    "date": "2026-12-13",
-    "city": "Cambridge",
-    "url": "https://do617.com/events/2026/12/13/holiday-resin-sea-glass-frame-burlington-tickets",
-    "reasons": [
-      "possible duplicate of acd5d9a58b \"Holiday Resin Sea Glass Frame (Cambridge)\""
-    ]
-  },
-  {
-    "id": "71a38e3b11",
-    "title": "Matt Rogers",
-    "date": "2026-12-13",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/12/13/matt-rogers-tickets",
-    "reasons": [
-      "possible duplicate of 0827218132 \"Matt Rogers: THIS TIME IT’S REALLY CHRISTMAS Tour\""
-    ]
-  },
-  {
-    "id": "885af7222e",
-    "title": "Washington Wizards at Boston Celtics at TD Garden",
-    "date": "2026-12-14",
-    "city": "Boston",
-    "url": "https://allevents.in/boston/washington-wizards-at-boston-celtics-at-td-garden/2400027759853457",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "9ae0a44500",
-    "title": "Snowport",
-    "date": "2026-12-14",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/11/6/snowport-1792609296",
-    "reasons": [
-      "possible duplicate of 84b7691ba0 \"Snowport Tree Market\""
-    ]
-  },
-  {
-    "id": "d4c9bc92bc",
-    "title": "Learn to Crochet Series (Cambridge, Mondays 5:30-7:30pm)",
-    "date": "2026-12-14",
-    "city": "Cambridge",
-    "url": "https://do617.com/events/2026/12/14/learn-to-crochet-series-cambridge-mondays-5-30-7-30pm-tickets",
-    "reasons": [
-      "possible duplicate of b96567326e \"Learn to Crochet Series (Burlington, Mondays 5:30-7:30pm)\""
-    ]
-  },
-  {
-    "id": "6ca412f957",
-    "title": "Tour of Shirley Place",
-    "date": "2026-12-15",
-    "city": "Boston",
-    "url": "https://feverup.com/m/137805",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "cd952fd0b9",
-    "title": "Snowport",
-    "date": "2026-12-15",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/11/6/snowport-1792609296",
-    "reasons": [
-      "possible duplicate of 7d3c8cbd3a \"Snowport Tree Market\""
-    ]
-  },
-  {
-    "id": "63d7270f4d",
-    "title": "Boston Celtics vs. Washington Wizards",
-    "date": "2026-12-16",
-    "city": "Boston",
-    "url": "https://allevents.in/boston/boston-celtics-vs-washington-wizards/200030973698939",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "0a3932f4e0",
-    "title": "Snowport",
-    "date": "2026-12-16",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/11/6/snowport-1792609296",
-    "reasons": [
-      "possible duplicate of f1dbcccb11 \"Snowport Tree Market\""
-    ]
-  },
-  {
-    "id": "d4c75b14e1",
-    "title": "Wednesdays of Wonder - W.O.W.! (Valente)",
-    "date": "2026-12-16",
-    "city": "Cambridge",
-    "url": "https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar/2026/12/16/wednesdaysofwonderwowvalente",
-    "reasons": [
-      "possible duplicate of 75d433a63f \"Wednesdays of Wonder - W.O.W.! (O'Neill)\""
-    ]
-  },
-  {
-    "id": "7e64cf1fb2",
-    "title": "Cookie O’Clock",
-    "date": "2026-12-16",
-    "city": "Boston",
-    "url": "https://www.bu.edu/spark/events/",
-    "reasons": [
-      "url is a source listing page, not the event page"
-    ]
-  },
-  {
-    "id": "9401586da6",
-    "title": "Tech Innovation Hours",
-    "date": "2026-12-16",
-    "city": "Boston",
-    "url": "https://www.bu.edu/spark/events/",
-    "reasons": [
-      "url is a source listing page, not the event page"
-    ]
-  },
-  {
-    "id": "f7555e3d00",
-    "title": "Tech Talk",
-    "date": "2026-12-16",
-    "city": "Boston",
-    "url": "https://www.bu.edu/spark/events/",
-    "reasons": [
-      "url is a source listing page, not the event page"
-    ]
-  },
-  {
-    "id": "6f3dbb2a6d",
-    "title": "All You Can Eat Pierogi - Holiday Edition!",
-    "date": "2026-12-16",
-    "city": "Boston",
-    "url": "https://www.eventbrite.com/e/all-you-can-eat-pierogi-holiday-edition-tickets-2005643384353",
-    "reasons": [
-      "possible duplicate of f52b243e8e \"All You Can Eat Pierogi\""
-    ]
-  },
-  {
-    "id": "91da880a36",
-    "title": "Boston Premier Dinner Cruise",
-    "date": "2026-12-17",
-    "city": "Boston",
-    "url": "https://feverup.com/m/135529",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "69439ccb47",
-    "title": "Snowport",
-    "date": "2026-12-17",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/11/6/snowport-1792609296",
-    "reasons": [
-      "possible duplicate of ae9c3b7b04 \"Snowport Tree Market\""
-    ]
-  },
-  {
-    "id": "6eb935ecb6",
-    "title": "Fashionably Late: Boston Fashion Nights",
-    "date": "2026-12-17",
-    "city": "Boston",
-    "url": "https://www.eventbrite.com/e/fashionably-late-boston-fashion-nights-tickets-1999285914991",
-    "reasons": [
-      "possible duplicate of 7a1631c206 \"Fashionably Late\""
-    ]
-  },
-  {
-    "id": "c344ffb65e",
-    "title": "Candlelight: Christmas Classics",
-    "date": "2026-12-18",
-    "city": "Boston",
-    "url": "https://feverup.com/m/661176",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "36ac31a354",
-    "title": "Snowport",
-    "date": "2026-12-18",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/11/6/snowport-1792609296",
-    "reasons": [
-      "possible duplicate of e82d9a2a4c \"Snowport Tree Market\""
-    ]
-  },
-  {
-    "id": "15abdb2340",
-    "title": "Manic Focus",
-    "date": "2026-12-18",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/12/18/manic-focus-tickets",
-    "reasons": [
-      "possible duplicate of 5cc2d2d43a \"Manic Focus (18+)\""
-    ]
-  },
-  {
-    "id": "0eada83a21",
-    "title": "Pre-Christmas Party",
-    "date": "2026-12-19",
-    "city": "Boston",
-    "url": "https://allevents.in/boston/pre-christmas-party/100002005822339613",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "64841afc75",
-    "title": "Candlelight: Christmas Carols on Strings",
-    "date": "2026-12-19",
-    "city": "Boston",
-    "url": "https://allevents.in/boston/candlelight-christmas-carols-on-strings/2700030490233542",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "7ba2493f69",
-    "title": "\"A Christmas Carol\" at the Omni Parker House - Dec 19 & 20",
-    "date": "2026-12-19",
-    "city": "Boston",
-    "url": "https://allevents.in/boston/a-christmas-carol-at-the-omni-parker-house-dec-19-and-20/100002000905297608",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "c4cb35c05c",
-    "title": "Hall of Fame Boston: Syracuse vs Providence",
-    "date": "2026-12-19",
-    "city": "Boston",
-    "url": "https://allevents.in/boston/hall-of-fame-boston-syracuse-vs-providence/3200030199976138",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "49b4e7d7ea",
-    "title": "Ballet of Lights: Cinderella in a Sparkling Show",
-    "date": "2026-12-19",
-    "city": "Boston",
-    "url": "https://feverup.com/m/419422",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "0a0a1fd5a2",
-    "title": "Candlelight: Tribute to Fleetwood Mac",
-    "date": "2026-12-19",
-    "city": "Boston",
-    "url": "https://feverup.com/m/672600",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "c42439e6db",
-    "title": "Tremont Nights",
-    "date": "2026-12-19",
-    "city": "Boston",
-    "url": "https://feverup.com/m/874871",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "f352d556fc",
-    "title": "Snowport",
-    "date": "2026-12-19",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/11/6/snowport-1792609296",
-    "reasons": [
-      "possible duplicate of ac9df9b27f \"Snowport Tree Market\""
-    ]
-  },
-  {
-    "id": "273fd767c6",
-    "title": "Emo Night Brooklyn",
-    "date": "2026-12-19",
-    "city": "Boston",
-    "url": "https://do617.com/events/2026/12/19/emo-night-brooklyn-tickets",
-    "reasons": [
-      "possible duplicate of aed578be50 \"Emo Night Brooklyn (18+)\""
-    ]
-  },
-  {
-    "id": "67dda43aae",
-    "title": "Philadelphia Flyers at Boston Bruins at TD Garden",
-    "date": "2026-12-20",
-    "city": "Boston",
-    "url": "https://allevents.in/boston/philadelphia-flyers-at-boston-bruins-at-td-garden/2400028721261836",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "079a891ba3",
-    "title": "Detroit Pistons at Boston Celtics at TD Garden",
-    "date": "2026-12-20",
-    "city": "Boston",
-    "url": "https://allevents.in/boston/detroit-pistons-at-boston-celtics-at-td-garden/2400029283867122",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "a0c1bc53d0",
-    "title": "Boston Celtics vs. Detroit Pistons",
-    "date": "2026-12-20",
-    "city": "Boston",
-    "url": "https://allevents.in/boston/boston-celtics-vs-detroit-pistons/200030973699241",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "ff190176cb",
-    "title": "Candlelight: Tribute to Adele",
-    "date": "2026-12-20",
-    "city": "Boston",
-    "url": "https://feverup.com/m/747027",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "c4a2fe370e",
-    "title": "A Taste of Italy: Handcrafted Pappardelle in Marinara Sauce",
-    "date": "2026-12-20",
-    "city": "Boston",
-    "url": "https://feverup.com/m/502793",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "ff6fb7c98c",
-    "title": "Deck the House at Sugar Factory Boston",
-    "date": "2026-12-20",
-    "city": "Boston",
-    "url": "https://www.eventbrite.com/e/deck-the-house-at-sugar-factory-boston-tickets-2005790361967",
-    "reasons": [
-      "possible duplicate of 3e911f54da \"Deck the House\""
-    ]
-  },
-  {
-    "id": "8f202b8df0",
-    "title": "December 20th,  2026 - Drag Me To Bunch @ Carrie Nation",
-    "date": "2026-12-20",
-    "city": "Boston",
-    "url": "https://www.eventbrite.com/e/december-20th-2026-drag-me-to-bunch-carrie-nation-tickets-2003088034232",
-    "reasons": [
-      "possible duplicate of d60fdb3577 \"2026 - Drag Me To Bunch @ Carrie Nation\""
-    ]
-  },
-  {
-    "id": "8c421bba9f",
-    "title": "Chunky Knit Throw Blanket Making (Burlington)",
-    "date": "2026-12-20",
-    "city": "Cambridge",
-    "url": "https://do617.com/events/2026/12/20/chunky-knit-throw-blanket-making-burlington-tickets",
-    "reasons": [
-      "possible duplicate of d186fa8024 \"Chunky Knit Throw Blanket Making (Cambridge)\""
-    ]
-  },
-  {
-    "id": "7855da7ce5",
-    "title": "Holiday Resin Sea Glass Frame (Cambridge)",
-    "date": "2026-12-20",
-    "city": "Cambridge",
-    "url": "https://do617.com/events/2026/12/20/holiday-resin-sea-glass-frame-cambridge-tickets",
+    "url": "https://do617.com/events/2026/12/21/holiday-light-show-1796754647",
     "reasons": [
-      "possible duplicate of 206c8fb3e5 \"Holiday Resin Sea Glass Frame (Burlington)\""
+      "possible duplicate of 18a27f0e5f \"JP Holiday Light Show\""
     ]
   },
   {
@@ -2732,13 +383,891 @@
     ]
   },
   {
+    "id": "0ecf69e6d9",
+    "title": "Smut Slam Long Live Roxbury",
+    "date": "2026-12-21",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/smut-slam-long-live-roxbury-tickets-2002643623989",
+    "reasons": [
+      "possible duplicate of 84e68ce220 \"Smut Slam\""
+    ]
+  },
+  {
+    "id": "a64c349bd9",
+    "title": "The Rink at the Tall Ship Ice Skating",
+    "date": "2026-12-21",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/the-rink-at-the-tall-ship-ice-skating-tickets-2005064987352",
+    "reasons": [
+      "possible duplicate of bc8e388f9c \"The Rink\""
+    ]
+  },
+  {
+    "id": "9443a93515",
+    "title": "The Nutcracker Suite at The Greatest Bar | Boston's Holiday Pop-Up",
+    "date": "2026-12-21",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/the-nutcracker-suite-at-the-greatest-bar-bostons-holiday-pop-up-tickets-2004091291000",
+    "reasons": [
+      "possible duplicate of 32c84fcf3d \"The Nutcracker Suite Holiday Pop Up\""
+    ]
+  },
+  {
+    "id": "85752c71b0",
+    "title": "Boston Public Market & North End Foodie Tour with Local Guide - Ticket",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://allevents.in/boston/boston-public-market-and-north-end-foodie-tour-with-local-guide-ticket/200031285662716",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "4f2b718095",
+    "title": "Improv Asylum Main Stage Show at Improv Asylum - Boston",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://allevents.in/boston/improv-asylum-main-stage-show-at-improv-asylum-boston/2400030574758153",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "83f4a73896",
+    "title": "Oh, Mary!",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://allevents.in/boston/oh-mary/200031346819134",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "e821deee78",
+    "title": "MIchael Chapman - Jingle My Bells",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://bostix.org/event/michael-chapman-jingle-my-bells/",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "831a8be923",
+    "title": "Elf",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://bostix.org/event/elf/",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "86ead39728",
+    "title": "Ebenezer's Holiday Escape at Omni Parker...",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/seasonalfun/p91027.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "2033c06a90",
+    "title": "Frostival Ferris Wheel on The Greenway",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/seasonalfun/p91102.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "6c0951d8d2",
+    "title": "Holiday Kingdom at Downtown Crossing (DTX)...",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/seasonalfun/p85868.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "96edc11594",
+    "title": "Illuminations Somerville Holiday Lights Tour...",
+    "date": "2026-12-22",
+    "city": "Somerville",
+    "url": "https://www.bostoncentral.com/events/seasonalfun/p71583.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "c5c566d5c6",
+    "title": "Mariah Carey's Holiday Bar - Boston",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/seasonalfun/p91025.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "160e6244c1",
+    "title": "Newbury Woods at Lyrik Back Bay",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/seasonalfun/p91060.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "b47c57a07d",
+    "title": "Private Igloo Experience at Time Out Market...",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/seasonalfun/p91059.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "20ac97d3d7",
+    "title": "Snowport: Boston Seaport's Winter Wonderland...",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/boston-seaport-ice-skating-rink/p62858.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "fed289aac0",
+    "title": "Miracle Pop-Up Bar at Kimpton Marlowe Hotel...",
+    "date": "2026-12-22",
+    "city": "Cambridge",
+    "url": "https://www.bostoncentral.com/events/adult/p91023.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "218f146c1a",
+    "title": "Franklin Park Zoo Winter Activities & Exhibits...",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/annimals/p45406.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "06331fccde",
+    "title": "Kids' Pottery + Painting Party",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/art/p88580.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "34d2ad707c",
+    "title": "Historic Boston Pubs Crawl (21+)",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/barcrawls/p91127.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "d4a706968b",
+    "title": "50 Years of First Night Exhibition at Boston...",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/exhibit/p91065.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "5ef26e6945",
+    "title": "90 Years: ICA Boston's 90th Anniversary Exhibition...",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/exhibit/p90317.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "84ce4de261",
+    "title": "All Aboard! Trains at Science Park",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/exhibit/p80523.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "412e2b16d0",
+    "title": "Patriots of Color Exhibition",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/exhibit/p87525.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "c051aaf119",
+    "title": "Ruckus! at Old South Meeting House",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/exhibit/p89070.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "3720f18d64",
+    "title": "The Art of Banksy at Saunders Castle in Boston...",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/exhibit/p90707.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "ac9975c40e",
+    "title": "The Pigeon Comes to Boston: A Mo Willems...",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/exhibit/p89302.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "00f2745f06",
+    "title": "The Road to Revolution: Massachusetts and...",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/exhibit/p86914.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "4de3cae928",
+    "title": "SoWa Winter Festival 2026",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/fair/p85447.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "7e8af08dd4",
+    "title": "Elf at the Mugar Omni Theater",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/film/p91177.php",
+    "reasons": [
+      "no start time",
+      "possible duplicate of 831a8be923 \"Elf\""
+    ]
+  },
+  {
+    "id": "be26522f2b",
+    "title": "Boston SeaFoodie Stroll",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/food/p91125.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "9709bd5a86",
+    "title": "North End Pizza Tour",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://feverup.com/m/106574",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "a559a62ad2",
+    "title": "Photos with Santa at Assembly Row – Somerville,...",
+    "date": "2026-12-22",
+    "city": "Somerville",
+    "url": "https://www.bostoncentral.com/events/holiday/p90796.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "b2ea63dcf2",
+    "title": "Stratus Winter Oasis at View Boston",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/holiday/p90943.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "c02a38fac3",
+    "title": "Winter Oasis at View Boston (21+)",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/holiday/p90799.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "53abdcfd47",
+    "title": "Wrap Up Your Holiday Shopping at Catbird",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/holiday/p91195.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "49cfb006b0",
+    "title": "Snowport Holiday Market",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/holidaymarkets/p71150.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "ca0769d422",
+    "title": "Ice Rink at 401 Park in the Fenway",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/boston-rink-at-401-park-fenway-ice-skating/p62783.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "fb9be570e9",
+    "title": "Ice Skating on DCR Kelly Outdoor Rink",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/ice/p71615.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "80c8e08a59",
+    "title": "Larz Anderson (Kirrane) Ice Skating Rink",
+    "date": "2026-12-22",
+    "city": "Brookline",
+    "url": "https://www.bostoncentral.com/events/larz-anderson-kirrane-ice-skating-rink-brookline/p58947.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "079505597d",
+    "title": "The Rink at Tall Ship Boston",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/ice/p91107.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "8c58f2354b",
+    "title": "The Rink at The Tall Ship 2026-2027 Season...",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/ice/p90835.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "1cafd8d873",
+    "title": "Free Thursday Nights at Isabella Stewart...",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/music/p43102.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "977f3412d8",
+    "title": "Street Stage at Moakley Park",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/music/p79076.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "270854a127",
+    "title": "The Greenway Carousel",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/nature/p91115.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "5a97a6da58",
+    "title": "Puppet Showplace Theater: The Holiday Sing-Along!...",
+    "date": "2026-12-22",
+    "city": "Brookline",
+    "url": "https://www.bostoncentral.com/events/performances/p90104.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "33ec9f1154",
+    "title": "Rudolph the Red-Nosed Reindeer 4-D",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/special/p91108.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "acf9e36681",
+    "title": "Boston Ballet presents presents Mikko Nissinen's...",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/boston-ballet-the-nutcracker/p27482.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "3d07f02929",
+    "title": "Midwinter Revels: American Crossroads",
+    "date": "2026-12-22",
+    "city": "Cambridge",
+    "url": "https://www.bostoncentral.com/events/christmas_revels/p1298.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "d6f23f74ec",
+    "title": "Peter Pan Goes Wrong at Lyric Stage Boston...",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/theater/p90564.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "03ad5cd331",
+    "title": "Murder Mystery Scavenger Hunt",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bostoncentral.com/events/tour/p91187.php",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "0462e94fca",
+    "title": "Holiday Pops 2026",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.bso.org/events/holiday-pops-2026?performance=2026-12-22-15:00",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "ee6a0f7e74",
+    "title": "Mexodus",
+    "date": "2026-12-22",
+    "city": "Cambridge",
+    "url": "https://americanrepertorytheater.org/shows-events/mexodus/",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "1047ba4929",
+    "title": "New England Aquarium: Entry Ticket",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://feverup.com/m/404961",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "470c4f4c51",
+    "title": "View Boston Observation Deck: Entry Ticket",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://feverup.com/m/406845",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "cc35121278",
+    "title": "Museum of Ice Cream Boston: Entry Ticket",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://feverup.com/m/587480",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "4f556d5213",
+    "title": "Boston Ghost Tour",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://feverup.com/m/91702",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "7d07c2ae16",
+    "title": "Boston's Old State House & Old South Meeting House Museums",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://feverup.com/m/404963",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "d7776b5687",
+    "title": "The Art of Banksy",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://feverup.com/m/833937",
+    "reasons": [
+      "no start time",
+      "possible duplicate of 3720f18d64 \"The Art of Banksy at Saunders Castle in Boston...\""
+    ]
+  },
+  {
+    "id": "84799ffc9e",
+    "title": "Historic Boston: Taverns Tour",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://feverup.com/m/137824",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "58ed840c48",
+    "title": "North End Food and History Tour",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://feverup.com/m/167896",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "4b5a08744e",
+    "title": "Tony DeMarco Statue Public North End Neighborhood Tour",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://feverup.com/m/172810",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "703175bba7",
+    "title": "Cambridge Bubble Planet: An Immersive Experience in Boston",
+    "date": "2026-12-22",
+    "city": "Cambridge",
+    "url": "https://feverup.com/m/779126",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "d5715eb244",
+    "title": "Franklin Park Zoo: Entry Ticket",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://feverup.com/m/404964",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "9dd6e55e19",
+    "title": "Tour of Historic Fenway Park, America's Most Beloved Ballpark",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://feverup.com/m/167850",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "71c045931c",
+    "title": "Fenway Park: Guided Tour",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://feverup.com/m/135712",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "8299b0d01d",
+    "title": "Boston Freedom Trail Self-Guided Walking Audio Tour",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://feverup.com/m/650123",
+    "reasons": [
+      "no start time",
+      "possible duplicate of 831a8be923 \"Elf\""
+    ]
+  },
+  {
+    "id": "96cd07f1d1",
+    "title": "Harvard University Campus Guided Walking Tour",
+    "date": "2026-12-22",
+    "city": "Cambridge",
+    "url": "https://feverup.com/m/105429",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "ced913b67b",
+    "title": "Boston Public Market & North End Foodie Tour with Local Guide",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://feverup.com/m/118753",
+    "reasons": [
+      "no start time",
+      "possible duplicate of 85752c71b0 \"Boston Public Market & North End Foodie Tour with Local Guide - Ticket\""
+    ]
+  },
+  {
+    "id": "537b3307ad",
+    "title": "Iconic Boston Food Tasting and History Tour On the Freedom Trail",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://feverup.com/m/168090",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "b6ca8bd1c8",
+    "title": "Boston Small-Group Food & History North End Freedom Trail Walking Tour",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://feverup.com/m/118914",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "31037b14d2",
+    "title": "Alfonso Ossorio: Line and Lineage",
+    "date": "2026-12-22",
+    "city": "Cambridge",
+    "url": "https://harvardartmuseums.org/exhibitions/6696/alfonso-ossorio-line-and-lineage?utm_source=gazette&utm_medium=listing&utm_campaign=Ossorio&utm_id=Alfonso+Ossorio%3A+Line+and+Lineage",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "c83502de92",
+    "title": "Holiday Kingdom",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/11/30/holiday-kingdom-1796075674",
+    "reasons": [
+      "possible duplicate of 6c0951d8d2 \"Holiday Kingdom at Downtown Crossing (DTX)...\""
+    ]
+  },
+  {
+    "id": "7b9ed99f9f",
+    "title": "Kids' Pottery + Painting Party - Back Bay",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/kids-pottery-painting-party-back-bay-tickets-2002447760155",
+    "reasons": [
+      "possible duplicate of 06331fccde \"Kids' Pottery + Painting Party\""
+    ]
+  },
+  {
+    "id": "abb919798c",
+    "title": "Ruckus!",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/7/2/ruckus-general-museum-admission-to-the-old-south-meeting-house-old-state-house-tickets",
+    "reasons": [
+      "possible duplicate of c051aaf119 \"Ruckus! at Old South Meeting House\""
+    ]
+  },
+  {
     "id": "1873a814d9",
     "title": "Snowport",
     "date": "2026-12-22",
     "city": "Boston",
     "url": "https://do617.com/events/2026/11/6/snowport-1792609296",
     "reasons": [
+      "possible duplicate of 20ac97d3d7 \"Snowport: Boston Seaport's Winter Wonderland...\"",
+      "possible duplicate of 49cfb006b0 \"Snowport Holiday Market\"",
       "possible duplicate of 83099f84a0 \"Snowport Tree Market\""
+    ]
+  },
+  {
+    "id": "fa1b30ead7",
+    "title": "Winter Oasis",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/11/21/winter-oasis-at-view-boston-tickets",
+    "reasons": [
+      "possible duplicate of b2ea63dcf2 \"Stratus Winter Oasis at View Boston\"",
+      "possible duplicate of c02a38fac3 \"Winter Oasis at View Boston (21+)\""
+    ]
+  },
+  {
+    "id": "48dfc5317a",
+    "title": "The Rink at the Tall Ship Ice Skating",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/the-rink-at-the-tall-ship-ice-skating-tickets-2005064992367",
+    "reasons": [
+      "possible duplicate of 8c58f2354b \"The Rink at The Tall Ship 2026-2027 Season...\"",
+      "possible duplicate of 50c7c0cb7e \"The Rink\""
+    ]
+  },
+  {
+    "id": "7e68ca295b",
+    "title": "Holiday Cookie Pairings",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/holiday-cookie-pairings-tickets-2004923870267",
+    "reasons": [
+      "possible duplicate of 0bcd4e63dd \"Holiday Cookie Pairings with George Howell Coffee\""
+    ]
+  },
+  {
+    "id": "49b88056ea",
+    "title": "Pasta Masterclass at SoWa Christmas Market",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/pasta-masterclass-at-sowa-christmas-market-tickets-2003744595023",
+    "reasons": [
+      "possible duplicate of a6aae8ff84 \"Christmas Market\""
+    ]
+  },
+  {
+    "id": "b1e7332b22",
+    "title": "Mariah Carey’s Holiday Bar",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/11/27/mariah-careys-holiday-bar-tickets",
+    "reasons": [
+      "possible duplicate of c5c566d5c6 \"Mariah Carey's Holiday Bar - Boston\""
+    ]
+  },
+  {
+    "id": "464db4c3ac",
+    "title": "Sleigh the Mic - Kings Back Bay",
+    "date": "2026-12-22",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/sleigh-the-mic-kings-back-bay-tickets-2005547435367",
+    "reasons": [
+      "possible duplicate of 8e2a1bba62 \"Sleigh the Mic\""
+    ]
+  },
+  {
+    "id": "2f461bb391",
+    "title": "Boston Celtics vs. Portland Trail Blazers",
+    "date": "2026-12-23",
+    "city": "Boston",
+    "url": "https://allevents.in/boston/boston-celtics-vs-portland-trail-blazers/200030973700646",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "804f7d2eed",
+    "title": "Jingle Bar - Boston - The merriest Christmas pop-up bar",
+    "date": "2026-12-23",
+    "city": "Boston",
+    "url": "https://feverup.com/m/819301",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "5cf221b48d",
+    "title": "Tour of Shirley Place",
+    "date": "2026-12-23",
+    "city": "Boston",
+    "url": "https://feverup.com/m/137805",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "a901bcf40c",
+    "title": "Snowport",
+    "date": "2026-12-23",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/11/6/snowport-1792609296",
+    "reasons": [
+      "possible duplicate of cf14dd3fb4 \"Snowport Tree Market\""
+    ]
+  },
+  {
+    "id": "c4e32cc6ec",
+    "title": "The Rink at the Tall Ship Ice Skating",
+    "date": "2026-12-23",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/the-rink-at-the-tall-ship-ice-skating-tickets-2005065009418",
+    "reasons": [
+      "possible duplicate of 36952df30d \"The Rink\""
+    ]
+  },
+  {
+    "id": "32054af4c9",
+    "title": "Midwinter Revels 2026: American Crossroads - A Solstice Celebration",
+    "date": "2026-12-23",
+    "city": "Cambridge",
+    "url": "https://www.boxoffice.harvard.edu/Online/default.asp?BOparam::WScontent::loadArticle::permalink=midwinter-revels&BOparam::WScontent::loadArticle::context_id=,",
+    "reasons": [
+      "url returned HTTP 403"
     ]
   },
   {
@@ -2752,11 +1281,91 @@
     ]
   },
   {
+    "id": "6f6629c4fc",
+    "title": "Sip and Paint event at Dudley Cafe",
+    "date": "2026-12-23",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/sip-and-paint-event-at-dudley-cafe-tickets-2006071560038",
+    "reasons": [
+      "possible duplicate of 5f4dbdbe11 \"Sip and Paint\""
+    ]
+  },
+  {
+    "id": "2788f0a568",
+    "title": "Craft Club at Boston Public Market",
+    "date": "2026-12-23",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/craft-club-at-boston-public-market-tickets-2005643874820",
+    "reasons": [
+      "possible duplicate of 768586b96a \"Craft Club\""
+    ]
+  },
+  {
+    "id": "ab33f4b0cc",
+    "title": "Afterparty Rotimi",
+    "date": "2026-12-23",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/afterparty-rotimi-tickets-2007332001051",
+    "reasons": [
+      "possible duplicate of 94268642de \"Rotimi\""
+    ]
+  },
+  {
+    "id": "458cf254ec",
+    "title": "The Great Christmas Quest — GeoRace at Christopher Columbus Waterfront Park",
+    "date": "2026-12-24",
+    "city": "Boston",
+    "url": "https://allevents.in/boston/the-great-christmas-quest-georace-at-christopher-columbus-waterfront-park-tickets/80001651694914",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "eb20e501d6",
+    "title": "Bubble Planet - An Immersive Experience in Boston - Birthday",
+    "date": "2026-12-24",
+    "city": "Cambridge",
+    "url": "https://feverup.com/m/850779",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "ef907c8d91",
+    "title": "Boston Harbor Distillery at The Greenway",
+    "date": "2026-12-24",
+    "city": "Boston",
+    "url": "https://www.rosekennedygreenway.org/events/boston-harbor-distillery-at-the-greenway-3-2026-12-24/",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "a6ab68a558",
+    "title": "Snowport",
+    "date": "2026-12-24",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/11/6/snowport-1792609296",
+    "reasons": [
+      "possible duplicate of f9034ac5d5 \"Snowport Tree Market\""
+    ]
+  },
+  {
     "id": "bcdab3b293",
     "title": "MATZOBALL® BOSTON XMAS EVE ages 21-49 December 24, 2026",
     "date": "2026-12-24",
     "city": "Boston",
     "url": "https://www.eventbrite.com/e/matzoball-boston-xmas-eve-ages-21-49-december-24-2026-tickets-1995454954485",
+    "reasons": [
+      "possible duplicate of 87e9e44944 \"Xmas Eve\""
+    ]
+  },
+  {
+    "id": "ff459c2490",
+    "title": "BALAGAN BALL | XMAS EVE @ THE GRAND BOSTON",
+    "date": "2026-12-24",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/balagan-ball-xmas-eve-the-grand-boston-tickets-2006922673742",
     "reasons": [
       "possible duplicate of 87e9e44944 \"Xmas Eve\""
     ]
@@ -2782,6 +1391,26 @@
     ]
   },
   {
+    "id": "288b31011e",
+    "title": "Foodies +  New Friends: Boston | Dinner Benefits for The Water Project",
+    "date": "2026-12-25",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/foodies-new-friends-boston-dinner-benefits-for-the-water-project-tickets-1844336994599",
+    "reasons": [
+      "possible duplicate of 7f3c0c0c4f \"Foodies + New Friends: Boston (Friday Edition)\""
+    ]
+  },
+  {
+    "id": "c0b45a981c",
+    "title": "Boston Bruins vs. New York Islanders",
+    "date": "2026-12-26",
+    "city": "Boston",
+    "url": "https://allevents.in/boston/boston-bruins-vs-new-york-islanders/210002494063248",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
     "id": "2b13fe2f25",
     "title": "Fenway Bowl: James Madison vs Pittsburgh",
     "date": "2026-12-26",
@@ -2792,32 +1421,21 @@
     ]
   },
   {
-    "id": "0fd0156960",
-    "title": "Hideout Comedy Presents: Best of Boston Standup!!",
-    "date": "2026-12-26",
-    "city": "Boston",
-    "url": "https://allevents.in/boston/hideout-comedy-presents-best-of-boston-standup/100001982992937256",
-    "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "11a4102a8c",
-    "title": "Shen Yun Performing Arts In Boston Late December",
-    "date": "2026-12-26",
-    "city": "Boston",
-    "url": "https://allevents.in/boston/shen-yun-performing-arts-in-boston-late-december/200031083992043",
-    "reasons": [
-      "no start time",
-      "possible duplicate of 375b12467f \"Shen Yun Performing Arts at Wang Theatre\""
-    ]
-  },
-  {
     "id": "c12cc8aa4d",
     "title": "Boston: Brunch Cruise Aboard Yacht 'Northern Lights'",
     "date": "2026-12-26",
     "city": "Boston",
     "url": "https://feverup.com/m/135508",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "5c04512f09",
+    "title": "Ghosts & Gravestones Boston",
+    "date": "2026-12-26",
+    "city": "Boston",
+    "url": "https://feverup.com/m/135660",
     "reasons": [
       "no start time"
     ]
@@ -2833,8 +1451,18 @@
     ]
   },
   {
+    "id": "7e81eeeb74",
+    "title": "Boston's Revolutionary and Drunken Past with Ye Olde Tavern Tours",
+    "date": "2026-12-26",
+    "city": "Boston",
+    "url": "https://feverup.com/m/167950",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
     "id": "3a10422ab8",
-    "title": "BSMNT After Brunch Last Dance 2026",
+    "title": "BSMNT AFTER BRUNCH LAST DANCE 2026",
     "date": "2026-12-26",
     "city": "Boston",
     "url": "https://feverup.com/m/874299",
@@ -2843,14 +1471,53 @@
     ]
   },
   {
-    "id": "66cb64d022",
-    "title": "Shen Yun",
+    "id": "d64ab2c0d9",
+    "title": "Boston Premier Dinner Cruise",
     "date": "2026-12-26",
     "city": "Boston",
-    "url": "https://do617.com/events/2026/12/26/shen-yun-tickets",
+    "url": "https://feverup.com/m/135529",
     "reasons": [
-      "possible duplicate of 375b12467f \"Shen Yun Performing Arts at Wang Theatre\"",
-      "possible duplicate of 11a4102a8c \"Shen Yun Performing Arts In Boston Late December\""
+      "no start time"
+    ]
+  },
+  {
+    "id": "ae184a6bae",
+    "title": "The Greenway Carousel",
+    "date": "2026-12-26",
+    "city": "Boston",
+    "url": "https://www.rosekennedygreenway.org/events/the-greenway-carousel-234/",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "c23139ec18",
+    "title": "The Frostival Ferris Wheel",
+    "date": "2026-12-26",
+    "city": "Boston",
+    "url": "https://www.rosekennedygreenway.org/events/the-frostival-ferris-wheel-5-2026-12-26/",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "82faa62a5f",
+    "title": "Reunion Weekend Brunch: $29 All-You-Can-Eat BBQ Brunch & Live DJ",
+    "date": "2026-12-26",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/reunion-weekend-brunch-29-all-you-can-eat-bbq-brunch-live-dj-tickets-2004835386610",
+    "reasons": [
+      "possible duplicate of afea5fcb9c \"Weekend Brunch\""
+    ]
+  },
+  {
+    "id": "fa993168a9",
+    "title": "Midwinter Revels 2026: American Crossroads - A Solstice Celebration",
+    "date": "2026-12-26",
+    "city": "Cambridge",
+    "url": "https://www.boxoffice.harvard.edu/Online/default.asp?BOparam::WScontent::loadArticle::permalink=midwinter-revels&BOparam::WScontent::loadArticle::context_id=,",
+    "reasons": [
+      "url returned HTTP 403"
     ]
   },
   {
@@ -2864,11 +1531,81 @@
     ]
   },
   {
+    "id": "ef11522ca7",
+    "title": "J.F. Harris Live in Boston",
+    "date": "2026-12-26",
+    "city": "Somerville",
+    "url": "https://www.eventbrite.com/e/jf-harris-live-in-boston-tickets-2003780128304",
+    "reasons": [
+      "possible duplicate of 0593fe7694 \"J.F. Harris\""
+    ]
+  },
+  {
+    "id": "f86dbe63a4",
+    "title": "Bruins vs Islanders Unofficial After Party @ The Greatest Bar",
+    "date": "2026-12-26",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/bruins-vs-islanders-unofficial-after-party-the-greatest-bar-tickets-1998265587163",
+    "reasons": [
+      "possible duplicate of 9c2028acf6 \"Bruins vs Islanders Unofficial After Party\""
+    ]
+  },
+  {
+    "id": "706fa6ac85",
+    "title": "after brunch: last dance 2026",
+    "date": "2026-12-26",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/12/26/after-brunch-last-dance-2026-tickets",
+    "reasons": [
+      "possible duplicate of 3a10422ab8 \"BSMNT AFTER BRUNCH LAST DANCE 2026\""
+    ]
+  },
+  {
+    "id": "b7448e782f",
+    "title": "Saturday icon The RED ROOM",
+    "date": "2026-12-26",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/saturday-icon-the-red-room-tickets-1998582799955",
+    "reasons": [
+      "possible duplicate of 00da3dc205 \"The Red Room\""
+    ]
+  },
+  {
     "id": "8e6bc4154f",
     "title": "Chris Lake at Big Night Live",
     "date": "2026-12-27",
     "city": "Boston",
     "url": "https://allevents.in/boston/chris-lake-at-big-night-live/2400031236184651",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "d2d669dcee",
+    "title": "The Muppet Christmas Carol In Concert",
+    "date": "2026-12-27",
+    "city": "Boston",
+    "url": "https://allevents.in/boston/the-muppet-christmas-carol-in-concert/2300030512180735",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "9d0d907bd6",
+    "title": "Comedy at The 88 Club (Free!) - Boston, MA",
+    "date": "2026-12-27",
+    "city": "Boston",
+    "url": "https://allevents.in/boston/comedy-at-the-88-club-free-boston-ma/100001987849205485",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "1db8bd8ac4",
+    "title": "Boston North End: Food Tour",
+    "date": "2026-12-27",
+    "city": "Boston",
+    "url": "https://feverup.com/m/135497",
     "reasons": [
       "no start time"
     ]
@@ -2884,23 +1621,93 @@
     ]
   },
   {
-    "id": "9b4b7ab7ae",
-    "title": "Harlem Globetrotters",
+    "id": "abe7355439",
+    "title": "Reunion Weekend Brunch: $29 All-You-Can-Eat BBQ Brunch & Live DJ",
     "date": "2026-12-27",
     "city": "Boston",
-    "url": "https://do617.com/events/2026/12/27/harlem-globetrotters-tickets",
+    "url": "https://www.eventbrite.com/e/reunion-weekend-brunch-29-all-you-can-eat-bbq-brunch-live-dj-tickets-2004835387613",
     "reasons": [
-      "possible duplicate of a3a40c2b89 \"Harlem Globetrotters Ultimate Fan Pass\""
+      "possible duplicate of 11dab040ed \"Weekend Brunch\""
     ]
   },
   {
-    "id": "5c0f58cfb7",
-    "title": "Pigeons Playing Ping Pong: 2-DAY PASS [BOTH VENUES: BMH & CHOBB] (21+)",
+    "id": "214f0f4574",
+    "title": "Tea Blending Experience (Boston Public Market)",
+    "date": "2026-12-27",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/tea-blending-experience-boston-public-market-tickets-2004918785057",
+    "reasons": [
+      "possible duplicate of e8a19d6816 \"Tea Blending Experience\""
+    ]
+  },
+  {
+    "id": "f6784ed182",
+    "title": "Patriots vs NY Jets Watch Party at The Greatest Bar",
+    "date": "2026-12-27",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/patriots-vs-ny-jets-watch-party-at-the-greatest-bar-tickets-1994579141906",
+    "reasons": [
+      "possible duplicate of a5bfb25a11 \"Patriots vs NY Jets Brunch Watch Party at The Greatest Bar\""
+    ]
+  },
+  {
+    "id": "04ed15eac1",
+    "title": "Midwinter Revels 2026: American Crossroads - A Solstice Celebration",
+    "date": "2026-12-27",
+    "city": "Cambridge",
+    "url": "https://www.boxoffice.harvard.edu/Online/default.asp?BOparam::WScontent::loadArticle::permalink=midwinter-revels&BOparam::WScontent::loadArticle::context_id=,",
+    "reasons": [
+      "url returned HTTP 403"
+    ]
+  },
+  {
+    "id": "a34ecaa80e",
+    "title": "CURE SUNDAYS at VENU Nightclub (Boston)",
+    "date": "2026-12-27",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/cure-sundays-at-venu-nightclub-boston-tickets-2006078795680",
+    "reasons": [
+      "possible duplicate of 66609df475 \"Cure Sunday\""
+    ]
+  },
+  {
+    "id": "a57e529075",
+    "title": "Holiday Puppet Show with Rosalita's Puppets",
+    "date": "2026-12-28",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/holiday-puppet-show-with-rosalitas-puppets-tickets-2001635470575",
+    "reasons": [
+      "possible duplicate of ca1ac1dadd \"Holiday Puppet Show by Rosalita's Puppets\""
+    ]
+  },
+  {
+    "id": "f4d93bff4f",
+    "title": "Learn to Crochet Series (Cambridge, Mondays 5:30-7:30pm)",
+    "date": "2026-12-28",
+    "city": "Cambridge",
+    "url": "https://do617.com/events/2026/12/28/learn-to-crochet-series-cambridge-mondays-5-30-7-30pm-tickets",
+    "reasons": [
+      "possible duplicate of 02940530b0 \"Learn to Crochet Series (Burlington, Mondays 5:30-7:30pm)\""
+    ]
+  },
+  {
+    "id": "46e94cc666",
+    "title": "Winter Music Garden: Puppets & Song with MassOpera",
+    "date": "2026-12-29",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/winter-music-garden-puppets-song-with-massopera-tickets-2004976250939",
+    "reasons": [
+      "possible duplicate of fcd3f0dc67 \"Winter Music Garden: Puppets and Song by MassOpera\""
+    ]
+  },
+  {
+    "id": "a18d658165",
+    "title": "Animal Adventures at Boston Public Market",
     "date": "2026-12-30",
     "city": "Boston",
-    "url": "https://www.ticketmaster.com/pigeons-playing-ping-pong-2day-pass-boston-massachusetts-12-30-2026/event/010064F5F8548E5D",
+    "url": "https://www.eventbrite.com/e/animal-adventures-at-boston-public-market-tickets-2004911469175",
     "reasons": [
-      "no start time"
+      "possible duplicate of aac373276d \"Animal Adventures\""
     ]
   },
   {
@@ -2914,14 +1721,83 @@
     ]
   },
   {
+    "id": "a807076e8d",
+    "title": "Craft Club at Boston Public Market",
+    "date": "2026-12-30",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/craft-club-at-boston-public-market-tickets-2005643880838",
+    "reasons": [
+      "possible duplicate of c44079add8 \"Craft Club\""
+    ]
+  },
+  {
     "id": "e2a6dbf82e",
     "title": "Pigeons Playing Ping Pong, Big Blitz",
     "date": "2026-12-30",
     "city": "Boston",
     "url": "https://do617.com/events/2026/12/30/pigeons-playing-ping-pong-big-blitz-tickets",
     "reasons": [
-      "possible duplicate of 5c0f58cfb7 \"Pigeons Playing Ping Pong: 2-DAY PASS [BOTH VENUES: BMH & CHOBB] (21+)\"",
       "possible duplicate of c69e0222a1 \"Pigeons Playing Ping Pong: NYE 2026 (21+)\""
+    ]
+  },
+  {
+    "id": "351a09da6c",
+    "title": "Boston Harbor Fireworks Boat Party (Exclusive/Limited Capacity)",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://allevents.in/boston/boston-harbor-fireworks-boat-party-exclusive-limited-capacity/100002006437002085",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "735a9bbc33",
+    "title": "Boston New Year's Eve Party 2027 | #1 NYE Bar Crawl | The Countdown Crawl",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://allevents.in/boston/boston-new-years-eve-party-2027-1-nye-bar-crawl-the-countdown-crawl/200031117182003",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "f1d8b93596",
+    "title": "DJ WOOD NEW YEAR'S EVE PARTY",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://allevents.in/boston/dj-wood-new-years-eve-party/100002005988759379",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "fa206daa68",
+    "title": "Celebrations at the Christian Science Plaza for First NightⓇ Boston 2027",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://allevents.in/boston/celebrations-at-the-christian-science-plaza-for-first-night%E2%93%87-boston-2027/100002007178086689",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "42260846bb",
+    "title": "MEDIA NOCHE | New Year’s Eve con Bachata Brunch Club",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://allevents.in/boston/media-noche-new-years-eve-con-bachata-brunch-club/4600031196819350",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "a86d4b101f",
+    "title": "NYE Dinner + Dance Party!",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://allevents.in/boston/nye-dinner-dance-party/100002003866067350",
+    "reasons": [
+      "no start time"
     ]
   },
   {
@@ -2935,11 +1811,31 @@
     ]
   },
   {
-    "id": "39b100ae27",
-    "title": "Save Santa: Christmas Scavenger Hunt in Boston",
+    "id": "a2b0dbbd03",
+    "title": "CAUSEWAY - New Years Eve 2027 - (Boston Garden)",
     "date": "2026-12-31",
     "city": "Boston",
-    "url": "https://feverup.com/m/850902",
+    "url": "https://allevents.in/boston/causeway-new-years-eve-2027-boston-garden/100002006082015310",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "eb01cd9076",
+    "title": "New Year's Eve Wedding Ceremonies at Dearly",
+    "date": "2026-12-31",
+    "city": "Somerville",
+    "url": "https://do617.com/events/2026/12/31/new-year-s-eve-wedding-ceremonies-at-dearly-tickets",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "3a9b8bcb84",
+    "title": "Tony DeMarco Statue Private North End Neighborhood Tour",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://feverup.com/m/168111",
     "reasons": [
       "no start time"
     ]
@@ -2965,8 +1861,8 @@
     ]
   },
   {
-    "id": "32f401eae6",
-    "title": "Back Bay Ball at Westin Copley",
+    "id": "e205414c74",
+    "title": "30+ Back Bay Ball at Westin Copley",
     "date": "2026-12-31",
     "city": "Boston",
     "url": "https://feverup.com/m/105200",
@@ -2975,13 +1871,33 @@
     ]
   },
   {
+    "id": "2945f9c913",
+    "title": "Midnight in Glamour",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://feverup.com/m/880959",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
     "id": "6b72b12470",
-    "title": "Habibi Come To Boston",
+    "title": "HABIBI COME TO BOSTON",
     "date": "2026-12-31",
     "city": "Boston",
     "url": "https://feverup.com/m/874455",
     "reasons": [
       "no start time"
+    ]
+  },
+  {
+    "id": "d9b5bab61d",
+    "title": "First Night Boston",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/12/31/first-night-boston-1796075376",
+    "reasons": [
+      "possible duplicate of fa206daa68 \"Celebrations at the Christian Science Plaza for First NightⓇ Boston 2027\""
     ]
   },
   {
@@ -2995,6 +1911,169 @@
     ]
   },
   {
+    "id": "aa6dca09d1",
+    "title": "New Year's Eve Tarot Readings @ Parkside Bookshop",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/new-years-eve-tarot-readings-parkside-bookshop-registration-2004986519653",
+    "reasons": [
+      "possible duplicate of 85f85eb461 \"New Year's Eve\""
+    ]
+  },
+  {
+    "id": "26badba4eb",
+    "title": "Noon Years Eve at Kings Dedham",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/12/31/noon-years-eve-at-kings-dedham-tickets",
+    "reasons": [
+      "possible duplicate of d8c1b264bc \"Noon Years Eve at Kings Seaport 2026\""
+    ]
+  },
+  {
+    "id": "e575a50758",
+    "title": "Noon Years Eve at Kings Orlando",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/12/31/noon-years-eve-at-kings-orlando-tickets",
+    "reasons": [
+      "possible duplicate of d8c1b264bc \"Noon Years Eve at Kings Seaport 2026\"",
+      "possible duplicate of 26badba4eb \"Noon Years Eve at Kings Dedham\""
+    ]
+  },
+  {
+    "id": "bf6fc75912",
+    "title": "Noon Years Eve at Kings Lynnfield",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/12/31/noon-years-eve-at-kings-lynnfield-tickets",
+    "reasons": [
+      "possible duplicate of d8c1b264bc \"Noon Years Eve at Kings Seaport 2026\"",
+      "possible duplicate of 26badba4eb \"Noon Years Eve at Kings Dedham\"",
+      "possible duplicate of e575a50758 \"Noon Years Eve at Kings Orlando\""
+    ]
+  },
+  {
+    "id": "67d38cb786",
+    "title": "Noon Years Eve at Kings North Hills 2026",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/12/31/noon-years-eve-at-kings-north-hills-2026-tickets",
+    "reasons": [
+      "possible duplicate of d8c1b264bc \"Noon Years Eve at Kings Seaport 2026\"",
+      "possible duplicate of 26badba4eb \"Noon Years Eve at Kings Dedham\"",
+      "possible duplicate of e575a50758 \"Noon Years Eve at Kings Orlando\"",
+      "possible duplicate of bf6fc75912 \"Noon Years Eve at Kings Lynnfield\""
+    ]
+  },
+  {
+    "id": "5d738f23a7",
+    "title": "Noon Years Eve at Kings Burlington",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/12/31/noon-years-eve-at-kings-burlington-tickets",
+    "reasons": [
+      "possible duplicate of d8c1b264bc \"Noon Years Eve at Kings Seaport 2026\"",
+      "possible duplicate of 26badba4eb \"Noon Years Eve at Kings Dedham\"",
+      "possible duplicate of e575a50758 \"Noon Years Eve at Kings Orlando\"",
+      "possible duplicate of bf6fc75912 \"Noon Years Eve at Kings Lynnfield\"",
+      "possible duplicate of 67d38cb786 \"Noon Years Eve at Kings North Hills 2026\""
+    ]
+  },
+  {
+    "id": "17387b7e14",
+    "title": "Noon Years Eve at Kings Doral 2026",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/12/31/noon-years-eve-at-kings-doral-2026-tickets",
+    "reasons": [
+      "possible duplicate of d8c1b264bc \"Noon Years Eve at Kings Seaport 2026\"",
+      "possible duplicate of 26badba4eb \"Noon Years Eve at Kings Dedham\"",
+      "possible duplicate of e575a50758 \"Noon Years Eve at Kings Orlando\"",
+      "possible duplicate of bf6fc75912 \"Noon Years Eve at Kings Lynnfield\"",
+      "possible duplicate of 67d38cb786 \"Noon Years Eve at Kings North Hills 2026\"",
+      "possible duplicate of 5d738f23a7 \"Noon Years Eve at Kings Burlington\""
+    ]
+  },
+  {
+    "id": "2862893876",
+    "title": "Noon Years Eve at Kings Back Bay 2026",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/12/31/noon-years-eve-at-kings-back-bay-2026-tickets",
+    "reasons": [
+      "possible duplicate of d8c1b264bc \"Noon Years Eve at Kings Seaport 2026\"",
+      "possible duplicate of 26badba4eb \"Noon Years Eve at Kings Dedham\"",
+      "possible duplicate of e575a50758 \"Noon Years Eve at Kings Orlando\"",
+      "possible duplicate of bf6fc75912 \"Noon Years Eve at Kings Lynnfield\"",
+      "possible duplicate of 67d38cb786 \"Noon Years Eve at Kings North Hills 2026\"",
+      "possible duplicate of 5d738f23a7 \"Noon Years Eve at Kings Burlington\"",
+      "possible duplicate of 17387b7e14 \"Noon Years Eve at Kings Doral 2026\""
+    ]
+  },
+  {
+    "id": "49813ca713",
+    "title": "After the Thin Man",
+    "date": "2026-12-31",
+    "city": "Cambridge",
+    "url": "https://do617.com/events/2026/12/31/after-the-thin-man-tickets",
+    "reasons": [
+      "possible duplicate of 8198262e6a \"The Thin Man\""
+    ]
+  },
+  {
+    "id": "d81e873e5d",
+    "title": "NYE Dinner & Dance Party at Marzae Cellar + Provisions",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://bostonpublicmarket.org/bpm-events/nye-dinner-dance-party-at-marzae-cellar-provisions/",
+    "reasons": [
+      "possible duplicate of a86d4b101f \"NYE Dinner + Dance Party!\""
+    ]
+  },
+  {
+    "id": "4c84b34171",
+    "title": "Pop Open Champagne at Troquet on New Year’s Eve!",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/12/31/pop-open-champagne-at-troquet-on-new-year-s-eve-tickets",
+    "reasons": [
+      "possible duplicate of 85f85eb461 \"New Year's Eve\""
+    ]
+  },
+  {
+    "id": "fa5720d627",
+    "title": "The Midnight Masquerade | New Year’s Eve 2027",
+    "date": "2026-12-31",
+    "city": "Cambridge",
+    "url": "https://www.eventbrite.com/e/the-midnight-masquerade-new-years-eve-2027-tickets-2005398493879",
+    "reasons": [
+      "possible duplicate of 1337b59f7b \"New Year's Eve\""
+    ]
+  },
+  {
+    "id": "9a12c175dc",
+    "title": "New Year's Eve Party",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/12/31/annual-new-years-eve-party-tickets",
+    "reasons": [
+      "possible duplicate of 735a9bbc33 \"Boston New Year's Eve Party 2027 | #1 NYE Bar Crawl | The Countdown Crawl\"",
+      "possible duplicate of f1d8b93596 \"DJ WOOD NEW YEAR'S EVE PARTY\"",
+      "possible duplicate of 85f85eb461 \"New Year's Eve\""
+    ]
+  },
+  {
+    "id": "ce765c9fd2",
+    "title": "Boston NYE Bar Crawl",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/boston-nye-bar-crawl-tickets-2003260827060",
+    "reasons": [
+      "possible duplicate of a0c1059a71 \"Crawl 'Til The Ball Falls: Boston NYE Bar Crawl\""
+    ]
+  },
+  {
     "id": "bed5d2176c",
     "title": "Boston College Women's Hockey vs Bemidji State University",
     "date": "2026-12-31",
@@ -3005,34 +2084,66 @@
     ]
   },
   {
-    "id": "735a9bbc33",
-    "title": "Boston New Year's Eve Party 2027 | #1 NYE Bar Crawl | The Countdown Crawl",
+    "id": "34771593ff",
+    "title": "New Year's Eve 2027 - ALL ACCESS Bar Crawl - Faneuil Hall  & TD Garden",
     "date": "2026-12-31",
     "city": "Boston",
-    "url": "https://www.eventbrite.com/e/boston-new-years-eve-party-2027-1-nye-bar-crawl-the-countdown-crawl-tickets-2004691782085",
+    "url": "https://www.eventbrite.com/e/new-years-eve-2027-all-access-bar-crawl-faneuil-hall-td-garden-tickets-2004500589222",
     "reasons": [
+      "possible duplicate of 85f85eb461 \"New Year's Eve\""
+    ]
+  },
+  {
+    "id": "0313406bd1",
+    "title": "New Year’s Eve Bingo",
+    "date": "2026-12-31",
+    "city": "Cambridge",
+    "url": "https://do617.com/events/2026/12/31/new-years-eve-bingo-tickets",
+    "reasons": [
+      "possible duplicate of 1337b59f7b \"New Year's Eve\""
+    ]
+  },
+  {
+    "id": "945c16cee4",
+    "title": "Fenway NYE All Access - Boston New Year's Eve 2027",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/fenway-nye-all-access-boston-new-years-eve-2027-tickets-2004091637035",
+    "reasons": [
+      "possible duplicate of 85f85eb461 \"New Year's Eve\""
+    ]
+  },
+  {
+    "id": "4942a3f370",
+    "title": "NYE Bar Crawl",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/12/31/nye-bar-crawl-tickets",
+    "reasons": [
+      "possible duplicate of 735a9bbc33 \"Boston New Year's Eve Party 2027 | #1 NYE Bar Crawl | The Countdown Crawl\"",
+      "possible duplicate of a0c1059a71 \"Crawl 'Til The Ball Falls: Boston NYE Bar Crawl\"",
+      "possible duplicate of ce765c9fd2 \"Boston NYE Bar Crawl\""
+    ]
+  },
+  {
+    "id": "cbc2ccd05c",
+    "title": "Kowloon New Year's Eve Party with WildFire",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/12/31/kowloon-new-year-s-eve-party-with-wildfire-tickets",
+    "reasons": [
+      "possible duplicate of 85f85eb461 \"New Year's Eve\"",
       "possible duplicate of 9a12c175dc \"New Year's Eve Party\""
     ]
   },
   {
-    "id": "964a89a520",
-    "title": "Boston New Years Eve Party | The Resolution Ball 2026–2027",
+    "id": "2752323dac",
+    "title": "A Midnight STRIKE at URBAN WILD - New Year's Eve 2027",
     "date": "2026-12-31",
     "city": "Boston",
-    "url": "https://www.eventbrite.com/e/boston-new-years-eve-party-the-resolution-ball-20262027-tickets-2002467637609",
+    "url": "https://www.eventbrite.com/e/a-midnight-strike-at-urban-wild-new-years-eve-2027-tickets-2004609583226",
     "reasons": [
-      "possible duplicate of 4f3c215706 \"Boston  New Years Eve Bar Crawl 2026\""
-    ]
-  },
-  {
-    "id": "08b52354a8",
-    "title": "Boston New Years Eve Party | 30+ Back Bay Ball 2026-2027",
-    "date": "2026-12-31",
-    "city": "Boston",
-    "url": "https://www.eventbrite.com/e/boston-new-years-eve-party-30-back-bay-ball-2026-2027-tickets-2004935720712",
-    "reasons": [
-      "possible duplicate of 4f3c215706 \"Boston  New Years Eve Bar Crawl 2026\"",
-      "possible duplicate of 964a89a520 \"Boston New Years Eve Party | The Resolution Ball 2026–2027\""
+      "possible duplicate of 85f85eb461 \"New Year's Eve\""
     ]
   },
   {
@@ -3042,10 +2153,152 @@
     "city": "Boston",
     "url": "https://www.eventbrite.com/e/boston-new-years-eve-2027-annual-bar-crawl-faneuil-hall-td-garden-tickets-2005088420441",
     "reasons": [
-      "possible duplicate of 4f3c215706 \"Boston  New Years Eve Bar Crawl 2026\"",
+      "possible duplicate of 48f27a68cf \"Boston New Years Eve 2027 at Westin Copley: Boston Resolution Ball (21+)\"",
+      "possible duplicate of 964a89a520 \"Boston New Years Eve Party | The Resolution Ball 2026–2027\""
+    ]
+  },
+  {
+    "id": "3a711e137f",
+    "title": "Kick Off New Year’s Eve: Yoko Miwa Trio at The Mad Monkfish",
+    "date": "2026-12-31",
+    "city": "Cambridge",
+    "url": "https://www.eventbrite.com/e/kick-off-new-years-eve-yoko-miwa-trio-at-the-mad-monkfish-tickets-2005106448363",
+    "reasons": [
+      "possible duplicate of 1337b59f7b \"New Year's Eve\""
+    ]
+  },
+  {
+    "id": "08b52354a8",
+    "title": "Boston New Years Eve Party | 30+ Back Bay Ball 2026-2027",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/boston-new-years-eve-party-30-back-bay-ball-2026-2027-tickets-2004935720712",
+    "reasons": [
+      "possible duplicate of 48f27a68cf \"Boston New Years Eve 2027 at Westin Copley: Boston Resolution Ball (21+)\"",
       "possible duplicate of 964a89a520 \"Boston New Years Eve Party | The Resolution Ball 2026–2027\"",
-      "possible duplicate of 08b52354a8 \"Boston New Years Eve Party | 30+ Back Bay Ball 2026-2027\"",
-      "possible duplicate of 48f27a68cf \"Boston New Years Eve 2027 at Westin Copley: Boston Resolution Ball (21+)\""
+      "possible duplicate of 67e23f83bb \"BOSTON NEW YEARS EVE 2027 ANNUAL BAR CRAWL | FANEUIL HALL & TD GARDEN\""
+    ]
+  },
+  {
+    "id": "e323336b4b",
+    "title": "The Anchor Boston New Year's Eve 2026 → 2027",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/the-anchor-boston-new-years-eve-2026-2027-tickets-2006927593457",
+    "reasons": [
+      "possible duplicate of 85f85eb461 \"New Year's Eve\""
+    ]
+  },
+  {
+    "id": "e20569968f",
+    "title": "A Medieval New Year's Eve at Aeronaut",
+    "date": "2026-12-31",
+    "city": "Somerville",
+    "url": "https://www.eventbrite.com/e/a-medieval-new-years-eve-at-aeronaut-tickets-2005403993328",
+    "reasons": [
+      "possible duplicate of 1ec6715631 \"A Medieval New Year's Eve\""
+    ]
+  },
+  {
+    "id": "07d33ebdb9",
+    "title": "Boston Baroque: New Year's Celebration 2027",
+    "date": "2026-12-31",
+    "city": "Cambridge",
+    "url": "https://www.boxoffice.harvard.edu/Online/default.asp?BOparam::WScontent::loadArticle::permalink=boston-baroque-new-years,",
+    "reasons": [
+      "url returned HTTP 403"
+    ]
+  },
+  {
+    "id": "c3b274625a",
+    "title": "New Year's Eve with Samara Joy and the Boston Pops",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://www.bso.org/events/2026-nye-with-samara-joy?performance=2026-12-31-20:00",
+    "reasons": [
+      "possible duplicate of 85f85eb461 \"New Year's Eve\""
+    ]
+  },
+  {
+    "id": "96e77bb867",
+    "title": "New Year's Eve Disco",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/12/31/new-years-eve-disco-tickets",
+    "reasons": [
+      "possible duplicate of 85f85eb461 \"New Year's Eve\""
+    ]
+  },
+  {
+    "id": "664f9cf819",
+    "title": "New Year's Eve Honky Tonk",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/12/31/new-years-eve-honky-tonk-tickets",
+    "reasons": [
+      "possible duplicate of 85f85eb461 \"New Year's Eve\""
+    ]
+  },
+  {
+    "id": "aca9adef35",
+    "title": "ICONIC | New Year's Eve",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/12/31/iconic-new-years-eve-tickets",
+    "reasons": [
+      "possible duplicate of 85f85eb461 \"New Year's Eve\""
+    ]
+  },
+  {
+    "id": "829c39a321",
+    "title": "New Year's Eve Pajama Party at Lamplighter Broadway",
+    "date": "2026-12-31",
+    "city": "Cambridge",
+    "url": "https://do617.com/events/2026/12/31/new-year-s-eve-pajama-party-at-lamplighter-broadway-tickets",
+    "reasons": [
+      "possible duplicate of 1337b59f7b \"New Year's Eve\""
+    ]
+  },
+  {
+    "id": "f5d38d35f3",
+    "title": "New Year's Eve Party at Mighty Squirrel Fenway",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/12/31/new-year-s-eve-party-at-mighty-squirrel-fenway-tickets",
+    "reasons": [
+      "possible duplicate of 85f85eb461 \"New Year's Eve\"",
+      "possible duplicate of 9a12c175dc \"New Year's Eve Party\""
+    ]
+  },
+  {
+    "id": "f6629461e2",
+    "title": "New Year's Eve at The Harp Boston",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/new-years-eve-at-the-harp-boston-tickets-2005718705641",
+    "reasons": [
+      "possible duplicate of 85f85eb461 \"New Year's Eve\""
+    ]
+  },
+  {
+    "id": "890310160e",
+    "title": "NEW YEAR'S EVE 2027 AT BULLY BOY DISTILLERS",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/new-years-eve-2027-at-bully-boy-distillers-tickets-2004655719220",
+    "reasons": [
+      "possible duplicate of 85f85eb461 \"New Year's Eve\"",
+      "possible duplicate of 34771593ff \"New Year's Eve 2027 - ALL ACCESS Bar Crawl - Faneuil Hall  & TD Garden\""
+    ]
+  },
+  {
+    "id": "8116c1addb",
+    "title": "New Year's Eve at Ned Devine's",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/new-years-eve-at-ned-devines-tickets-2005719306438",
+    "reasons": [
+      "possible duplicate of 85f85eb461 \"New Year's Eve\""
     ]
   },
   {
@@ -3065,67 +2318,29 @@
     "city": "Boston",
     "url": "https://www.eventbrite.com/e/boston-new-years-eve-2027-banners-kitchen-tap-td-garden-tickets-2005436393237",
     "reasons": [
-      "possible duplicate of 735a9bbc33 \"Boston New Year's Eve Party 2027 | #1 NYE Bar Crawl | The Countdown Crawl\""
-    ]
-  },
-  {
-    "id": "11e5e9be9f",
-    "title": "Boston New Year's Eve 2027 @ The Envoy Rooftop",
-    "date": "2026-12-31",
-    "city": "Boston",
-    "url": "https://www.eventbrite.com/e/boston-new-years-eve-2027-the-envoy-rooftop-tickets-2004867704273",
-    "reasons": [
       "possible duplicate of 735a9bbc33 \"Boston New Year's Eve Party 2027 | #1 NYE Bar Crawl | The Countdown Crawl\"",
-      "possible duplicate of 3d6262b472 \"Boston New Year's Eve 2027 @ Banners Kitchen & Tap (TD Garden)\""
+      "possible duplicate of 85f85eb461 \"New Year's Eve\""
     ]
   },
   {
-    "id": "15811d4b91",
-    "title": "Boston New Year's Eve 2027 @ Borrachito Taqueria & Spirits",
+    "id": "8ad89f96db",
+    "title": "The White Bull Tavern New Year's Eve 2026",
     "date": "2026-12-31",
     "city": "Boston",
-    "url": "https://www.eventbrite.com/e/boston-new-years-eve-2027-borrachito-taqueria-spirits-tickets-2004988232777",
+    "url": "https://www.eventbrite.com/e/the-white-bull-tavern-new-years-eve-2026-tickets-2005137434042",
     "reasons": [
-      "possible duplicate of 735a9bbc33 \"Boston New Year's Eve Party 2027 | #1 NYE Bar Crawl | The Countdown Crawl\"",
-      "possible duplicate of 3d6262b472 \"Boston New Year's Eve 2027 @ Banners Kitchen & Tap (TD Garden)\"",
-      "possible duplicate of 11e5e9be9f \"Boston New Year's Eve 2027 @ The Envoy Rooftop\""
+      "possible duplicate of 85f85eb461 \"New Year's Eve\""
     ]
   },
   {
-    "id": "54609590c6",
-    "title": "Boston New Year's Eve 2027 @ Dillon's",
+    "id": "4a3dfe839a",
+    "title": "Great Gatsby New Year's Eve at The Greatest Bar | Boston NYE 2027",
     "date": "2026-12-31",
     "city": "Boston",
-    "url": "https://www.eventbrite.com/e/boston-new-years-eve-2027-dillons-tickets-2004835172971",
+    "url": "https://www.eventbrite.com/e/great-gatsby-new-years-eve-at-the-greatest-bar-boston-nye-2027-tickets-1986031370291",
     "reasons": [
-      "possible duplicate of 735a9bbc33 \"Boston New Year's Eve Party 2027 | #1 NYE Bar Crawl | The Countdown Crawl\"",
-      "possible duplicate of 3d6262b472 \"Boston New Year's Eve 2027 @ Banners Kitchen & Tap (TD Garden)\"",
-      "possible duplicate of 11e5e9be9f \"Boston New Year's Eve 2027 @ The Envoy Rooftop\"",
-      "possible duplicate of 15811d4b91 \"Boston New Year's Eve 2027 @ Borrachito Taqueria & Spirits\""
-    ]
-  },
-  {
-    "id": "3dabacbe56",
-    "title": "NEW YEARS EVE 2027 @ CAUSEWAY | BOSTON TD GARDEN",
-    "date": "2026-12-31",
-    "city": "Boston",
-    "url": "https://www.eventbrite.com/e/new-years-eve-2027-causeway-boston-td-garden-tickets-2006171040587",
-    "reasons": [
-      "possible duplicate of 56996e963c \"NEW YEARS EVE 2027 @ CENTRAL WHARF CO | BOSTON FANEUIL HALL\""
-    ]
-  },
-  {
-    "id": "0da3580d82",
-    "title": "Boston New Year's Eve 2027 @ Cheeky Monkey",
-    "date": "2026-12-31",
-    "city": "Boston",
-    "url": "https://www.eventbrite.com/e/boston-new-years-eve-2027-cheeky-monkey-tickets-2004730810821",
-    "reasons": [
-      "possible duplicate of 735a9bbc33 \"Boston New Year's Eve Party 2027 | #1 NYE Bar Crawl | The Countdown Crawl\"",
-      "possible duplicate of 3d6262b472 \"Boston New Year's Eve 2027 @ Banners Kitchen & Tap (TD Garden)\"",
-      "possible duplicate of 11e5e9be9f \"Boston New Year's Eve 2027 @ The Envoy Rooftop\"",
-      "possible duplicate of 15811d4b91 \"Boston New Year's Eve 2027 @ Borrachito Taqueria & Spirits\"",
-      "possible duplicate of 54609590c6 \"Boston New Year's Eve 2027 @ Dillon's\""
+      "possible duplicate of 85f85eb461 \"New Year's Eve\"",
+      "possible duplicate of 2fb9d4658e \"Great Gatsby New Year’s Eve at The Greatest Bar | Boston NYE 7\""
     ]
   },
   {
@@ -3133,9 +2348,44 @@
     "title": "New Year's Eve Party at Carrie Nation",
     "date": "2026-12-31",
     "city": "Boston",
-    "url": "https://www.eventbrite.com/e/new-years-eve-party-at-carrie-nation-tickets-2005150471036",
+    "url": "https://do617.com/events/2026/12/31/new-year-s-eve-party-at-carrie-nation-tickets",
     "reasons": [
-      "possible duplicate of 9a12c175dc \"New Year's Eve Party\""
+      "possible duplicate of 85f85eb461 \"New Year's Eve\"",
+      "possible duplicate of 9a12c175dc \"New Year's Eve Party\"",
+      "possible duplicate of f5d38d35f3 \"New Year's Eve Party at Mighty Squirrel Fenway\""
+    ]
+  },
+  {
+    "id": "5b93a933b4",
+    "title": "New Year's Eve at The Grand with AVDREY",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/12/31/new-year-s-eve-at-the-grand-with-avdrey-tickets",
+    "reasons": [
+      "possible duplicate of 85f85eb461 \"New Year's Eve\"",
+      "possible duplicate of f6629461e2 \"New Year's Eve at The Harp Boston\""
+    ]
+  },
+  {
+    "id": "d304651621",
+    "title": "new year's eve at bsmnt with mileshigh b2b mob",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/12/31/new-year-s-eve-at-bsmnt-with-mileshigh-b2b-mob-tickets",
+    "reasons": [
+      "possible duplicate of 85f85eb461 \"New Year's Eve\""
+    ]
+  },
+  {
+    "id": "b51cf42edf",
+    "title": "New Year's Eve 2027 at Memoire with Don Daft",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/12/31/new-year-s-eve-2027-at-memoire-with-don-daft-tickets",
+    "reasons": [
+      "possible duplicate of 85f85eb461 \"New Year's Eve\"",
+      "possible duplicate of 34771593ff \"New Year's Eve 2027 - ALL ACCESS Bar Crawl - Faneuil Hall  & TD Garden\"",
+      "possible duplicate of 890310160e \"NEW YEAR'S EVE 2027 AT BULLY BOY DISTILLERS\""
     ]
   },
   {
@@ -3146,27 +2396,18 @@
     "url": "https://www.eventbrite.com/e/boston-new-years-eve-2027-luckys-lounge-tickets-2004833450820",
     "reasons": [
       "possible duplicate of 735a9bbc33 \"Boston New Year's Eve Party 2027 | #1 NYE Bar Crawl | The Countdown Crawl\"",
-      "possible duplicate of 3d6262b472 \"Boston New Year's Eve 2027 @ Banners Kitchen & Tap (TD Garden)\"",
-      "possible duplicate of 11e5e9be9f \"Boston New Year's Eve 2027 @ The Envoy Rooftop\"",
-      "possible duplicate of 15811d4b91 \"Boston New Year's Eve 2027 @ Borrachito Taqueria & Spirits\"",
-      "possible duplicate of 54609590c6 \"Boston New Year's Eve 2027 @ Dillon's\"",
-      "possible duplicate of 0da3580d82 \"Boston New Year's Eve 2027 @ Cheeky Monkey\""
+      "possible duplicate of 85f85eb461 \"New Year's Eve\"",
+      "possible duplicate of 3d6262b472 \"Boston New Year's Eve 2027 @ Banners Kitchen & Tap (TD Garden)\""
     ]
   },
   {
-    "id": "6558da358f",
-    "title": "Boston New Year's Eve 2027 @ Empire",
+    "id": "a8e634b68e",
+    "title": "Ring in The New Year  at The Bell in Hand 2027!",
     "date": "2026-12-31",
     "city": "Boston",
-    "url": "https://www.eventbrite.com/e/boston-new-years-eve-2027-empire-tickets-2005973895922",
+    "url": "https://www.eventbrite.com/e/ring-in-the-new-year-at-the-bell-in-hand-2027-tickets-2005552081263",
     "reasons": [
-      "possible duplicate of 735a9bbc33 \"Boston New Year's Eve Party 2027 | #1 NYE Bar Crawl | The Countdown Crawl\"",
-      "possible duplicate of 3d6262b472 \"Boston New Year's Eve 2027 @ Banners Kitchen & Tap (TD Garden)\"",
-      "possible duplicate of 11e5e9be9f \"Boston New Year's Eve 2027 @ The Envoy Rooftop\"",
-      "possible duplicate of 15811d4b91 \"Boston New Year's Eve 2027 @ Borrachito Taqueria & Spirits\"",
-      "possible duplicate of 54609590c6 \"Boston New Year's Eve 2027 @ Dillon's\"",
-      "possible duplicate of 0da3580d82 \"Boston New Year's Eve 2027 @ Cheeky Monkey\"",
-      "possible duplicate of fbcaaddbd2 \"Boston New Year's Eve 2027 @ Lucky's Lounge\""
+      "possible duplicate of 0f01c2196d \"Ring In The New Year with Jackiem Joyner\""
     ]
   },
   {
@@ -3177,13 +2418,198 @@
     "url": "https://www.eventbrite.com/e/boston-new-years-eve-2027-alibi-in-the-liberty-hotel-tickets-2004833376598",
     "reasons": [
       "possible duplicate of 735a9bbc33 \"Boston New Year's Eve Party 2027 | #1 NYE Bar Crawl | The Countdown Crawl\"",
+      "possible duplicate of 85f85eb461 \"New Year's Eve\"",
       "possible duplicate of 3d6262b472 \"Boston New Year's Eve 2027 @ Banners Kitchen & Tap (TD Garden)\"",
-      "possible duplicate of 11e5e9be9f \"Boston New Year's Eve 2027 @ The Envoy Rooftop\"",
-      "possible duplicate of 15811d4b91 \"Boston New Year's Eve 2027 @ Borrachito Taqueria & Spirits\"",
-      "possible duplicate of 54609590c6 \"Boston New Year's Eve 2027 @ Dillon's\"",
-      "possible duplicate of 0da3580d82 \"Boston New Year's Eve 2027 @ Cheeky Monkey\"",
+      "possible duplicate of fbcaaddbd2 \"Boston New Year's Eve 2027 @ Lucky's Lounge\""
+    ]
+  },
+  {
+    "id": "11e5e9be9f",
+    "title": "Boston New Year's Eve 2027 @ The Envoy Rooftop",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/boston-new-years-eve-2027-the-envoy-rooftop-tickets-2004867704273",
+    "reasons": [
+      "possible duplicate of 735a9bbc33 \"Boston New Year's Eve Party 2027 | #1 NYE Bar Crawl | The Countdown Crawl\"",
+      "possible duplicate of 85f85eb461 \"New Year's Eve\"",
+      "possible duplicate of 3d6262b472 \"Boston New Year's Eve 2027 @ Banners Kitchen & Tap (TD Garden)\"",
       "possible duplicate of fbcaaddbd2 \"Boston New Year's Eve 2027 @ Lucky's Lounge\"",
+      "possible duplicate of c5f98d71b9 \"Boston New Year's Eve 2027 @ Alibi in the Liberty Hotel\""
+    ]
+  },
+  {
+    "id": "dd0b54f745",
+    "title": "LIGHTS OUT: New Year's Eve at Night Shift Lovejoy",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/lights-out-new-years-eve-at-night-shift-lovejoy-tickets-2005921655670",
+    "reasons": [
+      "possible duplicate of 85f85eb461 \"New Year's Eve\""
+    ]
+  },
+  {
+    "id": "794e6fa6c3",
+    "title": "Boston New Year's Eve 2027 @ Rocco's Sports & Rec",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/boston-new-years-eve-2027-roccos-sports-rec-tickets-2005436084313",
+    "reasons": [
+      "possible duplicate of 735a9bbc33 \"Boston New Year's Eve Party 2027 | #1 NYE Bar Crawl | The Countdown Crawl\"",
+      "possible duplicate of 85f85eb461 \"New Year's Eve\"",
+      "possible duplicate of 3d6262b472 \"Boston New Year's Eve 2027 @ Banners Kitchen & Tap (TD Garden)\"",
+      "possible duplicate of fbcaaddbd2 \"Boston New Year's Eve 2027 @ Lucky's Lounge\"",
+      "possible duplicate of c5f98d71b9 \"Boston New Year's Eve 2027 @ Alibi in the Liberty Hotel\"",
+      "possible duplicate of 11e5e9be9f \"Boston New Year's Eve 2027 @ The Envoy Rooftop\""
+    ]
+  },
+  {
+    "id": "12945d0424",
+    "title": "The 10th Annual Salsa & Bachata New Year's Eve Gala",
+    "date": "2026-12-31",
+    "city": "Cambridge",
+    "url": "https://www.eventbrite.com/e/the-10th-annual-salsa-bachata-new-years-eve-gala-tickets-2005293748583",
+    "reasons": [
+      "possible duplicate of 1337b59f7b \"New Year's Eve\""
+    ]
+  },
+  {
+    "id": "6558da358f",
+    "title": "Boston New Year's Eve 2027 @ Empire",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/boston-new-years-eve-2027-empire-tickets-2005973895922",
+    "reasons": [
+      "possible duplicate of 735a9bbc33 \"Boston New Year's Eve Party 2027 | #1 NYE Bar Crawl | The Countdown Crawl\"",
+      "possible duplicate of 85f85eb461 \"New Year's Eve\"",
+      "possible duplicate of 3d6262b472 \"Boston New Year's Eve 2027 @ Banners Kitchen & Tap (TD Garden)\"",
+      "possible duplicate of fbcaaddbd2 \"Boston New Year's Eve 2027 @ Lucky's Lounge\"",
+      "possible duplicate of c5f98d71b9 \"Boston New Year's Eve 2027 @ Alibi in the Liberty Hotel\"",
+      "possible duplicate of 11e5e9be9f \"Boston New Year's Eve 2027 @ The Envoy Rooftop\"",
+      "possible duplicate of 794e6fa6c3 \"Boston New Year's Eve 2027 @ Rocco's Sports & Rec\""
+    ]
+  },
+  {
+    "id": "15811d4b91",
+    "title": "Boston New Year's Eve 2027 @ Borrachito Taqueria & Spirits",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/boston-new-years-eve-2027-borrachito-taqueria-spirits-tickets-2004988232777",
+    "reasons": [
+      "possible duplicate of 735a9bbc33 \"Boston New Year's Eve Party 2027 | #1 NYE Bar Crawl | The Countdown Crawl\"",
+      "possible duplicate of 85f85eb461 \"New Year's Eve\"",
+      "possible duplicate of 3d6262b472 \"Boston New Year's Eve 2027 @ Banners Kitchen & Tap (TD Garden)\"",
+      "possible duplicate of fbcaaddbd2 \"Boston New Year's Eve 2027 @ Lucky's Lounge\"",
+      "possible duplicate of c5f98d71b9 \"Boston New Year's Eve 2027 @ Alibi in the Liberty Hotel\"",
+      "possible duplicate of 11e5e9be9f \"Boston New Year's Eve 2027 @ The Envoy Rooftop\"",
+      "possible duplicate of 794e6fa6c3 \"Boston New Year's Eve 2027 @ Rocco's Sports & Rec\"",
       "possible duplicate of 6558da358f \"Boston New Year's Eve 2027 @ Empire\""
+    ]
+  },
+  {
+    "id": "40c558ddf7",
+    "title": "Boston New Year's Eve 2027 @ Lansdowne Pub",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/boston-new-years-eve-2027-lansdowne-pub-tickets-2004688959643",
+    "reasons": [
+      "possible duplicate of 735a9bbc33 \"Boston New Year's Eve Party 2027 | #1 NYE Bar Crawl | The Countdown Crawl\"",
+      "possible duplicate of 85f85eb461 \"New Year's Eve\"",
+      "possible duplicate of 3d6262b472 \"Boston New Year's Eve 2027 @ Banners Kitchen & Tap (TD Garden)\"",
+      "possible duplicate of fbcaaddbd2 \"Boston New Year's Eve 2027 @ Lucky's Lounge\"",
+      "possible duplicate of c5f98d71b9 \"Boston New Year's Eve 2027 @ Alibi in the Liberty Hotel\"",
+      "possible duplicate of 11e5e9be9f \"Boston New Year's Eve 2027 @ The Envoy Rooftop\"",
+      "possible duplicate of 794e6fa6c3 \"Boston New Year's Eve 2027 @ Rocco's Sports & Rec\"",
+      "possible duplicate of 6558da358f \"Boston New Year's Eve 2027 @ Empire\"",
+      "possible duplicate of 15811d4b91 \"Boston New Year's Eve 2027 @ Borrachito Taqueria & Spirits\""
+    ]
+  },
+  {
+    "id": "54609590c6",
+    "title": "Boston New Year's Eve 2027 @ Dillon's",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/boston-new-years-eve-2027-dillons-tickets-2004835172971",
+    "reasons": [
+      "possible duplicate of 735a9bbc33 \"Boston New Year's Eve Party 2027 | #1 NYE Bar Crawl | The Countdown Crawl\"",
+      "possible duplicate of 85f85eb461 \"New Year's Eve\"",
+      "possible duplicate of 3d6262b472 \"Boston New Year's Eve 2027 @ Banners Kitchen & Tap (TD Garden)\"",
+      "possible duplicate of fbcaaddbd2 \"Boston New Year's Eve 2027 @ Lucky's Lounge\"",
+      "possible duplicate of c5f98d71b9 \"Boston New Year's Eve 2027 @ Alibi in the Liberty Hotel\"",
+      "possible duplicate of 11e5e9be9f \"Boston New Year's Eve 2027 @ The Envoy Rooftop\"",
+      "possible duplicate of 794e6fa6c3 \"Boston New Year's Eve 2027 @ Rocco's Sports & Rec\"",
+      "possible duplicate of 6558da358f \"Boston New Year's Eve 2027 @ Empire\"",
+      "possible duplicate of 15811d4b91 \"Boston New Year's Eve 2027 @ Borrachito Taqueria & Spirits\"",
+      "possible duplicate of 40c558ddf7 \"Boston New Year's Eve 2027 @ Lansdowne Pub\""
+    ]
+  },
+  {
+    "id": "df4cf09d3a",
+    "title": "New Year’s Eve: Christine Fawson Quartet at The Mad Monkfish",
+    "date": "2026-12-31",
+    "city": "Cambridge",
+    "url": "https://www.eventbrite.com/e/new-years-eve-christine-fawson-quartet-at-the-mad-monkfish-tickets-2004994416272",
+    "reasons": [
+      "possible duplicate of 1337b59f7b \"New Year's Eve\""
+    ]
+  },
+  {
+    "id": "0a9720a55a",
+    "title": "Midnight with the Mob: New Year's Eve at Monteverdi",
+    "date": "2026-12-31",
+    "city": "Cambridge",
+    "url": "https://www.eventbrite.com/e/midnight-with-the-mob-new-years-eve-at-monteverdi-tickets-2005493868146",
+    "reasons": [
+      "possible duplicate of 1337b59f7b \"New Year's Eve\""
+    ]
+  },
+  {
+    "id": "d0ab191908",
+    "title": "Boston New Year's Eve 2027 @ Loretta's Last Call",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/boston-new-years-eve-2027-lorettas-last-call-tickets-2004689463149",
+    "reasons": [
+      "possible duplicate of 735a9bbc33 \"Boston New Year's Eve Party 2027 | #1 NYE Bar Crawl | The Countdown Crawl\"",
+      "possible duplicate of 85f85eb461 \"New Year's Eve\"",
+      "possible duplicate of 3d6262b472 \"Boston New Year's Eve 2027 @ Banners Kitchen & Tap (TD Garden)\"",
+      "possible duplicate of fbcaaddbd2 \"Boston New Year's Eve 2027 @ Lucky's Lounge\"",
+      "possible duplicate of c5f98d71b9 \"Boston New Year's Eve 2027 @ Alibi in the Liberty Hotel\"",
+      "possible duplicate of 11e5e9be9f \"Boston New Year's Eve 2027 @ The Envoy Rooftop\"",
+      "possible duplicate of 794e6fa6c3 \"Boston New Year's Eve 2027 @ Rocco's Sports & Rec\"",
+      "possible duplicate of 6558da358f \"Boston New Year's Eve 2027 @ Empire\"",
+      "possible duplicate of 15811d4b91 \"Boston New Year's Eve 2027 @ Borrachito Taqueria & Spirits\"",
+      "possible duplicate of 40c558ddf7 \"Boston New Year's Eve 2027 @ Lansdowne Pub\"",
+      "possible duplicate of 54609590c6 \"Boston New Year's Eve 2027 @ Dillon's\""
+    ]
+  },
+  {
+    "id": "19ae3d5722",
+    "title": "Deer Tick: New Year's Eve 2027 Party with James Felice",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/12/31/deer-tick-new-year-s-eve-2027-party-with-james-felice-tickets",
+    "reasons": [
+      "possible duplicate of 85f85eb461 \"New Year's Eve\""
+    ]
+  },
+  {
+    "id": "9b5b5a0766",
+    "title": "New Year's Eve Party with DJ Vinny",
+    "date": "2026-12-31",
+    "city": "Cambridge",
+    "url": "https://www.eventbrite.com/e/new-years-eve-party-with-dj-vinny-tickets-2006405290234",
+    "reasons": [
+      "possible duplicate of 1337b59f7b \"New Year's Eve\""
+    ]
+  },
+  {
+    "id": "2aa64caf52",
+    "title": "Boston Harbor New Year's Eve Fireworks Cruise (Exclusive/Limited Capacity)",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/boston-harbor-new-years-eve-fireworks-cruise-exclusivelimited-capacity-tickets-2006438278904",
+    "reasons": [
+      "possible duplicate of 85f85eb461 \"New Year's Eve\""
     ]
   },
   {
@@ -3193,7 +2619,28 @@
     "city": "Boston",
     "url": "https://do617.com/events/2026/12/31/gimme-gimme-disco-tickets",
     "reasons": [
-      "possible duplicate of 48d291e323 \"Gimme Gimme Disco (21+)\""
+      "possible duplicate of a24169ebc4 \"Gimme Gimme Disco: New Year's Eve Celebration! (21+)\""
+    ]
+  },
+  {
+    "id": "5b9b071191",
+    "title": "New Year's Goofs + House Party and DJ Until 2 AM",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/12/31/new-year-s-goofs-house-party-and-dj-until-2-am-tickets",
+    "reasons": [
+      "possible duplicate of d9dca50ac1 \"New Year's Goofs\""
+    ]
+  },
+  {
+    "id": "9fe0902c49",
+    "title": "Midnight in Glamour — New Year's Eve at Reunion After Dark",
+    "date": "2026-12-31",
+    "city": "Boston",
+    "url": "https://do617.com/events/2026/12/31/midnight-in-glamour-new-year-s-eve-at-reunion-after-dark-tickets",
+    "reasons": [
+      "possible duplicate of 2945f9c913 \"Midnight in Glamour\"",
+      "possible duplicate of 85f85eb461 \"New Year's Eve\""
     ]
   },
   {
@@ -3204,36 +2651,77 @@
     "url": "https://www.eventbrite.com/e/boston-new-years-eve-2027-bijou-tickets-2005481995635",
     "reasons": [
       "possible duplicate of 735a9bbc33 \"Boston New Year's Eve Party 2027 | #1 NYE Bar Crawl | The Countdown Crawl\"",
+      "possible duplicate of 85f85eb461 \"New Year's Eve\"",
       "possible duplicate of 3d6262b472 \"Boston New Year's Eve 2027 @ Banners Kitchen & Tap (TD Garden)\"",
-      "possible duplicate of 11e5e9be9f \"Boston New Year's Eve 2027 @ The Envoy Rooftop\"",
-      "possible duplicate of 15811d4b91 \"Boston New Year's Eve 2027 @ Borrachito Taqueria & Spirits\"",
-      "possible duplicate of 54609590c6 \"Boston New Year's Eve 2027 @ Dillon's\"",
-      "possible duplicate of 0da3580d82 \"Boston New Year's Eve 2027 @ Cheeky Monkey\"",
       "possible duplicate of fbcaaddbd2 \"Boston New Year's Eve 2027 @ Lucky's Lounge\"",
+      "possible duplicate of c5f98d71b9 \"Boston New Year's Eve 2027 @ Alibi in the Liberty Hotel\"",
+      "possible duplicate of 11e5e9be9f \"Boston New Year's Eve 2027 @ The Envoy Rooftop\"",
+      "possible duplicate of 794e6fa6c3 \"Boston New Year's Eve 2027 @ Rocco's Sports & Rec\"",
       "possible duplicate of 6558da358f \"Boston New Year's Eve 2027 @ Empire\"",
-      "possible duplicate of c5f98d71b9 \"Boston New Year's Eve 2027 @ Alibi in the Liberty Hotel\""
+      "possible duplicate of 15811d4b91 \"Boston New Year's Eve 2027 @ Borrachito Taqueria & Spirits\"",
+      "possible duplicate of 40c558ddf7 \"Boston New Year's Eve 2027 @ Lansdowne Pub\"",
+      "possible duplicate of 54609590c6 \"Boston New Year's Eve 2027 @ Dillon's\"",
+      "possible duplicate of d0ab191908 \"Boston New Year's Eve 2027 @ Loretta's Last Call\""
     ]
   },
   {
-    "id": "3e89ec1b1a",
-    "title": "NEW YEARS EVE 2027 @ CITRUS & SALT | BOSTON SEAPORT",
+    "id": "860be58f53",
+    "title": "Midnight in Stereo | NYE Party at Lou's",
+    "date": "2026-12-31",
+    "city": "Cambridge",
+    "url": "https://www.eventbrite.com/e/midnight-in-stereo-nye-party-at-lous-tickets-2006436945917",
+    "reasons": [
+      "possible duplicate of 55edfdcf23 \"Midnight In Stereo – Nye Dance Party\""
+    ]
+  },
+  {
+    "id": "f00ce0b212",
+    "title": "AMNESIA-New Year's eve edition 2027",
     "date": "2026-12-31",
     "city": "Boston",
-    "url": "https://www.eventbrite.com/e/new-years-eve-2027-citrus-salt-boston-seaport-tickets-2006156049749",
+    "url": "https://www.eventbrite.com/e/amnesia-new-years-eve-edition-2027-tickets-2005904887516",
     "reasons": [
-      "possible duplicate of 56996e963c \"NEW YEARS EVE 2027 @ CENTRAL WHARF CO | BOSTON FANEUIL HALL\"",
-      "possible duplicate of 3dabacbe56 \"NEW YEARS EVE 2027 @ CAUSEWAY | BOSTON TD GARDEN\""
+      "possible duplicate of 85f85eb461 \"New Year's Eve\""
     ]
   },
   {
-    "id": "0cdf7329fc",
-    "title": "New Year's Day",
+    "id": "652a8e7c11",
+    "title": "Seafarers' Island Holiday - FBHI New Year's Day Boat Trip",
     "date": "2027-01-01",
     "city": "Boston",
-    "url": "https://do617.com/events/2027/1/1/new-year-s-day-tickets",
+    "url": "https://www.eventbrite.com/e/seafarers-island-holiday-fbhi-new-years-day-boat-trip-tickets-2005298393476",
     "reasons": [
-      "possible duplicate of 3bee8aa6f4 \"Gin & Juice New Year's Day Brunch\"",
-      "possible duplicate of 652a8e7c11 \"Seafarers' Island Holiday - FBHI New Year's Day Boat Trip\""
+      "possible duplicate of 33315e04e6 \"New Year's Day Boat Trip\""
+    ]
+  },
+  {
+    "id": "6f060bb265",
+    "title": "Boston Baroque: New Year's Celebration 2027",
+    "date": "2027-01-01",
+    "city": "Cambridge",
+    "url": "https://www.boxoffice.harvard.edu/Online/default.asp?BOparam::WScontent::loadArticle::permalink=boston-baroque-new-years,",
+    "reasons": [
+      "url returned HTTP 403"
+    ]
+  },
+  {
+    "id": "4295454739",
+    "title": "All The Feels R&B at Big Night Live",
+    "date": "2027-01-02",
+    "city": "Boston",
+    "url": "https://allevents.in/boston/all-the-feels-randb-at-big-night-live/2400031054575418",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "5a842f7a1d",
+    "title": "Theater of Magic Boston",
+    "date": "2027-01-02",
+    "city": "Boston",
+    "url": "https://feverup.com/m/872781",
+    "reasons": [
+      "no start time"
     ]
   },
   {
@@ -3247,23 +2735,13 @@
     ]
   },
   {
-    "id": "039b93a934",
-    "title": "Chocolate Truffle Workshop: Boston",
+    "id": "0ce2851a17",
+    "title": "Saturday icon The RED ROOM",
     "date": "2027-01-02",
     "city": "Boston",
-    "url": "https://feverup.com/m/701020",
+    "url": "https://www.eventbrite.com/e/saturday-icon-the-red-room-tickets-1998582800958",
     "reasons": [
-      "no start time"
-    ]
-  },
-  {
-    "id": "1d78704bec",
-    "title": "BeeFriend Earth Movement Workshop",
-    "date": "2027-01-04",
-    "city": "Boston",
-    "url": "https://allevents.in/boston/beefriend-earth-movement-workshop-tickets/80007014228111",
-    "reasons": [
-      "no start time"
+      "possible duplicate of 9709a6d459 \"The Red Room\""
     ]
   },
   {
@@ -3274,6 +2752,26 @@
     "url": "https://do617.com/events/2027/1/4/learn-to-crochet-series-cambridge-mondays-5-30-7-30pm-tickets",
     "reasons": [
       "possible duplicate of 7279929f47 \"Learn to Crochet Series (Burlington, Mondays 5:30-7:30pm)\""
+    ]
+  },
+  {
+    "id": "c0e0bcc853",
+    "title": "Boston Parks Winter Fitness Series Zumba",
+    "date": "2027-01-04",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/boston-parks-winter-fitness-series-zumba-tickets-2006191655246",
+    "reasons": [
+      "possible duplicate of 48e85cf054 \"Winter Fitness Series\""
+    ]
+  },
+  {
+    "id": "58e9f1f534",
+    "title": "Buffalo Sabres at Boston Bruins at TD Garden",
+    "date": "2027-01-05",
+    "city": "Boston",
+    "url": "https://allevents.in/boston/buffalo-sabres-at-boston-bruins-at-td-garden/2400027648390749",
+    "reasons": [
+      "no start time"
     ]
   },
   {
@@ -3297,6 +2795,36 @@
     ]
   },
   {
+    "id": "f1839e2ef0",
+    "title": "Curated Cuisine: Inside ‘High Protein, Big Flavor’ with Arash Hashemi",
+    "date": "2027-01-06",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/curated-cuisine-inside-high-protein-big-flavor-with-arash-hashemi-tickets-2004567806270",
+    "reasons": [
+      "possible duplicate of 0bdd0c290c \"Curated Cuisine: Inside ‘High Protein, Big Flavor’\""
+    ]
+  },
+  {
+    "id": "d2dc1710f9",
+    "title": "Magic: The Gathering Casual Commander Night @ CIBC",
+    "date": "2027-01-06",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/magic-the-gathering-casual-commander-night-cibc-tickets-2007070068604",
+    "reasons": [
+      "possible duplicate of db1664aacf \"Magic: The Gathering - Game night\""
+    ]
+  },
+  {
+    "id": "1549f86310",
+    "title": "Skip the Small Talk Night at Trident Books",
+    "date": "2027-01-06",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/skip-the-small-talk-night-at-trident-books-tickets-2003076698326",
+    "reasons": [
+      "possible duplicate of 16471e990f \"Skip the Small Talk\""
+    ]
+  },
+  {
     "id": "1bb789b1ab",
     "title": "Candlelight: The Best of Joe Hisaishi",
     "date": "2027-01-07",
@@ -3317,6 +2845,16 @@
     ]
   },
   {
+    "id": "f9a6833ec8",
+    "title": "ALIGNMENT · Yoga · Dance · House · Party",
+    "date": "2027-01-07",
+    "city": "Boston",
+    "url": "https://feverup.com/m/867838",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
     "id": "f8d8acd4cd",
     "title": "LIB Boston Live and Unfiltered Hosted by Morrey & Michaella",
     "date": "2027-01-07",
@@ -3327,11 +2865,11 @@
     ]
   },
   {
-    "id": "c1200517d6",
-    "title": "Unrivaled Basketball - TBD vs TBD at TD Garden",
+    "id": "b3fefbeb3e",
+    "title": "Boston Symphony Orchestra - Andris Nelsons conducts Tchaikovsky Symphonies Nos. 1 & 6",
     "date": "2027-01-08",
     "city": "Boston",
-    "url": "https://allevents.in/boston/unrivaled-basketball-tbd-vs-tbd-at-td-garden/2400030701468955",
+    "url": "https://allevents.in/boston/boston-symphony-orchestra-andris-nelsons-conducts-tchaikovsky-symphonies-nos-1-and-6/3200030005134445",
     "reasons": [
       "no start time"
     ]
@@ -3367,13 +2905,13 @@
     ]
   },
   {
-    "id": "bcf92a1c75",
-    "title": "Candlelight: Tribute to ABBA",
-    "date": "2027-01-09",
-    "city": "Boston",
-    "url": "https://feverup.com/m/672599",
+    "id": "f32e62eb39",
+    "title": "Kendall Square Orchestra presents Worlds Within and Without",
+    "date": "2027-01-08",
+    "city": "Cambridge",
+    "url": "https://boxoffice.harvard.edu/Online/default.asp?BOparam::WScontent::loadArticle::permalink=kendall-square-orchestra-Worlds-Within-and-Without,",
     "reasons": [
-      "no start time"
+      "url returned HTTP 403"
     ]
   },
   {
@@ -3383,18 +2921,28 @@
     "city": "Boston",
     "url": "https://feverup.com/m/182396",
     "reasons": [
-      "no start time",
-      "possible duplicate of bcf92a1c75 \"Candlelight: Tribute to ABBA\""
+      "no start time"
     ]
   },
   {
-    "id": "7df5ba28cd",
-    "title": "Hand-Rolled Sushi: Boston",
+    "id": "65dcc6df89",
+    "title": "Ballet of Lights: Cinderella in a Sparkling Show",
     "date": "2027-01-09",
     "city": "Boston",
-    "url": "https://feverup.com/m/599934",
+    "url": "https://feverup.com/m/419422",
     "reasons": [
       "no start time"
+    ]
+  },
+  {
+    "id": "bcf92a1c75",
+    "title": "Candlelight: Tribute to ABBA",
+    "date": "2027-01-09",
+    "city": "Boston",
+    "url": "https://feverup.com/m/672599",
+    "reasons": [
+      "no start time",
+      "possible duplicate of 464f88640a \"Candlelight: Tribute to Adele\""
     ]
   },
   {
@@ -3418,6 +2966,16 @@
     ]
   },
   {
+    "id": "c4c9ebe8a9",
+    "title": "Candlelight: Tribute to Dolly Parton",
+    "date": "2027-01-10",
+    "city": "Boston",
+    "url": "https://feverup.com/m/747029",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
     "id": "ba14553ae3",
     "title": "January 10th, 2027- Drag Me To Bunch @ Carrie Nation",
     "date": "2027-01-10",
@@ -3425,6 +2983,230 @@
     "url": "https://www.eventbrite.com/e/january-10th-2027-drag-me-to-bunch-carrie-nation-tickets-2004833507991",
     "reasons": [
       "possible duplicate of 9899ef561b \"2027- Drag Me To Bunch @ Carrie Nation\""
+    ]
+  },
+  {
+    "id": "c6b5855d3e",
+    "title": "Boston Chamber Music Society / Wolf, Mendelssohn, Tchaikovsky",
+    "date": "2027-01-10",
+    "city": "Cambridge",
+    "url": "https://www.boxoffice.harvard.edu/Online/default.asp?BOparam::WScontent::loadArticle::permalink=bcms4,",
+    "reasons": [
+      "url returned HTTP 403"
+    ]
+  },
+  {
+    "id": "b39289638d",
+    "title": "ACOTAR Book #7 Midnight Release Party at Harvard Book Store, Boston",
+    "date": "2027-01-11",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/acotar-book-7-midnight-release-party-at-harvard-book-store-boston-tickets-2005170159926",
+    "reasons": [
+      "possible duplicate of 31cf8902ca \"ACOTAR Book 7 Midnight Release Party\""
+    ]
+  },
+  {
+    "id": "14e8e12ff1",
+    "title": "Hold Onto Your Butts",
+    "date": "2027-01-12",
+    "city": "Boston",
+    "url": "https://thewilbur.com/event/hold-onto-your-butts/",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "91357e2080",
+    "title": "Wednesdays of Wonder - W.O.W.! (Valente)",
+    "date": "2027-01-13",
+    "city": "Cambridge",
+    "url": "https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar/2027/01/13/wednesdaysofwonderwowvalente",
+    "reasons": [
+      "possible duplicate of 2d1a073276 \"Wednesdays of Wonder - W.O.W.! (O'Neill)\""
+    ]
+  },
+  {
+    "id": "bdb6210351",
+    "title": "Dr. Robert Waldinger at the Cambridge Public Library",
+    "date": "2027-01-13",
+    "city": "Cambridge",
+    "url": "https://www.eventbrite.com/e/dr-robert-waldinger-at-the-cambridge-public-library-tickets-2004774854557",
+    "reasons": [
+      "possible duplicate of 6ba9df2fcb \"Dr. Robert Waldinger presents: Nothing to Fix (Main)\""
+    ]
+  },
+  {
+    "id": "ef87443b4d",
+    "title": "Anthony Jeselnik",
+    "date": "2027-01-14",
+    "city": "Boston",
+    "url": "https://do617.com/events/2027/1/14/anthony-jeselnik-tickets",
+    "reasons": [
+      "possible duplicate of 2946697662 \"Anthony Jeselnik: Wrath of Man\""
+    ]
+  },
+  {
+    "id": "6ab2d66cc1",
+    "title": "Duke Levine & The Super Sweet Sounds Of The 70s Late Show",
+    "date": "2027-01-14",
+    "city": "Cambridge",
+    "url": "https://www.eventbrite.com/e/duke-levine-the-super-sweet-sounds-of-the-70s-late-show-tickets-2005725656431",
+    "reasons": [
+      "possible duplicate of 44b761fb0b \"Duke Levine & The Super Sweet Sounds Of The 70s Early Show\"",
+      "possible duplicate of e3702e4904 \"Duke Levine & The Super Sweet Sounds Of The 70s Early Show Late Show\""
+    ]
+  },
+  {
+    "id": "8f879050f6",
+    "title": "Dining in the Dark: A Unique Blindfolded Dining Experience at Premiere on Broadway",
+    "date": "2027-01-15",
+    "city": "Boston",
+    "url": "https://feverup.com/m/143452",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "99937c775a",
+    "title": "Candlelight: 90s Hip-Hop on Strings",
+    "date": "2027-01-16",
+    "city": "Boston",
+    "url": "https://feverup.com/m/472230",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "6015ddf0ef",
+    "title": "Candlelight: Tribute to Bad Bunny",
+    "date": "2027-01-16",
+    "city": "Boston",
+    "url": "https://feverup.com/m/632761",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "05623952a8",
+    "title": "A Taste of Italy: Handcrafted Pappardelle in Marinara Sauce - Boston",
+    "date": "2027-01-16",
+    "city": "Boston",
+    "url": "https://feverup.com/m/502793",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "172eecd3f7",
+    "title": "AQ's Dance Party with Tavares - January 16, 2027 at Florian Hall",
+    "date": "2027-01-16",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/aqs-dance-party-with-tavares-january-16-2027-at-florian-hall-tickets-1992799167956",
+    "reasons": [
+      "possible duplicate of c1a75ffb45 \"AQ's Dance Party with Tavares\""
+    ]
+  },
+  {
+    "id": "8b8f3bdca6",
+    "title": "Mocktail time!",
+    "date": "2027-01-16",
+    "city": "Cambridge",
+    "url": "https://www.eventbrite.com/e/mocktail-time-tickets-1998677757977",
+    "reasons": [
+      "possible duplicate of 56d25028bd \"Classic Series: Mocktail Time\""
+    ]
+  },
+  {
+    "id": "ea853103ac",
+    "title": "Candlelight: Tribute to Taylor Swift",
+    "date": "2027-01-17",
+    "city": "Boston",
+    "url": "https://feverup.com/m/791877",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "00e59a5731",
+    "title": "@",
+    "date": "2027-01-17",
+    "city": "Somerville",
+    "url": "https://do617.com/events/2027/1/17/tickets",
+    "reasons": [
+      "possible duplicate of 1d8b6d4e86 \"Soupfest\"",
+      "possible duplicate of 1d22b80441 \"Dylan Block\"",
+      "possible duplicate of 0c02c0eb65 \"Author Event: \"Keeper of the Grail\" w/ Paula Lafferty\"",
+      "possible duplicate of d22cae18f8 \"An Evening With Trevor Hall\""
+    ]
+  },
+  {
+    "id": "d89ee83fc1",
+    "title": "Oso Oso",
+    "date": "2027-01-17",
+    "city": "Somerville",
+    "url": "https://do617.com/events/2027/1/17/oso-oso-tickets",
+    "reasons": [
+      "possible duplicate of 00e59a5731 \"@\""
+    ]
+  },
+  {
+    "id": "f83449fe30",
+    "title": "Sparklmami",
+    "date": "2027-01-17",
+    "city": "Somerville",
+    "url": "https://do617.com/events/2027/1/17/sparklmami-tickets",
+    "reasons": [
+      "possible duplicate of 00e59a5731 \"@\""
+    ]
+  },
+  {
+    "id": "ca3ad0bf86",
+    "title": "Boston College Women's Hockey vs Harvard/Northeastern",
+    "date": "2027-01-19",
+    "city": "Boston",
+    "url": "https://events.bc.edu/event/boston-college-womens-hockey-vs-harvardnortheastern",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "98f99e2402",
+    "title": "Bingo Time! with Willy P at Democracy Brewing",
+    "date": "2027-01-19",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/bingo-time-with-willy-p-at-democracy-brewing-tickets-2004662828484",
+    "reasons": [
+      "possible duplicate of 3b33bab3fc \"Bingo Time! with Willy P\""
+    ]
+  },
+  {
+    "id": "51b7eca75e",
+    "title": "Designing Access: A Half-Day Mobility Workshop for Architects",
+    "date": "2027-01-20",
+    "city": "Cambridge",
+    "url": "https://calendar.mit.edu/event/designing-access-a-half-day-mobility-workshop-for-architects",
+    "reasons": [
+      "no start time"
+    ]
+  },
+  {
+    "id": "46777a8d2a",
+    "title": "Wednesdays of Wonder - W.O.W.! (Valente)",
+    "date": "2027-01-20",
+    "city": "Cambridge",
+    "url": "https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar/2027/01/20/wednesdaysofwonderwowvalente",
+    "reasons": [
+      "possible duplicate of ee0f4870b9 \"Wednesdays of Wonder - W.O.W.! (O'Neill)\""
+    ]
+  },
+  {
+    "id": "9562476d0b",
+    "title": "Magic: The Gathering Casual Commander Night @ CIBC",
+    "date": "2027-01-20",
+    "city": "Boston",
+    "url": "https://www.eventbrite.com/e/magic-the-gathering-casual-commander-night-cibc-tickets-2007070939208",
+    "reasons": [
+      "possible duplicate of bfa35fe485 \"Magic: The Gathering - Game night\""
     ]
   }
 ]

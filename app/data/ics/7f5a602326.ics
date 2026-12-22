@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7f5a602326@boston-events
+DTSTAMP:20270120T000000Z
+DTSTART;TZID=America/New_York:20270120T150000
+DTEND;TZID=America/New_York:20270120T160000
+SUMMARY:IAP: The Basics of Patenting
+LOCATION:Building 2\, 105\, Cambridge\, MA
+URL:https://calendar.mit.edu/event/copy-of-iap-the-basics-of-patenting
+DESCRIPTION:Interested in patents\, but aren’t sure where to start?\n\n \
+ n\nDuring this 1-hour workshop\, we’ll introduce prospective inventors a
+ nd entrepreneurs to fundamentals of the U.S. patent system. We’ll specif
+ ically cover the types of intellectual property you can own (and when you 
+ need them)\, what a patent does and doesn’t do\, the parts of a patent\,
+  and how to decide when it’s time to file. We’ll also shar\n\nhttps://
+ calendar.mit.edu/event/copy-of-iap-the-basics-of-patenting
+END:VEVENT
+END:VCALENDAR

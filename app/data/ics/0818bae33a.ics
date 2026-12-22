@@ -26,9 +26,8 @@ DTSTAMP:20270110T000000Z
 DTSTART;TZID=America/New_York:20270110T110000
 DTEND;TZID=America/New_York:20270110T130000
 SUMMARY:Family ART-trek
-LOCATION:The Institute Of Contemporary Art/Boston\, Seaport / Fort Point\, 
- Boston\, MA
-URL:https://do617.com/events/2027/1/10/family-art-trek-tickets
-DESCRIPTION:https://do617.com/events/2027/1/10/family-art-trek-tickets
+LOCATION:Institute of Contemporary Art\, Boston\, MA
+URL:https://www.icaboston.org/events/family-arttrek/
+DESCRIPTION:https://www.icaboston.org/events/family-arttrek/
 END:VEVENT
 END:VCALENDAR

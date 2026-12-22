@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0190faeaef@boston-events
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=America/New_York:20261231T200000
+DTEND;TZID=America/New_York:20261231T235900
+SUMMARY:NYE 2026 at The Hong Kong Faneuil Hall!
+LOCATION:65 Chatham St\, 65 Chatham Street\, Boston\, MA
+URL:https://www.eventbrite.com/e/nye-2026-at-the-hong-kong-faneuil-hall-tic
+ kets-1125460666149
+DESCRIPTION:Get ready to celebrate the biggest night of the year at Hong Ko
+ ng\, located in the heart of Boston! Karaoke\, Scorpion Bowls\, & Teriyaki
+ \n\nhttps://www.eventbrite.com/e/nye-2026-at-the-hong-kong-faneuil-hall-ti
+ ckets-1125460666149
+END:VEVENT
+END:VCALENDAR
