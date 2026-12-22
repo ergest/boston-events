@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7a39f279ae@boston-events
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:BOSTON UGG POP-UP - UGG Brings Holiday Cheer with Special Holiday E
+ xperiences
+LOCATION:UGG\, Boston\, MA
+URL:https://www.thebostoncalendar.com/events/boston-ugg-pop-up-ugg-brings-h
+ oliday-cheer-with-special-holiday-experiences
+DESCRIPTION:https://www.thebostoncalendar.com/events/boston-ugg-pop-up-ugg-
+ brings-holiday-cheer-with-special-holiday-experiences
+END:VEVENT
+END:VCALENDAR

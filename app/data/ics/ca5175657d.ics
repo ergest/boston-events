@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ca5175657d@boston-events
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261228
+SUMMARY:11th Annual SoWa Christmas Market - November 20–December 27
+LOCATION:SoWa Power Station\, Boston\, MA
+URL:https://www.thebostoncalendar.com/events/11th-annual-sowa-christmas-mar
+ ket-november-20-december-27
+DESCRIPTION:https://www.thebostoncalendar.com/events/11th-annual-sowa-chris
+ tmas-market-november-20-december-27
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:886b315948@boston-events
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Celebrate World Meditation Day 2026 at Boston Public Library on Dec
+  21
+LOCATION:Boston Public Library\, Main Branch\, Boston\, MA
+URL:https://www.thebostoncalendar.com/events/celebrate-world-meditation-day
+ -2026-at-boston-public-library-on-dec-21
+DESCRIPTION:https://www.thebostoncalendar.com/events/celebrate-world-medita
+ tion-day-2026-at-boston-public-library-on-dec-21
+END:VEVENT
+END:VCALENDAR

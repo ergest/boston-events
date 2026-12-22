@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:32c84fcf3d@boston-events
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:The Nutcracker Suite Holiday Pop Up
+LOCATION:The Greatest Bar\, Boston\, MA
+URL:https://www.thebostoncalendar.com/events/the-nutcracker-suite-holiday-p
+ op-up
+DESCRIPTION:https://www.thebostoncalendar.com/events/the-nutcracker-suite-h
+ oliday-pop-up
+END:VEVENT
+END:VCALENDAR

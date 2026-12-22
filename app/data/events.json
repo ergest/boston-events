@@ -47,66 +47,6 @@
     "sourceId": "artsboston"
   },
   {
-    "id": "f9be08eeb1",
-    "title": "The Jingle Bar Boston at Pazza on Porter",
-    "city": "Boston",
-    "venue": "Pazza on Porter",
-    "date": "2026-12-21",
-    "endDate": "2026-12-23",
-    "category": "food & drink",
-    "url": "https://www.thebostoncalendar.com/events/the-jingle-bar-boston-at-pazza-on-porter",
-    "source": "The Boston Calendar",
-    "sourceId": "boston-calendar"
-  },
-  {
-    "id": "62e5c54d74",
-    "title": "Holiday Pops at Symphony Hall",
-    "city": "Boston",
-    "venue": "Boston Symphony Hall",
-    "date": "2026-12-21",
-    "endDate": "2026-12-24",
-    "category": "music",
-    "url": "https://www.thebostoncalendar.com/events/holiday-pops-at-symphony-hall",
-    "source": "The Boston Calendar",
-    "sourceId": "boston-calendar"
-  },
-  {
-    "id": "57c1187a8e",
-    "title": "The Merriest Month",
-    "city": "Somerville",
-    "venue": "Bow Market",
-    "date": "2026-12-21",
-    "endDate": "2026-12-25",
-    "category": "festivals & markets",
-    "url": "https://www.thebostoncalendar.com/events/the-merriest-month--2",
-    "source": "The Boston Calendar",
-    "sourceId": "boston-calendar"
-  },
-  {
-    "id": "e46b5fcb76",
-    "title": "Holly Jolly Bar at West End Johnnie's",
-    "city": "Boston",
-    "venue": "Harpoon Brewery",
-    "date": "2026-12-21",
-    "endDate": "2026-12-27",
-    "category": "food & drink",
-    "url": "https://www.thebostoncalendar.com/events/holly-jolly-bar-at-west-end-johnnie-s",
-    "source": "The Boston Calendar",
-    "sourceId": "boston-calendar"
-  },
-  {
-    "id": "ddc4d0c4fd",
-    "title": "Avery Bar Chocolat returns to The Ritz-Carlton, Boston",
-    "city": "Boston",
-    "venue": "The Ritz-Carlton, Boston",
-    "date": "2026-12-21",
-    "endDate": "2026-12-27",
-    "category": "food & drink",
-    "url": "https://www.thebostoncalendar.com/events/avery-bar-chocolat-returns-to-the-ritz-carlton-boston--2",
-    "source": "The Boston Calendar",
-    "sourceId": "boston-calendar"
-  },
-  {
     "id": "84a0f4e263",
     "title": "Becoming Boston: Eight Moments in the Geography of a Changing City",
     "city": "Boston",
@@ -371,6 +311,221 @@
     "sourceId": "mfa"
   },
   {
+    "id": "ff5d8bf0c8",
+    "title": "Pop Quiz: 1776",
+    "city": "Cambridge",
+    "venue": "Harvard Museum of Natural History",
+    "date": "2026-12-21",
+    "category": "family",
+    "url": "https://www.thebostoncalendar.com/events/pop-quiz-1776--228",
+    "source": "The Boston Calendar",
+    "sourceId": "boston-calendar"
+  },
+  {
+    "id": "886b315948",
+    "title": "Celebrate World Meditation Day 2026 at Boston Public Library on Dec 21",
+    "city": "Boston",
+    "venue": "Boston Public Library, Main Branch",
+    "date": "2026-12-21",
+    "category": "family",
+    "url": "https://www.thebostoncalendar.com/events/celebrate-world-meditation-day-2026-at-boston-public-library-on-dec-21",
+    "source": "The Boston Calendar",
+    "sourceId": "boston-calendar"
+  },
+  {
+    "id": "8824f33038",
+    "title": "Big Ducking Bananagrams Tournament at Aeronaut",
+    "city": "Somerville",
+    "venue": "Aeronaut Brewing Company",
+    "date": "2026-12-21",
+    "category": "family",
+    "url": "https://www.thebostoncalendar.com/events/big-ducking-bananagrams-tournament-at-aeronaut--9",
+    "source": "The Boston Calendar",
+    "sourceId": "boston-calendar"
+  },
+  {
+    "id": "65c9af9407",
+    "title": "The Jack Simon Show",
+    "city": "Boston",
+    "venue": "The Foundry",
+    "date": "2026-12-21",
+    "category": "arts & theater",
+    "url": "https://www.thebostoncalendar.com/events/the-jack-simon-show--3",
+    "source": "The Boston Calendar",
+    "sourceId": "boston-calendar"
+  },
+  {
+    "id": "18a27f0e5f",
+    "title": "JP Holiday Light Show",
+    "city": "Boston",
+    "venue": "First Baptist Church",
+    "date": "2026-12-21",
+    "category": "family",
+    "url": "https://www.thebostoncalendar.com/events/jp-holiday-light-show--3",
+    "source": "The Boston Calendar",
+    "sourceId": "boston-calendar"
+  },
+  {
+    "id": "32c84fcf3d",
+    "title": "The Nutcracker Suite Holiday Pop Up",
+    "city": "Boston",
+    "venue": "The Greatest Bar",
+    "date": "2026-12-21",
+    "category": "food & drink",
+    "url": "https://www.thebostoncalendar.com/events/the-nutcracker-suite-holiday-pop-up",
+    "source": "The Boston Calendar",
+    "sourceId": "boston-calendar"
+  },
+  {
+    "id": "66c66b1545",
+    "title": "Boston Public Market Holiday Pop-Up Market!",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2026-12-21",
+    "category": "festivals & markets",
+    "url": "https://www.thebostoncalendar.com/events/boston-public-market-holiday-pop-up-market",
+    "source": "The Boston Calendar",
+    "sourceId": "boston-calendar"
+  },
+  {
+    "id": "62b322b8f4",
+    "title": "Puppet Showplace Theater Presents: The Holiday Sing-Along! by Sarah Nolen & Phil Berman",
+    "city": "Boston",
+    "venue": "Puppet Showplace Theater",
+    "date": "2026-12-21",
+    "category": "family",
+    "url": "https://www.thebostoncalendar.com/events/puppet-showplace-theater-presents-the-holiday-sing-along-by-sarah-nolen-phil-berman",
+    "source": "The Boston Calendar",
+    "sourceId": "boston-calendar"
+  },
+  {
+    "id": "5a6adbd625",
+    "title": "The Holiday Market at Snowport 2026",
+    "city": "Boston",
+    "venue": "Seaport Common",
+    "date": "2026-12-21",
+    "category": "festivals & markets",
+    "url": "https://www.thebostoncalendar.com/events/the-holiday-market-at-snowport",
+    "source": "The Boston Calendar",
+    "sourceId": "boston-calendar"
+  },
+  {
+    "id": "a30b6b67dd",
+    "title": "Mariah Carey's Holiday Bar: Boston, MA",
+    "city": "Boston",
+    "venue": "Tuscan Seaport",
+    "date": "2026-12-21",
+    "category": "food & drink",
+    "url": "https://www.thebostoncalendar.com/events/mariah-carey-s-holiday-bar-boston-ma",
+    "source": "The Boston Calendar",
+    "sourceId": "boston-calendar"
+  },
+  {
+    "id": "52c5744959",
+    "title": "Whoville Holiday Pop-Up at Park-9",
+    "city": "Boston",
+    "venue": "Park-9",
+    "date": "2026-12-21",
+    "category": "family",
+    "url": "https://www.thebostoncalendar.com/events/whoville-holiday-pop-up-at-park-9",
+    "source": "The Boston Calendar",
+    "sourceId": "boston-calendar"
+  },
+  {
+    "id": "9596791d03",
+    "title": "Dog-Friendly Holiday Pop-up Bar",
+    "city": "Boston",
+    "venue": "Park-9 Dog Bar",
+    "date": "2026-12-21",
+    "category": "food & drink",
+    "url": "https://www.thebostoncalendar.com/events/dog-friendly-holiday-pop-up-bar",
+    "source": "The Boston Calendar",
+    "sourceId": "boston-calendar"
+  },
+  {
+    "id": "7a39f279ae",
+    "title": "BOSTON UGG POP-UP - UGG Brings Holiday Cheer with Special Holiday Experiences",
+    "city": "Boston",
+    "venue": "UGG",
+    "date": "2026-12-21",
+    "category": "festivals & markets",
+    "url": "https://www.thebostoncalendar.com/events/boston-ugg-pop-up-ugg-brings-holiday-cheer-with-special-holiday-experiences",
+    "source": "The Boston Calendar",
+    "sourceId": "boston-calendar"
+  },
+  {
+    "id": "ca5175657d",
+    "title": "11th Annual SoWa Christmas Market - November 20–December 27",
+    "city": "Boston",
+    "venue": "SoWa Power Station",
+    "date": "2026-12-21",
+    "endDate": "2026-12-27",
+    "category": "festivals & markets",
+    "url": "https://www.thebostoncalendar.com/events/11th-annual-sowa-christmas-market-november-20-december-27",
+    "source": "The Boston Calendar",
+    "sourceId": "boston-calendar"
+  },
+  {
+    "id": "f9be08eeb1",
+    "title": "The Jingle Bar Boston at Pazza on Porter",
+    "city": "Boston",
+    "venue": "Pazza on Porter",
+    "date": "2026-12-21",
+    "endDate": "2026-12-23",
+    "category": "food & drink",
+    "url": "https://www.thebostoncalendar.com/events/the-jingle-bar-boston-at-pazza-on-porter",
+    "sourceId": "boston-calendar",
+    "source": "The Boston Calendar"
+  },
+  {
+    "id": "62e5c54d74",
+    "title": "Holiday Pops at Symphony Hall",
+    "city": "Boston",
+    "venue": "Boston Symphony Hall",
+    "date": "2026-12-21",
+    "endDate": "2026-12-24",
+    "category": "music",
+    "url": "https://www.thebostoncalendar.com/events/holiday-pops-at-symphony-hall",
+    "sourceId": "boston-calendar",
+    "source": "The Boston Calendar"
+  },
+  {
+    "id": "57c1187a8e",
+    "title": "The Merriest Month",
+    "city": "Somerville",
+    "venue": "Bow Market",
+    "date": "2026-12-21",
+    "endDate": "2026-12-25",
+    "category": "festivals & markets",
+    "url": "https://www.thebostoncalendar.com/events/the-merriest-month--2",
+    "sourceId": "boston-calendar",
+    "source": "The Boston Calendar"
+  },
+  {
+    "id": "e46b5fcb76",
+    "title": "Holly Jolly Bar at West End Johnnie's",
+    "city": "Boston",
+    "venue": "Harpoon Brewery",
+    "date": "2026-12-21",
+    "endDate": "2026-12-27",
+    "category": "food & drink",
+    "url": "https://www.thebostoncalendar.com/events/holly-jolly-bar-at-west-end-johnnie-s",
+    "sourceId": "boston-calendar",
+    "source": "The Boston Calendar"
+  },
+  {
+    "id": "ddc4d0c4fd",
+    "title": "Avery Bar Chocolat returns to The Ritz-Carlton, Boston",
+    "city": "Boston",
+    "venue": "The Ritz-Carlton, Boston",
+    "date": "2026-12-21",
+    "endDate": "2026-12-27",
+    "category": "food & drink",
+    "url": "https://www.thebostoncalendar.com/events/avery-bar-chocolat-returns-to-the-ritz-carlton-boston--2",
+    "sourceId": "boston-calendar",
+    "source": "The Boston Calendar"
+  },
+  {
     "id": "dea7adf627",
     "title": "Holiday Kingdom",
     "city": "Boston",
@@ -399,18 +554,6 @@
     "description": "Boston to NYC. A private adventure for up to 3 guests with 2 GEM Hosts, iconic city views, hidden gems, local food and GEM jewelry.",
     "source": "Eventbrite Boston",
     "sourceId": "eventbrite-boston"
-  },
-  {
-    "id": "e26055b6e0",
-    "title": "Collecting Wonders: Tomorrow's Discoveries",
-    "city": "Cambridge",
-    "venue": "Harvard Museum of Natural History",
-    "date": "2026-12-21",
-    "startTime": "09:00",
-    "category": "arts & theater",
-    "url": "https://www.thebostoncalendar.com/events/collecting-wonders-tomorrow-s-discoveries--114",
-    "source": "The Boston Calendar",
-    "sourceId": "boston-calendar"
   },
   {
     "id": "0a6ffb363f",
@@ -470,6 +613,18 @@
     "description": "Runs Nov 21 - Dec 24",
     "source": "Do617",
     "sourceId": "do617"
+  },
+  {
+    "id": "e26055b6e0",
+    "title": "Collecting Wonders: Tomorrow's Discoveries",
+    "city": "Cambridge",
+    "venue": "Harvard Museum of Natural History",
+    "date": "2026-12-21",
+    "startTime": "09:00",
+    "category": "arts & theater",
+    "url": "https://www.thebostoncalendar.com/events/collecting-wonders-tomorrow-s-discoveries--114",
+    "sourceId": "boston-calendar",
+    "source": "The Boston Calendar"
   },
   {
     "id": "4820a157b7",
@@ -549,18 +704,6 @@
     "sourceId": "mit"
   },
   {
-    "id": "49832a40fe",
-    "title": "PhotoWalks Architecture + History + Photo Tour",
-    "city": "Boston",
-    "venue": "Boston Public Library",
-    "date": "2026-12-21",
-    "startTime": "10:15",
-    "category": "arts & theater",
-    "url": "https://www.thebostoncalendar.com/events/photowalks-architecture-history-photo-tour--169",
-    "source": "The Boston Calendar",
-    "sourceId": "boston-calendar"
-  },
-  {
     "id": "9939fa8eb0",
     "title": "Ruckus!",
     "city": "Boston",
@@ -575,16 +718,16 @@
     "sourceId": "do617"
   },
   {
-    "id": "e2302a264e",
-    "title": "Beacon Hill Books & Cafe Holiday Tea",
+    "id": "49832a40fe",
+    "title": "PhotoWalks Architecture + History + Photo Tour",
     "city": "Boston",
-    "venue": "Beacon Hill Books & Cafe",
+    "venue": "Boston Public Library",
     "date": "2026-12-21",
-    "startTime": "11:00",
-    "category": "food & drink",
-    "url": "https://www.thebostoncalendar.com/events/beacon-hill-books-cafe-holiday-tea--12",
-    "source": "The Boston Calendar",
-    "sourceId": "boston-calendar"
+    "startTime": "10:15",
+    "category": "arts & theater",
+    "url": "https://www.thebostoncalendar.com/events/photowalks-architecture-history-photo-tour--169",
+    "sourceId": "boston-calendar",
+    "source": "The Boston Calendar"
   },
   {
     "id": "377211c3e4",
@@ -712,6 +855,18 @@
     "url": "https://do617.com/events/2026/12/21/home-for-the-holidays-kings-north-hills-tickets",
     "source": "Do617",
     "sourceId": "do617"
+  },
+  {
+    "id": "e2302a264e",
+    "title": "Beacon Hill Books & Cafe Holiday Tea",
+    "city": "Boston",
+    "venue": "Beacon Hill Books & Cafe",
+    "date": "2026-12-21",
+    "startTime": "11:00",
+    "category": "food & drink",
+    "url": "https://www.thebostoncalendar.com/events/beacon-hill-books-cafe-holiday-tea--12",
+    "sourceId": "boston-calendar",
+    "source": "The Boston Calendar"
   },
   {
     "id": "a2a5a6ec06",
@@ -992,18 +1147,6 @@
     "sourceId": "do617"
   },
   {
-    "id": "1893c436ea",
-    "title": "La Estrella: A Hispanic Christmas",
-    "city": "Cambridge",
-    "venue": "First Church Cambridge",
-    "date": "2026-12-21",
-    "startTime": "17:00",
-    "category": "music",
-    "url": "https://www.thebostoncalendar.com/events/la-estrella-a-hispanic-christmas",
-    "source": "The Boston Calendar",
-    "sourceId": "boston-calendar"
-  },
-  {
     "id": "4240efaa87",
     "title": "Winter Solstice Night at Marzae Cellar + Provisions",
     "city": "Boston",
@@ -1115,16 +1258,16 @@
     "sourceId": "eventbrite-boston"
   },
   {
-    "id": "8711026fe8",
-    "title": "Solstice Teahouse",
+    "id": "1893c436ea",
+    "title": "La Estrella: A Hispanic Christmas",
     "city": "Cambridge",
-    "venue": "Casa Bikes Labs",
+    "venue": "First Church Cambridge",
     "date": "2026-12-21",
-    "startTime": "17:30",
-    "category": "food & drink",
-    "url": "https://www.thebostoncalendar.com/events/solstice-teahouse",
-    "source": "The Boston Calendar",
-    "sourceId": "boston-calendar"
+    "startTime": "17:00",
+    "category": "music",
+    "url": "https://www.thebostoncalendar.com/events/la-estrella-a-hispanic-christmas",
+    "sourceId": "boston-calendar",
+    "source": "The Boston Calendar"
   },
   {
     "id": "2dbfed2e41",
@@ -1163,6 +1306,18 @@
     "url": "https://do617.com/events/2026/12/21/learn-to-crochet-series-cambridge-mondays-5-30-7-30pm-tickets",
     "source": "Do617",
     "sourceId": "do617"
+  },
+  {
+    "id": "8711026fe8",
+    "title": "Solstice Teahouse",
+    "city": "Cambridge",
+    "venue": "Casa Bikes Labs",
+    "date": "2026-12-21",
+    "startTime": "17:30",
+    "category": "food & drink",
+    "url": "https://www.thebostoncalendar.com/events/solstice-teahouse",
+    "sourceId": "boston-calendar",
+    "source": "The Boston Calendar"
   },
   {
     "id": "b0aff507d9",
@@ -4500,6 +4655,18 @@
     "sourceId": "eventbrite-boston"
   },
   {
+    "id": "0c4349b263",
+    "title": "Behemoth!",
+    "city": "Somerville",
+    "venue": "Somerville Theatre",
+    "date": "2026-12-22",
+    "startTime": "19:20",
+    "category": "arts & theater",
+    "url": "https://www.somervilletheatre.com/production/behemoth/",
+    "source": "Somerville Theatre",
+    "sourceId": "somerville-theatre"
+  },
+  {
     "id": "ab4b1ebb52",
     "title": "Musical Bingo",
     "city": "Boston",
@@ -4540,6 +4707,18 @@
     "description": "Bluesy Tuesy is a friendly weekly social partner dance held on Tuesdays in Magoun Square at NESFA (504 Medford St, Somerville, MA).",
     "source": "Eventbrite Boston",
     "sourceId": "eventbrite-boston"
+  },
+  {
+    "id": "fdb9935d7a",
+    "title": "Club Kid",
+    "city": "Somerville",
+    "venue": "Somerville Theatre",
+    "date": "2026-12-22",
+    "startTime": "19:30",
+    "category": "family",
+    "url": "https://www.somervilletheatre.com/production/club-kid/",
+    "source": "Somerville Theatre",
+    "sourceId": "somerville-theatre"
   },
   {
     "id": "f387185b0c",
@@ -6289,6 +6468,18 @@
     "sourceId": "eventbrite-boston"
   },
   {
+    "id": "e7eef19064",
+    "title": "Behemoth!",
+    "city": "Somerville",
+    "venue": "Somerville Theatre",
+    "date": "2026-12-23",
+    "startTime": "19:20",
+    "category": "arts & theater",
+    "url": "https://www.somervilletheatre.com/production/behemoth/",
+    "source": "Somerville Theatre",
+    "sourceId": "somerville-theatre"
+  },
+  {
     "id": "94268642de",
     "title": "Rotimi",
     "city": "Boston",
@@ -6340,6 +6531,18 @@
     "url": "https://do617.com/events/2026/12/23/line-dancing-tickets",
     "source": "Do617 (days 2-3)",
     "sourceId": "do617-2"
+  },
+  {
+    "id": "660a16ab46",
+    "title": "Club Kid",
+    "city": "Somerville",
+    "venue": "Somerville Theatre",
+    "date": "2026-12-23",
+    "startTime": "19:30",
+    "category": "family",
+    "url": "https://www.somervilletheatre.com/production/club-kid/",
+    "source": "Somerville Theatre",
+    "sourceId": "somerville-theatre"
   },
   {
     "id": "9880416bb3",
@@ -7262,6 +7465,18 @@
     "sourceId": "eventbrite-boston-2"
   },
   {
+    "id": "5e5844c603",
+    "title": "Behemoth!",
+    "city": "Somerville",
+    "venue": "Somerville Theatre",
+    "date": "2026-12-24",
+    "startTime": "13:45",
+    "category": "arts & theater",
+    "url": "https://www.somervilletheatre.com/production/behemoth/",
+    "source": "Somerville Theatre",
+    "sourceId": "somerville-theatre"
+  },
+  {
     "id": "99e9d41289",
     "title": "Snow Leopard Chat",
     "city": "Medford",
@@ -7288,6 +7503,18 @@
     "description": "A Christmas Walk with an Italian Strega (Witch) through the North End on Christmas Eve. Option of Caroling and Cannoli Shopping After.",
     "source": "Eventbrite Boston (days 3-5)",
     "sourceId": "eventbrite-boston-2"
+  },
+  {
+    "id": "a293364893",
+    "title": "Club Kid",
+    "city": "Somerville",
+    "venue": "Somerville Theatre",
+    "date": "2026-12-24",
+    "startTime": "14:00",
+    "category": "family",
+    "url": "https://www.somervilletheatre.com/production/club-kid/",
+    "source": "Somerville Theatre",
+    "sourceId": "somerville-theatre"
   },
   {
     "id": "5328715c08",
@@ -8705,6 +8932,30 @@
     "sourceId": "eventbrite-boston-2"
   },
   {
+    "id": "2e77f0f6f2",
+    "title": "The Debut",
+    "city": "Somerville",
+    "venue": "Somerville Theatre",
+    "date": "2026-12-25",
+    "startTime": "17:20",
+    "category": "arts & theater",
+    "url": "https://www.somervilletheatre.com/production/the-debut/",
+    "source": "Somerville Theatre",
+    "sourceId": "somerville-theatre"
+  },
+  {
+    "id": "bda00dd5fb",
+    "title": "Werwulf in 35mm",
+    "city": "Somerville",
+    "venue": "Somerville Theatre",
+    "date": "2026-12-25",
+    "startTime": "17:45",
+    "category": "arts & theater",
+    "url": "https://www.somervilletheatre.com/production/werwulf-in-35mm/",
+    "source": "Somerville Theatre",
+    "sourceId": "somerville-theatre"
+  },
+  {
     "id": "5c75772245",
     "title": "Merry Christmas",
     "city": "Boston",
@@ -9041,6 +9292,18 @@
     "description": "Make new friends in the community while supporting local restaurants and giving back to nonprofit, Road 2 Reentry.",
     "source": "Eventbrite Boston (days 3-5)",
     "sourceId": "eventbrite-boston-2"
+  },
+  {
+    "id": "186cd8c134",
+    "title": "Club Kid",
+    "city": "Somerville",
+    "venue": "Somerville Theatre",
+    "date": "2026-12-25",
+    "startTime": "19:00",
+    "category": "family",
+    "url": "https://www.somervilletheatre.com/production/club-kid/",
+    "source": "Somerville Theatre",
+    "sourceId": "somerville-theatre"
   },
   {
     "id": "b7be41c6aa",
@@ -10105,6 +10368,18 @@
     "sourceId": "greenway"
   },
   {
+    "id": "6bab5b6bbd",
+    "title": "Werwulf in 35mm",
+    "city": "Somerville",
+    "venue": "Somerville Theatre",
+    "date": "2026-12-26",
+    "startTime": "13:15",
+    "category": "arts & theater",
+    "url": "https://www.somervilletheatre.com/production/werwulf-in-35mm/",
+    "source": "Somerville Theatre",
+    "sourceId": "somerville-theatre"
+  },
+  {
     "id": "72e86464d0",
     "title": "Reindeer Chat",
     "city": "Medford",
@@ -10144,6 +10419,18 @@
     "url": "https://www.mfa.org/event/guided-tour/modern-and-contemporary-art?event=181216",
     "source": "Museum of Fine Arts",
     "sourceId": "mfa"
+  },
+  {
+    "id": "161447b772",
+    "title": "The Debut",
+    "city": "Somerville",
+    "venue": "Somerville Theatre",
+    "date": "2026-12-26",
+    "startTime": "13:45",
+    "category": "arts & theater",
+    "url": "https://www.somervilletheatre.com/production/the-debut/",
+    "source": "Somerville Theatre",
+    "sourceId": "somerville-theatre"
   },
   {
     "id": "9278856cfe",
@@ -12417,6 +12704,18 @@
     "sourceId": "eventbrite-boston-3"
   },
   {
+    "id": "b96683accd",
+    "title": "Werwulf in 35mm",
+    "city": "Somerville",
+    "venue": "Somerville Theatre",
+    "date": "2026-12-27",
+    "startTime": "13:15",
+    "category": "arts & theater",
+    "url": "https://www.somervilletheatre.com/production/werwulf-in-35mm/",
+    "source": "Somerville Theatre",
+    "sourceId": "somerville-theatre"
+  },
+  {
     "id": "c1ba6d73ea",
     "title": "Shen Yun",
     "city": "Boston",
@@ -12471,6 +12770,18 @@
     "description": "Drag Bingo Boston - The Ultimate Drag Queen Bingo & Drag Queen Show in Boston",
     "source": "Eventbrite Boston (days 6-8)",
     "sourceId": "eventbrite-boston-3"
+  },
+  {
+    "id": "d23f22709d",
+    "title": "The Debut",
+    "city": "Somerville",
+    "venue": "Somerville Theatre",
+    "date": "2026-12-27",
+    "startTime": "13:45",
+    "category": "arts & theater",
+    "url": "https://www.somervilletheatre.com/production/the-debut/",
+    "source": "Somerville Theatre",
+    "sourceId": "somerville-theatre"
   },
   {
     "id": "d2d669dcee",
@@ -13909,6 +14220,18 @@
     "sourceId": "do617-4"
   },
   {
+    "id": "91d24a6613",
+    "title": "Werwulf in 35mm",
+    "city": "Somerville",
+    "venue": "Somerville Theatre",
+    "date": "2026-12-28",
+    "startTime": "13:15",
+    "category": "arts & theater",
+    "url": "https://www.somervilletheatre.com/production/werwulf-in-35mm/",
+    "source": "Somerville Theatre",
+    "sourceId": "somerville-theatre"
+  },
+  {
     "id": "87d9c133eb",
     "title": "Shen Yun",
     "city": "Boston",
@@ -13949,6 +14272,18 @@
     "sourceId": "do617-4"
   },
   {
+    "id": "41a9b169c1",
+    "title": "The Debut",
+    "city": "Somerville",
+    "venue": "Somerville Theatre",
+    "date": "2026-12-28",
+    "startTime": "13:45",
+    "category": "arts & theater",
+    "url": "https://www.somervilletheatre.com/production/the-debut/",
+    "source": "Somerville Theatre",
+    "sourceId": "somerville-theatre"
+  },
+  {
     "id": "15d40f9396",
     "title": "Snow Leopard Chat",
     "city": "Medford",
@@ -13960,6 +14295,18 @@
     "url": "https://do617.com/events/2026/12/28/snow-leopard-chat-tickets",
     "source": "Do617 (days 6-7)",
     "sourceId": "do617-4"
+  },
+  {
+    "id": "7fa83b1718",
+    "title": "Behemoth!",
+    "city": "Somerville",
+    "venue": "Somerville Theatre",
+    "date": "2026-12-28",
+    "startTime": "14:00",
+    "category": "arts & theater",
+    "url": "https://www.somervilletheatre.com/production/behemoth/",
+    "source": "Somerville Theatre",
+    "sourceId": "somerville-theatre"
   },
   {
     "id": "9fd3cb095c",
@@ -14515,6 +14862,18 @@
     "description": "Lucky's Lounge brings you a free standup comedy show every Monday night at 7:30pm right in Boston's Seaport District.",
     "source": "Eventbrite Boston (days 6-8)",
     "sourceId": "eventbrite-boston-3"
+  },
+  {
+    "id": "1a79f4c43b",
+    "title": "Club Kid",
+    "city": "Somerville",
+    "venue": "Somerville Theatre",
+    "date": "2026-12-28",
+    "startTime": "19:30",
+    "category": "family",
+    "url": "https://www.somervilletheatre.com/production/club-kid/",
+    "source": "Somerville Theatre",
+    "sourceId": "somerville-theatre"
   },
   {
     "id": "8109d76870",
@@ -15190,6 +15549,18 @@
     "sourceId": "do617-5"
   },
   {
+    "id": "3bca343665",
+    "title": "Werwulf in 35mm",
+    "city": "Somerville",
+    "venue": "Somerville Theatre",
+    "date": "2026-12-29",
+    "startTime": "16:15",
+    "category": "arts & theater",
+    "url": "https://www.somervilletheatre.com/production/werwulf-in-35mm/",
+    "source": "Somerville Theatre",
+    "sourceId": "somerville-theatre"
+  },
+  {
     "id": "71de3336f3",
     "title": "STEMday",
     "city": "Boston",
@@ -15200,6 +15571,30 @@
     "url": "https://do617.com/events/2026/12/29/stemday-tickets",
     "source": "Do617 (days 8-10)",
     "sourceId": "do617-5"
+  },
+  {
+    "id": "06b4200824",
+    "title": "The Debut",
+    "city": "Somerville",
+    "venue": "Somerville Theatre",
+    "date": "2026-12-29",
+    "startTime": "16:30",
+    "category": "arts & theater",
+    "url": "https://www.somervilletheatre.com/production/the-debut/",
+    "source": "Somerville Theatre",
+    "sourceId": "somerville-theatre"
+  },
+  {
+    "id": "19afebedf1",
+    "title": "Behemoth!",
+    "city": "Somerville",
+    "venue": "Somerville Theatre",
+    "date": "2026-12-29",
+    "startTime": "16:45",
+    "category": "arts & theater",
+    "url": "https://www.somervilletheatre.com/production/behemoth/",
+    "source": "Somerville Theatre",
+    "sourceId": "somerville-theatre"
   },
   {
     "id": "1385e38d0d",
@@ -15863,6 +16258,18 @@
     "sourceId": "eventbrite-boston-3"
   },
   {
+    "id": "5ea1cb67a9",
+    "title": "Club Kid",
+    "city": "Somerville",
+    "venue": "Somerville Theatre",
+    "date": "2026-12-29",
+    "startTime": "19:30",
+    "category": "family",
+    "url": "https://www.somervilletheatre.com/production/club-kid/",
+    "source": "Somerville Theatre",
+    "sourceId": "somerville-theatre"
+  },
+  {
     "id": "2435b53dac",
     "title": "Hold for Pink Tax + Guests",
     "city": "Boston",
@@ -16503,6 +16910,42 @@
     "description": "Enjoy prepaid dining at Pazza on Porter with credits and dinner packages made for date nights, friends, and future visits.",
     "source": "Eventbrite Boston (days 9-10)",
     "sourceId": "eventbrite-boston-4"
+  },
+  {
+    "id": "3d65b96873",
+    "title": "Werwulf in 35mm",
+    "city": "Somerville",
+    "venue": "Somerville Theatre",
+    "date": "2026-12-30",
+    "startTime": "16:15",
+    "category": "arts & theater",
+    "url": "https://www.somervilletheatre.com/production/werwulf-in-35mm/",
+    "source": "Somerville Theatre",
+    "sourceId": "somerville-theatre"
+  },
+  {
+    "id": "38b04d45dc",
+    "title": "The Debut",
+    "city": "Somerville",
+    "venue": "Somerville Theatre",
+    "date": "2026-12-30",
+    "startTime": "16:30",
+    "category": "arts & theater",
+    "url": "https://www.somervilletheatre.com/production/the-debut/",
+    "source": "Somerville Theatre",
+    "sourceId": "somerville-theatre"
+  },
+  {
+    "id": "3dfe3107dd",
+    "title": "Behemoth!",
+    "city": "Somerville",
+    "venue": "Somerville Theatre",
+    "date": "2026-12-30",
+    "startTime": "16:45",
+    "category": "arts & theater",
+    "url": "https://www.somervilletheatre.com/production/behemoth/",
+    "source": "Somerville Theatre",
+    "sourceId": "somerville-theatre"
   },
   {
     "id": "4bfe359f88",
@@ -17454,6 +17897,18 @@
     "sourceId": "eventbrite-boston-4"
   },
   {
+    "id": "3a0852066a",
+    "title": "Club Kid",
+    "city": "Somerville",
+    "venue": "Somerville Theatre",
+    "date": "2026-12-30",
+    "startTime": "19:30",
+    "category": "family",
+    "url": "https://www.somervilletheatre.com/production/club-kid/",
+    "source": "Somerville Theatre",
+    "sourceId": "somerville-theatre"
+  },
+  {
     "id": "9a2b2f0fe2",
     "title": "Stand-Up North End: Comedy Show",
     "city": "Boston",
@@ -18128,6 +18583,18 @@
     "sourceId": "do617-5"
   },
   {
+    "id": "a27d4bbce8",
+    "title": "Werwulf in 35mm",
+    "city": "Somerville",
+    "venue": "Somerville Theatre",
+    "date": "2026-12-31",
+    "startTime": "13:15",
+    "category": "arts & theater",
+    "url": "https://www.somervilletheatre.com/production/werwulf-in-35mm/",
+    "source": "Somerville Theatre",
+    "sourceId": "somerville-theatre"
+  },
+  {
     "id": "01411f9397",
     "title": "Modern and Contemporary Art",
     "city": "Boston",
@@ -18140,6 +18607,18 @@
     "url": "https://do617.com/events/2026/12/31/modern-and-contemporary-art-tickets",
     "source": "Do617 (days 8-10)",
     "sourceId": "do617-5"
+  },
+  {
+    "id": "6cee46ebbc",
+    "title": "The Debut",
+    "city": "Somerville",
+    "venue": "Somerville Theatre",
+    "date": "2026-12-31",
+    "startTime": "13:45",
+    "category": "arts & theater",
+    "url": "https://www.somervilletheatre.com/production/the-debut/",
+    "source": "Somerville Theatre",
+    "sourceId": "somerville-theatre"
   },
   {
     "id": "d8c1b264bc",
@@ -18244,6 +18723,18 @@
     "url": "https://do617.com/events/2026/12/31/noon-years-eve-at-kings-back-bay-2026-tickets",
     "source": "Do617 (days 8-10)",
     "sourceId": "do617-5"
+  },
+  {
+    "id": "04b09b2afe",
+    "title": "Behemoth!",
+    "city": "Somerville",
+    "venue": "Somerville Theatre",
+    "date": "2026-12-31",
+    "startTime": "14:00",
+    "category": "arts & theater",
+    "url": "https://www.somervilletheatre.com/production/behemoth/",
+    "source": "Somerville Theatre",
+    "sourceId": "somerville-theatre"
   },
   {
     "id": "520567104f",
@@ -19246,6 +19737,18 @@
     "description": "Gazette Classification: Concerts,Music, Organization/Sponsor: Boston Baroque, Cost: Full Price: $125, $85, $50, $25   Students: $15  EBT/ConnectorCare/WIC/SUN Bucks/Card-to-Culture: $5, Ticket Web Link: https://www.boxoffice.harvard.edu/Online/default.asp?BOparam::WScontent::loadArticle::permalink=boston-baroque-new-years, Harvard Key Required: No, Ring in the New Year with Boston Baroque at our a",
     "source": "Harvard Gazette events",
     "sourceId": "harvard"
+  },
+  {
+    "id": "d4703c5414",
+    "title": "Club Kid",
+    "city": "Somerville",
+    "venue": "Somerville Theatre",
+    "date": "2026-12-31",
+    "startTime": "19:30",
+    "category": "family",
+    "url": "https://www.somervilletheatre.com/production/club-kid/",
+    "source": "Somerville Theatre",
+    "sourceId": "somerville-theatre"
   },
   {
     "id": "c3b274625a",
