@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:18a27f0e5f@boston-events
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:JP Holiday Light Show
+LOCATION:First Baptist Church\, Boston\, MA
+URL:https://www.thebostoncalendar.com/events/jp-holiday-light-show--3
+DESCRIPTION:https://www.thebostoncalendar.com/events/jp-holiday-light-show-
+ -3
+END:VEVENT
+END:VCALENDAR

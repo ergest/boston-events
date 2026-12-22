@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9596791d03@boston-events
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Dog-Friendly Holiday Pop-up Bar
+LOCATION:Park-9 Dog Bar\, Boston\, MA
+URL:https://www.thebostoncalendar.com/events/dog-friendly-holiday-pop-up-ba
+ r
+DESCRIPTION:https://www.thebostoncalendar.com/events/dog-friendly-holiday-p
+ op-up-bar
+END:VEVENT
+END:VCALENDAR

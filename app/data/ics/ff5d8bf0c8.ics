@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ff5d8bf0c8@boston-events
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Pop Quiz: 1776
+LOCATION:Harvard Museum of Natural History\, Cambridge\, MA
+URL:https://www.thebostoncalendar.com/events/pop-quiz-1776--228
+DESCRIPTION:https://www.thebostoncalendar.com/events/pop-quiz-1776--228
+END:VEVENT
+END:VCALENDAR

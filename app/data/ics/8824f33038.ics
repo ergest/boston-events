@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8824f33038@boston-events
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Big Ducking Bananagrams Tournament at Aeronaut
+LOCATION:Aeronaut Brewing Company\, Somerville\, MA
+URL:https://www.thebostoncalendar.com/events/big-ducking-bananagrams-tourna
+ ment-at-aeronaut--9
+DESCRIPTION:https://www.thebostoncalendar.com/events/big-ducking-bananagram
+ s-tournament-at-aeronaut--9
+END:VEVENT
+END:VCALENDAR

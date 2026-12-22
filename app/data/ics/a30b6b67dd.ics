@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a30b6b67dd@boston-events
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Mariah Carey's Holiday Bar: Boston\, MA
+LOCATION:Tuscan Seaport\, Boston\, MA
+URL:https://www.thebostoncalendar.com/events/mariah-carey-s-holiday-bar-bos
+ ton-ma
+DESCRIPTION:https://www.thebostoncalendar.com/events/mariah-carey-s-holiday
+ -bar-boston-ma
+END:VEVENT
+END:VCALENDAR

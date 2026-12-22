@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:65c9af9407@boston-events
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:The Jack Simon Show
+LOCATION:The Foundry\, Boston\, MA
+URL:https://www.thebostoncalendar.com/events/the-jack-simon-show--3
+DESCRIPTION:https://www.thebostoncalendar.com/events/the-jack-simon-show--3
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:62b322b8f4@boston-events
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Puppet Showplace Theater Presents: The Holiday Sing-Along! by Sarah
+  Nolen & Phil Berman
+LOCATION:Puppet Showplace Theater\, Boston\, MA
+URL:https://www.thebostoncalendar.com/events/puppet-showplace-theater-prese
+ nts-the-holiday-sing-along-by-sarah-nolen-phil-berman
+DESCRIPTION:https://www.thebostoncalendar.com/events/puppet-showplace-theat
+ er-presents-the-holiday-sing-along-by-sarah-nolen-phil-berman
+END:VEVENT
+END:VCALENDAR
