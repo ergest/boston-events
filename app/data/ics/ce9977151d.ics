@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ce9977151d@boston-events
+DTSTAMP:20270120T000000Z
+DTSTART;TZID=America/New_York:20270120T090000
+DTEND;TZID=America/New_York:20270120T160000
+SUMMARY:Devised Ritual: Embodying Inner and Outer Landscapes with Amy Brenn
+ eman
+LOCATION:Multifaith Room\, Swartz Hall\, 45 Francis Ave.\, Cambridge\, MA
+URL:https://harvard.az1.qualtrics.com/jfe/form/SV_6J8WRehxFHvn5Jk
+DESCRIPTION:Gazette Classification: Mental Health / Wellness\,Religion\,The
+ ater\, Sponsor: Harvard Office for the Arts & Harvard Divinity School\, Co
+ ntact: Laurie Sedgwick\, Events Coordinator\nOffice of Academic Affairs\nH
+ arvard Divinity School\nldsedgwick@hds.harvard.edu\, Link: https://harvard
+ .az1.qualtrics.com/jfe/form/SV_6J8WRehxFHvn5Jk\, Devised Ritual: Embodying
+  Inner and Outer Landscapes\, January 20–22\, 2027 | \n\nhttps://harvard
+ .az1.qualtrics.com/jfe/form/SV_6J8WRehxFHvn5Jk
+END:VEVENT
+END:VCALENDAR

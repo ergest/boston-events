@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a2b0dbbd03@boston-events
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:CAUSEWAY - New Years Eve 2027 - (Boston Garden)
+LOCATION:Causeway Restaurant & Bar\, 65 Causeway St.\, Boston\, MA
+URL:https://allevents.in/boston/causeway-new-years-eve-2027-boston-garden/1
+ 00002006082015310
+DESCRIPTION:CAUSEWAY - New Years Eve 2027 - (Boston Garden)About this Event
+  presentsNEW YEAR'S EVE 2027 @ CAUSEWAYA classic Boston Bar across from th
+ e TD Garden!2 Floors of music!Live DJ NO_UH\n\nhttps://allevents.in/boston
+ /causeway-new-years-eve-2027-boston-garden/100002006082015310
+END:VEVENT
+END:VCALENDAR

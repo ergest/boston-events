@@ -7,7 +7,7 @@ BEGIN:VEVENT
 UID:3b43fbe176@boston-events
 DTSTAMP:20270105T000000Z
 DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270121
 SUMMARY:How To Be a Better Perfectionist
 LOCATION:Building 2\, 139\, Cambridge\, MA
 URL:https://calendar.mit.edu/event/how-to-be-a-better-perfectionist-6783

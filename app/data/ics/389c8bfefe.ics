@@ -24,12 +24,10 @@ BEGIN:VEVENT
 UID:389c8bfefe@boston-events
 DTSTAMP:20261227T000000Z
 DTSTART;TZID=America/New_York:20261227T100000
-DTEND;TZID=America/New_York:20261227T120000
+DTEND;TZID=America/New_York:20261227T160000
 SUMMARY:Drop-In Art Making
-LOCATION:Museum of Fine Arts\, Boston\, MA
-URL:https://www.mfa.org/event/gallery-activities-and-tours/drop-in-art-maki
- ng?event=182551
-DESCRIPTION:https://www.mfa.org/event/gallery-activities-and-tours/drop-in-
- art-making?event=182551
+LOCATION:Museum of Fine Arts Boston\, Fenway / Kenmore\, Boston\, MA
+URL:https://do617.com/events/2026/12/27/drop-in-art-making-tickets
+DESCRIPTION:https://do617.com/events/2026/12/27/drop-in-art-making-tickets
 END:VEVENT
 END:VCALENDAR

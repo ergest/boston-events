@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ddc4d0c4fd@boston-events
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261228
+SUMMARY:Avery Bar Chocolat returns to The Ritz-Carlton\, Boston
+LOCATION:The Ritz-Carlton\, Boston\, Boston\, MA
+URL:https://www.thebostoncalendar.com/events/avery-bar-chocolat-returns-to-
+ the-ritz-carlton-boston--2
+DESCRIPTION:https://www.thebostoncalendar.com/events/avery-bar-chocolat-ret
+ urns-to-the-ritz-carlton-boston--2
+END:VEVENT
+END:VCALENDAR

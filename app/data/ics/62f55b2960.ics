@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:62f55b2960@boston-events
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20270119
+SUMMARY:Cynthia Daignault: Valley
+LOCATION:Institute of Contemporary Art\, Boston\, MA
+URL:https://www.icaboston.org/exhibitions/cynthia-daignault/
+DESCRIPTION:https://www.icaboston.org/exhibitions/cynthia-daignault/
+END:VEVENT
+END:VCALENDAR

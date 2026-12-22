@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:628375d7a6@boston-events
+DTSTAMP:20270114T000000Z
+DTSTART;TZID=America/New_York:20270114T100000
+DTEND;TZID=America/New_York:20270114T113000
+SUMMARY:Design and Deploy Control Systems with Agentic AI and Model-Based D
+ esign
+LOCATION:5-134\, Cambridge\, MA
+URL:https://calendar.mit.edu/event/design-and-deploy-control-systems-with-a
+ gentic-ai-and-model-based-design
+DESCRIPTION:Agentic AI tools are changing how engineers approach design tas
+ ks. However\, for complex engineered systems\, an informal\, prompt-driven
+  approach to design is not enough. In this talk\, you will see how to guid
+ e an AI agent through Model-Based Design\, a widely adopted and trusted ap
+ proach to designing and deploying embedded control systems. Using the MATL
+ AB® Agentic Toolkit and Simulink® Agentic Tool\n\nhttps://calendar.mit.e
+ du/event/design-and-deploy-control-systems-with-agentic-ai-and-model-based
+ -design
+END:VEVENT
+END:VCALENDAR

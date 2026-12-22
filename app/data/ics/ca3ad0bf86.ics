@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ca3ad0bf86@boston-events
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Boston College Women's Hockey vs Harvard/Northeastern
+LOCATION:TD Garden\, Boston\, MA
+URL:https://events.bc.edu/event/boston-college-womens-hockey-vs-harvardnort
+ heastern
+DESCRIPTION:Boston College Women's Hockey vs Harvard/Northeastern\n\nhttps:
+ //events.bc.edu/event/boston-college-womens-hockey-vs-harvardnortheastern
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0269260bd2@boston-events
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20261223T190000
+DTEND;TZID=America/New_York:20261223T203000
+SUMMARY:Camila Quintero Quintet - Holiday Show
+LOCATION:The Mad Monkfish\, 524 Massachusetts Avenue\, Cambridge\, MA
+URL:https://www.eventbrite.com/e/camila-quintero-quintet-holiday-show-ticke
+ ts-2006898279779
+DESCRIPTION:Stellar vocalist Camila Quintero weaves together elegant sounds
+  of holiday jazz standards & the vibrant traditions of Venezuela Christmas
+ \n\nhttps://www.eventbrite.com/e/camila-quintero-quintet-holiday-show-tick
+ ets-2006898279779
+END:VEVENT
+END:VCALENDAR

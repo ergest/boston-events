@@ -24,16 +24,10 @@ BEGIN:VEVENT
 UID:8711026fe8@boston-events
 DTSTAMP:20261221T000000Z
 DTSTART;TZID=America/New_York:20261221T173000
-DTEND;TZID=America/New_York:20261221T220000
+DTEND;TZID=America/New_York:20261221T193000
 SUMMARY:Solstice Teahouse
-LOCATION:520 Kendall St\, Cambridge\, MA 02142\, USA
-URL:https://luma.com/amped-vzet
-DESCRIPTION:Get up-to-date information at: https://luma.com/amped-vzet\n\nA
- ddress:\n520 Kendall St\nCambridge\, MA\nUnited States\n\nGREET THE LONGES
- T NIGHT\nWe invite you to join us for a Solstice Teahouse: a pop-up teahou
- se on the longest night of the year. This event is co-curated by our AMPED
-  team-member-from-afar D. Raiselis\, who is bringing inspiration and herbs
-  from Berlin\, Germany.\nWe are inspired by our world\n\nhttps://luma.com/
- amped-vzet
+LOCATION:Casa Bikes Labs\, Cambridge\, MA
+URL:https://www.thebostoncalendar.com/events/solstice-teahouse
+DESCRIPTION:https://www.thebostoncalendar.com/events/solstice-teahouse
 END:VEVENT
 END:VCALENDAR

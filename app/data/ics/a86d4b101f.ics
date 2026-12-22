@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a86d4b101f@boston-events
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:NYE Dinner + Dance Party!
+LOCATION:Marzae Cellar + Provisions\, 100 Hanover Street\, Boston\, MA
+URL:https://allevents.in/boston/nye-dinner-dance-party/100002003866067350
+DESCRIPTION:https://allevents.in/boston/nye-dinner-dance-party/100002003866
+ 067350
+END:VEVENT
+END:VCALENDAR

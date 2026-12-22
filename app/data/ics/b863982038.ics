@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b863982038@boston-events
+DTSTAMP:20270113T000000Z
+DTSTART;TZID=America/New_York:20270113T173000
+DTEND;TZID=America/New_York:20270113T193000
+SUMMARY:The Wednesday Pour: Here's to '27 | Five-Course Wine Pairing
+LOCATION:The Alley at One Post Office Square\, Pearl Street\, Boston\, MA
+URL:https://www.eventbrite.com/e/the-wednesday-pour-heres-to-27-five-course
+ -wine-pairing-tickets-2007036374825
+DESCRIPTION:A five-course tasting with curated wine or zero proof pairings.
+  Wednesday\, January 13. Limited to 30 Guests.\n\nhttps://www.eventbrite.c
+ om/e/the-wednesday-pour-heres-to-27-five-course-wine-pairing-tickets-20070
+ 36374825
+END:VEVENT
+END:VCALENDAR

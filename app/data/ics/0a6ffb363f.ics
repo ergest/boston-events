@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0a6ffb363f@boston-events
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261221T090000
+DTEND;TZID=America/New_York:20261221T170000
+SUMMARY:Au: Origins Unearthed
+LOCATION:Harvard Museum of Natural History\, 26 Oxford Street\, Cambridge\,
+  MA\, 02138\, United States
+URL:https://cambridgeusa.org/event/au-origins-unearthed-2/2026-12-21/
+DESCRIPTION:Au: Origins Unearthed is a new Exhibit Spotlight in the Earth &
+  Planetary Sciences Gallery that follows gold from the geological forces t
+ hat formed it\, through the scientific research that decodes its origins\,
+  to the studios of six visionary jewelers working today. \nAt its scientif
+ ic core\, the spotlight draws on Harvard’s TraceFor Gold project\, an in
+ ternational forensic research program using lase\n\nhttps://cambridgeusa.o
+ rg/event/au-origins-unearthed-2/2026-12-21/
+END:VEVENT
+END:VCALENDAR

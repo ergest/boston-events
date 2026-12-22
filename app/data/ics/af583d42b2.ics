@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:af583d42b2@boston-events
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=America/New_York:20261231T210000
+DTEND;TZID=America/New_York:20261231T230000
+SUMMARY:Mighty Squirrel Fenway's New Years Eve Party!
+LOCATION:Mighty Squirrel Taproom & Kitchen\, 1 David Ortiz Drive\, Boston\,
+  MA
+URL:https://www.eventbrite.com/e/mighty-squirrel-fenways-new-years-eve-part
+ y-tickets-2004831290358
+DESCRIPTION:Ring in the New Year at Mighty Squirrel Fenway starting at 9 PM
+  with a live DJ\, big-screen ball drop\, photo booth\, and glow stick stat
+ ion!\n\nhttps://www.eventbrite.com/e/mighty-squirrel-fenways-new-years-eve
+ -party-tickets-2004831290358
+END:VEVENT
+END:VCALENDAR

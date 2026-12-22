@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:54f7bb6b79@boston-events
+DTSTAMP:20261227T000000Z
+DTSTART;TZID=America/New_York:20261227T180000
+DTEND;TZID=America/New_York:20261227T200000
+SUMMARY:Boston Singles Event: Speed Dating\, Ages 32–44 | TheCitySet
+LOCATION:Time Out Market Boston\, 401 Park Drive\, Boston\, MA
+URL:https://www.eventbrite.com/e/boston-singles-event-speed-dating-ages-324
+ 4-thecityset-tickets-2007023346858
+DESCRIPTION:Boston speed dating for singles ages 32–44. Meet everyone in 
+ the room near Fenway\, with a host and no name tags.\n\nhttps://www.eventb
+ rite.com/e/boston-singles-event-speed-dating-ages-3244-thecityset-tickets-
+ 2007023346858
+END:VEVENT
+END:VCALENDAR

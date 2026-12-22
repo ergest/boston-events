@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:438ba5b43d@boston-events
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20270105
+SUMMARY:50 Years of First Night
+LOCATION:Central Library in Copley Square\, Boston\, MA
+URL:https://bpl.bibliocommons.com/v2/events/6b1192ab12cb5700450a33d6
+DESCRIPTION:https://bpl.bibliocommons.com/v2/events/6b1192ab12cb5700450a33d
+ 6
+END:VEVENT
+END:VCALENDAR

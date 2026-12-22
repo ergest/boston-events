@@ -23,15 +23,16 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:95493c02e7@boston-events
 DTSTAMP:20270101T000000Z
-DTSTART;TZID=America/New_York:20270101T223000
+DTSTART;TZID=America/New_York:20270101T220000
 DTEND;TZID=America/New_York:20270101T235900
-SUMMARY:Friday Night BLOCK PARTY - Icon\, Venu\, Hava\, Crown & Off the Rai
- ls!
+SUMMARY:Friday Night BLOCK PARTY: ICON\, VENU\, HAVA\, CROWN\, & OFF THE RA
+ ILS.
 LOCATION:Icon Nightclub\, 100 Warrenton Street\, Boston\, MA
 URL:https://www.eventbrite.com/e/friday-night-block-party-icon-venu-hava-cr
- own-off-the-rails-tickets-1985141001173
-DESCRIPTION:1 ticket gives you access into 5 nightlife venues around Downto
- wn Boston and beyond!\n\nhttps://www.eventbrite.com/e/friday-night-block-p
- arty-icon-venu-hava-crown-off-the-rails-tickets-1985141001173
+ own-off-the-rails-tickets-2005988774424
+DESCRIPTION:For the first time in Boston nightlife\, one ticket unlocks acc
+ ess to FIVE venues in the Downtown Theater District.\n\nhttps://www.eventb
+ rite.com/e/friday-night-block-party-icon-venu-hava-crown-off-the-rails-tic
+ kets-2005988774424
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f6b5df9002@boston-events
+DTSTAMP:20270114T000000Z
+DTSTART;TZID=America/New_York:20270114T140000
+DTEND;TZID=America/New_York:20270114T170000
+SUMMARY:Touch as a medium: From tactile graphics to haptic art
+LOCATION:Building W41 (MET Warehouse)\, 1402\, Cambridge\, MA
+URL:https://calendar.mit.edu/event/touch-as-a-medium-from-tactile-graphics-
+ to-haptic-art
+DESCRIPTION:Tactile graphics encompass a wide range of touch-based experien
+ ces\, from raised-line drawings and 3-D clay models to textured materials 
+ and digitally rendered haptic experiences. While tactile graphics have his
+ torically been developed primarily as accessibility tools for blind and lo
+ w vision (BLV) individuals\, they also offer a rich medium for artistic ex
+ pression and creative exploration. In this \n\nhttps://calendar.mit.edu/ev
+ ent/touch-as-a-medium-from-tactile-graphics-to-haptic-art
+END:VEVENT
+END:VCALENDAR

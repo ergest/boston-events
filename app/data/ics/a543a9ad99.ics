@@ -23,14 +23,14 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:a543a9ad99@boston-events
 DTSTAMP:20261222T000000Z
-DTSTART;TZID=America/New_York:20261222T090000
-DTEND;TZID=America/New_York:20261222T120000
+DTSTART;TZID=America/New_York:20261222T070000
+DTEND;TZID=America/New_York:20261222T203000
 SUMMARY:Transformation Retreat
 LOCATION:A La Carte Massage\, 25 Myrtle Street\, Boston\, MA
-URL:https://www.eventbrite.com/e/transformation-retreat-tickets-20028958875
- 16
-DESCRIPTION:A transformative Experience\nPause * Release * Reflect * Renew\
- n\nhttps://www.eventbrite.com/e/transformation-retreat-tickets-20028958875
- 16
+URL:https://www.eventbrite.com/e/transformation-retreat-tickets-20073759424
+ 81
+DESCRIPTION:"Sometimes the greatest transformation begins when you give you
+ rself permission to pause."\n\nhttps://www.eventbrite.com/e/transformation
+ -retreat-tickets-2007375942481
 END:VEVENT
 END:VCALENDAR

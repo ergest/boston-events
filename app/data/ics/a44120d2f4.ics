@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a44120d2f4@boston-events
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/New_York:20261222T090000
+DTEND;TZID=America/New_York:20261222T170000
+SUMMARY:Collecting Wonders: Tomorrow’s Discoveries
+LOCATION:Harvard Museum of Natural History\, 26 Oxford St.\, Cambridge
+URL:https://www.hmnh.harvard.edu/collecting-wonders
+DESCRIPTION:Gazette Classification: America 250\,Community\,Diversity and I
+ nclusion\,Education\,Exhibitions\,Science\, Organization/Sponsor: Harvard 
+ Museum of Natural History\, Cost: Regular museum admission rates apply\, H
+ arvard Key Required: No\, Link: https://www.hmnh.harvard.edu/collecting-wo
+ nders\, When you imagine a museum\, you might picture cases of artifacts. 
+ But the objects on display at the Harvard Museum of \n\nhttps://www.hmnh.h
+ arvard.edu/collecting-wonders
+END:VEVENT
+END:VCALENDAR

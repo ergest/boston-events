@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8c58f2354b@boston-events
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:The Rink at The Tall Ship 2026-2027 Season...
+LOCATION:Boston Central\, Boston\, MA
+URL:https://www.bostoncentral.com/events/ice/p90835.php
+DESCRIPTION:https://www.bostoncentral.com/events/ice/p90835.php
+END:VEVENT
+END:VCALENDAR

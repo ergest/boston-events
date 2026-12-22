@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:565adeef9f@boston-events
+DTSTAMP:20270115T000000Z
+DTSTART;TZID=America/New_York:20270115T090000
+DTEND;TZID=America/New_York:20270115T110000
+SUMMARY:Visual Sensemaking
+LOCATION:Building E62\, 176\, Cambridge\, MA
+URL:https://calendar.mit.edu/event/visual-sensemaking
+DESCRIPTION:In an age of increasing complexity\, the ability to make sense 
+ of our experiences and find direction has never been more needed. Visual S
+ ensemaking (VS) is a practice that engages our creative capacities to reve
+ al patterns\, make meaning\, and discover new possibilities. It serves as 
+ both mirror and compass in times of change.\n\n \n\nThis exploratory\, han
+ ds-on workshop introduces Visual Sensemaking as a\n\nhttps://calendar.mit.
+ edu/event/visual-sensemaking
+END:VEVENT
+END:VCALENDAR

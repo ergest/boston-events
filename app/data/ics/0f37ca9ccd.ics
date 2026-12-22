@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0f37ca9ccd@boston-events
+DTSTAMP:20270118T000000Z
+DTSTART;TZID=America/New_York:20270118T173000
+DTEND;TZID=America/New_York:20270118T190000
+SUMMARY:Beginner Sewing - Apron (Cambridge)
+LOCATION:Craft Loft (Cambridge Store)\, 100 Cambridgeside Place\, Cambridge
+ \, MA
+URL:https://www.eventbrite.com/e/beginner-sewing-apron-cambridge-tickets-20
+ 05158187115
+DESCRIPTION:Learn the basics of using a sewing machine\, pattern and make y
+ our own stylish apron!\n\nhttps://www.eventbrite.com/e/beginner-sewing-apr
+ on-cambridge-tickets-2005158187115
+END:VEVENT
+END:VCALENDAR

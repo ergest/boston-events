@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a5c0452c98@boston-events
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261223
+SUMMARY:Mia McIntosh at Boston's Snowport Holiday Market
+LOCATION:Seaport Common\, Boston\, MA
+URL:https://bostix.org/event/mia-mcintosh-at-bostons-snowport-holiday-marke
+ t/
+DESCRIPTION:https://bostix.org/event/mia-mcintosh-at-bostons-snowport-holid
+ ay-market/
+END:VEVENT
+END:VCALENDAR

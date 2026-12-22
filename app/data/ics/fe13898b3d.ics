@@ -23,17 +23,17 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:fe13898b3d@boston-events
 DTSTAMP:20270110T000000Z
-DTSTART;TZID=America/New_York:20270110T110000
-DTEND;TZID=America/New_York:20270110T123000
+DTSTART;TZID=America/New_York:20270110T140000
+DTEND;TZID=America/New_York:20270110T153000
 SUMMARY:Make-n-Take: New Year Horticultural Spell Jars at Mahoney's Brighto
  n
 LOCATION:Mahoney's Garden Center - Brighton\, 449 Western Avenue\, Boston\,
   MA
 URL:https://www.eventbrite.com/e/make-n-take-new-year-horticultural-spell-j
- ars-at-mahoneys-brighton-tickets-2004964658265
+ ars-at-mahoneys-brighton-tickets-2004965270095
 DESCRIPTION:Join practicing green witch Melissa for a hands-on workshop cre
  ating horticultural spell jars to welcome fresh intentions & positive ener
  gy.\n\nhttps://www.eventbrite.com/e/make-n-take-new-year-horticultural-spe
- ll-jars-at-mahoneys-brighton-tickets-2004964658265
+ ll-jars-at-mahoneys-brighton-tickets-2004965270095
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f67c47e90c@boston-events
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261221T100000
+DTEND;TZID=America/New_York:20261221T170000
+SUMMARY:Exhibition: AI: Mind the Gap
+LOCATION:MIT Museum\, MIT Museum 265 Massachusetts Ave Cambridge\, MA 02139
+ \, Cambridge\, MA\, 02139\, United States
+URL:https://cambridgeusa.org/event/exhibition-ai-mind-the-gap-2/2026-12-21/
+DESCRIPTION:The irony of artificial intelligence is that it often reveals m
+ ore about human intelligence than machines themselves. Researchers at MIT 
+ have been at the forefront of this evolving field. The work presented in t
+ his exhibition builds on the pioneering contributions of figures such as C
+ laude Shannon and Seymour Papert\, while highlighting contemporary researc
+ h that spans computer science\, mechanical \n\nhttps://cambridgeusa.org/ev
+ ent/exhibition-ai-mind-the-gap-2/2026-12-21/
+END:VEVENT
+END:VCALENDAR

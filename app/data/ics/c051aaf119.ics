@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c051aaf119@boston-events
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Ruckus! at Old South Meeting House
+LOCATION:Boston Central\, Boston\, MA
+URL:https://www.bostoncentral.com/events/exhibit/p89070.php
+DESCRIPTION:https://www.bostoncentral.com/events/exhibit/p89070.php
+END:VEVENT
+END:VCALENDAR

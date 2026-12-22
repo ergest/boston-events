@@ -26,7 +26,7 @@ DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270101T170000
 DTEND;TZID=America/New_York:20270101T190000
 SUMMARY:I Play Rocky
-LOCATION:The Cabot\, Greater Boston\, Somerville\, MA
+LOCATION:The Cabot\, Somerville\, MA
 URL:https://do617.com/events/2027/1/1/i-play-rocky-tickets
 DESCRIPTION:https://do617.com/events/2027/1/1/i-play-rocky-tickets
 END:VEVENT

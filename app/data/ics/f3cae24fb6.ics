@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f3cae24fb6@boston-events
+DTSTAMP:20270120T000000Z
+DTSTART;TZID=America/New_York:20270120T170000
+DTEND;TZID=America/New_York:20270120T190000
+SUMMARY:All Ages Button Making (Boudreau)
+LOCATION:Boudreau Branch\, 245 Concord Ave.\, Cambridge\, MA 02138
+URL:https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar
+ /2027/01/20/allagesbuttonmakingboudreau
+DESCRIPTION:Calling all adults\, teens\, and kids! Stop by the Boudreau Bra
+ nch on your way home and use two button makers to create your very own but
+ tons and magnets. Draw a beautiful picture or print out an image from the 
+ computer (twice per participant) to use. \n\nAll ages are welcome\, childr
+ en under 7 must be accompanied by an adult.\n For more information - https
+ ://www.cambridgema.gov/Departments/cambridgepub\n\nhttps://www.cambridgema
+ .gov/Departments/cambridgepubliclibrary/calendar/2027/01/20/allagesbuttonm
+ akingboudreau
+END:VEVENT
+END:VCALENDAR

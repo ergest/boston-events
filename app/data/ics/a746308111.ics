@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a746308111@boston-events
+DTSTAMP:20270116T000000Z
+DTSTART;TZID=America/New_York:20270116T100000
+DTEND;TZID=America/New_York:20270116T113000
+SUMMARY:CPL Nature Club - Winter Birdwatching at Fresh Pond (O'Neill)
+LOCATION:O'Neill Branch\, 70 Rindge Ave.\, Cambridge\, MA 02140
+URL:https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar
+ /2027/01/16/cplnatureclubwinterbirdwatchingatfreshpondoneill
+DESCRIPTION:Start the year off right by getting to know Cambridge birds! Al
+ l ages are welcome to join us as we observe birds at Fresh Pond\, which pr
+ ovides habitat for many different species at all times of the year. This e
+ vent will focus on birds that can be found in the winter in Cambridge\, in
+ cluding several species of ducks\, sparrows and more. We may also see some
+  of our year-round resident birds\, and we wi\n\nhttps://www.cambridgema.g
+ ov/Departments/cambridgepubliclibrary/calendar/2027/01/16/cplnatureclubwin
+ terbirdwatchingatfreshpondoneill
+END:VEVENT
+END:VCALENDAR

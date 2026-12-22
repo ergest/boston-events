@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:351a09da6c@boston-events
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:Boston Harbor Fireworks Boat Party (Exclusive/Limited Capacity)
+LOCATION:60 Rowes Wharf\, 60 Rowes Wharf\, Boston\, MA
+URL:https://allevents.in/boston/boston-harbor-fireworks-boat-party-exclusiv
+ e-limited-capacity/100002006437002085
+DESCRIPTION:https://allevents.in/boston/boston-harbor-fireworks-boat-party-
+ exclusive-limited-capacity/100002006437002085
+END:VEVENT
+END:VCALENDAR

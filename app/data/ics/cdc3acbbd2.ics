@@ -23,13 +23,12 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:cdc3acbbd2@boston-events
 DTSTAMP:20270108T000000Z
-DTSTART;TZID=America/New_York:20270108T190000
-DTEND;TZID=America/New_York:20270108T210000
+DTSTART;TZID=America/New_York:20270108T211500
+DTEND;TZID=America/New_York:20270108T231500
 SUMMARY:Chris Higgins and Friends
 LOCATION:Goofs Comedy Club\, Greater Boston
-URL:https://do617.com/events/2027/1/8/chris-higgins-and-friends-tickets-pep
- x7Ev
+URL:https://do617.com/events/2027/1/8/chris-higgins-and-friends-tickets
 DESCRIPTION:https://do617.com/events/2027/1/8/chris-higgins-and-friends-tic
- kets-pepx7Ev
+ kets
 END:VEVENT
 END:VCALENDAR

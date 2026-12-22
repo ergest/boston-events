@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1728655834@boston-events
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=America/New_York:20270117T113000
+DTEND;TZID=America/New_York:20270117T133000
+SUMMARY:VISION BOARD x MATCHA | DARE TO DREAM 2027
+LOCATION:The Foundry\, 101 Rogers St\, Cambridge\, MA 02142\, USA
+URL:https://luma.com/pjazr0fr
+DESCRIPTION:Get up-to-date information at: https://luma.com/pjazr0fr\n\nAdd
+ ress:\nThe Foundry\nCambridge\, MA\nUnited States\n\nwe're coming together
+  with cafe naki to bring you a cozy vision boarding session as we set inte
+ ntions and dream bigger for ourselves in 2027.\nwhether you're in between 
+ chapters of your life\, in between cultures\, or in between big decisions\
+ , this event is our way to pause\, reflect\, and envisi\n\nhttps://luma.co
+ m/pjazr0fr
+END:VEVENT
+END:VCALENDAR

@@ -24,12 +24,11 @@ BEGIN:VEVENT
 UID:a14d4ae0a0@boston-events
 DTSTAMP:20261230T000000Z
 DTSTART;TZID=America/New_York:20261230T133000
-DTEND;TZID=America/New_York:20261230T153000
+DTEND;TZID=America/New_York:20261230T143000
 SUMMARY:Modern and Contemporary Art
-LOCATION:Museum of Fine Arts\, Boston\, MA
-URL:https://www.mfa.org/event/guided-tour/modern-and-contemporary-art?event
- =181221
-DESCRIPTION:https://www.mfa.org/event/guided-tour/modern-and-contemporary-a
- rt?event=181221
+LOCATION:Museum of Fine Arts Boston\, Fenway / Kenmore\, Boston\, MA
+URL:https://do617.com/events/2026/12/30/modern-and-contemporary-art-tickets
+DESCRIPTION:https://do617.com/events/2026/12/30/modern-and-contemporary-art
+ -tickets
 END:VEVENT
 END:VCALENDAR

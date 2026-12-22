@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1c89bc43fd@boston-events
+DTSTAMP:20270120T000000Z
+DTSTART;TZID=America/New_York:20270120T170000
+DTEND;TZID=America/New_York:20270120T183000
+SUMMARY:MAD Tea Party: The Climate Imagination Workshop
+LOCATION:Building W41 (MET Warehouse)\, 1402\, Cambridge\, MA
+URL:https://calendar.mit.edu/event/mad-tea-party-the-climate-imagination-wo
+ rkshop
+DESCRIPTION:This workshop challenges you to prototype a cardboard device th
+ at makes the impossible possible: eating ice cream with a spoon while walk
+ ing. And texting. We’ll use some fun tools – electric scissors and ele
+ ctric tape dispensers – and eat some ice cream!\n\nIn this workshop\, yo
+ u'll practice “Bias Toward Action\,” a design mindset built on getting
+  started and making things rather than getting stuck in\n\nhttps://calenda
+ r.mit.edu/event/mad-tea-party-the-climate-imagination-workshop
+END:VEVENT
+END:VCALENDAR

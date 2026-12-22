@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0a9720a55a@boston-events
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=America/New_York:20261231T210000
+DTEND;TZID=America/New_York:20261231T230000
+SUMMARY:Midnight with the Mob: New Year's Eve at Monteverdi
+LOCATION:Monteverdi\, 40 Edwin H Land Boulevard\, Cambridge\, MA
+URL:https://www.eventbrite.com/e/midnight-with-the-mob-new-years-eve-at-mon
+ teverdi-tickets-2005493868146
+DESCRIPTION:Ring in 2027 with a glam mob-themed party at Monteverdi!\n\nhtt
+ ps://www.eventbrite.com/e/midnight-with-the-mob-new-years-eve-at-monteverd
+ i-tickets-2005493868146
+END:VEVENT
+END:VCALENDAR

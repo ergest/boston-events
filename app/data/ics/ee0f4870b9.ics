@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ee0f4870b9@boston-events
+DTSTAMP:20270120T000000Z
+DTSTART;TZID=America/New_York:20270120T143000
+DTEND;TZID=America/New_York:20270120T160000
+SUMMARY:Wednesdays of Wonder - W.O.W.! (O'Neill)
+LOCATION:O'Neill Branch\, 70 Rindge Ave.\, Cambridge\, MA 02140
+URL:https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar
+ /2027/01/20/wednesdaysofwonderwowoneill
+DESCRIPTION:Come to the Library for games and a different activity each wee
+ k! Kids of all ages can hang out and do crafts or STEAM activities. No reg
+ istration required.\n\nThis week we will create with glitter glue!\n For m
+ ore information - https://www.cambridgema.gov/Departments/cambridgepublicl
+ ibrary/calendar/2027/01/20/wednesdaysofwonderwowoneill\n\nhttps://www.camb
+ ridgema.gov/Departments/cambridgepubliclibrary/calendar/2027/01/20/wednesd
+ aysofwonderwowoneill
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:503610943c@boston-events
+DTSTAMP:20270105T000000Z
+DTSTART;TZID=America/New_York:20270105T163000
+DTEND;TZID=America/New_York:20270105T173000
+SUMMARY:Build a Bike-Travel Model Workshop
+LOCATION:W41-1305\, Cambridge\, MA
+URL:https://calendar.mit.edu/event/build-a-bike-travel-modelworkshop
+DESCRIPTION:Cam Dougal and Marshall Daly\n \nWho:\n\nData dorks & bike enjo
+ yers! \nWhat:\n\nSession 1: Kickoff. We'll start by sharing what we know a
+ bout cyclist modeling efforts across academia and government. You'll get a
+  first look at a developing Python package\, and we'll pitch a handful of 
+ mini-projects on better modeling and data collection.Remaining sessions: P
+ ick a mini-project that excites you. Team up (or \n\nhttps://calendar.mit.
+ edu/event/build-a-bike-travel-modelworkshop
+END:VEVENT
+END:VCALENDAR

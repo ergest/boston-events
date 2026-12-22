@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d2dc1710f9@boston-events
+DTSTAMP:20270106T000000Z
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T213000
+SUMMARY:Magic: The Gathering Casual Commander Night @ CIBC
+LOCATION:Castle Island Brewing - South Boston\, 10 Old Colony Avenue\, Bost
+ on\, MA
+URL:https://www.eventbrite.com/e/magic-the-gathering-casual-commander-night
+ -cibc-tickets-2007070068604
+DESCRIPTION:Enjoy a casual Commander night with friends and family\, with b
+ ooster packs and singles for sale and a prize raffle.\n\nhttps://www.event
+ brite.com/e/magic-the-gathering-casual-commander-night-cibc-tickets-200707
+ 0068604
+END:VEVENT
+END:VCALENDAR

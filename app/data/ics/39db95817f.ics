@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:39db95817f@boston-events
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:SOLSTICE: Reflections on Winter Light
+LOCATION:Mount Auburn Cemetery\, Cambridge\, MA
+URL:https://bostix.org/event/solstice-reflections-on-winter-light/
+DESCRIPTION:https://bostix.org/event/solstice-reflections-on-winter-light/
+END:VEVENT
+END:VCALENDAR

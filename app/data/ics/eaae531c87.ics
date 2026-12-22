@@ -24,12 +24,14 @@ BEGIN:VEVENT
 UID:eaae531c87@boston-events
 DTSTAMP:20270107T000000Z
 DTSTART;TZID=America/New_York:20270107T150000
-DTEND;TZID=America/New_York:20270107T170000
+DTEND;TZID=America/New_York:20270107T160000
 SUMMARY:Hands-On: Fresh Egg Pasta Shapes
-LOCATION:Eataly Boston\, Back Bay\, Boston\, MA
-URL:https://do617.com/events/2027/1/7/hands-on-fresh-egg-pasta-shapes-ticke
- ts
-DESCRIPTION:https://do617.com/events/2027/1/7/hands-on-fresh-egg-pasta-shap
- es-tickets
+LOCATION:Eataly Boston\, 800 Boylston Street\, Boston\, MA
+URL:https://www.eventbrite.com/e/hands-on-fresh-egg-pasta-shapes-tickets-20
+ 02098167514
+DESCRIPTION:It’s time to get your hands messy! In our hands-on format\, o
+ ur Scuola Chef will guide you through how to prepare and shape Fresh Egg P
+ asta.\n\nhttps://www.eventbrite.com/e/hands-on-fresh-egg-pasta-shapes-tick
+ ets-2002098167514
 END:VEVENT
 END:VCALENDAR

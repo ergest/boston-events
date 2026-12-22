@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b3fefbeb3e@boston-events
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270113
+SUMMARY:Boston Symphony Orchestra - Andris Nelsons conducts Tchaikovsky Sym
+ phonies Nos. 1 & 6
+LOCATION:Boston Symphony Hall\, 301 Massachusetts Avenue\, Boston\, MA 0211
+ 5\, US\, Boston\, MA
+URL:https://allevents.in/boston/boston-symphony-orchestra-andris-nelsons-co
+ nducts-tchaikovsky-symphonies-nos-1-and-6/3200030005134445
+DESCRIPTION:https://allevents.in/boston/boston-symphony-orchestra-andris-ne
+ lsons-conducts-tchaikovsky-symphonies-nos-1-and-6/3200030005134445
+END:VEVENT
+END:VCALENDAR

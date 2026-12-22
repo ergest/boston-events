@@ -3,31 +3,20 @@ VERSION:2.0
 PRODID:-//boston-events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-BEGIN:VTIMEZONE
-TZID:America/New_York
-BEGIN:DAYLIGHT
-TZOFFSETFROM:-0500
-TZOFFSETTO:-0400
-TZNAME:EDT
-DTSTART:19700308T020000
-RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:-0400
-TZOFFSETTO:-0500
-TZNAME:EST
-DTSTART:19701101T020000
-RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
-END:STANDARD
-END:VTIMEZONE
 BEGIN:VEVENT
 UID:83f4a73896@boston-events
 DTSTAMP:20261222T000000Z
-DTSTART;TZID=America/New_York:20261222T193000
-DTEND;TZID=America/New_York:20261222T213000
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
 SUMMARY:Oh\, Mary!
-LOCATION:Emerson Colonial Theatre\, Downtown\, Boston\, MA
-URL:https://do617.com/events/2026/12/22/oh-mary-tickets
-DESCRIPTION:https://do617.com/events/2026/12/22/oh-mary-tickets
+LOCATION:106 Boylston Street\, Boston\, MA\, United States\, Massachusetts 
+ 02116\, 106 Boylston St\, Boston\, MA 02116-4606\, United States\, Boston\
+ , MA
+URL:https://allevents.in/boston/oh-mary/200031346819134
+DESCRIPTION:Oh\, Mary! is a dark comedy about a miserable\, suffocated Mary
+  Todd Lincoln in the weeks leading up to Abraham Lincoln’s assassination
+ . Unrequited yearning\, alcoholism\, and suppressed desires abound in this
+  80-minute one-act play that finally examines the\n\nhttps://allevents.in/
+ boston/oh-mary/200031346819134
 END:VEVENT
 END:VCALENDAR

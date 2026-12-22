@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:51b7eca75e@boston-events
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Designing Access: A Half-Day Mobility Workshop for Architects
+LOCATION:TBA\, Cambridge\, MA
+URL:https://calendar.mit.edu/event/designing-access-a-half-day-mobility-wor
+ kshop-for-architects
+DESCRIPTION:Architects shape how people move through the built environment\
+ , yet designers rarely test those experiences themselves.  In this hands-o
+ n workshop\, students navigate the built environment in groups using wheel
+ chairs\, walkers\, and crutches\, then reconvene to examine what their bod
+ ies revealed about inclusive space design.  While recognizing the limitati
+ ons of a temporary exercise\, the session close\n\nhttps://calendar.mit.ed
+ u/event/designing-access-a-half-day-mobility-workshop-for-architects
+END:VEVENT
+END:VCALENDAR

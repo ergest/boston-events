@@ -24,14 +24,11 @@ BEGIN:VEVENT
 UID:62279e1870@boston-events
 DTSTAMP:20261229T000000Z
 DTSTART;TZID=America/New_York:20261229T150000
-DTEND;TZID=America/New_York:20261229T160000
+DTEND;TZID=America/New_York:20261229T170000
 SUMMARY:Hands-On: Pizza al Padellino
-LOCATION:Eataly Boston\, 800 Boylston Street\, Boston\, MA
-URL:https://www.eventbrite.com/e/hands-on-pizza-al-padellino-tickets-200239
- 0542014
-DESCRIPTION:It’s time to get your hands messy! In our hands-on format\, o
- ur Scuola Chef will guide you through how to prepare Pizza al Padellino.\n
- \nhttps://www.eventbrite.com/e/hands-on-pizza-al-padellino-tickets-2002390
- 542014
+LOCATION:Eataly Boston\, Back Bay\, Boston\, MA
+URL:https://do617.com/events/2026/12/29/hands-on-pizza-al-padellino-tickets
+DESCRIPTION:https://do617.com/events/2026/12/29/hands-on-pizza-al-padellino
+ -tickets
 END:VEVENT
 END:VCALENDAR

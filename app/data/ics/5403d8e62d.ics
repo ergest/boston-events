@@ -24,7 +24,7 @@ BEGIN:VEVENT
 UID:5403d8e62d@boston-events
 DTSTAMP:20261227T000000Z
 DTSTART;TZID=America/New_York:20261227T130000
-DTEND;TZID=America/New_York:20261227T150000
+DTEND;TZID=America/New_York:20261227T160000
 SUMMARY:Patriots Watch Party
 LOCATION:Boston Public Market\, Boston\, MA
 URL:https://bostonpublicmarket.org/bpm-events/patriots-watch-party-2/2026-1

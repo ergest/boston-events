@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2658570f8b@boston-events
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20261228T163000
+DTEND;TZID=America/New_York:20261228T193000
+SUMMARY:4th Annual Kwanzaa Celebration
+LOCATION:Roxbury Branch of the Boston Public Library\, 149 Dudley Street\, 
+ Boston\, MA
+URL:https://www.eventbrite.com/e/4th-annual-kwanzaa-celebration-tickets-200
+ 5932314551
+DESCRIPTION:Celebrate Kwanzaa with community\, culture\, food\, and fun at 
+ our 4th annual in-person gathering!\n\nhttps://www.eventbrite.com/e/4th-an
+ nual-kwanzaa-celebration-tickets-2005932314551
+END:VEVENT
+END:VCALENDAR

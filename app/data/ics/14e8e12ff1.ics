@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:14e8e12ff1@boston-events
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Hold Onto Your Butts
+LOCATION:The Wilbur\, Boston\, MA
+URL:https://thewilbur.com/event/hold-onto-your-butts/
+DESCRIPTION:https://thewilbur.com/event/hold-onto-your-butts/
+END:VEVENT
+END:VCALENDAR

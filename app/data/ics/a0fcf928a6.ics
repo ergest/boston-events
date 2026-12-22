@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a0fcf928a6@boston-events
+DTSTAMP:20270114T000000Z
+DTSTART;TZID=America/New_York:20270114T200000
+DTEND;TZID=America/New_York:20270114T230000
+SUMMARY:Saborcito @ El Barco - Salsa/Bachata Night
+LOCATION:El Barco | Tacos x Tequilas\, 50 Dalton Street\, Boston\, MA
+URL:https://www.eventbrite.com/e/saborcito-el-barco-salsabachata-night-tick
+ ets-2003987147504
+DESCRIPTION:Get ready to spice up your dance moves with Salsa y Control at 
+ our Sabor Latino Pop Up Salsa Night! BeginnerLesson & SocialDancing includ
+ ed\n\nhttps://www.eventbrite.com/e/saborcito-el-barco-salsabachata-night-t
+ ickets-2003987147504
+END:VEVENT
+END:VCALENDAR

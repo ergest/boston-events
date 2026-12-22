@@ -26,8 +26,9 @@ DTSTAMP:20270107T000000Z
 DTSTART;TZID=America/New_York:20270107T200000
 DTEND;TZID=America/New_York:20270107T223000
 SUMMARY:Dead To The Core
-LOCATION:Lizard Lounge\, Greater Boston\, Cambridge\, MA
-URL:https://do617.com/events/2027/1/7/dead-to-the-core-tickets
-DESCRIPTION:https://do617.com/events/2027/1/7/dead-to-the-core-tickets
+LOCATION:Lizard Lounge\, 1667 Massachusetts Avenue\, Cambridge\, MA
+URL:https://www.eventbrite.com/e/dead-to-the-core-tickets-2006086054391
+DESCRIPTION:Dead To The Core Live at the Lizard Lounge January 7th\n\nhttps
+ ://www.eventbrite.com/e/dead-to-the-core-tickets-2006086054391
 END:VEVENT
 END:VCALENDAR

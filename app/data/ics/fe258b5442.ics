@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fe258b5442@boston-events
+DTSTAMP:20270105T000000Z
+DTSTART;TZID=America/New_York:20270105T180000
+DTEND;TZID=America/New_York:20270105T210000
+SUMMARY:Blood on the Clocktower @Portico Brewing
+LOCATION:Portico Brewing\, 101 South St\, Somerville\, MA 02143\, USA
+URL:https://luma.com/2qpd8k4n
+DESCRIPTION:Get up-to-date information at: https://luma.com/2qpd8k4n\n\nAdd
+ ress:\nPortico Brewing\nSomerville\, MA\nUnited States\n\nWe've filled up 
+ this session!\nBut you should still join the waitlist in case a spot opens
+  up. Please also follow Somerville Clocktower on Luma and Instagram to be 
+ the first to know when we schedule our next sessions.\n\nLooking to meet n
+ ew people? Make friends? Find out how convincingly a\n\nhttps://luma.com/2
+ qpd8k4n
+END:VEVENT
+END:VCALENDAR

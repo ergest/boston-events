@@ -1,2 +1,2 @@
 status: thin
-JSON-LD listing has no events in the window; first listed date is 2027-01-29
+Calendar lists nothing between 2026-12-21 and 2027-01-20; earliest event is Queen of Spades on 2027-01-29

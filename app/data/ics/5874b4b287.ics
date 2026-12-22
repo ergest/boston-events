@@ -26,7 +26,7 @@ DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270101T203000
 DTEND;TZID=America/New_York:20270101T233000
 SUMMARY:Red Line
-LOCATION:Pinehurst Tavern\, Greater Boston
+LOCATION:Pinehurst Tavern\, Boston\, MA
 URL:https://do617.com/events/2027/1/1/red-line-tickets
 DESCRIPTION:https://do617.com/events/2027/1/1/red-line-tickets
 END:VEVENT

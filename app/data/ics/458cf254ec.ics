@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:458cf254ec@boston-events
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261228
+SUMMARY:The Great Christmas Quest — GeoRace at Christopher Columbus Water
+ front Park
+LOCATION:Christopher Columbus Waterfront Park\, Christopher Columbus Waterf
+ ront Park\, Boston\, MA\, Boston\, MA
+URL:https://allevents.in/boston/the-great-christmas-quest-georace-at-christ
+ opher-columbus-waterfront-park-tickets/80001651694914
+DESCRIPTION:Join The Great Christmas Quest\, a GPS-powered GeoRace outdoor 
+ challenge at Christopher Columbus Waterfront Park in Boston\, Massachusett
+ s. The race opens Thursday\, December 24 at 10:00 AM local time. Reach the
+  checkpoints and answer the same featured qu\n\nhttps://allevents.in/bosto
+ n/the-great-christmas-quest-georace-at-christopher-columbus-waterfront-par
+ k-tickets/80001651694914
+END:VEVENT
+END:VCALENDAR

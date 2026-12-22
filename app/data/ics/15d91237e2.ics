@@ -26,7 +26,7 @@ DTSTAMP:20270108T000000Z
 DTSTART;TZID=America/New_York:20270108T203000
 DTEND;TZID=America/New_York:20270108T233000
 SUMMARY:Finding Dimes
-LOCATION:Pinehurst Tavern\, Greater Boston
+LOCATION:Pinehurst Tavern\, Boston\, MA
 URL:https://do617.com/events/2027/1/8/finding-dimes-tickets
 DESCRIPTION:https://do617.com/events/2027/1/8/finding-dimes-tickets
 END:VEVENT

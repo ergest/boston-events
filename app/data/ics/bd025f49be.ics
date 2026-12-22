@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bd025f49be@boston-events
+DTSTAMP:20270120T000000Z
+DTSTART;TZID=America/New_York:20270120T100000
+DTEND;TZID=America/New_York:20270120T130000
+SUMMARY:Personal to Political: Creative Storytelling with Climate Data
+LOCATION:W41-4101\, Cambridge\, MA
+URL:https://calendar.mit.edu/event/personal-to-political-creative-storytell
+ ing-with-climate-data
+DESCRIPTION:This activity is an exploration of civic data that bridges pers
+ onal experiences and open public data related to climate. We will host a s
+ eries of activities that ask participants to collect\, analyze\, and build
+  data about “weathering\,” the lived experiences of climate. Participa
+ nts will practice creating affective data visualization featuring artistic
+  techniques and storytelling around the topic of\n\nhttps://calendar.mit.e
+ du/event/personal-to-political-creative-storytelling-with-climate-data
+END:VEVENT
+END:VCALENDAR

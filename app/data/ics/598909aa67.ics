@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:598909aa67@boston-events
+DTSTAMP:20270112T000000Z
+DTSTART;TZID=America/New_York:20270112T170000
+DTEND;TZID=America/New_York:20270112T183000
+SUMMARY:Step by Step: Line Dances of the Middle East
+LOCATION:TBA\, Cambridge\, MA
+URL:https://calendar.mit.edu/event/step-by-step-line-dances-of-the-middle-e
+ ast
+DESCRIPTION:Across the Middle East\, people celebrate weddings\, holidays\,
+  and homecomings by joining hands\, linking pinkies\, or locking arms and 
+ dancing together in a line. In this workshop\, we'll learn six of these li
+ ne dances\, each associated with a different community. We'll also see how
+  almost all of these dances and songs\, much like the region's food\, are 
+ shared and performed across communities: the Judeo\n\nhttps://calendar.mit
+ .edu/event/step-by-step-line-dances-of-the-middle-east
+END:VEVENT
+END:VCALENDAR

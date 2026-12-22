@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9a56893943@boston-events
+DTSTAMP:20270112T000000Z
+DTSTART;TZID=America/New_York:20270112T180000
+DTEND;TZID=America/New_York:20270112T193000
+SUMMARY:Japanese Paper Marbling (Cambridge)
+LOCATION:Craft Loft (Cambridge Store)\, 100 Cambridgeside Place\, Cambridge
+ \, MA
+URL:https://www.eventbrite.com/e/japanese-paper-marbling-cambridge-tickets-
+ 2005160328520
+DESCRIPTION:We will be creating a floating piece of art on the surface of t
+ he water and capturing the swirling\, ever morphing moments as prints.\n\n
+ https://www.eventbrite.com/e/japanese-paper-marbling-cambridge-tickets-200
+ 5160328520
+END:VEVENT
+END:VCALENDAR

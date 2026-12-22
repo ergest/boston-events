@@ -7,7 +7,7 @@ BEGIN:VEVENT
 UID:7b2836d315@boston-events
 DTSTAMP:20270110T000000Z
 DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270315
 SUMMARY:Candlelight: Tributo a Juan Luis Guerra
 LOCATION:The Cathedral Church of Saint Paul\, Boston\, MA
 URL:https://feverup.com/m/834798

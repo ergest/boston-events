@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cc349df830@boston-events
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270101T183000
+DTEND;TZID=America/New_York:20270101T210000
+SUMMARY:Live Music Fridays at Reunion BBQ — Jimi Blacksheep Live Jan 1
+LOCATION:Reunion BBQ\, 439 Tremont Street\, Boston\, MA
+URL:https://www.eventbrite.com/e/live-music-fridays-at-reunion-bbq-jimi-bla
+ cksheep-live-jan-1-tickets-2004877042203
+DESCRIPTION:Fri Jan 1\, 2027: Jimi Blacksheep live 6:30–9:00 PM at Reunio
+ n BBQ in Boston's South End.\n\nhttps://www.eventbrite.com/e/live-music-fr
+ idays-at-reunion-bbq-jimi-blacksheep-live-jan-1-tickets-2004877042203
+END:VEVENT
+END:VCALENDAR

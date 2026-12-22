@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cab54b9160@boston-events
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20270121
+SUMMARY:Where Workshop
+LOCATION:Central Library in Copley Square\, Boston\, MA
+URL:https://bpl.bibliocommons.com/v2/events/6af88d036d7b4d002c674d1c
+DESCRIPTION:https://bpl.bibliocommons.com/v2/events/6af88d036d7b4d002c674d1
+ c
+END:VEVENT
+END:VCALENDAR

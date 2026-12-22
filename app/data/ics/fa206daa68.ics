@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fa206daa68@boston-events
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Celebrations at the Christian Science Plaza for First NightⓇ Bost
+ on 2027
+LOCATION:250 Massachusetts Ave\, 250 Massachusetts Avenue\, Boston\, MA
+URL:https://allevents.in/boston/celebrations-at-the-christian-science-plaza
+ -for-first-night%E2%93%87-boston-2027/100002007178086689
+DESCRIPTION:https://allevents.in/boston/celebrations-at-the-christian-scien
+ ce-plaza-for-first-night%E2%93%87-boston-2027/100002007178086689
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9f850743e0@boston-events
+DTSTAMP:20270116T000000Z
+DTSTART;TZID=America/New_York:20270116T103000
+DTEND;TZID=America/New_York:20270116T113000
+SUMMARY:Doodle Bots
+LOCATION:Main Library\, Curious George Room\, 449 Broadway\, Cambridge\, MA
+  02138
+URL:https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar
+ /2027/01/16/doodlebots
+DESCRIPTION:Build your very first robot! Doodle bots use simple circuits\, 
+ a motor\, and a little bit of wiggle to come alive. You'll get to experime
+ nt with your doodle bot and learn the basics of how these things go. There
+  is a limited number of materials\, so please make sure to grab a ticket f
+ rom the children's floor desk on the day of. This program is intended for 
+ ages 8 - 12.\n For more information - https:/\n\nhttps://www.cambridgema.g
+ ov/Departments/cambridgepubliclibrary/calendar/2027/01/16/doodlebots
+END:VEVENT
+END:VCALENDAR

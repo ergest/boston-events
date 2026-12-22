@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:671918e0a8@boston-events
+DTSTAMP:20270111T000000Z
+DTSTART;TZID=America/New_York:20270111T140000
+DTEND;TZID=America/New_York:20270111T150000
+SUMMARY:Not for Construction: Provisos to a Drawing Set
+LOCATION:Building W41 (MET Warehouse)\, 1119\, Cambridge\, MA
+URL:https://calendar.mit.edu/event/not-for-construction-provisos-to-a-drawi
+ ng-set
+DESCRIPTION:In this workshop\, participants will collectively write\, draw\
+ , edit\, and print a set of "provisos" to a shared drawing set. Contractua
+ l clauses and graphic exhibits help prototype more accountable ways for dr
+ awings to register interpretation and expertise.\n\nOpen to all MIT studen
+ ts with a curiosity about architecture!\n\nBringing laptops recommended. F
+ lexibility with zoom/in-person days (Zoom: 1/11 &\n\nhttps://calendar.mit.
+ edu/event/not-for-construction-provisos-to-a-drawing-set
+END:VEVENT
+END:VCALENDAR

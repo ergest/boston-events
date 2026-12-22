@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9f0a722bdc@boston-events
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261231
+SUMMARY:To My Best Friend
+LOCATION:Institute of Contemporary Art\, Boston\, MA
+URL:https://www.icaboston.org/exhibitions/to-my-best-friend/
+DESCRIPTION:https://www.icaboston.org/exhibitions/to-my-best-friend/
+END:VEVENT
+END:VCALENDAR

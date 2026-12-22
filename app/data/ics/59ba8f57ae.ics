@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:59ba8f57ae@boston-events
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270101T103000
+DTEND;TZID=America/New_York:20270101T163000
+SUMMARY:New Year's Day: Amitayus Retreat
+LOCATION:Kadampa Meditation Center Boston\, 2298 Massachusetts Avenue\, Cam
+ bridge\, MA
+URL:https://www.eventbrite.com/e/new-years-day-amitayus-retreat-tickets-200
+ 6598754892
+DESCRIPTION:A retreat day to ring in the new year - Buddhist prayers for ev
+ eryone to enjoy a long life\, with good fortune and wisdom\n\nhttps://www.
+ eventbrite.com/e/new-years-day-amitayus-retreat-tickets-2006598754892
+END:VEVENT
+END:VCALENDAR

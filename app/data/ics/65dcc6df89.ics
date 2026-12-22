@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:65dcc6df89@boston-events
+DTSTAMP:20270109T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270314
+SUMMARY:Ballet of Lights: Cinderella in a Sparkling Show
+LOCATION:The Main Stage at Huntington Theatre\, Boston\, MA
+URL:https://feverup.com/m/419422
+DESCRIPTION:https://feverup.com/m/419422
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d052fa4caf@boston-events
+DTSTAMP:20270120T000000Z
+DTSTART;TZID=America/New_York:20270120T100000
+DTEND;TZID=America/New_York:20270120T140000
+SUMMARY:Brewing Science - Boston
+LOCATION:Counter Culture Coffee Boston\, 374 Somerville Avenue\, Somerville
+ \, MA
+URL:https://www.eventbrite.com/e/brewing-science-boston-registration-200449
+ 7391658
+DESCRIPTION:Are you interested in brewing coffee like a pro? Join us for Br
+ ewing Science and learn how to prepare the perfect cup\, every time!\n\nht
+ tps://www.eventbrite.com/e/brewing-science-boston-registration-20044973916
+ 58
+END:VEVENT
+END:VCALENDAR

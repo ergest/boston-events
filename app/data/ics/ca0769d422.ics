@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ca0769d422@boston-events
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Ice Rink at 401 Park in the Fenway
+LOCATION:Boston Central\, Boston\, MA
+URL:https://www.bostoncentral.com/events/boston-rink-at-401-park-fenway-ice
+ -skating/p62783.php
+DESCRIPTION:https://www.bostoncentral.com/events/boston-rink-at-401-park-fe
+ nway-ice-skating/p62783.php
+END:VEVENT
+END:VCALENDAR

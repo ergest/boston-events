@@ -24,12 +24,12 @@ BEGIN:VEVENT
 UID:2f84684f87@boston-events
 DTSTAMP:20270109T000000Z
 DTSTART;TZID=America/New_York:20270109T193000
-DTEND;TZID=America/New_York:20270109T204500
+DTEND;TZID=America/New_York:20270109T210000
 SUMMARY:Cheese and Wine 101
-LOCATION:Formaggio Kitchen\, Greater Boston\, Cambridge\, MA
-URL:https://do617.com/events/2027/1/9/classic-series-cheese-and-wine-101-75
- -tickets
-DESCRIPTION:https://do617.com/events/2027/1/9/classic-series-cheese-and-win
- e-101-75-tickets
+LOCATION:Formaggio Kitchen - Cambridge\, 358 Huron Ave\, Cambridge\, MA
+URL:https://www.eventbrite.com/e/cheese-and-wine-101-tickets-1998672555416
+DESCRIPTION:Come join us for a fun-filled evening of sipping and savoring\,
+  where we'll explore  the essentials of pairing cheese and wine!\n\nhttps:
+ //www.eventbrite.com/e/cheese-and-wine-101-tickets-1998672555416
 END:VEVENT
 END:VCALENDAR

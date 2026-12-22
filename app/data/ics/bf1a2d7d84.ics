@@ -24,11 +24,10 @@ BEGIN:VEVENT
 UID:bf1a2d7d84@boston-events
 DTSTAMP:20261226T000000Z
 DTSTART;TZID=America/New_York:20261226T110000
-DTEND;TZID=America/New_York:20261226T130000
+DTEND;TZID=America/New_York:20261226T120000
 SUMMARY:Boston Stories
-LOCATION:Museum of Fine Arts\, Boston\, MA
-URL:https://www.mfa.org/event/guided-tour/boston-stories?event=180631
-DESCRIPTION:https://www.mfa.org/event/guided-tour/boston-stories?event=1806
- 31
+LOCATION:Museum of Fine Arts Boston\, Fenway / Kenmore\, Boston\, MA
+URL:https://do617.com/events/2026/12/26/boston-stories-tickets
+DESCRIPTION:https://do617.com/events/2026/12/26/boston-stories-tickets
 END:VEVENT
 END:VCALENDAR

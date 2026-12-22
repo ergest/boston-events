@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:42260846bb@boston-events
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:MEDIA NOCHE | New Year’s Eve con Bachata Brunch Club
+LOCATION:Grace By Nia\, 60 Seaport Blvd #325\, Boston\, MA
+URL:https://allevents.in/boston/media-noche-new-years-eve-con-bachata-brunc
+ h-club/4600031196819350
+DESCRIPTION:https://allevents.in/boston/media-noche-new-years-eve-con-bacha
+ ta-brunch-club/4600031196819350
+END:VEVENT
+END:VCALENDAR

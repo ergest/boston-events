@@ -23,12 +23,12 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:5c75772245@boston-events
 DTSTAMP:20261225T000000Z
-DTSTART;TZID=America/New_York:20261225T070000
-DTEND;TZID=America/New_York:20261225T090000
-SUMMARY:Merry Christmas !!!
-LOCATION:Pinehurst Tavern\, Greater Boston
-URL:https://do617.com/events/2026/12/25/merry-christmas-tickets-rembZw5
+DTSTART;TZID=America/New_York:20261225T180000
+DTEND;TZID=America/New_York:20261225T200000
+SUMMARY:Merry Christmas
+LOCATION:Sally O'Brien's\, Greater Boston
+URL:https://do617.com/events/2026/12/25/merry-christmas-tickets-remxzXx
 DESCRIPTION:https://do617.com/events/2026/12/25/merry-christmas-tickets-rem
- bZw5
+ xzXx
 END:VEVENT
 END:VCALENDAR

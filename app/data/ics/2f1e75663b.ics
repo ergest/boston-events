@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2f1e75663b@boston-events
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/New_York:20261222T170000
+DTEND;TZID=America/New_York:20261222T230000
+SUMMARY:Students Play Free at VERSUS - Unlimited Bar + Arcade Mondays & Tue
+ sdays!
+LOCATION:VERSUS\, 42 Province Street\, Boston\, MA
+URL:https://www.eventbrite.com/e/students-play-free-at-versus-unlimited-bar
+ -arcade-mondays-tuesdays-tickets-1967732700477
+DESCRIPTION:Every Monday and Tuesday\, students play free at VERSUS Arcade 
+ • Bar • Restaurant - Boston’s go-to spot for retro gaming.\n\nhttps:
+ //www.eventbrite.com/e/students-play-free-at-versus-unlimited-bar-arcade-m
+ ondays-tuesdays-tickets-1967732700477
+END:VEVENT
+END:VCALENDAR

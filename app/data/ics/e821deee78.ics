@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e821deee78@boston-events
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:MIchael Chapman - Jingle My Bells
+LOCATION:Club Cafe\, Boston\, MA
+URL:https://bostix.org/event/michael-chapman-jingle-my-bells/
+DESCRIPTION:https://bostix.org/event/michael-chapman-jingle-my-bells/
+END:VEVENT
+END:VCALENDAR

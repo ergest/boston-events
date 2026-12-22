@@ -1,2 +1,2 @@
-status: thin
-chunks list shows and on-sale dates but no show dates; no dated in-window events could be placed
+status: broken
+Upcoming-events feed yields titles, links and blurbs only - no event dates anywhere in the fetched content, so nothing can be dated

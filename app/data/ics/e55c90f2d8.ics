@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e55c90f2d8@boston-events
+DTSTAMP:20261227T000000Z
+DTSTART;TZID=America/New_York:20261227T110000
+DTEND;TZID=America/New_York:20261227T180000
+SUMMARY:Tea Blending Experience (Cambridge)
+LOCATION:2267 Massachusetts Ave\, 2267 Massachusetts Avenue\, Cambridge\, M
+ A
+URL:https://www.eventbrite.com/e/tea-blending-experience-cambridge-tickets-
+ 2005395162916
+DESCRIPTION:Join Curio Spice Co. for a drop-in custom Tea Blending Experien
+ ce! Create your own tea mix with our beautiful teas and spices.\n\nhttps:/
+ /www.eventbrite.com/e/tea-blending-experience-cambridge-tickets-2005395162
+ 916
+END:VEVENT
+END:VCALENDAR

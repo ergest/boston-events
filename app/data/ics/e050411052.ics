@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e050411052@boston-events
+DTSTAMP:20270111T000000Z
+DTSTART;TZID=America/New_York:20270111T100000
+DTEND;TZID=America/New_York:20270111T160000
+SUMMARY:IAP: Crochet Coral Reef
+LOCATION:MIT Museum\, Cambridge\, MA
+URL:https://calendar.mit.edu/event/iap-crochet-coral-reef
+DESCRIPTION:The MIT Museum Satellite Reef— part of the worldwide Crochet 
+ Coral Reef by artists Christine Wertheim\, Margaret Wertheim\, and the Ins
+ titute for Figuring—is a communal art project entailing the creation of 
+ a “coral painting” made entirely out of crochet.\n\n \n\nIn this multi
+ -day course\, participants will work together with the artists to assemble
+  crochet pieces made by the MIT community into a new uni\n\nhttps://calend
+ ar.mit.edu/event/iap-crochet-coral-reef
+END:VEVENT
+END:VCALENDAR

@@ -24,7 +24,7 @@ BEGIN:VEVENT
 UID:d51227003b@boston-events
 DTSTAMP:20261231T000000Z
 DTSTART;TZID=America/New_York:20261231T130000
-DTEND;TZID=America/New_York:20261231T150000
+DTEND;TZID=America/New_York:20261231T153000
 SUMMARY:First Night Funk Musical Performance
 LOCATION:Boston Public Market\, Boston\, MA
 URL:https://bostonpublicmarket.org/bpm-events/first-night-funk-musical-perf

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:80c8e08a59@boston-events
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Larz Anderson (Kirrane) Ice Skating Rink
+LOCATION:Boston Central\, Brookline\, MA
+URL:https://www.bostoncentral.com/events/larz-anderson-kirrane-ice-skating-
+ rink-brookline/p58947.php
+DESCRIPTION:https://www.bostoncentral.com/events/larz-anderson-kirrane-ice-
+ skating-rink-brookline/p58947.php
+END:VEVENT
+END:VCALENDAR

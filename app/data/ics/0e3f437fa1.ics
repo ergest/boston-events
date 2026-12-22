@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0e3f437fa1@boston-events
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=America/New_York:20261224T110000
+DTEND;TZID=America/New_York:20261224T203000
+SUMMARY:Christmas Eve at Reunion BBQ Holiday Buffet & Community Table
+LOCATION:Reunion BBQ\, 439 Tremont Street\, Boston\, MA
+URL:https://www.eventbrite.com/e/christmas-eve-at-reunion-bbq-holiday-buffe
+ t-community-table-tickets-2005579652730
+DESCRIPTION:Celebrate Christmas Eve at Reunion BBQ! Enjoy a festive holiday
+  buffet with smoked BBQ favorites\, traditional sides\, and a welcoming\n\
+ nhttps://www.eventbrite.com/e/christmas-eve-at-reunion-bbq-holiday-buffet-
+ community-table-tickets-2005579652730
+END:VEVENT
+END:VCALENDAR

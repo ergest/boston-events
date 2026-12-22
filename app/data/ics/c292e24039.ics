@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c292e24039@boston-events
+DTSTAMP:20270118T000000Z
+DTSTART;TZID=America/New_York:20270118T103000
+DTEND;TZID=America/New_York:20270118T140000
+SUMMARY:Celebrate! MLK Jr. Day with Benkadi Drum and Dance
+LOCATION:John F. Kennedy Presidential Library and Museum\, Columbia Point\,
+  Boston\, MA
+URL:https://www.eventbrite.com/e/celebrate-mlk-jr-day-with-benkadi-drum-and
+ -dance-tickets-2006399330408
+DESCRIPTION:Join us in honor of Martin Luther King Jr. Day!\n\nhttps://www.
+ eventbrite.com/e/celebrate-mlk-jr-day-with-benkadi-drum-and-dance-tickets-
+ 2006399330408
+END:VEVENT
+END:VCALENDAR

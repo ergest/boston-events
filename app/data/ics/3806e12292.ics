@@ -7,7 +7,7 @@ BEGIN:VEVENT
 UID:3806e12292@boston-events
 DTSTAMP:20270107T000000Z
 DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270320
 SUMMARY:Candlelight: Vivaldi's Four Seasons & More
 LOCATION:First Church in Cambridge\, Cambridge\, MA
 URL:https://feverup.com/m/144329

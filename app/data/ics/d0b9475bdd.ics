@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d0b9475bdd@boston-events
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20261223T190000
+DTEND;TZID=America/New_York:20261223T210000
+SUMMARY:Business Mixer in Boston | Seated Speed Networking | NetworkNite
+LOCATION:BRED Boston (Kendall Square)\, 730 Main St\, Cambridge\, MA
+URL:https://www.eventbrite.com/e/business-mixer-in-boston-seated-speed-netw
+ orking-networknite-tickets-2005566350944
+DESCRIPTION:Skip the crowded bar. Take a seat in the Fenway and the room ro
+ tates to you: 16 to 25 professionals\, one-on-one.\n\nhttps://www.eventbri
+ te.com/e/business-mixer-in-boston-seated-speed-networking-networknite-tick
+ ets-2005566350944
+END:VEVENT
+END:VCALENDAR

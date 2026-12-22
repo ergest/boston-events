@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2033c06a90@boston-events
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Frostival Ferris Wheel on The Greenway
+LOCATION:Boston Central\, Boston\, MA
+URL:https://www.bostoncentral.com/events/seasonalfun/p91102.php
+DESCRIPTION:https://www.bostoncentral.com/events/seasonalfun/p91102.php
+END:VEVENT
+END:VCALENDAR

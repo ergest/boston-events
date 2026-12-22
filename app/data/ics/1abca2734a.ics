@@ -23,11 +23,11 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:1abca2734a@boston-events
 DTSTAMP:20270104T000000Z
-DTSTART;TZID=America/New_York:20270104T170000
-DTEND;TZID=America/New_York:20270104T190000
+DTSTART;TZID=America/New_York:20270104T200000
+DTEND;TZID=America/New_York:20270104T220000
 SUMMARY:I Play Rocky
-LOCATION:The Cabot\, Greater Boston\, Somerville\, MA
-URL:https://do617.com/events/2027/1/4/i-play-rocky-tickets
-DESCRIPTION:https://do617.com/events/2027/1/4/i-play-rocky-tickets
+LOCATION:The Cabot\, Somerville\, MA
+URL:https://do617.com/events/2027/1/4/i-play-rocky-tickets-5ljbkxy
+DESCRIPTION:https://do617.com/events/2027/1/4/i-play-rocky-tickets-5ljbkxy
 END:VEVENT
 END:VCALENDAR

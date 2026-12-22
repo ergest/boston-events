@@ -24,7 +24,7 @@ BEGIN:VEVENT
 UID:4240efaa87@boston-events
 DTSTAMP:20261221T000000Z
 DTSTART;TZID=America/New_York:20261221T170000
-DTEND;TZID=America/New_York:20261221T190000
+DTEND;TZID=America/New_York:20261221T210000
 SUMMARY:Winter Solstice Night at Marzae Cellar + Provisions
 LOCATION:Boston Public Market\, Boston\, MA
 URL:https://bostonpublicmarket.org/bpm-events/winter-solstice-night-at-marz

@@ -3,17 +3,34 @@ VERSION:2.0
 PRODID:-//boston-events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
 UID:0fd0156960@boston-events
 DTSTAMP:20261226T000000Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
+DTSTART;TZID=America/New_York:20261226T193000
+DTEND;TZID=America/New_York:20261226T210000
 SUMMARY:Hideout Comedy Presents: Best of Boston Standup!!
 LOCATION:The White Bull Tavern Comedy Club Boston\, 1 Union Street\, Boston
  \, MA
-URL:https://allevents.in/boston/hideout-comedy-presents-best-of-boston-stan
- dup/100001982992937256
-DESCRIPTION:https://allevents.in/boston/hideout-comedy-presents-best-of-bos
- ton-standup/100001982992937256
+URL:https://www.eventbrite.com/e/hideout-comedy-presents-best-of-boston-sta
+ ndup-tickets-2004737372447
+DESCRIPTION:Food\, drinks\, tons of laughs!\n\nhttps://www.eventbrite.com/e
+ /hideout-comedy-presents-best-of-boston-standup-tickets-2004737372447
 END:VEVENT
 END:VCALENDAR

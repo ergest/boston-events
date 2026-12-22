@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d3bc41c7a0@boston-events
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261221T090000
+DTEND;TZID=America/New_York:20261221T170000
+SUMMARY:Ordovician Oceans: Fossil Ancestors from the Deep
+LOCATION:Harvard Museum of Natural History\, 26 Oxford Street\, Cambridge\,
+  MA\, 02138\, United States
+URL:https://cambridgeusa.org/event/ordovician-oceans-fossil-ancestors-from-
+ the-deep-2/2026-12-21/
+DESCRIPTION:Around 480 million years ago\, long before dinosaurs walked the
+  Earth\, a rapid burst of biodiversity occurred\, leading to the first app
+ earance of many marine ecosystems and species. High sea levels\, warm wate
+ rs\, and a proliferation of plankton created ideal conditions for what sci
+ entists call the Great Ordovician Biodiversification Event (GOBE). For the
+  first time\, the museum is sharing an extensiv\n\nhttps://cambridgeusa.or
+ g/event/ordovician-oceans-fossil-ancestors-from-the-deep-2/2026-12-21/
+END:VEVENT
+END:VCALENDAR

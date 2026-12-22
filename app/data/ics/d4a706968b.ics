@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d4a706968b@boston-events
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:50 Years of First Night Exhibition at Boston...
+LOCATION:Boston Central\, Boston\, MA
+URL:https://www.bostoncentral.com/events/exhibit/p91065.php
+DESCRIPTION:https://www.bostoncentral.com/events/exhibit/p91065.php
+END:VEVENT
+END:VCALENDAR
