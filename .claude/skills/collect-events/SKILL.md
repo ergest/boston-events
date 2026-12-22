@@ -134,8 +134,10 @@ sources failed or the event count fell below 70% of the last run), copies the re
 
 ## 8. Commit
 
-Commit `app/data/`, `data/venues.json` and `data/triage.json` with the message
-`Update events <window start>–<window end>` and push. In a cloud session, push to the session's
-branch and open a pull request into `main`. Report in at most five lines: total events, sources
+The repository ruleset declines direct pushes to `main`, so always go through a pull request:
+commit `app/data/`, `data/venues.json` and `data/triage.json` with the message
+`Update events <window start>–<window end>` on a fresh branch (e.g. `update-events-<window start>`),
+push the branch, open the PR with `gh pr create --base main`, then squash-merge it
+(`gh pr merge <n> --squash`), check out `main` and pull. Report in at most five lines: total events, sources
 parsed by script vs. by Claude, events added from gaps, duplicates merged, broken sources
 and gate warnings.
