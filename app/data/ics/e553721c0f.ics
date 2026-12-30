@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e553721c0f@boston-events
+DTSTAMP:20270125T000000Z
+DTSTART;TZID=America/New_York:20270125T140000
+DTEND;TZID=America/New_York:20270125T170000
+SUMMARY:IAP: Design a Museum Activity Cart
+LOCATION:MIT Museum\, Learning Lab\, Cambridge\, MA
+URL:https://calendar.mit.edu/event/iap-design-a-museum-activity-cart
+DESCRIPTION:Researching something cool? Building a new project? Love to tal
+ k about your work? The MIT Museum invites students to develop an experienc
+ e for our gallery cart program that showcases your work.\n \n\nLearn about
+  science communication\, gamification\, accessibility and more from expert
+ s at the Museum\, and see examples of successful carts run by your peers. 
+ Then\, with access to the Museum’s materials and\n\nhttps://calendar.mit
+ .edu/event/iap-design-a-museum-activity-cart
+END:VEVENT
+END:VCALENDAR

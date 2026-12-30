@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8f224e497f@boston-events
+DTSTAMP:20270123T000000Z
+DTSTART;TZID=America/New_York:20270123T190000
+DTEND;TZID=America/New_York:20270123T210000
+SUMMARY:Board Game Speed Dating - High Street Place - Downtown Boston- (Age
+ s 25-39)
+LOCATION:High Street Place Food Hall\, 100 High Street\, Boston\, MA
+URL:https://www.eventbrite.com/e/board-game-speed-dating-high-street-place-
+ downtown-boston-ages-25-39-tickets-2005175833897
+DESCRIPTION:Finding someone can be painful. But board games are always awes
+ ome. So what if you combined board games and searching for a partner?\n\nh
+ ttps://www.eventbrite.com/e/board-game-speed-dating-high-street-place-down
+ town-boston-ages-25-39-tickets-2005175833897
+END:VEVENT
+END:VCALENDAR

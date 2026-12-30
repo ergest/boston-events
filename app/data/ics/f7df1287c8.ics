@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f7df1287c8@boston-events
+DTSTAMP:20270123T000000Z
+DTSTART;TZID=America/New_York:20270123T100000
+DTEND;TZID=America/New_York:20270123T130000
+SUMMARY:Boston Body Pilates Turns 9! | Birthday Celebration at Big Night Li
+ ve
+LOCATION:Big Night Live\, 110 Causeway Street\, Boston\, MA
+URL:https://www.eventbrite.com/e/boston-body-pilates-turns-9-birthday-celeb
+ ration-at-big-night-live-tickets-2002437328955
+DESCRIPTION:Join us for a 50 minute Pilates class followed by celebration o
+ f Waterfronts 9th birthday!\n\nhttps://www.eventbrite.com/e/boston-body-pi
+ lates-turns-9-birthday-celebration-at-big-night-live-tickets-2002437328955
+END:VEVENT
+END:VCALENDAR

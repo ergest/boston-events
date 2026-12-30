@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:14d28c76c3@boston-events
+DTSTAMP:20270115T000000Z
+DTSTART;TZID=America/New_York:20270115T200000
+DTEND;TZID=America/New_York:20270115T220000
+SUMMARY:Balla Kouyaté & Matchume Zango BALA-BILA at The Platform
+LOCATION:Tempo Stage at The Platform\, 315 Kendall Street\, MA\, 02142\, Un
+ ited States\, Cambridge\, MA
+URL:https://cambridgeusa.org/event/balla-kouyate-matchume-zango-bala-bila-a
+ t-the-platform-2/
+DESCRIPTION:Master musicians Balla Kouyaté of Mali and Matchume Zango of M
+ ozambique unite in BALA-BILA\, bringing West and East African musical real
+ ms into vibrant conversation. Blending timbila\, mbira\, xitende\, balafon
+ \, calabash\, bass guitar\, sampling\, live loops\, and vocals\, the duo c
+ reates an infectious groove that moves effortlessly between Zango’s spir
+ itual\, atmospheric soundscapes and Kouyaté’s dazzling \n\nhttps://camb
+ ridgeusa.org/event/balla-kouyate-matchume-zango-bala-bila-at-the-platform-
+ 2/
+END:VEVENT
+END:VCALENDAR

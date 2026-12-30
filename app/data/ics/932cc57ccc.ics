@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:932cc57ccc@boston-events
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Puppet Showplace Theater Presents: “Party Animals” & Make-Your-
+ Own-Puppet S
+LOCATION:Boston Public Library\, 700 Boylston Street\, Boston\, MA
+URL:https://allevents.in/boston/puppet-showplace-theater-presents-party-ani
+ mals-and-make-your-own-puppet-s/100002008063744716
+DESCRIPTION:https://allevents.in/boston/puppet-showplace-theater-presents-p
+ arty-animals-and-make-your-own-puppet-s/100002008063744716
+END:VEVENT
+END:VCALENDAR

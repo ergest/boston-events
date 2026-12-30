@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e3205592e9@boston-events
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270124
+SUMMARY:Andrew Schneider: NOWISWHENWEARE (the stars)
+LOCATION:Institute of Contemporary Art\, Boston\, MA
+URL:https://www.icaboston.org/events/andrew-schneider-nowiswhenweare-the-st
+ ars/
+DESCRIPTION:https://www.icaboston.org/events/andrew-schneider-nowiswhenwear
+ e-the-stars/
+END:VEVENT
+END:VCALENDAR

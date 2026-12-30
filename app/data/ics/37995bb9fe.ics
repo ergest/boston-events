@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:37995bb9fe@boston-events
+DTSTAMP:20270122T000000Z
+DTSTART;TZID=America/New_York:20270122T193000
+DTEND;TZID=America/New_York:20270122T220000
+SUMMARY:Sounds of the City: Culture Night
+LOCATION:Warehouse XI - Boston Event Space\, Sanborn Court\, Somerville\, M
+ A\, USA\, 11 Sanborn Court\, Somerville\, MA
+URL:https://www.eventbrite.com/e/sounds-of-the-city-culture-night-tickets-2
+ 007023101123
+DESCRIPTION:Culture Night is an invitation into the creative world of Bosto
+ n's musicians\, artists\, and cultural movers.\n\nhttps://www.eventbrite.c
+ om/e/sounds-of-the-city-culture-night-tickets-2007023101123
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7f8a95cc18@boston-events
+DTSTAMP:20270112T000000Z
+DTSTART;TZID=America/New_York:20270112T190000
+DTEND;TZID=America/New_York:20270112T210000
+SUMMARY:Central Square Cambridge Night Food & Street Art Tour
+LOCATION:Market Central\, 425 Massachusetts Avenue\, Cambridge\, MA
+URL:https://www.eventbrite.com/e/central-square-cambridge-night-food-street
+ -art-tour-tickets-2007872678231
+DESCRIPTION:Enjoy a delicious evening exploring Cambridge's vibrant Central
+  Square\, local restaurants\, colorful street art and hidden gems.\n\nhttp
+ s://www.eventbrite.com/e/central-square-cambridge-night-food-street-art-to
+ ur-tickets-2007872678231
+END:VEVENT
+END:VCALENDAR

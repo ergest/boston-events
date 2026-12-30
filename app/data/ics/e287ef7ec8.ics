@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e287ef7ec8@boston-events
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Murder Mystery Scavenger Hunt
+LOCATION:Boston\, Boston\, MA
+URL:https://www.bostoncentral.com/events/tour/p91187.php
+DESCRIPTION:https://www.bostoncentral.com/events/tour/p91187.php
+END:VEVENT
+END:VCALENDAR

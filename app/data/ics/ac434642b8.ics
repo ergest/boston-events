@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ac434642b8@boston-events
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:24th Annual Boston Celtic Music Festival
+LOCATION:Club Passim\, 47 Palmer Street\, MA\, 02138\, Cambridge
+URL:https://cambridgeusa.org/event/24th-annual-boston-celtic-music-festival
+ /
+DESCRIPTION:The 24th annual Boston Celtic Music Festival presented by Passi
+ m\, known as BCMFest\, returns to Club Passim January 14-17\, 2027. Presen
+ ted by Passim\, a Cambridge-based non-profit that supports a vibrant music
+  community through Club Passim\, the Passim School of Music\, artist grant
+ s and outreach initiatives. \nThe 2027 festival will showcase Greater Bost
+ on’s deep tradition of music\, song and dance fro\n\nhttps://cambridgeus
+ a.org/event/24th-annual-boston-celtic-music-festival/
+END:VEVENT
+END:VCALENDAR

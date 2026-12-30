@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:00d1037806@boston-events
+DTSTAMP:20270108T000000Z
+DTSTART;TZID=America/New_York:20270108T220000
+DTEND;TZID=America/New_York:20270108T235900
+SUMMARY:Silent Head  Phone  Glow Party - Friday Night Lime
+LOCATION:Unity Sports & Cultural Club\, 10 Dunbar Avenue\, Boston\, MA
+URL:https://www.eventbrite.com/e/silent-head-phone-glow-party-friday-night-
+ lime-tickets-2004397926154
+DESCRIPTION:The third Annual  Silent Head Phone edition of FNL\n\nPick betw
+ een 3 channels Hip Hop and RNB / Soca and Afro Beats / Reggae and Dancehal
+ l\n\nhttps://www.eventbrite.com/e/silent-head-phone-glow-party-friday-nigh
+ t-lime-tickets-2004397926154
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0c482e5bc4@boston-events
+DTSTAMP:20270103T000000Z
+DTSTART;TZID=America/New_York:20270103T120000
+DTEND;TZID=America/New_York:20270103T150000
+SUMMARY:Friendly Beans v144
+LOCATION:1 Broadway\, Cambridge\, MA 02142\, USA
+URL:https://luma.com/90vrjwze
+DESCRIPTION:Get up-to-date information at: https://luma.com/90vrjwze\n\nAdd
+ ress:\n1 Broadway\nCambridge\, MA\nUnited States\n\nWelcome to Friendly Be
+ ans!\nWhat's this?\nA super warm group of folks working on things we don't
+  normally have time for!\nThe project you work on can be anything! ex. cod
+ ing an app\, knitting\, making beats\, painting shoes - as long as it's so
+ mething you're not obligated to do (i.e\, no school work\n\nhttps://luma.c
+ om/90vrjwze
+END:VEVENT
+END:VCALENDAR

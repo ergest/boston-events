@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c173e70698@boston-events
+DTSTAMP:20270127T000000Z
+DTSTART;TZID=America/New_York:20270127T121500
+DTEND;TZID=America/New_York:20270127T130000
+SUMMARY:Midday Music & Soup: Angel Subero
+LOCATION:Building E38 (MIT Welcome Center)\, Cambridge\, MA
+URL:https://calendar.mit.edu/event/midday-music-soup-angel-subero
+DESCRIPTION:Free and open to all! Registration is recommended. Please note 
+ that capacity is limited\; space is available on a first come\, first serv
+ ed basis regardless of registration.\n\nVenezuelan trombone virtuoso and b
+ andleader Angel Subero has shared the stage with Aretha Franklin\, Slide H
+ ampton\, Jim McNeely\, Claudio Roditi\, Danilo Pérez and Chris Botti. Wit
+ h Latin Logic\, he mixes old-school salsa\, Latin ja\n\nhttps://calendar.m
+ it.edu/event/midday-music-soup-angel-subero
+END:VEVENT
+END:VCALENDAR

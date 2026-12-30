@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8295025198@boston-events
+DTSTAMP:20270115T000000Z
+DTSTART;TZID=America/New_York:20270115T180000
+DTEND;TZID=America/New_York:20270115T230000
+SUMMARY:Static Brian / Stringhead / Blandest / Summers In Autumn / Antoinet
+ te LIVE!
+LOCATION:Warehouse XI - Boston Event Space\, 11 Sanborn Court\, Somerville\
+ , MA
+URL:https://www.eventbrite.com/e/static-brian-stringhead-blandest-summers-i
+ n-autumn-antoinette-live-tickets-2006811104034
+DESCRIPTION:Static Brian / Stringhead / Blandest / Summers In Autumn / Anto
+ inette LIVE! @ Warehouse XI\n\nhttps://www.eventbrite.com/e/static-brian-s
+ tringhead-blandest-summers-in-autumn-antoinette-live-tickets-2006811104034
+END:VEVENT
+END:VCALENDAR

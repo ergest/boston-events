@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d122ab51c2@boston-events
+DTSTAMP:20270109T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270411
+SUMMARY:Boston Symphony Orchestra: Andris Nelsons - Tchaikovsky's The Queen
+  of Spades at Boston Symphony Hal
+LOCATION:Symphony Hall Boston\, 315 Massachusetts Ave\, Boston\, MA 02115-2
+ 202\, United States\, Boston\, MA
+URL:https://allevents.in/boston/boston-symphony-orchestra-andris-nelsons-tc
+ haikovskys-the-queen-of-spades-at-boston-symphony-hal/200030988983228
+DESCRIPTION:https://allevents.in/boston/boston-symphony-orchestra-andris-ne
+ lsons-tchaikovskys-the-queen-of-spades-at-boston-symphony-hal/200030988983
+ 228
+END:VEVENT
+END:VCALENDAR

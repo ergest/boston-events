@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f88a03c764@boston-events
+DTSTAMP:20270103T000000Z
+DTSTART;TZID=America/New_York:20270103T150000
+DTEND;TZID=America/New_York:20270103T180000
+SUMMARY:PDC World Darts Championship Final Live Watch Party at Medford Brew
+ ing Company
+LOCATION:Medford Brewing Company\, 30 Harvard Ave\, Medford\, MA
+URL:https://www.eventbrite.com/e/pdc-world-darts-championship-final-live-wa
+ tch-party-at-medford-brewing-company-tickets-2008146757008
+DESCRIPTION:PDC World Darts Championship Final — Live Watch Party Sunday\
+ , January 3\, 2027\, 3–6pm at Medford Brewing Company\, live from Alexan
+ dra Palace\, London\, on the taproom screens. Sunday Run sets off at 11am\
+ , the taproom opens at noon\, then the final at 3pm. At Medford Brewing Co
+ mpany\, 30 Harvard Ave\, Medford\, MA.\n\nhttps://www.eventbrite.com/e/pdc
+ -world-darts-championship-final-live-watch-party-at-medford-brewing-compan
+ y-tickets-2008146757008
+END:VEVENT
+END:VCALENDAR

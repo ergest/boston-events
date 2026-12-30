@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:22ac88df2c@boston-events
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Pottery Wheel Class - One Time
+LOCATION:Boston\, Boston\, MA
+URL:https://www.bostoncentral.com/events/art/p86310.php
+DESCRIPTION:https://www.bostoncentral.com/events/art/p86310.php
+END:VEVENT
+END:VCALENDAR

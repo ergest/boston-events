@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:40c372bf4e@boston-events
+DTSTAMP:20270128T000000Z
+DTSTART;TZID=America/New_York:20270128T100000
+DTEND;TZID=America/New_York:20270128T120000
+SUMMARY:So You Want to be an Astronaut: Lessons from Human Spaceflight  (no
+ n-credit)
+LOCATION:Building 45 (MIT Stephen A. Schwarzman College of Computing)\, 230
+ \, Cambridge\, MA
+URL:https://calendar.mit.edu/event/so-you-want-to-be-an-astronaut-lessons-f
+ rom-human-spaceflight-non-credit
+DESCRIPTION:Instructor:  Prof. E. Michael Fincke\, AeroAstro\, Former NASA 
+ Astronaut\n\n4 space missions * 9 spacewalks * 549 days in space\n\nhttps:
+ //calendar.mit.edu/event/so-you-want-to-be-an-astronaut-lessons-from-human
+ -spaceflight-non-credit
+END:VEVENT
+END:VCALENDAR

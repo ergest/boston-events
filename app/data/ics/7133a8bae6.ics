@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7133a8bae6@boston-events
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Art Play! at the Museum of Fine Arts
+LOCATION:Museum of Fine Arts\, Boston\, MA
+URL:https://www.bostoncentral.com/events/art/p91137.php
+DESCRIPTION:https://www.bostoncentral.com/events/art/p91137.php
+END:VEVENT
+END:VCALENDAR

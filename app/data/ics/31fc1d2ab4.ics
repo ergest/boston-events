@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:31fc1d2ab4@boston-events
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:CeleBETTY Sightings
+LOCATION:Boston\, Boston\, MA
+URL:https://www.bostoncentral.com/events/seasonalfun/p85694.php
+DESCRIPTION:https://www.bostoncentral.com/events/seasonalfun/p85694.php
+END:VEVENT
+END:VCALENDAR

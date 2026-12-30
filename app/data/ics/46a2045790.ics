@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:46a2045790@boston-events
+DTSTAMP:20270124T000000Z
+DTSTART;TZID=America/New_York:20270124T090000
+DTEND;TZID=America/New_York:20270124T110000
+SUMMARY:The Model Bootcamp: Walk. Pose. Own the Frame.
+LOCATION:Bobbles & Lace\, 439 Assembly Row\, Somerville\, MA
+URL:https://www.eventbrite.com/e/the-model-bootcamp-walk-pose-own-the-frame
+ -tickets-2007911446187
+DESCRIPTION:An immersive modeling experience featuring runway coaching\, po
+ sing instruction\, professional styling\, and photoshoot. Limited to 30 mo
+ dels.\n\nhttps://www.eventbrite.com/e/the-model-bootcamp-walk-pose-own-the
+ -frame-tickets-2007911446187
+END:VEVENT
+END:VCALENDAR

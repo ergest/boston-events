@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e5caa1cf13@boston-events
+DTSTAMP:20270109T000000Z
+DTSTART;TZID=America/New_York:20270109T150000
+DTEND;TZID=America/New_York:20270109T170000
+SUMMARY:Boston Singles Event: Speed Dating (Ages 30-45) at Coffee Shop
+LOCATION:Jaho Coffee Roaster & Wine Bar\, 116 Huntington Avenue\, Boston\, 
+ MA
+URL:https://www.eventbrite.com/e/boston-singles-event-speed-dating-ages-30-
+ 45-at-coffee-shop-tickets-2006116234661
+DESCRIPTION:Single in Boston? Join us for an intimate\, Coffee Shop Speed D
+ ating 30-45 only\, designed to spark real connections. Hosted by Jigsaw Da
+ ting®\n\nhttps://www.eventbrite.com/e/boston-singles-event-speed-dating-a
+ ges-30-45-at-coffee-shop-tickets-2006116234661
+END:VEVENT
+END:VCALENDAR

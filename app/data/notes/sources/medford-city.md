@@ -1,2 +1,2 @@
 status: thin
-December month view fetched; only board meetings, hearings and City Hall closure notices fall in 2026-12-21..2027-01-20
+Calendar chunk covers December only; Dec 30-Jan 29 shows only City Hall closure notices, no public events

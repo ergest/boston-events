@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:12d3d870dc@boston-events
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:New York Knicks at Boston Celtics at TD Garden
+LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA 02114\, Boston\, MA
+URL:https://allevents.in/boston/new-york-knicks-at-boston-celtics-at-td-gar
+ den/2400027756761040
+DESCRIPTION:https://allevents.in/boston/new-york-knicks-at-boston-celtics-a
+ t-td-garden/2400027756761040
+END:VEVENT
+END:VCALENDAR

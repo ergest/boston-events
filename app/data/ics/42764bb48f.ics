@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:42764bb48f@boston-events
+DTSTAMP:20270107T000000Z
+DTSTART;TZID=America/New_York:20270107T170000
+DTEND;TZID=America/New_York:20270107T200000
+SUMMARY:Opening for The Seven Beggars: By Way of Possibility
+LOCATION:ShowUp\, 524B Harrison Ave\, Boston\, MA
+URL:https://www.eventbrite.com/e/opening-for-the-seven-beggars-by-way-of-po
+ ssibility-tickets-2007779351087
+DESCRIPTION:Join us to celebrate the opening of Jeffrey Ellse's solo show a
+ t ShowUp\n\nhttps://www.eventbrite.com/e/opening-for-the-seven-beggars-by-
+ way-of-possibility-tickets-2007779351087
+END:VEVENT
+END:VCALENDAR

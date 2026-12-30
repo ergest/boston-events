@@ -26,7 +26,7 @@ DTSTAMP:20270118T000000Z
 DTSTART;TZID=America/New_York:20270118T140000
 DTEND;TZID=America/New_York:20270118T160000
 SUMMARY:2027 Brookline MLK Day Celebration
-LOCATION:Coolidge Corner Theatre\, Brookline\, MA
+LOCATION:Brookline.News Events\, Brookline\, MA
 URL:https://coolidge.org/events/brookline-celebrates-mlk-day
 DESCRIPTION:https://coolidge.org/events/brookline-celebrates-mlk-day
 END:VEVENT

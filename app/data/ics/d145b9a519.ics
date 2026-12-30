@@ -23,8 +23,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:d145b9a519@boston-events
 DTSTAMP:20261231T000000Z
-DTSTART;TZID=America/New_York:20261231T210000
-DTEND;TZID=America/New_York:20261231T230000
+DTSTART;TZID=America/New_York:20261231T200000
+DTEND;TZID=America/New_York:20261231T220000
 SUMMARY:NYE Middlesex 2027
 LOCATION:315 Massachusetts Ave\, 315 Massachusetts Avenue\, Cambridge\, MA
 URL:https://www.eventbrite.com/e/nye-middlesex-2027-tickets-2004376407792

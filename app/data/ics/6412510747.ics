@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6412510747@boston-events
+DTSTAMP:20270128T000000Z
+DTSTART;TZID=America/New_York:20270128T150000
+DTEND;TZID=America/New_York:20270128T170000
+SUMMARY:After-School Craft: Button Making (Boudreau)
+LOCATION:Boudreau Branch\, 245 Concord Ave.\, Cambridge\, MA 02138
+URL:https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar
+ /2027/01/28/afterschoolcraftbuttonmakingboudreau
+DESCRIPTION:Stop by the Boudreau Branch in the afternoon and our button mak
+ er to create your very own buttons. Draw a beautiful picture or print out 
+ an image from the computer (once per attendee) to use.\n\nThis drop-in eve
+ nt is intended for school aged children and their families.\n For more inf
+ ormation - https://www.cambridgema.gov/Departments/cambridgepubliclibrary/
+ calendar/2027/01/28/afterschoolcraftbuttonma\n\nhttps://www.cambridgema.go
+ v/Departments/cambridgepubliclibrary/calendar/2027/01/28/afterschoolcraftb
+ uttonmakingboudreau
+END:VEVENT
+END:VCALENDAR

@@ -23,14 +23,14 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:b9abd621a5@boston-events
 DTSTAMP:20261230T000000Z
-DTSTART;TZID=America/New_York:20261230T110000
-DTEND;TZID=America/New_York:20261230T130000
+DTSTART;TZID=America/New_York:20261230T140000
+DTEND;TZID=America/New_York:20261230T160000
 SUMMARY:Random Acts of Kindness Spree in Boston
 LOCATION:Thinking Cup\, 165 Tremont Street\, Boston\, MA
 URL:https://www.eventbrite.com/e/random-acts-of-kindness-spree-in-boston-ti
- ckets-1996852228770
+ ckets-1996852229773
 DESCRIPTION:Give back\, spread kindness\, and discover hidden gems of Bosto
  n with a live interactive host.\n\nhttps://www.eventbrite.com/e/random-act
- s-of-kindness-spree-in-boston-tickets-1996852228770
+ s-of-kindness-spree-in-boston-tickets-1996852229773
 END:VEVENT
 END:VCALENDAR

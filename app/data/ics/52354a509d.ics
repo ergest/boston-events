@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:52354a509d@boston-events
+DTSTAMP:20270128T000000Z
+DTSTART;TZID=America/New_York:20270128T090000
+DTEND;TZID=America/New_York:20270128T130000
+SUMMARY:Confronting Unknowns 2027: anomalous aerospace phenomena
+LOCATION:Building E62\, E62-276\, Cambridge\, MA
+URL:https://calendar.mit.edu/event/confronting-unknowns-2027
+DESCRIPTION:Confronting Unknowns\, a non-credit independent activity conven
+ ed at MIT\, treats unidentified anomalous phenomena (UAP) as an aerospace 
+ safety question: what the reports and sensors show\, what they miss\, and 
+ how to separate ordinary explanations from what stays unexplained. Enginee
+ rs\, operators\, scientists\, policy people and communicators work through
+  real cases in small groups\, and Day 2 opens wit\n\nhttps://calendar.mit.
+ edu/event/confronting-unknowns-2027
+END:VEVENT
+END:VCALENDAR

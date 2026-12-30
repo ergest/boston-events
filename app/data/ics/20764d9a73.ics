@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20764d9a73@boston-events
+DTSTAMP:20270121T000000Z
+DTSTART;TZID=America/New_York:20270121T190000
+DTEND;TZID=America/New_York:20270121T200000
+SUMMARY:Public Television Changed My Life Forever and The MIT President Who
+  Made It Happen
+LOCATION:34-101\, 34-101\, Cambridge\, MA
+URL:https://calendar.mit.edu/event/public-television-changed-my-life-foreve
+ r-and-the-mit-president-who-made-it-happen
+DESCRIPTION:This talk will show us how MIT’s 10th President James R. Kill
+ ian helped to create PBS and NPR. Find out when WGBH really started at MIT
+  and why James Killian became associated with the cast of ZOOM.\n\nParalle
+ l to this timeline\, we’ll discover the key role WGBH TV played in Tom W
+ hite’s life which led to a featured role on ZOOM\, the PBS Network’s #
+ 1 show for kids and how it led to a long career at MI\n\nhttps://calendar.
+ mit.edu/event/public-television-changed-my-life-forever-and-the-mit-presid
+ ent-who-made-it-happen
+END:VEVENT
+END:VCALENDAR

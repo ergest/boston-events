@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d2139c6ebc@boston-events
+DTSTAMP:20270105T000000Z
+DTSTART;TZID=America/New_York:20270105T180000
+DTEND;TZID=America/New_York:20270105T190000
+SUMMARY:Boston Parks Winter Fitness Series Bota Fogo Dance Fitness
+LOCATION:Jackson Mann Community Center\, 40 Armington Street\, Boston\, MA
+URL:https://www.eventbrite.com/e/boston-parks-winter-fitness-series-bota-fo
+ go-dance-fitness-tickets-2006200153665
+DESCRIPTION:Boston Parks Fitness Series offers Bostonians and visitors FREE
+  in-person workout classes. Open to all fitness levels.\n\nhttps://www.eve
+ ntbrite.com/e/boston-parks-winter-fitness-series-bota-fogo-dance-fitness-t
+ ickets-2006200153665
+END:VEVENT
+END:VCALENDAR

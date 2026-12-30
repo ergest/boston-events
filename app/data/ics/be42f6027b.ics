@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:be42f6027b@boston-events
+DTSTAMP:20270121T000000Z
+DTSTART;TZID=America/New_York:20270121T090000
+DTEND;TZID=America/New_York:20270121T110000
+SUMMARY:TIER 1: Introduction to Restorative Justice and Circle Practice
+LOCATION:ONLINE\, Center for Restorative Justice\, Suffolk University\, Bos
+ ton\, MA
+URL:https://www.eventbrite.com/e/tier-1-introduction-to-restorative-justice
+ -and-circle-practice-tickets-2004234726018
+DESCRIPTION:TIER 1: Introduction to Restorative Justice and Circle Practice
+  (January 21-22\, 2027\, VIRTUAL FORMAT)\n\nhttps://www.eventbrite.com/e/t
+ ier-1-introduction-to-restorative-justice-and-circle-practice-tickets-2004
+ 234726018
+END:VEVENT
+END:VCALENDAR

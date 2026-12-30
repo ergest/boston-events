@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:0679864c1a@boston-events
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=America/New_York:20270102T080000
+DTEND;TZID=America/New_York:20270102T180000
+SUMMARY:PMP Certification Training in Boston\, MA | PMP Exam Prep
+LOCATION:1 Marina Park Drive\, 1 Marina Park Drive\, Boston\, MA
+URL:https://www.eventbrite.com/e/pmp-certification-training-in-boston-ma-pm
+ p-exam-prep-tickets-2004473588462
+DESCRIPTION:Boston PMP Certification Training | 4-Day Classroom PMP Exam Pr
+ ep | 35 Contact Hours | PMBOK 8th Edition | 365-Day E-Learning\n\nhttps://
+ www.eventbrite.com/e/pmp-certification-training-in-boston-ma-pmp-exam-prep
+ -tickets-2004473588462
+END:VEVENT
+END:VCALENDAR

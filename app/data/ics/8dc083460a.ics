@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8dc083460a@boston-events
+DTSTAMP:20270124T000000Z
+DTSTART;TZID=America/New_York:20270124T170000
+DTEND;TZID=America/New_York:20270124T193000
+SUMMARY:Odds Bodkin - Odin & Thor Battle The Frost Giants: Viking Adventure
+  Myths
+LOCATION:Grendel's Den Restaurant & Bar\, 89 Winthrop Street\, Cambridge\, 
+ MA
+URL:https://www.eventbrite.com/e/odds-bodkin-odin-thor-battle-the-frost-gia
+ nts-viking-adventure-myths-tickets-2003363835160
+DESCRIPTION:Join us at  Grendel's Den for the return of Master Story-Teller
+ \, Odds Bodkin. A cave-like dining room is the setting for myths and legen
+ ds.\n\nhttps://www.eventbrite.com/e/odds-bodkin-odin-thor-battle-the-frost
+ -giants-viking-adventure-myths-tickets-2003363835160
+END:VEVENT
+END:VCALENDAR

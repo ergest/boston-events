@@ -1,2 +1,2 @@
 status: ok
-Parsed by script (json-ld): 71 in window, 31 kept; dropped 1 outside the cities, 37 with no matching category.
+Parsed by script (json-ld): 70 in window, 32 kept; dropped 1 outside the cities, 34 with no matching category.

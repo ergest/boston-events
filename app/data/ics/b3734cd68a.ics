@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b3734cd68a@boston-events
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Kowloon - Wednesday Night Bingo
+LOCATION:Kowloon Restaurant & Entertainment Complex\, Boston\, MA
+URL:https://www.thebostoncalendar.com/events/kowloon-wednesday-night-bingo-
+ -14
+DESCRIPTION:https://www.thebostoncalendar.com/events/kowloon-wednesday-nigh
+ t-bingo--14
+END:VEVENT
+END:VCALENDAR

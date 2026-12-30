@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:da4f6359e5@boston-events
+DTSTAMP:20270114T000000Z
+DTSTART;TZID=America/New_York:20270114T193000
+DTEND;TZID=America/New_York:20270114T213000
+SUMMARY:Tipa Tipo at The Platform
+LOCATION:Tempo Stage at The Platform\, 315 Kendall Street\, MA\, 02142\, Un
+ ited States\, Cambridge\, MA
+URL:https://cambridgeusa.org/event/tipa-tipo-at-the-platform-2/
+DESCRIPTION:Tipa Tipo is tropical yacht rock at its finest\, fusing sun-soa
+ ked ’70s soft rock and disco with Latin grooves and playful Spanglish ly
+ rics. The retro-inspired ensemble unites musicians from across Latin Ameri
+ ca and the U.S. to create lush\, colorful soundscapes. Their “spellbindi
+ ng rhythms\, infectious pop hooks\, and endless grooves\,” (KEXP) turn e
+ very performance into a joyful celebration of moveme\n\nhttps://cambridgeu
+ sa.org/event/tipa-tipo-at-the-platform-2/
+END:VEVENT
+END:VCALENDAR

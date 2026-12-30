@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:220290ffdf@boston-events
+DTSTAMP:20270125T000000Z
+DTSTART;TZID=America/New_York:20270125T103000
+DTEND;TZID=America/New_York:20270125T123000
+SUMMARY:IAP - Build-a-Radar: Its Back!
+LOCATION:Building 33\, 419\, Cambridge\, MA
+URL:https://calendar.mit.edu/event/iap-build-a-radar-2027
+DESCRIPTION:Ever wondered how radar really works? In this hands-on IAP cour
+ se\, you’ll design\, build\, and test your own laptop-based radar system
+ —capable of measuring range\, Doppler\, and even creating synthetic aper
+ ture radar (SAR) images! Work alongside peers to debug\, innovate\, and re
+ fine a brand-new radar design\, bringing cutting-edge tech to life. No exp
+ erience needed—just curiosity\, creativity\, and a love\n\nhttps://calen
+ dar.mit.edu/event/iap-build-a-radar-2027
+END:VEVENT
+END:VCALENDAR

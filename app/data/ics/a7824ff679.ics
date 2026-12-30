@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a7824ff679@boston-events
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Building Effective Websites
+LOCATION:Building 33\, 218\, Cambridge\, MA
+URL:https://calendar.mit.edu/event/building-effective-websites
+DESCRIPTION:Looking to create or enhance your own personal website but don
+ ’t know where to start? Join our hands-on workshop where you'll not only
+  learn the essentials of designing and organizing a website\, or online po
+ rtfolio\, but also walk away with a working draft of your site!\n\nWhen: W
+ ednesday\, Jan. 27\, 1-2:30pm\nWhere: 33-218\n\nHaving accurate RSVP numbe
+ rs is crucial for our planning and providing the best\n\nhttps://calendar.
+ mit.edu/event/building-effective-websites
+END:VEVENT
+END:VCALENDAR

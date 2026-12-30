@@ -23,15 +23,15 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:9bf5a59e6d@boston-events
 DTSTAMP:20261230T000000Z
-DTSTART;TZID=America/New_York:20261230T070000
-DTEND;TZID=America/New_York:20261230T100000
+DTSTART;TZID=America/New_York:20261230T130000
+DTEND;TZID=America/New_York:20261230T160000
 SUMMARY:Explore Boston with our epic scavenger hunt  by World City Trail!
 LOCATION:Public Garden\, Public Garden\, Boston\, MA
 URL:https://www.eventbrite.com/e/explore-boston-with-our-epic-scavenger-hun
- t-by-world-city-trail-tickets-2001322614815
+ t-by-world-city-trail-tickets-2001322616821
 DESCRIPTION:Uncover Boston’s secrets with our thrilling outdoor scavenger
   hunt! Solve puzzles\, explore sights\, and challenge your mind.\n\nhttps:
  //www.eventbrite.com/e/explore-boston-with-our-epic-scavenger-hunt-by-worl
- d-city-trail-tickets-2001322614815
+ d-city-trail-tickets-2001322616821
 END:VEVENT
 END:VCALENDAR

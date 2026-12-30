@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b73caae4e8@boston-events
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:19th Annual Taste of Chocolate Festival
+LOCATION:One Brattle Square\, 1 Brattle Square #3 Cambridge\, MA 02138\, MA
+ \, 02138\, United States
+URL:https://cambridgeusa.org/event/19th-annual-taste-of-chocolate-festival/
+DESCRIPTION:The wait is finally over! The Harvard Square Business Associati
+ on excited to bring back its 19th Annual Taste of Chocolate Festival! From
+  January 29–31\, Harvard Square’s restaurants and cafes will embark on
+  a three-day chocolate extravaganza! Restaurants will feature chocolate de
+ sserts and cocktails while Harvard Square retailers will be running scrump
+ tious chocolate specials and deals. \nEnjoy cho\n\nhttps://cambridgeusa.or
+ g/event/19th-annual-taste-of-chocolate-festival/
+END:VEVENT
+END:VCALENDAR

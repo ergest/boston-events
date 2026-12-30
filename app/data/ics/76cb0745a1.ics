@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:76cb0745a1@boston-events
+DTSTAMP:20270127T000000Z
+DTSTART;TZID=America/New_York:20270127T130000
+DTEND;TZID=America/New_York:20270127T170000
+SUMMARY:Grok Build Boston
+LOCATION:CambridgeSide\, 100 Cambridgeside Pl\, Cambridge\, MA 02141\, USA
+URL:https://luma.com/spacexai-ke7t
+DESCRIPTION:Get up-to-date information at: https://luma.com/spacexai-ke7t\n
+ \nAddress:\nCambridgeSide\nCambridge\, MA\nUnited States\n\nGrok Build Bos
+ ton Get Together is back for its monthly round\, and this one lands at the
+  end of January at CambridgeSide. Bring a laptop\, bring an appetite\, and
+  bring whatever you're in the mood to build.\nIt's an open event\, so ther
+ e's no schedule to follow. Show up\, find a seat\, and s\n\nhttps://luma.c
+ om/spacexai-ke7t
+END:VEVENT
+END:VCALENDAR

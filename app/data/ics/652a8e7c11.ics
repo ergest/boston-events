@@ -24,7 +24,7 @@ BEGIN:VEVENT
 UID:652a8e7c11@boston-events
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=America/New_York:20270101T120000
-DTEND;TZID=America/New_York:20270101T160000
+DTEND;TZID=America/New_York:20270101T163000
 SUMMARY:Seafarers' Island Holiday - FBHI New Year's Day Boat Trip
 LOCATION:Cathleen Stone Island\, 60 Rowes Wharf\, Boston\, MA
 URL:https://www.eventbrite.com/e/seafarers-island-holiday-fbhi-new-years-da

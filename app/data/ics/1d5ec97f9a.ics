@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1d5ec97f9a@boston-events
+DTSTAMP:20270127T000000Z
+DTSTART;TZID=America/New_York:20270127T180000
+DTEND;TZID=America/New_York:20270127T200000
+SUMMARY:January Boston Networking & Social Event w/ Mass Professional Netwo
+ rking
+LOCATION:Fogo de Chão Brazilian Steakhouse\, 200 Dartmouth Street\, Boston
+ \, MA
+URL:https://www.eventbrite.com/e/january-boston-networking-social-event-w-m
+ ass-professional-networking-tickets-2005238041963
+DESCRIPTION:Get ready to mingle\, make connections\, and have a blast at ou
+ r January BOS 14th Anniv. Networking & Social Event at Fogo De Chao in Bos
+ ton\n\nhttps://www.eventbrite.com/e/january-boston-networking-social-event
+ -w-mass-professional-networking-tickets-2005238041963
+END:VEVENT
+END:VCALENDAR

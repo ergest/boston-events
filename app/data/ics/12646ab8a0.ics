@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:12646ab8a0@boston-events
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20270316
+SUMMARY:Boston Bruins vs. New York Islanders
+LOCATION:TD Garden\, Boston\, MA
+URL:https://allevents.in/boston/boston-bruins-vs-new-york-islanders/2100024
+ 94063248
+DESCRIPTION:InformationGuests attending TD Garden events are advised that o
+ nly small bags\, clutches\, crossbodies\, and wristlets measuring 6"x4"x1.
+ 5" or smaller are permitted into the arena. Laptops\, tablets\, backpacks\
+ , luggage\, briefcases\, outside\n\nhttps://allevents.in/boston/boston-bru
+ ins-vs-new-york-islanders/210002494063248
+END:VEVENT
+END:VCALENDAR

@@ -26,9 +26,9 @@ DTSTAMP:20270103T000000Z
 DTSTART;TZID=America/New_York:20270103T100000
 DTEND;TZID=America/New_York:20270103T110000
 SUMMARY:Seaport Smalls
-LOCATION:The Rocks at Harbor Way\, Boston\, MA
-URL:https://do617.com/events/weekly/sun/seaport-smalls-tickets
-DESCRIPTION:Weekly\n\nhttps://do617.com/events/weekly/sun/seaport-smalls-ti
- ckets
+LOCATION:111 Harbor Way\, 111 Harbor Way\, Boston\, MA
+URL:https://www.eventbrite.com/e/seaport-smalls-tickets-2003610295329
+DESCRIPTION:Free Fun For Your Tiny Crew\n\nhttps://www.eventbrite.com/e/sea
+ port-smalls-tickets-2003610295329
 END:VEVENT
 END:VCALENDAR
