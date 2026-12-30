@@ -56,7 +56,7 @@ Window 2026-12-30 → 2027-01-29. Target: at least 3 events per city.
 - brookline-news: 8
 - somerville-arts-council: 0
 - cambridge-tourism: 15
-- boston-public-market: 13
+- boston-public-market: 64
 - bc-events: 27
 - greenway: 45
 - blo: 1
