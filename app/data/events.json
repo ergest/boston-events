@@ -1036,19 +1036,6 @@
     "sourceId": "harvard"
   },
   {
-    "id": "aac373276d",
-    "title": "Animal Adventures",
-    "city": "Boston",
-    "venue": "Boston Public Market",
-    "date": "2026-12-30",
-    "startTime": "10:00",
-    "endTime": "11:00",
-    "category": "family",
-    "url": "https://bostonpublicmarket.org/bpm-events/animal-adventures-5/",
-    "source": "Boston Public Market",
-    "sourceId": "boston-public-market"
-  },
-  {
     "id": "c40d34a74b",
     "title": "Exhibition: Remembering the Future",
     "city": "Cambridge",
@@ -1167,6 +1154,19 @@
     "sourceId": "harvard"
   },
   {
+    "id": "aac373276d",
+    "title": "Animal Adventures",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2026-12-30",
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "category": "family",
+    "url": "https://bostonpublicmarket.org/bpm-events/animal-adventures-5/",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
+  },
+  {
     "id": "ea8dbfcb66",
     "title": "Ruckus!",
     "city": "Boston",
@@ -1177,6 +1177,19 @@
     "category": "arts & theater",
     "url": "https://do617.com/events/2026/7/2/ruckus-general-museum-admission-to-the-old-south-meeting-house-old-state-house-tickets",
     "description": "Runs Jul 2 - Dec 31",
+    "source": "Do617",
+    "sourceId": "do617"
+  },
+  {
+    "id": "5b25eb0d0a",
+    "title": "Wednesday Morning Storytime",
+    "city": "Boston",
+    "venue": "Book Ends",
+    "date": "2026-12-30",
+    "startTime": "10:30",
+    "endTime": "10:45",
+    "category": "arts & theater",
+    "url": "https://do617.com/events/2026/12/30/wednesday-morning-storytime-tickets",
     "source": "Do617",
     "sourceId": "do617"
   },
@@ -1192,19 +1205,6 @@
     "url": "https://bostonpublicmarket.org/bpm-events/face-painting-by-faceart-4/2026-12-30/",
     "source": "Boston Public Market",
     "sourceId": "boston-public-market"
-  },
-  {
-    "id": "5b25eb0d0a",
-    "title": "Wednesday Morning Storytime",
-    "city": "Boston",
-    "venue": "Book Ends",
-    "date": "2026-12-30",
-    "startTime": "10:30",
-    "endTime": "10:45",
-    "category": "arts & theater",
-    "url": "https://do617.com/events/2026/12/30/wednesday-morning-storytime-tickets",
-    "source": "Do617",
-    "sourceId": "do617"
   },
   {
     "id": "9bb5a2b5ba",
@@ -1500,6 +1500,22 @@
     "sourceId": "eventbrite-boston"
   },
   {
+    "id": "13432cdb78",
+    "title": "Carmen Winant: Double Jeopardy Exhibition",
+    "city": "Cambridge",
+    "venue": "Johnson-Kulukundis Family Gallery",
+    "address": "Byerly Hall, 8 Garden St., Cambridge",
+    "date": "2026-12-30",
+    "endDate": "2027-01-29",
+    "startTime": "12:00",
+    "endTime": "16:45",
+    "category": "arts & theater",
+    "url": "https://www.radcliffe.harvard.edu/event/2026-carmen-winant-double-jeopardy-exhibition",
+    "description": "Gazette Classification: Art/Design,Diversity and Inclusion,Exhibitions, Organization/Sponsor: Harvard Radcliffe Institute, Cost: Free, Contact Info: events@radcliffe.harvard.edu, Harvard Key Required: No, Link: https://www.radcliffe.harvard.edu/event/2026-carmen-winant-double-jeopardy-exhibition, In “Double Jeopardy,” artist Carmen Winant explores the early formation of the anti-domestic violence ",
+    "source": "Harvard Gazette events",
+    "sourceId": "harvard"
+  },
+  {
     "id": "0f63053497",
     "title": "DELAYED - OPENING AT 1 PM: The Greenway Carousel",
     "city": "Boston",
@@ -1524,22 +1540,6 @@
     "url": "https://www.rosekennedygreenway.org/events/the-frostival-ferris-wheel-25/",
     "source": "Rose Kennedy Greenway",
     "sourceId": "greenway"
-  },
-  {
-    "id": "13432cdb78",
-    "title": "Carmen Winant: Double Jeopardy Exhibition",
-    "city": "Cambridge",
-    "venue": "Johnson-Kulukundis Family Gallery",
-    "address": "Byerly Hall, 8 Garden St., Cambridge",
-    "date": "2026-12-30",
-    "endDate": "2027-01-29",
-    "startTime": "12:00",
-    "endTime": "16:45",
-    "category": "arts & theater",
-    "url": "https://www.radcliffe.harvard.edu/event/2026-carmen-winant-double-jeopardy-exhibition",
-    "description": "Gazette Classification: Art/Design,Diversity and Inclusion,Exhibitions, Organization/Sponsor: Harvard Radcliffe Institute, Cost: Free, Contact Info: events@radcliffe.harvard.edu, Harvard Key Required: No, Link: https://www.radcliffe.harvard.edu/event/2026-carmen-winant-double-jeopardy-exhibition, In “Double Jeopardy,” artist Carmen Winant explores the early formation of the anti-domestic violence ",
-    "source": "Harvard Gazette events",
-    "sourceId": "harvard"
   },
   {
     "id": "e1a5d3790e",
@@ -1736,6 +1736,19 @@
     "description": "Come break up the work week with tasty samples from a rotating selection of Boston Public Market vendors!",
     "source": "Eventbrite Boston",
     "sourceId": "eventbrite-boston"
+  },
+  {
+    "id": "5fe3fa00c6",
+    "title": "Midday Munchies",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2026-12-30",
+    "startTime": "13:30",
+    "endTime": "14:00",
+    "category": "food & drink",
+    "url": "https://bostonpublicmarket.org/bpm-events/midday-munchies-5/2026-12-30/",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "e207144103",
@@ -2777,6 +2790,19 @@
     "sourceId": "eventbrite-boston"
   },
   {
+    "id": "c44079add8",
+    "title": "Craft Club",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2026-12-30",
+    "startTime": "18:00",
+    "endTime": "20:00",
+    "category": "arts & theater",
+    "url": "https://bostonpublicmarket.org/bpm-events/craft-club/2026-12-30/",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
+  },
+  {
     "id": "37717545c5",
     "title": "Trivia Night",
     "city": "Boston",
@@ -3692,21 +3718,6 @@
     "sourceId": "allevents-boston"
   },
   {
-    "id": "a86d4b101f",
-    "title": "NYE Dinner + Dance Party!",
-    "city": "Boston",
-    "venue": "Marzae Cellar + Provisions",
-    "address": "100 Hanover Street, Boston, MA",
-    "date": "2026-12-31",
-    "endDate": "2027-01-01",
-    "category": "food & drink",
-    "url": "https://allevents.in/boston/nye-dinner-dance-party/100002003866067350",
-    "source": "Allevents Boston",
-    "sourceId": "allevents-boston",
-    "startTime": "17:00",
-    "endTime": "00:00"
-  },
-  {
     "id": "49616badfd",
     "title": "90s vs. Y2K NYE Party: Time Out Market Boston",
     "city": "Boston",
@@ -4094,19 +4105,6 @@
     "sourceId": "eventbrite-boston"
   },
   {
-    "id": "c06065f8f9",
-    "title": "Jeff Jam Sing-along",
-    "city": "Boston",
-    "venue": "Boston Public Market",
-    "date": "2026-12-31",
-    "startTime": "10:00",
-    "endTime": "10:30",
-    "category": "music",
-    "url": "https://bostonpublicmarket.org/bpm-events/jeff-jam-sing-along-7/",
-    "source": "Boston Public Market",
-    "sourceId": "boston-public-market"
-  },
-  {
     "id": "d9b5bab61d",
     "title": "First Night Boston",
     "city": "Boston",
@@ -4148,6 +4146,19 @@
     "description": "Gazette Classification: Art/Design,Exhibitions, Organization/Sponsor: Harvard Art Museums, Cost: Free admission, Contact Info: am_register@harvard.edu, Harvard Key Required: No, Link: https://harvardartmuseums.org/exhibitions/6622/the-way-we-never-were-the-american-professional-photographers-collection?utm_source=gazette&utm_medium=listing&utm_campaign=APPC&utm_id=The+Way+We+Never+Were%3A+The+Amer",
     "source": "Harvard Gazette events",
     "sourceId": "harvard"
+  },
+  {
+    "id": "c06065f8f9",
+    "title": "Jeff Jam Sing-along",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2026-12-31",
+    "startTime": "10:00",
+    "endTime": "10:30",
+    "category": "music",
+    "url": "https://bostonpublicmarket.org/bpm-events/jeff-jam-sing-along-7/",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "540383a74f",
@@ -4462,19 +4473,6 @@
     "sourceId": "do617"
   },
   {
-    "id": "d51227003b",
-    "title": "First Night Funk Musical Performance",
-    "city": "Boston",
-    "venue": "Boston Public Market",
-    "date": "2026-12-31",
-    "startTime": "13:00",
-    "endTime": "15:30",
-    "category": "music",
-    "url": "https://bostonpublicmarket.org/bpm-events/first-night-funk-musical-performance/",
-    "source": "Boston Public Market",
-    "sourceId": "boston-public-market"
-  },
-  {
     "id": "ae227cae72",
     "title": "New Years Eve Ice Sculpture Stroll",
     "city": "Boston",
@@ -4513,6 +4511,19 @@
     "url": "https://do617.com/events/2026/12/31/the-thin-man-tickets",
     "source": "Do617",
     "sourceId": "do617"
+  },
+  {
+    "id": "d51227003b",
+    "title": "First Night Funk Musical Performance",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2026-12-31",
+    "startTime": "13:00",
+    "endTime": "15:30",
+    "category": "music",
+    "url": "https://bostonpublicmarket.org/bpm-events/first-night-funk-musical-performance/",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "aa6dca09d1",
@@ -4858,6 +4869,21 @@
     "sourceId": "do617"
   },
   {
+    "id": "a86d4b101f",
+    "title": "NYE Dinner + Dance Party!",
+    "city": "Boston",
+    "venue": "Marzae Cellar + Provisions",
+    "address": "100 Hanover Street, Boston, MA",
+    "date": "2026-12-31",
+    "endDate": "2027-01-01",
+    "category": "food & drink",
+    "url": "https://allevents.in/boston/nye-dinner-dance-party/100002003866067350",
+    "source": "Allevents Boston",
+    "sourceId": "allevents-boston",
+    "startTime": "17:00",
+    "endTime": "00:00"
+  },
+  {
     "id": "d3227d73cc",
     "title": "Rooftop Après",
     "city": "Boston",
@@ -5006,6 +5032,19 @@
     "description": "Dress up, mask up, and dance into 2027 at La Fábrica’s Midnight Masquerade",
     "source": "Eventbrite Boston",
     "sourceId": "eventbrite-boston"
+  },
+  {
+    "id": "d81e873e5d",
+    "title": "NYE Dinner & Dance Party at Marzae Cellar + Provisions",
+    "city": "Boston",
+    "venue": "Marzae Cellar + Provisions",
+    "date": "2026-12-31",
+    "startTime": "17:00",
+    "endTime": "00:00",
+    "category": "food & drink",
+    "url": "https://bostonpublicmarket.org/bpm-events/nye-dinner-dance-party-at-marzae-cellar-provisions/",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "7308387a8b",
@@ -7454,19 +7493,6 @@
     "sourceId": "eventbrite-boston"
   },
   {
-    "id": "0ac0127741",
-    "title": "Boston Public Market Tour",
-    "city": "Boston",
-    "venue": "Boston Public Market",
-    "date": "2027-01-01",
-    "startTime": "11:00",
-    "endTime": "11:30",
-    "category": "tech & talks",
-    "url": "https://bostonpublicmarket.org/bpm-events/boston-public-market-tour/2027-01-01/",
-    "source": "Boston Public Market",
-    "sourceId": "boston-public-market"
-  },
-  {
     "id": "3bee8aa6f4",
     "title": "Gin & Juice New Year's Day Brunch",
     "city": "Boston",
@@ -7566,6 +7592,19 @@
     "description": "Kick off the new year vibes with good music, great people, and all-day fun at the ultimate day party at Causeway Boston! Doors open at 11AM!",
     "source": "Eventbrite Boston",
     "sourceId": "eventbrite-boston"
+  },
+  {
+    "id": "0ac0127741",
+    "title": "Boston Public Market Tour",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-01",
+    "startTime": "11:00",
+    "endTime": "11:30",
+    "category": "tech & talks",
+    "url": "https://bostonpublicmarket.org/bpm-events/boston-public-market-tour/2027-01-01/",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "54cd07f986",
@@ -9146,19 +9185,6 @@
     "sourceId": "eventbrite-boston-2"
   },
   {
-    "id": "f5bb2ddf45",
-    "title": "Face Painting by FaceArt",
-    "city": "Boston",
-    "venue": "Boston Public Market",
-    "date": "2027-01-02",
-    "startTime": "10:30",
-    "endTime": "15:00",
-    "category": "family",
-    "url": "https://bostonpublicmarket.org/bpm-events/face-painting-by-faceart-3/2027-01-02/",
-    "source": "Boston Public Market",
-    "sourceId": "boston-public-market"
-  },
-  {
     "id": "371754be94",
     "title": "Beyond the Spectrum Kids",
     "city": "Boston",
@@ -9212,6 +9238,19 @@
     "description": "Learn History of  Boston through Oil Paintings | Art  Gallery  Tour",
     "source": "Eventbrite Boston (days 3-5)",
     "sourceId": "eventbrite-boston-2"
+  },
+  {
+    "id": "f5bb2ddf45",
+    "title": "Face Painting by FaceArt",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-02",
+    "startTime": "10:30",
+    "endTime": "15:00",
+    "category": "family",
+    "url": "https://bostonpublicmarket.org/bpm-events/face-painting-by-faceart-3/2027-01-02/",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "5c147d57ff",
@@ -10861,19 +10900,6 @@
     "sourceId": "eventbrite-boston-2"
   },
   {
-    "id": "784609f5d8",
-    "title": "Jeff Jam Sing-along",
-    "city": "Boston",
-    "venue": "Boston Public Market",
-    "date": "2027-01-03",
-    "startTime": "10:00",
-    "endTime": "10:30",
-    "category": "music",
-    "url": "https://bostonpublicmarket.org/bpm-events/jeff-jam-sing-along/2027-01-03/",
-    "source": "Boston Public Market",
-    "sourceId": "boston-public-market"
-  },
-  {
     "id": "fa7e334932",
     "title": "Seaport Smalls",
     "city": "Boston",
@@ -11021,15 +11047,15 @@
     "sourceId": "eventbrite-boston-2"
   },
   {
-    "id": "4ddb8e4dca",
-    "title": "Face Painting by FaceArt",
+    "id": "784609f5d8",
+    "title": "Jeff Jam Sing-along",
     "city": "Boston",
     "venue": "Boston Public Market",
     "date": "2027-01-03",
-    "startTime": "10:30",
-    "endTime": "15:00",
-    "category": "family",
-    "url": "https://bostonpublicmarket.org/bpm-events/face-painting-by-faceart-3/2027-01-03/",
+    "startTime": "10:00",
+    "endTime": "10:30",
+    "category": "music",
+    "url": "https://bostonpublicmarket.org/bpm-events/jeff-jam-sing-along/2027-01-03/",
     "source": "Boston Public Market",
     "sourceId": "boston-public-market"
   },
@@ -11073,6 +11099,19 @@
     "description": "Come learn to rock climb with a 30-minute instructional course and unlimited climbing after!",
     "source": "Eventbrite Boston (days 3-5)",
     "sourceId": "eventbrite-boston-2"
+  },
+  {
+    "id": "4ddb8e4dca",
+    "title": "Face Painting by FaceArt",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-03",
+    "startTime": "10:30",
+    "endTime": "15:00",
+    "category": "family",
+    "url": "https://bostonpublicmarket.org/bpm-events/face-painting-by-faceart-3/2027-01-03/",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "627837268b",
@@ -11317,6 +11356,45 @@
     "description": "Get up-to-date information at: https://luma.com/90vrjwze\n\nAddress:\n1 Broadway\nCambridge, MA\nUnited States\n\nWelcome to Friendly Beans!\nWhat's this?\nA super warm group of folks working on things we don't normally have time for!\nThe project you work on can be anything! ex. coding an app, knitting, making beats, painting shoes - as long as it's something you're not obligated to do (i.e, no school work",
     "source": "Luma Boston",
     "sourceId": "luma-boston"
+  },
+  {
+    "id": "02c70ae295",
+    "title": "The Greenway Carousel",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-03",
+    "startTime": "12:00",
+    "endTime": "20:00",
+    "category": "family",
+    "url": "https://www.rosekennedygreenway.org/events/the-greenway-carousel-242/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
+  },
+  {
+    "id": "ccc3cc17a3",
+    "title": "Boston Harbor Distillery at The Greenway",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-03",
+    "startTime": "12:00",
+    "endTime": "18:00",
+    "category": "food & drink",
+    "url": "https://www.rosekennedygreenway.org/events/boston-harbor-distillery-at-the-greenway-2027-01-03/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
+  },
+  {
+    "id": "cb575955c4",
+    "title": "The Frostival Ferris Wheel",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-03",
+    "startTime": "12:00",
+    "endTime": "20:00",
+    "category": "family",
+    "url": "https://www.rosekennedygreenway.org/events/the-frostival-ferris-wheel-6-2027-01-03/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
   },
   {
     "id": "7d399977ca",
@@ -13769,6 +13847,19 @@
     "description": "Take a free 30-minute piano lesson with one of our expert teachers! Please call 617-247-8689 after signing up to confirm your appointment.",
     "source": "Eventbrite Boston (days 6-8)",
     "sourceId": "eventbrite-boston-3"
+  },
+  {
+    "id": "7544b1cd9a",
+    "title": "Dialing Coffee with George Howell",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-05",
+    "startTime": "12:00",
+    "endTime": "12:30",
+    "category": "food & drink",
+    "url": "https://bostonpublicmarket.org/bpm-events/dialing-coffee-with-george-howell/",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "91b22482bf",
@@ -16624,6 +16715,32 @@
     "sourceId": "eventbrite-boston-3"
   },
   {
+    "id": "f9abc439dc",
+    "title": "The Greenway Carousel",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-07",
+    "startTime": "15:00",
+    "endTime": "20:00",
+    "category": "family",
+    "url": "https://www.rosekennedygreenway.org/events/the-greenway-carousel-230/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
+  },
+  {
+    "id": "6737b27762",
+    "title": "The Frostival Ferris Wheel",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-07",
+    "startTime": "15:00",
+    "endTime": "20:00",
+    "category": "family",
+    "url": "https://www.rosekennedygreenway.org/events/the-frostival-ferris-wheel-4-2027-01-07/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
+  },
+  {
     "id": "4502745a29",
     "title": "Cold-Process Soapmaking (teen/tween)",
     "city": "Brookline",
@@ -18219,6 +18336,32 @@
     "sourceId": "eventbrite-boston-4"
   },
   {
+    "id": "7b673c7051",
+    "title": "The Greenway Carousel",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-08",
+    "startTime": "12:00",
+    "endTime": "21:00",
+    "category": "family",
+    "url": "https://www.rosekennedygreenway.org/events/the-greenway-carousel-232/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
+  },
+  {
+    "id": "ec653f7ad8",
+    "title": "The Frostival Ferris Wheel",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-08",
+    "startTime": "12:00",
+    "endTime": "21:00",
+    "category": "family",
+    "url": "https://www.rosekennedygreenway.org/events/the-frostival-ferris-wheel-5-2027-01-08/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
+  },
+  {
     "id": "cf5c1b7af0",
     "title": "Parks Fitness: Tai Chi with Joe",
     "city": "Boston",
@@ -19808,20 +19951,6 @@
     "sourceId": "allevents-boston"
   },
   {
-    "id": "1f0eef337d",
-    "title": "Ladies Love Dancehall vs Soca ( 21+ )",
-    "city": "Boston",
-    "venue": "Big Night Live",
-    "address": "Boston, MA",
-    "date": "2027-01-09",
-    "endDate": "2027-01-10",
-    "category": "music",
-    "url": "https://allevents.in/boston/ladies-love-dancehall-vs-soca-21/210002747611063",
-    "source": "Allevents Boston",
-    "sourceId": "allevents-boston",
-    "startTime": "22:00"
-  },
-  {
     "id": "3dd9ab6218",
     "title": "Candlelight: Tribute to Adele",
     "city": "Cambridge",
@@ -20410,6 +20539,32 @@
     "sourceId": "eventbrite-boston-4"
   },
   {
+    "id": "064f33f5c8",
+    "title": "The Greenway Carousel",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-09",
+    "startTime": "12:00",
+    "endTime": "21:00",
+    "category": "family",
+    "url": "https://www.rosekennedygreenway.org/events/the-greenway-carousel-231/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
+  },
+  {
+    "id": "9088ff6c90",
+    "title": "The Frostival Ferris Wheel",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-09",
+    "startTime": "12:00",
+    "endTime": "21:00",
+    "category": "family",
+    "url": "https://www.rosekennedygreenway.org/events/the-frostival-ferris-wheel-5-2027-01-09/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
+  },
+  {
     "id": "27fc315c41",
     "title": "Afternoon Tea",
     "city": "Boston",
@@ -20476,6 +20631,19 @@
     "description": "Join Off The Beaten Path Food Tours' award-winning Boston chocolate tour and through this immersive experience learn and enjoy!",
     "source": "Eventbrite Boston (days 9-10)",
     "sourceId": "eventbrite-boston-4"
+  },
+  {
+    "id": "bb38524f43",
+    "title": "Boston Harbor Distillery at The Greenway",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-09",
+    "startTime": "13:00",
+    "endTime": "19:00",
+    "category": "food & drink",
+    "url": "https://www.rosekennedygreenway.org/events/boston-harbor-distillery-at-the-greenway-2-2027-01-09-2/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
   },
   {
     "id": "12f60ff0f9",
@@ -21706,6 +21874,20 @@
     "sourceId": "eventbrite-boston-4"
   },
   {
+    "id": "1f0eef337d",
+    "title": "Ladies Love Dancehall vs Soca ( 21+ )",
+    "city": "Boston",
+    "venue": "Big Night Live",
+    "address": "Boston, MA",
+    "date": "2027-01-09",
+    "endDate": "2027-01-10",
+    "category": "music",
+    "url": "https://allevents.in/boston/ladies-love-dancehall-vs-soca-21/210002747611063",
+    "source": "Allevents Boston",
+    "sourceId": "allevents-boston",
+    "startTime": "22:00"
+  },
+  {
     "id": "6d263e29a7",
     "title": "Garage Sale w/ Jonathan Santarelli, Dj a, Dj Phibonacci",
     "city": "Cambridge",
@@ -22372,6 +22554,45 @@
     "url": "https://www.eventbrite.com/e/starry-night-paint-and-sip-in-boston-classpoptm-tickets-2006928133071",
     "source": "Eventbrite Boston (days 11-end)",
     "sourceId": "eventbrite-boston-5"
+  },
+  {
+    "id": "2fad980927",
+    "title": "Boston Harbor Distillery at The Greenway",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-10",
+    "startTime": "12:00",
+    "endTime": "18:00",
+    "category": "food & drink",
+    "url": "https://www.rosekennedygreenway.org/events/boston-harbor-distillery-at-the-greenway-2027-01-10/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
+  },
+  {
+    "id": "baae7a619d",
+    "title": "The Greenway Carousel",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-10",
+    "startTime": "12:00",
+    "endTime": "20:00",
+    "category": "family",
+    "url": "https://www.rosekennedygreenway.org/events/the-greenway-carousel-233/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
+  },
+  {
+    "id": "b17fbc465e",
+    "title": "The Frostival Ferris Wheel",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-10",
+    "startTime": "12:00",
+    "endTime": "20:00",
+    "category": "family",
+    "url": "https://www.rosekennedygreenway.org/events/the-frostival-ferris-wheel-6-2027-01-10/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
   },
   {
     "id": "c973bcb7b5",
@@ -24194,6 +24415,19 @@
     "description": "Got something on your mind? Stop by for a 15-minute reading between errands. Located across from Ink Block in Boston’s South End.",
     "source": "Eventbrite Boston (days 11-end)",
     "sourceId": "eventbrite-boston-5"
+  },
+  {
+    "id": "78daaa9788",
+    "title": "Mass General Brigham Community Care Van - Chin Park",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-12",
+    "startTime": "13:00",
+    "endTime": "16:00",
+    "category": "family",
+    "url": "https://www.rosekennedygreenway.org/events/mass-general-brigham-community-care-van-chin-park-3/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
   },
   {
     "id": "17f9be1bcb",
@@ -26035,6 +26269,32 @@
     "sourceId": "mit"
   },
   {
+    "id": "122a47d56d",
+    "title": "The Greenway Carousel",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-14",
+    "startTime": "15:00",
+    "endTime": "20:00",
+    "category": "family",
+    "url": "https://www.rosekennedygreenway.org/events/the-greenway-carousel-246/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
+  },
+  {
+    "id": "3ee28495ea",
+    "title": "The Frostival Ferris Wheel",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-14",
+    "startTime": "15:00",
+    "endTime": "20:00",
+    "category": "family",
+    "url": "https://www.rosekennedygreenway.org/events/the-frostival-ferris-wheel-4-2027-01-14/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
+  },
+  {
     "id": "2caacea683",
     "title": "Heated Igloos at Sam",
     "city": "Boston",
@@ -26938,6 +27198,32 @@
     "description": "It’s time to get your hands messy! In our hands-on format, our Scuola Chef will guide you through how to prepare Pizza al Padellino.",
     "source": "Eventbrite Boston (days 11-end)",
     "sourceId": "eventbrite-boston-5"
+  },
+  {
+    "id": "76a51ff047",
+    "title": "The Greenway Carousel",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-15",
+    "startTime": "12:00",
+    "endTime": "21:00",
+    "category": "family",
+    "url": "https://www.rosekennedygreenway.org/events/the-greenway-carousel-247/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
+  },
+  {
+    "id": "2e738c1a9d",
+    "title": "The Frostival Ferris Wheel",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-15",
+    "startTime": "12:00",
+    "endTime": "21:00",
+    "category": "family",
+    "url": "https://www.rosekennedygreenway.org/events/the-frostival-ferris-wheel-5-2027-01-15/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
   },
   {
     "id": "6bd8eb8864",
@@ -28119,6 +28405,32 @@
     "sourceId": "eventbrite-boston-5"
   },
   {
+    "id": "9cbeaf285b",
+    "title": "The Greenway Carousel",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-16",
+    "startTime": "12:00",
+    "endTime": "21:00",
+    "category": "family",
+    "url": "https://www.rosekennedygreenway.org/events/the-greenway-carousel-248/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
+  },
+  {
+    "id": "0b7cb9f947",
+    "title": "The Frostival Ferris Wheel",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-16",
+    "startTime": "12:00",
+    "endTime": "21:00",
+    "category": "family",
+    "url": "https://www.rosekennedygreenway.org/events/the-frostival-ferris-wheel-5-2027-01-16/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
+  },
+  {
     "id": "031b738f6c",
     "title": "Identifying Conifers",
     "city": "Boston",
@@ -28158,6 +28470,19 @@
     "description": "Five Rounds. Five Curated Conversations. Endless possibilities for collaborations in this roulette edition of speed networking.",
     "source": "Eventbrite Boston (days 11-end)",
     "sourceId": "eventbrite-boston-5"
+  },
+  {
+    "id": "c41493bd72",
+    "title": "Boston Harbor Distillery at The Greenway",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-16",
+    "startTime": "13:00",
+    "endTime": "19:00",
+    "category": "food & drink",
+    "url": "https://www.rosekennedygreenway.org/events/boston-harbor-distillery-at-the-greenway-2-2027-01-16-2/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
   },
   {
     "id": "04bb8ac7e5",
@@ -29031,6 +29356,45 @@
     "description": "Scissors, glue, coffee, and strangers who'll be friends by 2 pm. Come build your 2027 vision board with us & all proceeds go to charity ✨",
     "source": "Eventbrite Boston (days 11-end)",
     "sourceId": "eventbrite-boston-5"
+  },
+  {
+    "id": "a04c16e5d9",
+    "title": "Boston Harbor Distillery at The Greenway",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-17",
+    "startTime": "12:00",
+    "endTime": "18:00",
+    "category": "food & drink",
+    "url": "https://www.rosekennedygreenway.org/events/boston-harbor-distillery-at-the-greenway-2027-01-17/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
+  },
+  {
+    "id": "4b1727cf96",
+    "title": "The Greenway Carousel",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-17",
+    "startTime": "12:00",
+    "endTime": "20:00",
+    "category": "family",
+    "url": "https://www.rosekennedygreenway.org/events/the-greenway-carousel-249/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
+  },
+  {
+    "id": "44ddb2fb27",
+    "title": "The Frostival Ferris Wheel",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-17",
+    "startTime": "12:00",
+    "endTime": "20:00",
+    "category": "family",
+    "url": "https://www.rosekennedygreenway.org/events/the-frostival-ferris-wheel-6-2027-01-17/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
   },
   {
     "id": "df97adf55b",
@@ -31876,6 +32240,32 @@
     "sourceId": "mit"
   },
   {
+    "id": "ff20293ee0",
+    "title": "The Greenway Carousel",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-21",
+    "startTime": "15:00",
+    "endTime": "23:00",
+    "category": "family",
+    "url": "https://www.rosekennedygreenway.org/events/the-greenway-carousel-251/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
+  },
+  {
+    "id": "00fd358d96",
+    "title": "The Frostival Ferris Wheel",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-21",
+    "startTime": "15:00",
+    "endTime": "20:00",
+    "category": "family",
+    "url": "https://www.rosekennedygreenway.org/events/the-frostival-ferris-wheel-4-2027-01-21/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
+  },
+  {
     "id": "a0ae97b17d",
     "title": "Read to a Dog (Valente)",
     "city": "Cambridge",
@@ -32682,6 +33072,32 @@
     "sourceId": "eventbrite-boston-5"
   },
   {
+    "id": "da2093cfbb",
+    "title": "The Greenway Carousel",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-22",
+    "startTime": "12:00",
+    "endTime": "21:00",
+    "category": "family",
+    "url": "https://www.rosekennedygreenway.org/events/the-greenway-carousel-252/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
+  },
+  {
+    "id": "4187fd0afc",
+    "title": "The Frostival Ferris Wheel",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-22",
+    "startTime": "12:00",
+    "endTime": "21:00",
+    "category": "family",
+    "url": "https://www.rosekennedygreenway.org/events/the-frostival-ferris-wheel-5-2027-01-22/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
+  },
+  {
     "id": "32bb4ed0be",
     "title": "Effects of AI on Work",
     "city": "Cambridge",
@@ -33423,6 +33839,32 @@
     "sourceId": "eventbrite-boston-5"
   },
   {
+    "id": "16bf6c671d",
+    "title": "The Greenway Carousel",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-23",
+    "startTime": "12:00",
+    "endTime": "21:00",
+    "category": "family",
+    "url": "https://www.rosekennedygreenway.org/events/the-greenway-carousel-253/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
+  },
+  {
+    "id": "008a356bd1",
+    "title": "The Frostival Ferris Wheel",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-23",
+    "startTime": "12:00",
+    "endTime": "21:00",
+    "category": "family",
+    "url": "https://www.rosekennedygreenway.org/events/the-frostival-ferris-wheel-5-2027-01-23/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
+  },
+  {
     "id": "17fbd3c735",
     "title": "Peters Hill in Winter",
     "city": "Boston",
@@ -33449,6 +33891,19 @@
     "description": "Life can be lonely for creatives when you're busy with your passions. Meet us at a different cafe each month for coffee and conversation!",
     "source": "Eventbrite Boston (days 11-end)",
     "sourceId": "eventbrite-boston-5"
+  },
+  {
+    "id": "c8d713ecfc",
+    "title": "Boston Harbor Distillery at The Greenway",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-23",
+    "startTime": "13:00",
+    "endTime": "19:00",
+    "category": "food & drink",
+    "url": "https://www.rosekennedygreenway.org/events/boston-harbor-distillery-at-the-greenway-2-2027-01-23-2/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
   },
   {
     "id": "66a89a80d7",
@@ -34363,6 +34818,45 @@
     "description": "The Boston Kilt Run 2027 - Robert Burns Day!",
     "source": "Eventbrite Boston (days 11-end)",
     "sourceId": "eventbrite-boston-5"
+  },
+  {
+    "id": "fa49206b6a",
+    "title": "Boston Harbor Distillery at The Greenway",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-24",
+    "startTime": "12:00",
+    "endTime": "18:00",
+    "category": "food & drink",
+    "url": "https://www.rosekennedygreenway.org/events/boston-harbor-distillery-at-the-greenway-2027-01-24/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
+  },
+  {
+    "id": "8a86306258",
+    "title": "The Greenway Carousel",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-24",
+    "startTime": "12:00",
+    "endTime": "20:00",
+    "category": "family",
+    "url": "https://www.rosekennedygreenway.org/events/the-greenway-carousel-254/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
+  },
+  {
+    "id": "0f285aaf30",
+    "title": "The Frostival Ferris Wheel",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-24",
+    "startTime": "12:00",
+    "endTime": "20:00",
+    "category": "family",
+    "url": "https://www.rosekennedygreenway.org/events/the-frostival-ferris-wheel-6-2027-01-24/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
   },
   {
     "id": "dfa343fa88",
@@ -37247,6 +37741,32 @@
     "description": "It’s time to get your hands messy! In our hands-on format, our Scuola Chef will guide you through how to prepare and shape Fresh Egg Pasta.",
     "source": "Eventbrite Boston (days 11-end)",
     "sourceId": "eventbrite-boston-5"
+  },
+  {
+    "id": "f17d254f9e",
+    "title": "The Greenway Carousel",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-28",
+    "startTime": "15:00",
+    "endTime": "20:00",
+    "category": "family",
+    "url": "https://www.rosekennedygreenway.org/events/the-greenway-carousel-255/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
+  },
+  {
+    "id": "e97544f21b",
+    "title": "The Frostival Ferris Wheel",
+    "city": "Boston",
+    "venue": "Rose Kennedy Greenway",
+    "date": "2027-01-28",
+    "startTime": "15:00",
+    "endTime": "20:00",
+    "category": "family",
+    "url": "https://www.rosekennedygreenway.org/events/the-frostival-ferris-wheel-4-2027-01-28/",
+    "source": "Rose Kennedy Greenway",
+    "sourceId": "greenway"
   },
   {
     "id": "6abdc8d36d",
