@@ -11772,6 +11772,18 @@
     "sourceId": "eventbrite-boston-2"
   },
   {
+    "id": "2ff76b17da",
+    "title": "Lez Craft Boston Sapphic Meetup",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-03",
+    "startTime": "15:00",
+    "category": "arts & theater",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
+  },
+  {
     "id": "b55ba9b5cf",
     "title": "Harvard Square French Fry & Pairings Food Tour",
     "city": "Cambridge",
@@ -14911,6 +14923,18 @@
     "sourceId": "somerville-city"
   },
   {
+    "id": "eae98ef645",
+    "title": "Kids Hour",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-06",
+    "startTime": "10:00",
+    "category": "family",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
+  },
+  {
     "id": "ca3df156db",
     "title": "Art Play!",
     "city": "Boston",
@@ -15080,6 +15104,18 @@
     "description": "Come break up the work week with tasty samples from a rotating selection of Boston Public Market vendors!",
     "source": "Eventbrite Boston (days 6-8)",
     "sourceId": "eventbrite-boston-3"
+  },
+  {
+    "id": "299650d624",
+    "title": "Midday Munchies: Bagel Guild",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-06",
+    "startTime": "12:00",
+    "category": "food & drink",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "7f89c1a07c",
@@ -15603,6 +15639,30 @@
     "description": "Please join us every Wednesday from 6:30 to 8:00 PM.",
     "source": "Eventbrite Boston (days 6-8)",
     "sourceId": "eventbrite-boston-3"
+  },
+  {
+    "id": "60e061a4cf",
+    "title": "Burn & Fuel with No Limit Performance and CasiFIT",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-06",
+    "startTime": "18:00",
+    "category": "sports & outdoors",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
+  },
+  {
+    "id": "ef4d532c7e",
+    "title": "Craft Club: Keychains & Bag Charms",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-06",
+    "startTime": "18:00",
+    "category": "arts & theater",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "7abc4e5e3f",
@@ -16470,6 +16530,18 @@
     "sourceId": "do617-5"
   },
   {
+    "id": "717ac21ef1",
+    "title": "Kids Craft",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-07",
+    "startTime": "10:00",
+    "category": "family",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
+  },
+  {
     "id": "9610273217",
     "title": "Parks Fitness: Yoga with Amanda",
     "city": "Boston",
@@ -17258,6 +17330,18 @@
     "description": "Get up-to-date information at: https://luma.com/aza37wcx\n\nAddress:\nMariel\nBoston, MA\nUnited States\n\nNew year. New faces. Another seat at the table.\nWe're taking our second dinner to Mariel. A little slice of Havana in the heart of Boston. Cuban inspired plates, good music, beautiful interiors, and conversations that go wherever the night takes us.\nNo Occasion is about bringing good people together",
     "source": "Luma Boston",
     "sourceId": "luma-boston"
+  },
+  {
+    "id": "c89f888738",
+    "title": "Mahj & Margs Series with Ellevate",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-07",
+    "startTime": "18:00",
+    "category": "food & drink",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "78f559d9ba",
@@ -18306,6 +18390,31 @@
     "sourceId": "patch-malden"
   },
   {
+    "id": "710c942308",
+    "title": "BPM Tour",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-08",
+    "startTime": "11:00",
+    "category": "tech & talks",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
+  },
+  {
+    "id": "fe009e7c82",
+    "title": "Cozy Beverage & Snack Bar",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-08",
+    "startTime": "11:00",
+    "endTime": "13:00",
+    "category": "food & drink",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
+  },
+  {
     "id": "6846374509",
     "title": "Espresso  at Home - Boston",
     "city": "Somerville",
@@ -18837,6 +18946,18 @@
     "description": "All-levels acrylic painting night (beginners welcome!) for 8 guests in a real artist's studio in SoWa. Materials included.",
     "source": "Eventbrite Boston (days 9-10)",
     "sourceId": "eventbrite-boston-4"
+  },
+  {
+    "id": "b95fe7dcf5",
+    "title": "General Knowledge Trivia Night",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-08",
+    "startTime": "18:00",
+    "category": "tech & talks",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "9dcb33e748",
@@ -20185,6 +20306,18 @@
     "sourceId": "luma-boston"
   },
   {
+    "id": "1b42033e4a",
+    "title": "Kids Craft",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-09",
+    "startTime": "10:00",
+    "category": "family",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
+  },
+  {
     "id": "f872defbd4",
     "title": "Digital Cameras 1",
     "city": "Boston",
@@ -20211,6 +20344,19 @@
     "description": "Learn History of  Boston through Oil Paintings | Art  Gallery  Tour",
     "source": "Eventbrite Boston (days 9-10)",
     "sourceId": "eventbrite-boston-4"
+  },
+  {
+    "id": "08dd7f8d95",
+    "title": "Face Painting by FaceArt",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-09",
+    "startTime": "10:30",
+    "endTime": "15:00",
+    "category": "family",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "393c4c9942",
@@ -20379,6 +20525,19 @@
     "url": "https://www.mfa.org/event/gallery-activities-and-tours/discovery-cart?event=155906",
     "source": "Museum of Fine Arts",
     "sourceId": "mfa"
+  },
+  {
+    "id": "2032c2e8d9",
+    "title": "Cozy Beverage & Snack Bar",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-09",
+    "startTime": "11:00",
+    "endTime": "13:00",
+    "category": "food & drink",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "246c964ddb",
@@ -22268,6 +22427,18 @@
     "sourceId": "ica"
   },
   {
+    "id": "2c9335d9ca",
+    "title": "Jeff Jam Singalong",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-10",
+    "startTime": "10:00",
+    "category": "music",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
+  },
+  {
     "id": "571237f8c5",
     "title": "MP3 Jazz Trio",
     "city": "Medford",
@@ -22279,6 +22450,19 @@
     "url": "https://do617.com/events/2027/1/10/mp3-jazz-trio-tickets",
     "source": "Do617 (days 11-16)",
     "sourceId": "do617-6"
+  },
+  {
+    "id": "28d6648aae",
+    "title": "Face Painting by FaceArt",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-10",
+    "startTime": "10:30",
+    "endTime": "15:00",
+    "category": "family",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "a24fab7ada",
@@ -24417,6 +24601,18 @@
     "sourceId": "eventbrite-boston-5"
   },
   {
+    "id": "02c0a95b6f",
+    "title": "Kettle Corn Latté",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-12",
+    "startTime": "12:00",
+    "category": "food & drink",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
+  },
+  {
     "id": "78daaa9788",
     "title": "Mass General Brigham Community Care Van - Chin Park",
     "city": "Boston",
@@ -25238,6 +25434,18 @@
     "sourceId": "mit"
   },
   {
+    "id": "9ccaec7eba",
+    "title": "Kids Hour",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-13",
+    "startTime": "10:00",
+    "category": "family",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
+  },
+  {
     "id": "5e43a839a5",
     "title": "Hepatitis B and Liver Health",
     "city": "Malden",
@@ -25291,6 +25499,18 @@
     "description": "2-hours live online training to help you understand the NFTs.",
     "source": "Eventbrite Boston (days 11-end)",
     "sourceId": "eventbrite-boston-5"
+  },
+  {
+    "id": "35743f2edb",
+    "title": "Midday Munchies: The Popover Lady",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-13",
+    "startTime": "12:00",
+    "category": "food & drink",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "b7d278c730",
@@ -25701,6 +25921,18 @@
     "sourceId": "eventbrite-boston-5"
   },
   {
+    "id": "b30b9e9167",
+    "title": "Craft Club x Coloring Club MA",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-13",
+    "startTime": "18:00",
+    "category": "arts & theater",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
+  },
+  {
     "id": "8beaf51d55",
     "title": "Wednesday Night Creative Writing Group (Main)",
     "city": "Cambridge",
@@ -25784,6 +26016,18 @@
     "url": "https://lime-magnolia-7csx.squarespace.com/events/nebula-books-winter-book-club",
     "source": "Patch Malden Calendar",
     "sourceId": "patch-malden"
+  },
+  {
+    "id": "beefd6f45b",
+    "title": "JETSET Pilates",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-13",
+    "startTime": "18:30",
+    "category": "sports & outdoors",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "c7850c55cc",
@@ -26194,6 +26438,18 @@
     "sourceId": "mit"
   },
   {
+    "id": "5e715d3511",
+    "title": "Kids Craft",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-14",
+    "startTime": "10:00",
+    "category": "family",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
+  },
+  {
     "id": "c3faf2f01e",
     "title": "Tour of Bunker Hill Housing Redevelopment – Building F",
     "city": "Boston",
@@ -26556,6 +26812,18 @@
     "description": "Join us for an informal Banned Books Club meeting where you show and tell us about a banned book you love or read recently!\n\n \n\nWe'll meet in person on 01/14 and virtually on 01/20. Choose one or join us for both!",
     "source": "Northeastern University Calendar",
     "sourceId": "northeastern"
+  },
+  {
+    "id": "068f42a6fe",
+    "title": "Mahj & Margs Series with Ellevate",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-14",
+    "startTime": "18:00",
+    "category": "food & drink",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "f4c64f1a33",
@@ -27168,6 +27436,31 @@
     "description": "History of  Boston through Oil Paintings",
     "source": "Eventbrite Boston (days 11-end)",
     "sourceId": "eventbrite-boston-5"
+  },
+  {
+    "id": "d78d41ff57",
+    "title": "BPM Tour",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-15",
+    "startTime": "11:00",
+    "category": "tech & talks",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
+  },
+  {
+    "id": "969a5ccb77",
+    "title": "Cozy Beverage & Snack Bar",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-15",
+    "startTime": "11:00",
+    "endTime": "13:00",
+    "category": "food & drink",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "4040844355",
@@ -28235,6 +28528,18 @@
     "sourceId": "do617-7"
   },
   {
+    "id": "58b26bbfcf",
+    "title": "Magician Peter O'Malley",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-16",
+    "startTime": "10:00",
+    "category": "family",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
+  },
+  {
     "id": "9f850743e0",
     "title": "Doodle Bots",
     "city": "Cambridge",
@@ -28290,6 +28595,19 @@
     "description": "Learn History of  Boston through Oil Paintings | Art  Gallery  Tour",
     "source": "Eventbrite Boston (days 11-end)",
     "sourceId": "eventbrite-boston-5"
+  },
+  {
+    "id": "a82986d8f5",
+    "title": "Face Painting by FaceArt",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-16",
+    "startTime": "10:30",
+    "endTime": "15:00",
+    "category": "family",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "ebe4f040ac",
@@ -28360,6 +28678,19 @@
     "url": "https://www.icaboston.org/events/1-family-fest/",
     "source": "Institute of Contemporary Art",
     "sourceId": "ica"
+  },
+  {
+    "id": "a1252120e5",
+    "title": "Cozy Beverage & Snack Bar",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-16",
+    "startTime": "11:00",
+    "endTime": "13:00",
+    "category": "food & drink",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "8265c677b0",
@@ -29216,6 +29547,18 @@
     "sourceId": "do617-7"
   },
   {
+    "id": "564619275c",
+    "title": "Jeff Jam Singalong",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-17",
+    "startTime": "10:00",
+    "category": "music",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
+  },
+  {
     "id": "8bcf6be207",
     "title": "Soulitude",
     "city": "Medford",
@@ -29227,6 +29570,19 @@
     "url": "https://do617.com/events/2027/1/17/soulitude-tickets",
     "source": "Do617 (days 17-22)",
     "sourceId": "do617-7"
+  },
+  {
+    "id": "45aa630c4f",
+    "title": "Face Painting by FaceArt",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-17",
+    "startTime": "10:30",
+    "endTime": "15:00",
+    "category": "family",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "061ae43e07",
@@ -30649,6 +31005,18 @@
     "sourceId": "eventbrite-boston-5"
   },
   {
+    "id": "dfb57ec6b7",
+    "title": "Let's Talk Decaf",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-19",
+    "startTime": "12:00",
+    "category": "food & drink",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
+  },
+  {
     "id": "a939056db8",
     "title": "Board of Trustees Meeting",
     "city": "Boston",
@@ -31294,6 +31662,18 @@
     "sourceId": "mit"
   },
   {
+    "id": "0d6afd1604",
+    "title": "Kids Hour",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-20",
+    "startTime": "10:00",
+    "category": "family",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
+  },
+  {
     "id": "071fc8d9ba",
     "title": "Art Play!",
     "city": "Boston",
@@ -31683,6 +32063,18 @@
     "description": "Start your year off right in the Nook with our mat pilates series from JETSET Pilates!",
     "source": "Eventbrite Boston (days 11-end)",
     "sourceId": "eventbrite-boston-5"
+  },
+  {
+    "id": "d7d851548f",
+    "title": "JETSET Pilates",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-20",
+    "startTime": "18:30",
+    "category": "sports & outdoors",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "adb3c44265",
@@ -32166,6 +32558,18 @@
     "sourceId": "mit"
   },
   {
+    "id": "d5ee8cf7dc",
+    "title": "Kids Craft",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-21",
+    "startTime": "10:00",
+    "category": "family",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
+  },
+  {
     "id": "2258d8a501",
     "title": "First-Time Home Buying: Keys to Success",
     "city": "Cambridge",
@@ -32524,6 +32928,18 @@
     "description": "Come join us and learn how to use a sewing machine like a pro!",
     "source": "Eventbrite Boston (days 11-end)",
     "sourceId": "eventbrite-boston-5"
+  },
+  {
+    "id": "949d2e00be",
+    "title": "Mahj & Margs Series with Ellevate",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-21",
+    "startTime": "18:00",
+    "category": "food & drink",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "5e69bc5e02",
@@ -33042,6 +33458,31 @@
     "sourceId": "do617-8"
   },
   {
+    "id": "eb35c94d53",
+    "title": "BPM Tour",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-22",
+    "startTime": "11:00",
+    "category": "tech & talks",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
+  },
+  {
+    "id": "5cd4e8a02d",
+    "title": "Cozy Beverage & Snack Bar",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-22",
+    "startTime": "11:00",
+    "endTime": "13:00",
+    "category": "food & drink",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
+  },
+  {
     "id": "641b36ad16",
     "title": "Winter Oasis",
     "city": "Boston",
@@ -33184,6 +33625,18 @@
     "url": "https://do617.com/events/2027/1/22/familiar-strangers-tickets",
     "source": "Do617 (days 23-end)",
     "sourceId": "do617-8"
+  },
+  {
+    "id": "b715923891",
+    "title": "Berklee Live Music: Haley Montelaro",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-22",
+    "startTime": "17:00",
+    "category": "music",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "2a378caefc",
@@ -33766,6 +34219,18 @@
     "sourceId": "eventbrite-boston-5"
   },
   {
+    "id": "c34c9a3090",
+    "title": "Magician Peter O'Malley",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-23",
+    "startTime": "10:00",
+    "category": "family",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
+  },
+  {
     "id": "eea3bdf17b",
     "title": "History of  Boston |   Art Gallery  Tour",
     "city": "Boston",
@@ -33781,6 +34246,19 @@
     "sourceId": "eventbrite-boston-5"
   },
   {
+    "id": "a336b84219",
+    "title": "Face Painting by FaceArt",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-23",
+    "startTime": "10:30",
+    "endTime": "15:00",
+    "category": "family",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
+  },
+  {
     "id": "6e45c883ed",
     "title": "Weekend Brunch",
     "city": "Boston",
@@ -33793,6 +34271,19 @@
     "url": "https://do617.com/events/2027/1/23/weekend-brunch-tickets",
     "source": "Do617 (days 23-end)",
     "sourceId": "do617-8"
+  },
+  {
+    "id": "6965fa68bd",
+    "title": "Cozy Beverage & Snack Bar",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-23",
+    "startTime": "11:00",
+    "endTime": "13:00",
+    "category": "food & drink",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "5685d90a35",
@@ -34101,6 +34592,18 @@
     "description": "Make a lovely framed art using fresh pressed real flowers and foliage!",
     "source": "Eventbrite Boston (days 11-end)",
     "sourceId": "eventbrite-boston-5"
+  },
+  {
+    "id": "c69c49661a",
+    "title": "Berklee Live Music: Alayna Brown",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-23",
+    "startTime": "17:00",
+    "category": "music",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "370a0c794c",
@@ -34722,6 +35225,18 @@
     "sourceId": "eventbrite-boston-5"
   },
   {
+    "id": "37358cfe35",
+    "title": "Jeff Jam Singalong",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-24",
+    "startTime": "10:00",
+    "category": "food & drink",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
+  },
+  {
     "id": "fc5baa2a95",
     "title": "Joshua Schulz Trio",
     "city": "Medford",
@@ -34733,6 +35248,19 @@
     "url": "https://do617.com/events/2027/1/24/joshua-schulz-trio-tickets",
     "source": "Do617 (days 23-end)",
     "sourceId": "do617-8"
+  },
+  {
+    "id": "d5ee452873",
+    "title": "Face Painting by FaceArt",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-24",
+    "startTime": "10:30",
+    "endTime": "15:00",
+    "category": "family",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "e63e1d5163",
@@ -34945,6 +35473,18 @@
     "description": "Join SynchroniCity Dance Co. for our Season 5 Performance!",
     "source": "Eventbrite Boston (days 11-end)",
     "sourceId": "eventbrite-boston-5"
+  },
+  {
+    "id": "cc244e44a6",
+    "title": "Lez Craft Boston",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-24",
+    "startTime": "15:00",
+    "category": "arts & theater",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "2c5657da31",
@@ -35992,6 +36532,18 @@
     "sourceId": "harvard"
   },
   {
+    "id": "ff98f5cddf",
+    "title": "Tasting Around the Wheel: Sweet & Sugary",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-26",
+    "startTime": "12:00",
+    "category": "food & drink",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
+  },
+  {
     "id": "37c81666d7",
     "title": "Flamingo Chat",
     "city": "Medford",
@@ -36771,6 +37323,18 @@
     "sourceId": "mit"
   },
   {
+    "id": "5330ab8a68",
+    "title": "Kids Hour",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-27",
+    "startTime": "10:00",
+    "category": "family",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
+  },
+  {
     "id": "5558e59cb4",
     "title": "Preserving Architectural Documentation: Open House with AKDC",
     "city": "Cambridge",
@@ -37139,6 +37703,18 @@
     "description": "Get ready to unleash your creativity and master the intricate art of paper quilling at our in-person event!",
     "source": "Eventbrite Boston (days 11-end)",
     "sourceId": "eventbrite-boston-5"
+  },
+  {
+    "id": "7841295be0",
+    "title": "Craft Club: Photo booth Frames",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-27",
+    "startTime": "18:00",
+    "category": "arts & theater",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "071b4f84cc",
@@ -37672,6 +38248,18 @@
     "sourceId": "mit"
   },
   {
+    "id": "149453ebd0",
+    "title": "Kids Craft",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-28",
+    "startTime": "10:00",
+    "category": "family",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
+  },
+  {
     "id": "0fd535fead",
     "title": "Banu Cennetoğlu: right?",
     "city": "Boston",
@@ -37867,6 +38455,18 @@
     "description": "These stylish PJ Pants are super comfortable and perfect for lounging around during the Winter months!",
     "source": "Eventbrite Boston (days 11-end)",
     "sourceId": "eventbrite-boston-5"
+  },
+  {
+    "id": "4b174c500c",
+    "title": "Soma Yoga x BPM x Ellevate: Yoga Flow + Sound Bath + Mocktails",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-28",
+    "startTime": "17:30",
+    "category": "sports & outdoors",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "1c1d5d1675",
@@ -38290,6 +38890,31 @@
     "description": "Weekly",
     "source": "Do617 (days 23-end)",
     "sourceId": "do617-8"
+  },
+  {
+    "id": "b1030edcb2",
+    "title": "BPM Tour",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-29",
+    "startTime": "11:00",
+    "category": "tech & talks",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
+  },
+  {
+    "id": "4d194a959f",
+    "title": "Cozy Beverage & Snack Bar",
+    "city": "Boston",
+    "venue": "Boston Public Market",
+    "date": "2027-01-29",
+    "startTime": "11:00",
+    "endTime": "13:00",
+    "category": "food & drink",
+    "url": "https://bostonpublicmarket.org/wp-content/uploads/2026/12/January-Events-2027-Boston-Public-Market-1.pdf",
+    "source": "Boston Public Market",
+    "sourceId": "boston-public-market"
   },
   {
     "id": "960dee5fb0",
