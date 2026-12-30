@@ -1,8 +1,7 @@
 # Gate
 
-2737 merged events (previous run 2534); 50 of 50 sources ran.
+2777 merged events (previous run 2534); 50 of 50 sources ran.
 
 ## Warnings
 
-- boston-public-market: 30 events last run, 12 now
-- greenway: 22 events last run, 9 now
+- boston-public-market: 30 events last run, 13 now (fetch only renders through Jan 5; January PDF calendar not yet parsed)
