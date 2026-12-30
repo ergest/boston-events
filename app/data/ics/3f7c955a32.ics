@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3f7c955a32@boston-events
+DTSTAMP:20270128T000000Z
+DTSTART;TZID=America/New_York:20270128T073000
+DTEND;TZID=America/New_York:20270128T090000
+SUMMARY:WBUR Breakfast Club with Athletic Brewing Co. Co-Founder & CEO Bill
+  Shufelt
+LOCATION:WBUR CitySpace\, 890 Commonwealth Avenue\, Boston\, MA
+URL:https://www.eventbrite.com/e/wbur-breakfast-club-with-athletic-brewing-
+ co-co-founder-ceo-bill-shufelt-tickets-2006619281287
+DESCRIPTION:Athletic Brewing CEO Bill Shufelt shares how he built one of th
+ e country’s largest nonalcoholic breweries and reshaped the beer industr
+ y.\n\nhttps://www.eventbrite.com/e/wbur-breakfast-club-with-athletic-brewi
+ ng-co-co-founder-ceo-bill-shufelt-tickets-2006619281287
+END:VEVENT
+END:VCALENDAR

@@ -23,8 +23,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:7d9c29b9b8@boston-events
 DTSTAMP:20270111T000000Z
-DTSTART;TZID=America/New_York:20270111T190000
-DTEND;TZID=America/New_York:20270111T210000
+DTSTART;TZID=America/New_York:20270111T183000
+DTEND;TZID=America/New_York:20270111T203000
 SUMMARY:Skip the Small Talk Night at Aeronaut
 LOCATION:Aeronaut Brewing Company\, 14 Tyler Street\, Somerville\, MA
 URL:https://www.eventbrite.com/e/skip-the-small-talk-night-at-aeronaut-tick

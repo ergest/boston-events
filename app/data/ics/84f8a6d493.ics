@@ -23,8 +23,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:84f8a6d493@boston-events
 DTSTAMP:20270120T000000Z
-DTSTART;TZID=America/New_York:20270120T190000
-DTEND;TZID=America/New_York:20270120T230000
+DTSTART;TZID=America/New_York:20270120T180000
+DTEND;TZID=America/New_York:20270120T200000
 SUMMARY:January Tango Night @ Lou’s in Harvard Square
 LOCATION:Lou's\, 13 Brattle Street\, Cambridge\, MA
 URL:https://www.eventbrite.com/e/january-tango-night-lous-in-harvard-square

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:143a53d20f@boston-events
+DTSTAMP:20270114T000000Z
+DTSTART;TZID=America/New_York:20270114T200000
+DTEND;TZID=America/New_York:20270114T220000
+SUMMARY:IAP Learn to Waltz
+LOCATION:Building 45 (MIT Stephen A. Schwarzman College of Computing)\, 45-
+ 102\, Cambridge\, MA
+URL:https://calendar.mit.edu/event/iap-learn-to-waltz-1860
+DESCRIPTION:Enrollment: Unlimited: No advance sign-up\n\nPrereq: none\n\nCl
+ ass Schedule: Thursdays\, 8 pm - 10 pm. Optional review of previous classe
+ s from 7:30 pm - 8 pm.\n\nWeek 1 - 1/14\n\nWeek 2 - 1/21\n\nWeek 3 - 1/28\
+ n\nAttendance: This is a progressive class\, so attendance in all prior cl
+ asses is required to participate in the current class.  \n\nIn choreograph
+ ed ballroom dance\, also called round dancing\, you learn a\n\nhttps://cal
+ endar.mit.edu/event/iap-learn-to-waltz-1860
+END:VEVENT
+END:VCALENDAR

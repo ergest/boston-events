@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d987218dd0@boston-events
+DTSTAMP:20270103T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Boston North End: Food Tour Tickets
+LOCATION:The Greenway Carousel\, 191 Atlantic Avenue\, Boston\, 02110\, Bos
+ ton\, US\, 103 Atlantic Ave\, Boston\, MA 02110-3702\, United States\, Bos
+ ton\, MA
+URL:https://allevents.in/boston/boston-north-end-food-tour-tickets/20003139
+ 5353639
+DESCRIPTION:https://allevents.in/boston/boston-north-end-food-tour-tickets/
+ 200031395353639
+END:VEVENT
+END:VCALENDAR

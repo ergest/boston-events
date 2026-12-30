@@ -24,9 +24,9 @@ BEGIN:VEVENT
 UID:721f36829b@boston-events
 DTSTAMP:20270102T000000Z
 DTSTART;TZID=America/New_York:20270102T120000
-DTEND;TZID=America/New_York:20270102T140000
+DTEND;TZID=America/New_York:20270102T210000
 SUMMARY:The Greenway Carousel
-LOCATION:The Greenway\, Boston\, MA
+LOCATION:Rose Kennedy Greenway\, Boston\, MA
 URL:https://www.rosekennedygreenway.org/events/the-greenway-carousel-241/
 DESCRIPTION:https://www.rosekennedygreenway.org/events/the-greenway-carouse
  l-241/

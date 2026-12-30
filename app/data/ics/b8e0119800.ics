@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b8e0119800@boston-events
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year's Eve Party featuring Gilly & Friends: Resolution Ball 202
+ 7
+LOCATION:Westin Copley Hotel Grand Ballroom\, 10 Huntington Ave\, Boston\, 
+ MA
+URL:https://allevents.in/boston/new-years-eve-party-featuring-gilly-and-fri
+ ends-resolution-ball-2027/80001972086578
+DESCRIPTION:https://allevents.in/boston/new-years-eve-party-featuring-gilly
+ -and-friends-resolution-ball-2027/80001972086578
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a8b17a5b24@boston-events
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Boston Ballet presents presents Mikko Nissinen's...
+LOCATION:Boston\, Boston\, MA
+URL:https://www.bostoncentral.com/events/boston-ballet-the-nutcracker/p2748
+ 2.php
+DESCRIPTION:https://www.bostoncentral.com/events/boston-ballet-the-nutcrack
+ er/p27482.php
+END:VEVENT
+END:VCALENDAR

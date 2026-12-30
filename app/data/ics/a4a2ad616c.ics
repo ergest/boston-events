@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a4a2ad616c@boston-events
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Winter Art Workshops at TONGWOOD (Brookline)...
+LOCATION:TONGWOOD\, Brookline\, MA
+URL:https://www.bostoncentral.com/events/art/p91186.php
+DESCRIPTION:https://www.bostoncentral.com/events/art/p91186.php
+END:VEVENT
+END:VCALENDAR

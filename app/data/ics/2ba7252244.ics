@@ -23,14 +23,14 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:2ba7252244@boston-events
 DTSTAMP:20261230T000000Z
-DTSTART;TZID=America/New_York:20261230T100000
-DTEND;TZID=America/New_York:20261230T120000
+DTSTART;TZID=America/New_York:20261230T120000
+DTEND;TZID=America/New_York:20261230T140000
 SUMMARY:Kids' Pottery + Painting Party - Back Bay
 LOCATION:279 Newbury St\, 279 Newbury Street\, Boston\, MA
 URL:https://www.eventbrite.com/e/kids-pottery-painting-party-back-bay-ticke
- ts-2002447776203
+ ts-2002447777206
 DESCRIPTION:Your kids birthday party! Have an experience of pottery togethe
  r!\n\nhttps://www.eventbrite.com/e/kids-pottery-painting-party-back-bay-ti
- ckets-2002447776203
+ ckets-2002447777206
 END:VEVENT
 END:VCALENDAR

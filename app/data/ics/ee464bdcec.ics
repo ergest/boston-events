@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ee464bdcec@boston-events
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270629
+SUMMARY:Boston Small-Group Food - History North End Freedom Trail Walking T
+ our
+LOCATION:Fever Boston\, Boston\, MA
+URL:https://feverup.com/m/118914
+DESCRIPTION:https://feverup.com/m/118914
+END:VEVENT
+END:VCALENDAR

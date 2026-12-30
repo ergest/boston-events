@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4040844355@boston-events
+DTSTAMP:20270115T000000Z
+DTSTART;TZID=America/New_York:20270115T120000
+DTEND;TZID=America/New_York:20270115T180000
+SUMMARY:Charles River Farmers Market at the Charles Hotel
+LOCATION:The Charles Hotel 1 Bennett Street Cambridge\, MA 02138\, 1 Bennet
+ t Street\, Cambridge\, MA\, 02138\, United States
+URL:https://cambridgeusa.org/event/charles-river-farmers-market-at-the-char
+ les-hotel/2027-01-15/
+DESCRIPTION:Find local foods including chowder\, seafood\, fresh bread\, ho
+ memade pasta\, cheese\, meat and more at the Charles River Farmers Market 
+ at the Charles Hotel. Operating every Friday at The Charles Hotel\, this m
+ arket is known for having fresh local food.\n\nhttps://cambridgeusa.org/ev
+ ent/charles-river-farmers-market-at-the-charles-hotel/2027-01-15/
+END:VEVENT
+END:VCALENDAR

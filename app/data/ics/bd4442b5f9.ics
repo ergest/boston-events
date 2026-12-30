@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bd4442b5f9@boston-events
+DTSTAMP:20270126T000000Z
+DTSTART;TZID=America/New_York:20270126T183000
+DTEND;TZID=America/New_York:20270126T200000
+SUMMARY:Winter Native Seed Sowing Workshop with Lady Fern Farm
+LOCATION:Main Library\, Community Room\, 449 Broadway\, Cambridge\, MA 0213
+ 8
+URL:https://www.cambridgema.gov/Departments/publicworks/Calendar/2027/01/26
+ /winternativeseedsowingworkshopwithladyfernfarm
+DESCRIPTION:Join Nikki Howell from native plant nursery Lady Fern Farm to b
+ egin your native plant growing journey!\n For more information - https://w
+ ww.cambridgema.gov/Departments/publicworks/Calendar/2027/01/26/winternativ
+ eseedsowingworkshopwithladyfernfarm\n\nhttps://www.cambridgema.gov/Departm
+ ents/publicworks/Calendar/2027/01/26/winternativeseedsowingworkshopwithlad
+ yfernfarm
+END:VEVENT
+END:VCALENDAR

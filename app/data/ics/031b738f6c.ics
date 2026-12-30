@@ -26,7 +26,7 @@ DTSTAMP:20270116T000000Z
 DTSTART;TZID=America/New_York:20270116T130000
 DTEND;TZID=America/New_York:20270116T150000
 SUMMARY:Identifying Conifers
-LOCATION:Flora Way Gate (Formerly Bussey St Gate)\, Boston\, MA
+LOCATION:Flora Way Gate\, Boston\, MA
 URL:https://arboretum.harvard.edu/event/identifying-conifers-2/
 DESCRIPTION:https://arboretum.harvard.edu/event/identifying-conifers-2/
 END:VEVENT

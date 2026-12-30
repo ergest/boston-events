@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9ec89d46d2@boston-events
+DTSTAMP:20270121T000000Z
+DTSTART;TZID=America/New_York:20270121T160000
+DTEND;TZID=America/New_York:20270121T180000
+SUMMARY:Make it: T-Shirt Dress for Summer
+LOCATION:Building 4\, 4-402\, Cambridge\, MA
+URL:https://calendar.mit.edu/event/make-it-tee-shirt-dress
+DESCRIPTION:Make a summer dress from a T-shirt! We will provide a variety o
+ f T-shirts (L or XL) and you will turn it into a summer dress. Participant
+ s must attend both sessions. Sewing experience is helpful but not necessar
+ y.\n\nThis activity is 1 course\, 4 hours total\, in 2 sessions of 2 hours
+ .\n\nMust do both sessions to finish.\n\nSpace is limited to 10 people. Re
+ gistration is done by lottery. Registration close\n\nhttps://calendar.mit.
+ edu/event/make-it-tee-shirt-dress
+END:VEVENT
+END:VCALENDAR

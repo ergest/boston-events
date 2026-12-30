@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6abdc8d36d@boston-events
+DTSTAMP:20270128T000000Z
+DTSTART;TZID=America/New_York:20270128T163000
+DTEND;TZID=America/New_York:20270128T180000
+SUMMARY:Legal History Roundtable with Linda Kerber (Harvard University\, Hi
+ story Department)
+LOCATION:Boston College Law Library\, Daniel R. Coquillette Rare Book Room\
+ , Boston\, MA
+URL:https://events.bc.edu/event/legal-history-roundtable-with-linda-kerber
+DESCRIPTION:Linda K. Kerber is May Brodbeck Professor in Liberal Arts\, Pro
+ fessor of History and Lecturer in Law Emerita at the University of Iowa.  
+ In her writing and teaching she has emphasized the history of citizenship\
+ , gender\, and authority.  She is now at work on a book tentatively entitl
+ ed Legal Ghosts: Stateless in a Nation of Citizens.   In 2006 she served a
+ s president of the American Historical Assoc\n\nhttps://events.bc.edu/even
+ t/legal-history-roundtable-with-linda-kerber
+END:VEVENT
+END:VCALENDAR

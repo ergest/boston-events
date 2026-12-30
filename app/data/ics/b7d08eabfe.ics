@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b7d08eabfe@boston-events
+DTSTAMP:20270109T000000Z
+DTSTART;TZID=America/New_York:20270109T200000
+DTEND;TZID=America/New_York:20270109T213000
+SUMMARY:Live Stand-Up Comedy in Downtown Boston | Elephant & Castle Comedy 
+ Show
+LOCATION:Elephant & Castle\, 161 Devonshire Street\, Boston\, MA
+URL:https://www.eventbrite.com/e/live-stand-up-comedy-in-downtown-boston-el
+ ephant-castle-comedy-show-tickets-2005640426506
+DESCRIPTION:Boston stand-up comedy at Elephant & Castle! Catch top local co
+ mics & touring headliners seen on Netflix\, HBO & Comedy Central.\n\nhttps
+ ://www.eventbrite.com/e/live-stand-up-comedy-in-downtown-boston-elephant-c
+ astle-comedy-show-tickets-2005640426506
+END:VEVENT
+END:VCALENDAR

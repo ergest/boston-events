@@ -25,12 +25,10 @@ UID:140eba53bc@boston-events
 DTSTAMP:20261230T000000Z
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T210000
-SUMMARY:Single Mingle! Final Flirt
-LOCATION:The Alley at One Post Office Square\, Pearl Street\, Boston\, MA
-URL:https://www.eventbrite.com/e/single-mingle-final-flirt-tickets-20061000
- 71316
-DESCRIPTION:Is 2027 the year of the relationship? Find out and meet new sin
- gles at our fun single mingle!\n\nhttps://www.eventbrite.com/e/single-ming
- le-final-flirt-tickets-2006100071316
+SUMMARY:Single Mingle: Final Flirt
+LOCATION:The Alley at One Post Office Square\, Boston\, MA
+URL:https://www.thebostoncalendar.com/events/single-mingle-final-flirt
+DESCRIPTION:https://www.thebostoncalendar.com/events/single-mingle-final-fl
+ irt
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e1c35d5934@boston-events
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Puppet Showplace Theater Presents: Vacation Week Palooza! - Hansel 
+ and Gretel by Tanglewood Marionettes
+LOCATION:Puppet Showplace Theater\, Brookline\, MA
+URL:https://bostix.org/event/puppet-showplace-theater-presents-vacation-wee
+ k-palooza-hansel-and-gretel-by-tanglewood-marionettes/
+DESCRIPTION:https://bostix.org/event/puppet-showplace-theater-presents-vaca
+ tion-week-palooza-hansel-and-gretel-by-tanglewood-marionettes/
+END:VEVENT
+END:VCALENDAR

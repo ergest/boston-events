@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1a0ad08e37@boston-events
+DTSTAMP:20270108T000000Z
+DTSTART;TZID=America/New_York:20270108T190000
+DTEND;TZID=America/New_York:20270108T210000
+SUMMARY:✨ Meet Boston Singles | Friday Ages 27–42 | Fancy a Go?
+LOCATION:BRED Boston  (Kendall Square)\, 730 Main St\, Boston\, MA
+URL:https://www.eventbrite.com/e/meet-boston-singles-friday-ages-2742-fancy
+ -a-go-tickets-2006806903470
+DESCRIPTION:Low-key\, host-led speed dating for Boston singles aged 27–42
+  who value humor and personality\, at BRED Boston in Kendall Square\, Camb
+ ridge.\n\nhttps://www.eventbrite.com/e/meet-boston-singles-friday-ages-274
+ 2-fancy-a-go-tickets-2006806903470
+END:VEVENT
+END:VCALENDAR

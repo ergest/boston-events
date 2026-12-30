@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:345d34183b@boston-events
+DTSTAMP:20270126T000000Z
+DTSTART;TZID=America/New_York:20270126T110000
+DTEND;TZID=America/New_York:20270126T120000
+SUMMARY:Getting Started with Canva (Central)
+LOCATION:Central Square Branch\, 45 Pearl St.\, Cambridge\, MA 02139
+URL:https://www.cambridgema.gov/Departments/cambridgepubliclibrary/calendar
+ /2027/01/26/gettingstartedwithcanvacentral
+DESCRIPTION:Have you ever wanted to design your own invitations\, posters\,
+  resumes\, or greeting cards? Come learn Canva\, a free design website and
+  app used by over 75 million people worldwide.\n\nWe'll cover the basics: 
+ how to use Canva's simple drag-and-drop tools\, and how to find free templ
+ ates\, graphics\, photos\, and fonts. No design experience needed\, just b
+ ring your curiosity!\n\nThis class is a part of the AA\n\nhttps://www.camb
+ ridgema.gov/Departments/cambridgepubliclibrary/calendar/2027/01/26/getting
+ startedwithcanvacentral
+END:VEVENT
+END:VCALENDAR

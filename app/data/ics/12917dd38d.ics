@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:12917dd38d@boston-events
+DTSTAMP:20270123T000000Z
+DTSTART;TZID=America/New_York:20270123T150000
+DTEND;TZID=America/New_York:20270123T170000
+SUMMARY:Oil Pastel 🐱🐶｜油画棒系列
+LOCATION:CIC Cambridge @ 1 Broadway\, 1 Broadway\, Cambridge\, MA 02142\, U
+ SA
+URL:https://luma.com/94j607ao
+DESCRIPTION:Get up-to-date information at: https://luma.com/94j607ao\n\nAdd
+ ress:\nCIC Cambridge @ 1 Broadway\nCanvas Event Space · 1st Floor\nCambri
+ dge\, MA\nUnited States\n\n✦ Your Saturday Art\nBring your favorite furr
+ y face — we’ll turn it into an oil pastel portrait together.\nBeginner
+ -friendly\, no experience needed. We’ll guide you from sketch to color &
+  texture\, and you’ll leave with your own finished piece.\n🎨 Al\n\nht
+ tps://luma.com/94j607ao
+END:VEVENT
+END:VCALENDAR

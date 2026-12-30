@@ -23,8 +23,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:dba3c663c4@boston-events
 DTSTAMP:20261231T000000Z
-DTSTART;TZID=America/New_York:20261231T200000
-DTEND;TZID=America/New_York:20261231T220000
+DTSTART;TZID=America/New_York:20261231T210000
+DTEND;TZID=America/New_York:20261231T230000
 SUMMARY:W Hotel - New Years Eve 2027 - BostonNYE.com
 LOCATION:W Boston\, 100 Stuart Street\, Boston\, MA
 URL:https://www.eventbrite.com/e/w-hotel-new-years-eve-2027-bostonnyecom-ti

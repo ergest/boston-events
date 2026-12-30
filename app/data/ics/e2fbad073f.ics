@@ -24,9 +24,9 @@ BEGIN:VEVENT
 UID:e2fbad073f@boston-events
 DTSTAMP:20270102T000000Z
 DTSTART;TZID=America/New_York:20270102T130000
-DTEND;TZID=America/New_York:20270102T150000
+DTEND;TZID=America/New_York:20270102T190000
 SUMMARY:Boston Harbor Distillery at The Greenway
-LOCATION:Boston Harbor Distillery Beverage Garden\, Boston\, MA
+LOCATION:Rose Kennedy Greenway\, Boston\, MA
 URL:https://www.rosekennedygreenway.org/events/boston-harbor-distillery-at-
  the-greenway-2-2027-01-02-2/
 DESCRIPTION:https://www.rosekennedygreenway.org/events/boston-harbor-distil

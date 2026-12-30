@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:94279306db@boston-events
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=America/New_York:20261231T160000
+DTEND;TZID=America/New_York:20261231T200000
+SUMMARY:Pop Into 2027 Family NYE Celebration @ Time Out Market Boston
+LOCATION:Time Out Market Boston\, 401 Park Drive\, Boston\, MA
+URL:https://www.eventbrite.com/e/pop-into-2027-family-nye-celebration-time-
+ out-market-boston-tickets-2006598645565
+DESCRIPTION:Ring in the New Year with the whole crew—well before bedtime!
+  Join us at Time Out Market Boston for an exclusive\, family-friendly New 
+ Year’s\n\nhttps://www.eventbrite.com/e/pop-into-2027-family-nye-celebrat
+ ion-time-out-market-boston-tickets-2006598645565
+END:VEVENT
+END:VCALENDAR

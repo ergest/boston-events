@@ -23,15 +23,15 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:aa6dca09d1@boston-events
 DTSTAMP:20261231T000000Z
-DTSTART;TZID=America/New_York:20261231T120000
-DTEND;TZID=America/New_York:20261231T121500
+DTSTART;TZID=America/New_York:20261231T132000
+DTEND;TZID=America/New_York:20261231T133500
 SUMMARY:New Year's Eve Tarot Readings @ Parkside Bookshop
 LOCATION:Parkside Bookshop\, 260 Shawmut Avenue\, Boston\, MA
 URL:https://www.eventbrite.com/e/new-years-eve-tarot-readings-parkside-book
- shop-registration-2004986519653
+ shop-registration-2004986523665
 DESCRIPTION:Celebrate the new year with a 15-minute tarot reading  in-perso
  n at the bookshop with Brenda of Art & Soul Clinic.\n\nhttps://www.eventbr
  ite.com/e/new-years-eve-tarot-readings-parkside-bookshop-registration-2004
- 986519653
+ 986523665
 END:VEVENT
 END:VCALENDAR

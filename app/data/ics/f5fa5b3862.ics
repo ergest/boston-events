@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f5fa5b3862@boston-events
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Kids Week at Boston Public Market
+LOCATION:Boston Public Market\, Boston\, MA
+URL:https://www.bostoncentral.com/events/schoolvacationweek/p82425.php
+DESCRIPTION:https://www.bostoncentral.com/events/schoolvacationweek/p82425.
+ php
+END:VEVENT
+END:VCALENDAR

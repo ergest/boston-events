@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:895cb49261@boston-events
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=America/New_York:20261231T210000
+DTEND;TZID=America/New_York:20261231T230000
+SUMMARY:Revere at Midnight with Piper-Heidsieck
+LOCATION:Revere Hotel Boston Common\, 200 Stuart Street\, Boston\, MA
+URL:https://www.eventbrite.com/e/revere-at-midnight-with-piper-heidsieck-ti
+ ckets-2005425598951
+DESCRIPTION:A bold Boston hotel meets an iconic Champagne house for live mu
+ sic\, fireworks and a midnight toast to an unforgettable 2027.\n\nhttps://
+ www.eventbrite.com/e/revere-at-midnight-with-piper-heidsieck-tickets-20054
+ 25598951
+END:VEVENT
+END:VCALENDAR

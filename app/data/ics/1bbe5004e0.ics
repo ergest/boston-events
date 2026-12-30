@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1bbe5004e0@boston-events
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Boston College Fencing vs Syd Fadner Invitational
+LOCATION:Margot Connell Recreation Center\, Boston\, MA
+URL:https://events.bc.edu/event/boston-college-fencing-vs-syd-fadner-invita
+ tional
+DESCRIPTION:Boston College Fencing vs Syd Fadner Invitational\n\nhttps://ev
+ ents.bc.edu/event/boston-college-fencing-vs-syd-fadner-invitational
+END:VEVENT
+END:VCALENDAR

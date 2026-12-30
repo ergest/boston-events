@@ -23,15 +23,15 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:3d25e7d93c@boston-events
 DTSTAMP:20261230T000000Z
-DTSTART;TZID=America/New_York:20261230T110000
-DTEND;TZID=America/New_York:20261230T130000
+DTSTART;TZID=America/New_York:20261230T140000
+DTEND;TZID=America/New_York:20261230T160000
 SUMMARY:The Boston Bash Scavenger Hunt
 LOCATION:Boston Common Carousel\, 45 Beacon Street\, Boston\, MA
 URL:https://www.eventbrite.com/e/the-boston-bash-scavenger-hunt-tickets-199
- 3955321041
+ 3955322044
 DESCRIPTION:Get ready to explore the city like never before at The Boston B
  ash Scavenger Hunt\, where you'll solve clues\, complete challenges\, and 
  have a\n\nhttps://www.eventbrite.com/e/the-boston-bash-scavenger-hunt-tick
- ets-1993955321041
+ ets-1993955322044
 END:VEVENT
 END:VCALENDAR

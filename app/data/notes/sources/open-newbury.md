@@ -1,2 +1,2 @@
 status: thin
-only summer/fall dates and Dec 6/13 Holiday Stroll, all outside the Dec 21-Jan 20 window
+Only dated programming is Holiday Stroll Dec 6 (makeup Dec 13) and summer Sundays, all outside the window

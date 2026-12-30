@@ -24,13 +24,11 @@ BEGIN:VEVENT
 UID:01cc1f3abb@boston-events
 DTSTAMP:20261230T000000Z
 DTSTART;TZID=America/New_York:20261230T180000
-DTEND;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T200000
 SUMMARY:Hands-On: Tiramisù Classico
-LOCATION:Eataly Boston\, 800 Boylston Street\, Boston\, MA
-URL:https://www.eventbrite.com/e/hands-on-tiramisu-classico-tickets-2002389
- 831890
-DESCRIPTION:It’s time to get your hands messy! In our hands-on format\, o
- ur Scuola Chef will guide you through how to prepare Tiramisù.\n\nhttps:/
- /www.eventbrite.com/e/hands-on-tiramisu-classico-tickets-2002389831890
+LOCATION:Eataly Boston\, Back Bay\, Boston\, MA
+URL:https://do617.com/events/2026/12/30/hands-on-tiramisu-classico-tickets
+DESCRIPTION:https://do617.com/events/2026/12/30/hands-on-tiramisu-classico-
+ tickets
 END:VEVENT
 END:VCALENDAR

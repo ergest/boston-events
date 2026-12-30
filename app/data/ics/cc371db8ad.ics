@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cc371db8ad@boston-events
+DTSTAMP:20270126T000000Z
+DTSTART;TZID=America/New_York:20270126T183000
+DTEND;TZID=America/New_York:20270126T213000
+SUMMARY:Groth Wine Dinner - Hosted by Del Frisco's Double Eagle Boston Seap
+ ort
+LOCATION:Del Frisco's Double Eagle Steakhouse\, 250 Northern Avenue\, Bosto
+ n\, MA
+URL:https://www.eventbrite.com/e/groth-wine-dinner-hosted-by-del-friscos-do
+ uble-eagle-boston-seaport-tickets-2004089940962
+DESCRIPTION:Savor an extraordinary four-course culinary experience\, paired
+  with five bold Groth Wines from California’s Napa Valley wine region.\n
+ \nhttps://www.eventbrite.com/e/groth-wine-dinner-hosted-by-del-friscos-dou
+ ble-eagle-boston-seaport-tickets-2004089940962
+END:VEVENT
+END:VCALENDAR

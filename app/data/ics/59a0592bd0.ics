@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:59a0592bd0@boston-events
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270308
+SUMMARY:Boston Celtics vs. Philadelphia 76ers
+LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA
+URL:https://allevents.in/boston/boston-celtics-vs-philadelphia-76ers/230002
+ 6032784743
+DESCRIPTION:https://allevents.in/boston/boston-celtics-vs-philadelphia-76er
+ s/2300026032784743
+END:VEVENT
+END:VCALENDAR

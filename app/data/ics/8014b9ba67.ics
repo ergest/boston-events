@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8014b9ba67@boston-events
+DTSTAMP:20270128T000000Z
+DTSTART;TZID=America/New_York:20270128T170000
+DTEND;TZID=America/New_York:20270128T183000
+SUMMARY:Dror Bondi\, “Can Friendship Change Theology? Abraham Joshua Hesc
+ hel\, Reinhold Niebuhr\, and the Interreligious Turn”
+LOCATION:In-Person: Gasson Hall 100\; Virtual: Zoom Webinar\, Boston\, MA
+URL:https://events.bc.edu/event/dror-bondi-can-friendship-change-theology-a
+ braham-joshua-heschel-reinhold-niebuhr-and-the-interreligious-turn
+DESCRIPTION:Abraham Joshua Heschel and Reinhold Niebuhr shared an extraordi
+ nary Jewish-Christian friendship. But did their relationship also transfor
+ m Heschel’s theology? Dr. Dror Bondi\, 2025-2027 Corcoran Visiting Chair
+  in Christian-Jewish Relations at Boston College\, draws on archival resea
+ rch and a close reading of Heschel’s evolving writings to explore the po
+ ssible significance of Niebuhr’s 1957 address f\n\nhttps://events.bc.edu
+ /event/dror-bondi-can-friendship-change-theology-abraham-joshua-heschel-re
+ inhold-niebuhr-and-the-interreligious-turn
+END:VEVENT
+END:VCALENDAR

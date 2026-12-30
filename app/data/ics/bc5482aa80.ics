@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bc5482aa80@boston-events
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:New Year's Eve Celebration hosted by THE JUKE & Roundhead Brewing C
+ ompany
+LOCATION:Roundhead Brewing Company\, Boston\, MA
+URL:https://bostix.org/event/new-years-eve-celebration-hosted-by-the-juke-r
+ oundhead-brewing-company/
+DESCRIPTION:https://bostix.org/event/new-years-eve-celebration-hosted-by-th
+ e-juke-roundhead-brewing-company/
+END:VEVENT
+END:VCALENDAR

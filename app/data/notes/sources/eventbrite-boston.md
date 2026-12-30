@@ -1,2 +1,2 @@
 status: ok
-Parsed by script (eventbrite): 137 in window, 130 kept; dropped 5 with no matching category.
+Parsed by script (eventbrite): 218 in window, 210 kept; dropped 5 with no matching category.

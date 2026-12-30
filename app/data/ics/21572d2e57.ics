@@ -23,15 +23,15 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:21572d2e57@boston-events
 DTSTAMP:20261230T000000Z
-DTSTART;TZID=America/New_York:20261230T070000
-DTEND;TZID=America/New_York:20261230T100000
+DTSTART;TZID=America/New_York:20261230T130000
+DTEND;TZID=America/New_York:20261230T160000
 SUMMARY:Unravel Boston’s mysteries with our outdoor escape game!
 LOCATION:Public Garden\, Public Garden\, Boston\, MA
 URL:https://www.eventbrite.com/e/unravel-bostons-mysteries-with-our-outdoor
- -escape-game-tickets-2001949919099
+ -escape-game-tickets-2001950161825
 DESCRIPTION:Test your wits in Boston with our exciting outdoor escape game!
   Solve puzzles and enjoy the city’s top landmarks.\n\nhttps://www.eventb
  rite.com/e/unravel-bostons-mysteries-with-our-outdoor-escape-game-tickets-
- 2001949919099
+ 2001950161825
 END:VEVENT
 END:VCALENDAR

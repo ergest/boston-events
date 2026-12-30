@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:95523629de@boston-events
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=America/New_York:20270117T153000
+DTEND;TZID=America/New_York:20270117T190000
+SUMMARY:Cuddle Party West Medford 01-17-27
+LOCATION:Home in Medford`\, Jerome\, Medford\, MA
+URL:https://www.eventbrite.com/e/cuddle-party-west-medford-01-17-27-tickets
+ -2007685593656
+DESCRIPTION:Re-discover the joy of platonic touch\, learn what an authentic
+  "yes" feels like in your body and honor your heart's "yes's" and "no's".\
+ n\nhttps://www.eventbrite.com/e/cuddle-party-west-medford-01-17-27-tickets
+ -2007685593656
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4b94c7f2a5@boston-events
+DTSTAMP:20270111T000000Z
+DTSTART;TZID=America/New_York:20270111T100000
+DTEND;TZID=America/New_York:20270111T170000
+SUMMARY:A Revolution in Sound: Edison’s Phonograph at 150
+LOCATION:Houghton Library\, Harvard Yard\, Cambridge
+URL:https://library.harvard.edu/exhibits/revolution-sound
+DESCRIPTION:Gazette Classification: Exhibitions\, Organization/Sponsor: Hou
+ ghton Library\, Harvard Key Required: No\, Link: https://library.harvard.e
+ du/exhibits/revolution-sound\, Today’s multi-billion-dollar recording in
+ dustry traces its roots to the phonograph\, famously invented by Thomas Ed
+ ison in 1877. In recognition of the 150th anniversary of the phonograph's 
+ invention\, this exhibition displays two contempo\n\nhttps://library.harva
+ rd.edu/exhibits/revolution-sound
+END:VEVENT
+END:VCALENDAR

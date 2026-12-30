@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7951379028@boston-events
+DTSTAMP:20270103T000000Z
+DTSTART;TZID=America/New_York:20270103T100000
+DTEND;TZID=America/New_York:20270103T103000
+SUMMARY:Jeff Jam at the Boston Public Market
+LOCATION:Boston Public Market\, 100 Hanover Street\, Boston\, MA
+URL:https://www.eventbrite.com/e/jeff-jam-at-the-boston-public-market-ticke
+ ts-2006759458561
+DESCRIPTION:Jeff Jam brings his guitar and tunes for kids of all ages! Get 
+ ready to sing-a-long and dance in the Nook at the Boston Public Market!\n\
+ nhttps://www.eventbrite.com/e/jeff-jam-at-the-boston-public-market-tickets
+ -2006759458561
+END:VEVENT
+END:VCALENDAR

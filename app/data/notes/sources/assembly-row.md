@@ -1,2 +1,2 @@
-status: ok
-Parsed by script (ics): 4 in window, 4 kept.
+status: thin
+Parsed by script (ics): 1 in window, 1 kept.

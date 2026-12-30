@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//boston-events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:dfa343fa88@boston-events
+DTSTAMP:20270124T000000Z
+DTSTART;TZID=America/New_York:20270124T130000
+DTEND;TZID=America/New_York:20270124T150000
+SUMMARY:Laughing in the Graveyard: Writing Through Grief and Loss
+LOCATION:Mount Auburn Cemetery\, 580 Mt Auburn St\, Cambridge\, MA
+URL:https://www.eventbrite.com/e/laughing-in-the-graveyard-writing-through-
+ grief-and-loss-tickets-2004587052837
+DESCRIPTION:Join New England poets Laura Foley\, K. T. Landon\, and Rebecca
+  Hart Olander for a reading \nand writing workshop exploring grief and los
+ s.\n\nhttps://www.eventbrite.com/e/laughing-in-the-graveyard-writing-throu
+ gh-grief-and-loss-tickets-2004587052837
+END:VEVENT
+END:VCALENDAR
